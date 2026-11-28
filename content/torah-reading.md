@@ -32,7 +32,7 @@ The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day
 
 In the table, "+ 1" is the maftir.  On Yom Kippur and fast-day Mincha, "2 + 1" means three aliyot in all: the third oleh is the maftir and reads the haftarah (see [Calling the Maftir](#maftir)).
 
-NOTE: Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.
+NOTE: Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.  Ta'anit Esther is read like the others: *Vayechal* at *Shacharit* and *Mincha*, with the haftarah at *Mincha*.[^tr0a]  When Purim falls on Sunday, Ta'anit Esther is brought forward to the Thursday before.  *Vayechal* is then read that Thursday morning in place of the weekly portion.[^tr0b]
 
 ## Calling an *Oleh* {#calling-an-oleh}
 
@@ -230,7 +230,7 @@ A different Kohen is never called for the second aliyah, and a Yisrael is not ca
 
 If the only Kohen present is reciting *Keriat Shema*, its blessings, or the *Amidah*, and may not interrupt, a Yisrael is called in his place.  The gabbai does not wait for him, and does not even delay taking out the Torah.[^tr14]  If the Kohen is between paragraphs (*bein ha-perakim*) and there is no other Kohen, he may be called.[^tr15]  When a Yisrael (or a Levi) is called in place of a Kohen who is in the room, the gabbai announces him *bimkom Kohen* as usual but does not say *ein kan Kohen*, since there is a Kohen here.[^tr16]
 
-On the fasts that follow Pesach and Sukkot (the *Vayechal* fasts), a Kohen who is not fasting is not called.  A Yisrael is called instead, and ideally the Kohen leaves the room so no one wonders why he was passed over.[^tr17]  On the other public fasts the rule is firmer: a Kohen who is not fasting should leave the synagogue, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]  If another Kohen who is fasting is present, the first Kohen need not leave, but he should tell the *shaliach tzibbur* not to call him.[^tr17b]  A Levi who is not fasting is likewise not called; see [No Levi Present](#no-levi-present).
+On the fasts that follow Pesach and Sukkot (the *Vayechal* fasts), a Kohen who is not fasting is not called.  A Yisrael is called instead, and ideally the Kohen leaves the room so no one wonders why he was passed over.[^tr17]  On the other public fasts the rule is firmer: a Kohen who is not fasting should leave the synagogue, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]  If another Kohen who is fasting is present, the first Kohen need not leave, but he should tell the *shaliach tzibbur* not to call him.[^tr17b]  No source found states this rule for Ta'anit Esther in so many words.  However, it is a fixed fast kept by all Israel, and every healthy person must fast on it, so the gabbai should treat it like the other public fasts.[^tr17c]  A Levi who is not fasting is likewise not called; see [No Levi Present](#no-levi-present).
 
 If the gabbai wants to give the first aliyah to someone else while a Kohen is in the room, the Kohen must first waive his right or leave the room (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A).
 
@@ -408,6 +408,8 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 
 ---
 
+[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (*Birkat Kohanim* at *Mincha* "even on Ta'anit Esther").
+[^tr0b]: Shulchan Aruch, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 [^tr1]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §9 (source not yet verified against the text).
 [^tr2]: Talmud Bavli, *Gittin* 59b; Shulchan Aruch, *Orach Chayyim* 135:6.
 [^tr3]: *Rama*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
@@ -427,6 +429,7 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr17]: *Rama*, *Orach Chayyim* 135:5; *Mishnah Berurah* 135:18.
 [^tr17a]: Shulchan Aruch, *Orach Chayyim* 566:6 (a Kohen who is not fasting leaves the synagogue, and a fasting Yisrael is called); *Mishnah Berurah* 566:21 (on the Vayechal fasts there is no concern if he stays, "but on the fasts written in Scripture, which everyone fasts except the sick, there is a stigma if he does not leave"); *Taz*, *Orach Chayyim* 135:5; *Kaf HaChaim*, *Orach Chayyim* 135:32 (the *Beit Yosef* is lenient only for the Vayechal fasts; on a public fast even Maran rules that he must leave). The *Mishnah Berurah* adds that if a non-fasting Kohen was called at Mincha anyway, the authorities disagree on whether he goes up (the concern being a blessing in vain), so he should be careful to be out of the room.
 [^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
+[^tr17c]: The *Mishnah Berurah* 566:21 names only "the fasts written in Scripture," and Ta'anit Esther is not one of them.  But its reason is that everyone fasts except the sick, and that applies here too.  The *Rama*, *Orach Chayyim* 686:2 is more lenient on Ta'anit Esther for pregnant and nursing women, someone ill but not in danger, and someone with painful eyes, "but other healthy people should not separate themselves from the community."  The *Aruch HaShulchan*, *Orach Chayyim* 566:7 groups Ta'anit Esther with the four fasts as a fast "fixed for all Israel" (see also 686:1).  Note that the *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called.  The *Mishnah Berurah* 566:21 records a dispute on this and tells the Kohen to stay out of the room, so the gabbai should not rely on it to call him.  In case of doubt, ask the rabbi.
 [^tr18]: Shulchan Aruch, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:19–20.
 [^tr19]: Shulchan Aruch, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:21–22.
 [^tr20]: Shulchan Aruch, *Orach Chayyim* 135:11.
