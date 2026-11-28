@@ -1,4 +1,4 @@
-# Sick People / מִי שֶׁבֵּרַךְ לַחולים רַבִּים
+# Sick People / חולים רַבִּים
 
 ## לִזְכָרִים (for male patients)
 

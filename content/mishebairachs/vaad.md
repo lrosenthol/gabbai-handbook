@@ -1,4 +1,4 @@
-# Synagogue Board / מִי שֶׁבֵּרַךְ לְוַעַד בֵּית הַכְּנֶסֶת
+# Synagogue Board / וַעַד בֵּית הַכְּנֶסֶת
 
 ## לְוַעַד יוֹצֵא (for the outgoing board)
 
