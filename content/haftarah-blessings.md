@@ -28,17 +28,17 @@ The colours used below are:
 
 | Day                                                      | After the haftarah                  | Closes with (*chatima*)             |
 | -------------------------------------------------------- | ----------------------------------- | ----------------------------------- |
-| Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah, the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | *mekadesh ha-Shabbat* |
-| Shabbat Chol Ha-Moed (Pesach and Sukkot)                 | Three blessings + Shabbat (festival not mentioned)[^hb3] | *mekadesh ha-Shabbat* |
-| Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | *mekadesh Yisrael ve-ha-zemanim* |
-| Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim* |
-| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | *mekadesh Yisrael ve-yom ha-zikaron* |
-| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | *mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron* |
-| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | *mekadesh Yisrael ve-yom ha-Kippurim* |
-| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | *mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim* |
-| Yom Kippur (*Mincha*), weekday                           | Three blessings only                | *Magen David*                       |
-| Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | *mekadesh ha-Shabbat* |
-| Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | *Magen David* |
+| Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah, the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Shabbat Chol Ha-Moed (Pesach and Sukkot)                 | Three blessings + Shabbat (festival not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
+| Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
+| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh Yisrael ve-yom ha-zikaron*) |
+| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
+| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh Yisrael ve-yom ha-Kippurim*) |
+| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
+| Yom Kippur (*Mincha*), weekday                           | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
+| Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
 
 **Rosh Chodesh, Chanukah and Chol Ha-Moed on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends *mekadesh ha-Shabbat*.  Only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
 
