@@ -14,7 +14,7 @@ The transliterations below follow a common Ashkenazic pronunciation.  Pronunciat
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
 
 ::: prayer
-בָּרְכוּ אֶת ה' הַמְבֹרָךְ.
+בָּרְכוּ אֶת ה׳ הַמְבֹרָךְ.
 :::
 
 *Bar'chu et Adonai ha-mevorach.*
@@ -22,7 +22,7 @@ The gabbai or congregation does not say *Barchu* instead of the opening formula;
 The congregation answers:
 
 ::: prayer
-בָּרוּךְ ה' הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 :::
 
 *Baruch Adonai ha-mevorach le'olam va'ed.*
@@ -30,9 +30,9 @@ The congregation answers:
 The oleh repeats the congregation's response, then continues:
 
 ::: prayer
-בָּרוּךְ ה' הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
-בָּרוּךְ אַתָּה ה' אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר־בָּנוּ מִכָּל הָעַמִּים, וְנָתַן־לָנוּ אֶת־תּוֹרָתוֹ. בָּרוּךְ אַתָּה ה', נוֹתֵן הַתּוֹרָה.
+בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר־בָּנוּ מִכָּל הָעַמִּים, וְנָתַן־לָנוּ אֶת־תּוֹרָתוֹ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
 :::
 
 *Baruch Adonai ha-mevorach le'olam va'ed.*
@@ -46,7 +46,7 @@ The blessing is said only after the oleh has opened the scroll and found the pla
 After the reader or ba'al korei has completed the assigned passage and the scroll has been raised and covered according to the congregation's custom, the oleh says:
 
 ::: prayer
-בָּרוּךְ אַתָּה ה' אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה', נוֹתֵן הַתּוֹרָה.
+בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
 :::
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
@@ -72,7 +72,7 @@ The blessing is recited publicly, preferably after the Torah reading, where a mi
 Before the Torah is read, the gabbai should make clear to the person that he will not simply say *Birkat HaGomel* on its own: he must receive an aliyah and recite the ordinary Torah blessings as well.
 
 ::: prayer
-בָּרוּךְ אַתָּה ה' אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַגּוֹמֵל לְחַיָּבִים טוֹבוֹת שֶׁגְּמָלַנִי כָּל טוֹב.
+בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַגּוֹמֵל לְחַיָּבִים טוֹבוֹת שֶׁגְּמָלַנִי כָּל טוֹב.
 :::
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, ha-Gomel le-chayavim tovot, she-gemalani kol tov.*

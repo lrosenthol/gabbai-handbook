@@ -330,7 +330,7 @@ For the third scroll, say שְׁלִישִׁי in place of שֵׁנִי.
 The magbi'ah opens the scroll about three columns wide (more if he can lift it safely).  He lifts it high and turns to his right and left, and to the front and back, so that the whole congregation can see the writing.[^tr29]  The congregation stands and says:
 
 ::: prayer
-וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה' בְּיַד מֹשֶׁה
+וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
 Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
