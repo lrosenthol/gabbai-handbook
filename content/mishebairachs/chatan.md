@@ -1,4 +1,4 @@
-# Groom / מִי שֶׁבֵּרַךְ לַחָתָן
+# Groom /  חָתָן
 
 ## לַחָתָן לִפְנֵי חֲתוּנָּתוֹ (for a groom before his wedding)
 
