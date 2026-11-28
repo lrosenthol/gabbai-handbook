@@ -32,10 +32,10 @@ The colours used below are:
 | Shabbat Chol Ha-Moed (Pesach and Sukkot)                 | Three blessings + Shabbat (festival not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
 | Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
-| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*melech al kol ha-aretz, mekadesh Yisrael ve-yom ha-zikaron*) |
-| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*melech al kol ha-aretz, mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
-| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*melech mochel ve-solei'ach la-avonoteinu ve-la-avonot amo Beit Yisrael, u-ma'avir ashmoteinu be-chol shanah ve-shanah, melech al kol ha-aretz, mekadesh Yisrael ve-yom ha-Kippurim*) |
-| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*melech mochel ve-solei'ach la-avonoteinu ve-la-avonot amo Beit Yisrael, u-ma'avir ashmoteinu be-chol shanah ve-shanah, melech al kol ha-aretz, mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
+| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh Yisrael ve-yom ha-zikaron*) (full closing: [below](#full-closings)) |
+| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) (full closing: [below](#full-closings)) |
+| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh Yisrael ve-yom ha-Kippurim*) (full closing: [below](#full-closings)) |
+| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) (full closing: [below](#full-closings)) |
 | Yom Kippur (*Mincha*), weekday                           | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
 | Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
@@ -44,6 +44,34 @@ The colours used below are:
 
 ::: note
 The closings above follow the Ashkenaz text, as given in the blessings below.  Each is the wording after *Baruch atah Adonai*.  Other communities (Sefard, Edot HaMizrach) may differ in wording; follow the siddur of the congregation.
+:::
+
+### Full Closings {#full-closings}
+
+The Rosh Hashanah and Yom Kippur closings are longer than the table can hold.  The table gives the part that names the day; the complete closing is:
+
+**Rosh Hashanah** (weekday):
+
+::: prayer-high-holidays
+בָּרוּךְ אַתָּה ה', מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
+:::
+
+*On Shabbat:*
+
+::: prayer-high-holidays
+בָּרוּךְ אַתָּה ה', מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
+:::
+
+**Yom Kippur** (morning, weekday):
+
+::: prayer-high-holidays
+בָּרוּךְ אַתָּה ה', מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
+:::
+
+*On Shabbat:*
+
+::: prayer-high-holidays
+בָּרוּךְ אַתָּה ה', מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
 :::
 
 ## The Blessing Before the Haftarah
