@@ -32,15 +32,19 @@ The colours used below are:
 | Shabbat Chol Ha-Moed (Pesach and Sukkot)                 | Three blessings + Shabbat (festival not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
 | Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
-| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh Yisrael ve-yom ha-zikaron*) |
-| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
-| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh Yisrael ve-yom ha-Kippurim*) |
-| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
+| Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*melech al kol ha-aretz, mekadesh Yisrael ve-yom ha-zikaron*) |
+| Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*melech al kol ha-aretz, mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
+| Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*melech mochel ve-solei'ach la-avonoteinu ve-la-avonot amo Beit Yisrael, u-ma'avir ashmoteinu be-chol shanah ve-shanah, melech al kol ha-aretz, mekadesh Yisrael ve-yom ha-Kippurim*) |
+| Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*melech mochel ve-solei'ach la-avonoteinu ve-la-avonot amo Beit Yisrael, u-ma'avir ashmoteinu be-chol shanah ve-shanah, melech al kol ha-aretz, mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
 | Yom Kippur (*Mincha*), weekday                           | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
 | Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
 
-**Rosh Chodesh, Chanukah and Chol Ha-Moed on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends *mekadesh ha-Shabbat*.  Only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
+**Rosh Chodesh, Chanukah and Chol Ha-Moed on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*).  Only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
+
+::: note
+The closings above follow the Ashkenaz text, as given in the blessings below.  Each is the wording after *Baruch atah Adonai*.  Other communities (Sefard, Edot HaMizrach) may differ in wording; follow the siddur of the congregation.
+:::
 
 ## The Blessing Before the Haftarah
 
@@ -162,4 +166,4 @@ The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* 
 [^hb2]: Tur, *Orach Chayyim* 284 (the three blessings *Tzur*, *Rachem* and *Samchenu* end with *Magen David*; the fourth blessing is the one that mentions Shabbat or the festival, so it is not said on a weekday); *Rama*, *Orach Chayyim* 566:1 (the haftarah is read at fast-day *Mincha*).
 [^hb3]: Shulchan Aruch, *Orach Chayyim* 284:2 (on Shabbat Rosh Chodesh the maftir does not mention Rosh Chodesh; this is the accepted custom); 490:9, *Rema* (on Shabbat Chol Ha-Moed Pesach the haftarah blessing does not mention Pesach, neither in the body nor in the closing; the same applies on Shabbat Chol Ha-Moed Sukkot, whose haftarah, Ezekiel 38, is given in 663:3).
 [^hb4]: Shulchan Aruch, *Orach Chayyim* 622:2: the maftir reads Jonah and says the blessings before and after; "if [Yom Kippur] falls on Shabbat he mentions Shabbat in [the blessings] and concludes with the blessing of Shabbat."  The *Rema* adds that *al ha-Torah ve-al ha-avodah* is not said at *Mincha*.
-[^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av)); *Rema* on 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
+[^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); *Rema* on 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).

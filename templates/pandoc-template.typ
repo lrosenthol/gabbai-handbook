@@ -199,6 +199,9 @@ $endif$
 // Justification opens wide gaps in narrow cells, so turn it off.
 #show table: set align(start)
 #show table: set par(justify: false)
+// Pandoc wraps tables in a figure, which will not split across pages by
+// default; long tables then overflow the page and overprint the next rows.
+#show figure.where(kind: table): set block(breakable: true)
 
 // ── Horizontal rule ──────────────────────────────────────────────────────────
 
