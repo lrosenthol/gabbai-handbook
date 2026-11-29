@@ -46,34 +46,6 @@ The colours used below are:
 The closings above follow the Ashkenaz text, as given in the blessings below.  Each is the wording after *Baruch atah Adonai*.  Other communities (Sefard, Edot HaMizrach) may differ in wording; follow the siddur of the congregation.
 :::
 
-### Full Closings {#full-closings}
-
-The Rosh Hashanah and Yom Kippur closings are longer than the table can hold.  The table gives the part that names the day; the complete closing is:
-
-**Rosh Hashanah** (weekday):
-
-::: prayer-high-holidays
-בָּרוּךְ אַתָּה ה׳, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
-:::
-
-*On Shabbat:*
-
-::: prayer-high-holidays
-בָּרוּךְ אַתָּה ה׳, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
-:::
-
-**Yom Kippur** (morning, weekday):
-
-::: prayer-high-holidays
-בָּרוּךְ אַתָּה ה׳, מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
-:::
-
-*On Shabbat:*
-
-::: prayer-high-holidays
-בָּרוּךְ אַתָּה ה׳, מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
-:::
-
 ## The Blessing Before the Haftarah
 
 Said on every day a haftarah is read.
