@@ -50,7 +50,7 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 
 ## Psalm 23 / מִזְמוֹר כ״ג
 
-Psalm 23 may be used as an alternative memorial reading:
+Psalm 23 (*Tehillim* 23) may be used as an alternative memorial reading:
 
 ::: prayer
 מִזְמוֹר לְדָוִד ה׳ רֹעִי לֹא אֶחְסָר.

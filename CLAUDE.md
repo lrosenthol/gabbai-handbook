@@ -127,6 +127,7 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
+- Write the divine name as ה׳ (Hebrew letter he + geresh U+05F3); never spell it out (יהוה / יְהֹוָה) or use an ASCII apostrophe. `make check` enforces this.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
 
 ## Researching and sourcing content
