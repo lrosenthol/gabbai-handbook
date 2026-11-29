@@ -10,7 +10,7 @@ publication:
   # to use the build date (e.g. "29 November 2026").
   issue_date: auto
   # When true, the cover and every page header/footer are marked DRAFT.
-  draft: false
+  draft: true
   language: he        # primary language: "he" (Hebrew) or "en" (English)
   direction: rtl      # primary text direction: "rtl" or "ltr"
 
