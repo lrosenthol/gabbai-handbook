@@ -32,7 +32,7 @@ layout:
   two_sided: true
 
 output:
-  filename: "publication.pdf"
+  filename: "Gabbai's Handbook.pdf"
   draft: false
 
 # Ordered list of content files relative to the content/ directory.
