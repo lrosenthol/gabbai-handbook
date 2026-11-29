@@ -52,6 +52,10 @@ content:
     title: "Torah and Gomel Blessings / בִּרְכוֹת הַתּוֹרָה וְהַגּוֹמֵל"
   - file: haftarah-blessings.md
     title: "Haftarah Blessings / בִּרְכוֹת הַהַפְטָרָה"
+  # In a folder, each file's "#" becomes a level-2 heading.  Write
+  # {file: name, level: 3} to nest a file one level deeper, e.g. one variant
+  # of a prayer under its parent section; consecutive variants get a rule
+  # between them.
   - folder: mishebairachs/
     title: "Mi Shebeirach / מִי שֶׁבֵּרַךְ"
     id: mi-shebeirach   # anchor for cross-references ([text](#mi-shebeirach))
@@ -60,13 +64,36 @@ content:
       - hagbah-gelilah.md
       - family.md
       - ill-one.md
+      - {file: ill-one/male.md, level: 3}
+      - {file: ill-one/female.md, level: 3}
       - ill-many.md
+      - {file: ill-many/male.md, level: 3}
+      - {file: ill-many/female.md, level: 3}
+      - {file: ill-many/mixed.md, level: 3}
       - birth.md
+      - {file: birth/boy.md, level: 3}
+      - {file: birth/girl.md, level: 3}
+      - {file: birth/boys.md, level: 3}
+      - {file: birth/girls.md, level: 3}
+      - {file: birth/boys-and-girls.md, level: 3}
+      - {file: birth/grandparent.md, level: 3}
       - barmitzvah.md
       - chatan.md
       - new-member.md
       - soldier.md
       - vaad.md
+  - folder: communal/
+    title: "Communal Prayers / תְּפִלּוֹת לִשְׁלוֹם הַצִּבּוּר"
+    id: communal-prayers   # anchor for cross-references ([text](#communal-prayers))
+    files:
+      - intro.md
+      - government.md
+      - {file: government/us.md, level: 3}
+      - {file: government/uk.md, level: 3}
+      - {file: government/other.md, level: 3}
+      - israel.md
+      - idf.md
+      - captives.md
   - folder: kaddishim/
     title: "Kaddishim / קדישים"
     id: kaddishim   # anchor for cross-references ([text](#kaddishim))

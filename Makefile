@@ -59,9 +59,10 @@ check:
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
 
-# Maqaf check: Hebrew words joined with an ASCII hyphen (runs before `make all`)
+# Content checks: maqaf and divine name (run before `make all`)
 lint:
 	$(PYTHON) scripts/check_maqaf.py content
+	$(PYTHON) scripts/check_divine_name.py
 
 # Install Python dependencies
 deps:

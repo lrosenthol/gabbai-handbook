@@ -11,7 +11,7 @@ make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
-make lint       # check content: Hebrew words joined with "-" instead of maqaf ־
+make lint       # check content: maqaf ־ between Hebrew words, divine name written ה׳
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
@@ -39,7 +39,7 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`** is a content lint (`make lint`, run automatically by `make all`) that flags Hebrew words joined with an ASCII hyphen instead of the maqaf.
+**`scripts/check_maqaf.py`** and **`scripts/check_divine_name.py`** are content lints (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳.
 
 **`scripts/preprocess.py`** currently only rewrites image paths (`../images/` → `images/`). It runs per content file before pandoc.
 
@@ -128,9 +128,11 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
+- A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators.
 - Join Hebrew words with the maqaf `־` (U+05BE), never an ASCII hyphen `-`. `make lint` (`scripts/check_maqaf.py`) flags mistakes; `--fix` replaces them.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
+- Write the divine name as ה׳ (Hebrew letter he + geresh U+05F3); never spell it out (יהוה / יְהֹוָה) or use an ASCII apostrophe. `make lint` (`scripts/check_divine_name.py`) enforces this.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
 
 ## Researching and sourcing content

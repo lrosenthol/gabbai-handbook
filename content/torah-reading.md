@@ -12,31 +12,42 @@ This chapter follows the reading in the order of the service.  The laws behind i
 ## The Number of Aliyot  {#number-of-aliyot}
 
 ### Standard Number
-The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day.[^tr0] The following table documents the standard number of aliyot for the day/category. 
+The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day.[^tr0] The following table documents the standard number of aliyot for the day/category, following the Diaspora (Ashkenazi) practice; where Israeli or Sephardic practice differs, a note says so.
 
 NOTE: The Gemara (*Megillah* 21a–23a) says the numbers rise with the day's holiness and gives the reasons for 3, 5 and 7.  It also asks whether a public fast gets three or four and concludes three (22a–b).  It doesn't discuss Chanukah or Purim; see the note below the table.
 
-The Maftir column marks the days when the extra maftir/מַפְטִיר reading is added (for the person who will read the haftarah/הַפְטָרָה). 
+The Maftir column marks the days when a maftir/מַפְטִיר is called (the oleh who will read the haftarah/הַפְטָרָה).  See the explanation below the table for when the maftir is an extra aliyah and when he is the last of the olim.
 
-| Day                                  | Number of *Aliyot* | Maftir |
-| ------------------------------------ | :----------------: | :----: |
-| Monday / Thursday / Shabbat Mincha   | 3                  |        |
-| Shabbat Morning                      | 7                  | YES    |
-| Rosh Chodesh / Chol Ha-Moed          | 4                  |        |
-| Rosh Chodesh on Shabbat              | 7                  | YES    |
-| Yom Tov (three Pilgrimage Festivals) | 5                  | YES    |
-| Yom Tov on Shabbat                   | 7                  | YES    |
-| Rosh Hashanah                        | 5                  | YES    |
-| Rosh Hashanah on Shabbat             | 7                  | YES    |
-| Yom Kippur (Morning)                 | 6                  | YES    |
-| Yom Kippur (Afternoon)               | 2                  | YES    |
-| Chanukah (weekday)                   | 3                  |        |
-| Chanukah on Shabbat                  | 7                  | YES    |
-| Purim                                | 3                  |        |
-| Fast Days (Morning)                  | 3                  |        |
-| Fast Days (Afternoon)                | 2                  | YES    |
+| Day                                              | Number of *Aliyot* | Maftir |
+| ------------------------------------------------ | :----------------: | :----: |
+| Monday / Thursday / Shabbat Mincha[^trn1]        | 3                  |        |
+| Shabbat Morning[^trn2]                           | 7                  | YES    |
+| Rosh Chodesh / Chol Ha-Moed[^trn3]               | 4                  |        |
+| Rosh Chodesh on Shabbat[^trn13]                  | 7                  | YES    |
+| Shabbat Chol Ha-Moed[^trn4]                      | 7                  | YES    |
+| Yom Tov (three Pilgrimage Festivals)[^trn5]      | 5                  | YES    |
+| Yom Tov on Shabbat[^trn5a]                       | 7                  | YES    |
+| Shemini Atzeret[^trn6]                           | 5                  | YES    |
+| Shemini Atzeret on Shabbat                       | 7                  | YES    |
+| Simchat Torah[^trn7]                             | 5 or more          | YES    |
+| Rosh Hashanah[^trn8]                             | 5                  | YES    |
+| Rosh Hashanah on Shabbat                         | 7                  | YES    |
+| Yom Kippur (Morning)[^trn9]                      | 6                  | YES    |
+| Yom Kippur (Morning) on Shabbat                  | 7                  | YES    |
+| Yom Kippur (Afternoon)[^trn10]                   | 2                  | YES    |
+| Chanukah (weekday)[^trn14]                       | 3                  |        |
+| Rosh Chodesh Tevet (weekday, during Chanukah)[^trn15] | 4 (3 + 1 from the second scroll) |        |
+| Chanukah on Shabbat[^trn16]                      | 7                  | YES    |
+| Purim[^trn17]                                    | 3                  |        |
+| Fast Days (Morning, except Tisha B'Av)[^trn11]   | 3                  |        |
+| Tisha B'Av (Morning)[^trn12]                     | 2                  | YES    |
+| Fast Days, including Tisha B'Av (Afternoon)      | 2                  | YES\*  |
 
-The maftir is called in addition to the number of aliyot shown.  On Yom Kippur and fast-day Mincha, this makes three aliyot in all: the third oleh is the maftir and reads the haftarah (see [Calling the Maftir](#maftir)).
+The maftir is called in addition to the number of aliyot shown.  On Shabbat, Yom Tov, Rosh Hashanah and Yom Kippur morning, this is an extra aliyah after the required ones.  At Yom Kippur *Mincha*, on Tisha B'Av morning and at fast-day *Mincha*, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed (135:1, 423:1) and adding is forbidden, so the maftir has to be one of the olim (*Rama* on 282:4).  The one exception is *Mincha* with two *chatanim* in the synagogue, where the *Rama* on 135:1 allows a fourth aliyah.[^trn18]
+
+\* Many Sephardic communities read no haftarah at *Mincha* of an ordinary fast, so the third oleh there is not a maftir (see the Sephardic note under [Calling the Maftir](#maftir)).
+
+NOTE: Shemini Atzeret and Simchat Torah are listed separately because outside Israel they are two days of Yom Tov.  In Israel they are one day, read like Simchat Torah.  Outside Israel Shemini Atzeret reads *Aser Te'aser* and Simchat Torah reads *Vezot HaBerachah* (668:2, 669:1).  On Simchat Torah more aliyot are added so that everyone present can be called (see [Adding Aliyot](#adding-aliyot)); by custom the last two are *Chatan Torah* (who completes the Torah) and *Chatan Bereishit* (who begins it again from the second scroll), and the maftir then reads from the third scroll.
 
 NOTE: The mishnah's rule (*zeh ha-klal*) is that a day with a Musaf offering that isn't Yom Tov gets four. That's why Rosh Chodesh and Chol HaMoed are grouped together.
 
@@ -207,7 +218,7 @@ After calling the oleh by name, the gabbai says:
 The congregation answers:
 
 ::: prayer
-וְאַתֶּם הַדְּבֵקִים בַּיהוה אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
+וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
 :::
 
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
@@ -237,8 +248,6 @@ If a Kohen or Levi is called for a later aliyah (for example, *acharon* or mafti
 ::: note-sephardic
 **Sephardic custom:** Many Sephardic communities use the formula *ya'amod* followed only by the person's Hebrew name, without announcing the ordinal number of the aliyah.  The aliyah number is considered already known to the congregation.  Some communities also add the phrase *v'yevarech* ("and may he bless").[^tr1]
 :::
-
-<!-- Chabad wording for calling an oleh: removed until the actual wording is verified in Sefer HaMinhagim or the siddur (the earlier Hayom Yom citation did not check out). -->
 
 ### In Place of a Kohen or Levi (*Bimkom*)
 
@@ -485,6 +494,25 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr0d]: Shulchan Aruch, *Orach Chayyim* 684:1 (Chanukah: "with a Kohen, a Levi and a Yisrael"); 693:4 (Purim: *Vayavo Amalek*; the last verse is repeated to make ten, "but the custom is not to repeat the last verse"); *Mishnah Berurah* 693:10 (the ten-verse minimum doesn't apply where the passage ends).
 [^tr0e]: Shulchan Aruch, *Orach Chayyim* 684:3.
 [^tr0e1]: Shulchan Aruch, *Orach Chayyim* 684:2 (two scrolls: the weekly portion in the first and Chanukah in the second, with the haftarah *Roni ve-simchi*).
+[^trn1]: Mishnah *Megillah* 4:1; Shulchan Aruch, *Orach Chayyim* 135:1 (Monday, Thursday and Shabbat *Mincha*: three).
+[^trn2]: Shulchan Aruch, *Orach Chayyim* 282:1 ("they read seven, and if he wants to add, he adds"); 282:4 and the *Rama* there (seven complete the portion and the maftir repeats the end; on Yom Tov too the maftir is not counted among the olim).
+[^trn3]: Shulchan Aruch, *Orach Chayyim* 423:1 (Rosh Chodesh: four, no more and no fewer, and no haftarah); 663:1 (Chol HaMoed Sukkot: four); 490:6 (Chol HaMoed Pesach: the fourth reads from the second scroll).  This is the Diaspora practice; the Israeli arrangement of the Chol HaMoed Sukkot reading differs (see the *Rama* on 663:1).
+[^trn4]: Shulchan Aruch, *Orach Chayyim* 490:5–6 (Pesach: *Ra'eh Atah* on Shabbat Chol HaMoed, with the maftir reading the day's offering from the second scroll) and 663:3 (Sukkot: two scrolls, *Ra'eh Atah*, and the maftir reads the day's offering from the second).  The number seven is that of every Shabbat (282:1).
+[^trn5]: Shulchan Aruch, *Orach Chayyim* 488:3 (five in the first scroll and the maftir in the second).
+[^trn6]: Shulchan Aruch, *Orach Chayyim* 668:2 (outside Israel: five, or seven on Shabbat, and the maftir in the second scroll).
+[^trn7]: Shulchan Aruch, *Orach Chayyim* 669:1 (three scrolls: *Vezot HaBerachah*, *Bereishit*, and the maftir in the third); *Rama*, *Orach Chayyim* 282:1 and 669:1 (on Simchat Torah many olim are added, and one passage may be read many times).
+[^trn8]: Shulchan Aruch, *Orach Chayyim* 584:2 (five, "and if it is Shabbat they read seven"; the maftir in the second scroll).
+[^trn9]: Shulchan Aruch, *Orach Chayyim* 621:1 (six, "and if it falls on Shabbat they read seven"; the maftir in the second scroll).
+[^trn10]: Shulchan Aruch, *Orach Chayyim* 622:2 (three are called "and the third is maftir" with Yonah).
+[^trn11]: Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* at *Shacharit* and *Mincha*); 566:2 (the Monday/Thursday fasts and the fasts after Pesach and Sukkot, where *Vayechal* is read at *Shacharit* but the weekly portion is not displaced) and the *Rama* there (the haftarah *Dirshu* at *Mincha*; no haftarah at *Shacharit* except on Tisha B'Av).
+[^trn12]: *Rama*, *Orach Chayyim* 559:4 (*Ki Tolid Banim* with the haftarah *Asof Asifem*); *Rama*, *Orach Chayyim* 566:1; *Rama*, *Orach Chayyim* 282:4 (on a weekday, where adding olim is forbidden, the third oleh is the maftir).
+[^trn5a]: Shulchan Aruch, *Orach Chayyim* 488:3 and 282:1 (seven olim on Shabbat, the maftir in the second scroll).
+[^trn13]: Shulchan Aruch, *Orach Chayyim* 425:1 (the weekly portion in the first scroll, the maftir reads Rosh Chodesh from the second).
+[^trn14]: Shulchan Aruch, *Orach Chayyim* 684:1 (the offerings of the *nesi'im*, divided among Kohen, Levi and Yisrael).
+[^trn15]: Shulchan Aruch, *Orach Chayyim* 684:3 (three read Rosh Chodesh from one scroll and one reads Chanukah from the second).  The fourth oleh is therefore the Chanukah reading and not an extra Rosh Chodesh aliyah.  When Rosh Chodesh Tevet falls on Shabbat, six are read from the weekly portion in the first scroll, one from the second scroll for Rosh Chodesh, and the maftir from the third scroll for Chanukah (684:3).
+[^trn16]: Shulchan Aruch, *Orach Chayyim* 684:2 (two scrolls; the haftarah is *Roni ve-simchi*).
+[^trn17]: Shulchan Aruch, *Orach Chayyim* 693:4 (*Vayavo Amalek*).
+[^trn18]: *Rama*, *Orach Chayyim* 135:1 (two *chatanim* in the synagogue who are Yisraelim; for them it is like Yom Tov, when adding is permitted).
 [^tr0f]: Mishnah *Megillah* 4:1 (three); 4:2 (four, and Yom Tov, Yom Kippur and Shabbat).
 [^tr0g]: *Mishnah Berurah* 135:2 ("because of the loss of work to the people").
 [^tr0h]: *Rama*, *Orach Chayyim* 282:4 ("on a weekday, when it is forbidden to add to the number of olim, the third is the maftir"); *Aruch HaShulchan*, *Orach Chayyim* 282:13 (Yom Kippur *Mincha*, Tisha B'Av and every public fast at *Mincha*).

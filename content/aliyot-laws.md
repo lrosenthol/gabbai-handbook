@@ -86,6 +86,10 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 
 Before reciting the blessing, the oleh opens the scroll and looks at the place where reading will begin. He should not begin the blessing until he has located the text.[^al31]
 
+::: note-chabad
+**Chabad custom:** The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he does the same again.  If the oleh is not wearing a tallit, then they may touch the scroll with the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
+:::
+
 ### Reciting the Blessings
 
 The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
@@ -99,25 +103,25 @@ The complete text and the congregation's responses are collected in [Torah and G
 ::: prayer
 (הָעוֹלֶה יַחֲזִיק בִּשְׁתֵּי יְדִיוֹת הַסֵּפֶר וְיֹאמַר בְּקוֹל רָם:)
 
-בָּרְכוּ אֶת יהוה הַמְבֹרָךְ.
+בָּרְכוּ אֶת ה׳ הַמְבֹרָךְ.
 
 (הַקָּהָל עוֹנֶה:)
 
-בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
 (הָעוֹלֶה חוֹזֵר:)
 
-בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
-בָּרוּךְ אַתָּה יהוה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
+בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
 אֲשֶׁר בָּחַר־בָּנוּ מִכָּל הָעַמִּים, וְנָתַן־לָנוּ אֶת־תּוֹרָתוֹ.
-בָּרוּךְ אַתָּה יהוה נוֹתֵן הַתּוֹרָה.
+בָּרוּךְ אַתָּה ה׳ נוֹתֵן הַתּוֹרָה.
 
 (אַחֲרֵי הַקְּרִיאָה, הָעוֹלֶה יַחֲזִיק בִּשְׁתֵּי יְדִיוֹת הַסֵּפֶר וְיֹאמַר:)
 
-בָּרוּךְ אַתָּה יהוה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
+בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
 אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ.
-בָּרוּךְ אַתָּה יהוה נוֹתֵן הַתּוֹרָה.
+בָּרוּךְ אַתָּה ה׳ נוֹתֵן הַתּוֹרָה.
 :::
 
 ### Remaining at the Bimah
@@ -131,6 +135,12 @@ After his portion is read, the oleh must remain standing at the bimah until the 
 ### Holding the Torah
 
 The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
+
+He also holds the scroll during the reading.[^al36a] He reads along with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
+
+::: note-chabad
+**Chabad custom:** The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
+:::
 
 ## Special Situations
 
@@ -154,7 +164,7 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al4]: *Mishnah Berurah* 139:6; Responsa *Igrot Moshe*, *Orach Chayyim* 4:23.
 [^al5]: Shulchan Aruch, *Orach Chayyim* 135:3; Talmud Bavli, *Gittin* 59b.
 [^al6]: Shulchan Aruch, *Orach Chayyim* 135:4; *Rama* ad loc.
-[^al7]: *Shulchan Aruch HaRav*, *Orach Chayyim* 135:4; see also *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
+[^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
 [^al8]: *Magen Avraham* 282:18 (a bar mitzvah boy takes precedence over every other claim except a bridegroom for whom they sing, *she-mezamrin oto*); *Kitzur Shulchan Aruch* 78:11 (the two are equal).  Both refer to a bridegroom marrying for the first time.
 [^al9]: *Kitzur Shulchan Aruch* 78:11, which ranks him below the bar mitzvah, and only where the wedding was on Wednesday or later and the groom or bride was marrying for the first time.
 [^al10]: Custom varies.
@@ -180,11 +190,16 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al29]: Talmud Bavli, *Berachot* 6b; *Mishnah Berurah* 141:8.
 [^al30]: *Kitzur Shulchan Aruch* 23:3.
 [^al31]: Shulchan Aruch, *Orach Chayyim* 139:4.
+[^al31a]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35 (which mentions kissing only, not *tzitzit*).
 [^al32]: Shulchan Aruch, *Orach Chayyim* 139:6–7.
 [^al33]: *Mishnah Berurah* 139:19.
 [^al34]: Shulchan Aruch, *Orach Chayyim* 141:7; *Rama* ad loc.
 [^al35]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §14.
 [^al36]: Shulchan Aruch, *Orach Chayyim* 147:1; *Mishnah Berurah* 147:3.
+[^al36a]: *Mishnah Berurah* 139:35, citing the *Bach* and *Taz*.
+[^al36b]: Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama* there does not object if he hears himself.
+[^al36c]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  Reading so quietly that he cannot hear himself is the primary ruling of Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama*'s leniency is noted in the footnote on the general law.  The Alter Rebbe's *Shulchan Aruch HaRav* does not cover simanim 132–154, so it cannot be cited for this law.
+[^al36d]: *Mishnah Berurah* 141:7.
 [^al37]: Shulchan Aruch, *Orach Chayyim* 139:2; *Mishnah Berurah* 139:8.
 [^al38]: *Aruch HaShulchan*, *Orach Chayyim* 139:5.
 [^al39]: Shulchan Aruch, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:22.
