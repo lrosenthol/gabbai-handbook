@@ -24,4 +24,4 @@ May the Supreme King of kings in His mercy put compassion into their hearts, to 
 In their days and in ours, may Judah be delivered and Israel dwell in security, and may the Redeemer come to Zion.
 May this be His will, and let us say: Amen.
 
-*Hebrew and English: The Metsudah Siddur (Metsudah Publications, 1981), via Sefaria, CC-BY.*
+*Hebrew and English: The Metsudah Siddur (Metsudah Publications, 1981), via Sefaria, CC-BY.  The Metsudah text is in its Sefard linear siddur; the prayer does not differ between Ashkenaz and Sefard.*

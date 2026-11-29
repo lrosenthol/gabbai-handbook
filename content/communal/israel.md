@@ -1,6 +1,6 @@
 # Prayer for the State of Israel / תְּפִלָּה לִשְׁלוֹם הַמְּדִינָה {#prayer-for-the-state-of-israel}
 
-This prayer was composed by Israel's Chief Rabbis, Rabbi Yitzchak Isaac HaLevi Herzog and Rabbi Ben-Zion Meir Chai Uziel, and first published in September 1948.  It is said in Religious Zionist, Masorti and Reform congregations in Israel and abroad, but not in most Charedi congregations.  The congregation stands.
+This prayer was composed by Chief Rabbi Yitzchak Isaac HaLevi Herzog (edited by S. Y. Agnon) and published in *Haaretz* in September 1948, with the approval of the Chief Rabbinate.  It is said in most Religious Zionist congregations, but not in every congregation.  The congregation stands.
 
 ::: prayer
 אָבִינוּ שֶׁבַּשָּׁמַיִם, צוּר יִשְׂרָאֵל וְגוֹאֲלוֹ,
@@ -15,16 +15,16 @@ This prayer was composed by Israel's Chief Rabbis, Rabbi Yitzchak Isaac HaLevi H
 וְאֶת אַחֵינוּ כָּל בֵּית יִשְׂרָאֵל, פְּקׇד נָא בְּכָל אַרְצוֹת פְּזוּרֵיהֶם,
 וְתוֹלִיכֵם מְהֵרָה קוֹמְמִיּוּת לְצִיּוֹן עִירֶךָ, וְלִירוּשָׁלַיִם מִשְׁכַּן שְׁמֶךָ,
 כַּכָּתוּב בְּתוֹרַת מֹשֶׁה עַבְדֶּךְ:
-אִם יִהְיֶה נִדַּחֲךָ בִּקְצֵה הַשָּׁמָיִם, מִשָּׁם יְקַבֶּצְךָ יְיָ אֱלֹהֶיךָ וּמִשָּׁם יִקָּחֶךָ.
-וֶהֱבִיאֲךָ יְיָ אֱלֹהֶיךָ אֶל הָאָרֶץ אֲשֶׁר יָרְשׁוּ אֲבֹתֶיךָ וִירִשְׁתָּהּ, וְהֵיטִבְךָ וְהִרְבְּךָ מֵאֲבֹתֶיךָ.
-וּמָל יְיָ אֱלֹהֶיךָ אֶת לְבָבְךָ וְאֶת לְבַב זַרְעֶךָ,
-לְאַהֲבָה אֶת יְיָ אֱלֹהֶיךָ בְּכׇל לְבָבְךָ וּבְכׇל נַפְשְׁךָ, לְמַעַן חַיֶּיךָ.
+אִם יִהְיֶה נִדַּחֲךָ בִּקְצֵה הַשָּׁמָיִם, מִשָּׁם יְקַבֶּצְךָ ה׳ אֱלֹהֶיךָ וּמִשָּׁם יִקָּחֶךָ.
+וֶהֱבִיאֲךָ ה׳ אֱלֹהֶיךָ אֶל הָאָרֶץ אֲשֶׁר יָרְשׁוּ אֲבֹתֶיךָ וִירִשְׁתָּהּ, וְהֵיטִבְךָ וְהִרְבְּךָ מֵאֲבֹתֶיךָ.
+וּמָל ה׳ אֱלֹהֶיךָ אֶת לְבָבְךָ וְאֶת לְבַב זַרְעֶךָ,
+לְאַהֲבָה אֶת ה׳ אֱלֹהֶיךָ בְּכׇל לְבָבְךָ וּבְכׇל נַפְשְׁךָ, לְמַעַן חַיֶּיךָ.
 
 וְיַחֵד לְבָבֵנוּ לְאַהֲבָה וּלְיִרְאָה אֶת שְׁמֶךָ, וְלִשְׁמֹר אֶת כׇּל דִּבְרֵי תּוֹרָתֶךָ,
 וּשְׁלַח לָנוּ מְהֵרָה בֶּן דָּוִד מְשִׁיחַ צִדְקֶךָ, לִפְדּוֹת מְחַכֵּי קֵץ יְשׁוּעָתֶךָ.
 הוֹפַע בַּהֲדַר גְּאוֹן עֻזֶּךָ עַל כׇּל יוֹשְׁבֵי תֵּבֵל אַרְצֶךָ,
 וְיֹאמַר כֹּל אֲשֶׁר נְשָׁמָה בְּאַפּוֹ:
-יְיָ אֱלֹהֵי יִשְׂרָאֵל מֶלֶךְ, וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה.
+ה׳ אֱלֹהֵי יִשְׂרָאֵל מֶלֶךְ, וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה.
 אָמֵן סֶלָה.
 :::
 

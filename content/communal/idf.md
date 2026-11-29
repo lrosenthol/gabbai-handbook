@@ -1,6 +1,6 @@
 # Mi Shebeirach for the Soldiers of the IDF / מִי שֶׁבֵּרַךְ לְחַיָּלֵי צְבָא הֲגַנָּה לְיִשְׂרָאֵל {#mi-shebeirach-idf}
 
-The text used today is the one Chief Military Rabbi Shlomo Goren published during the Sinai Campaign in November 1956.  Ashkenazic congregations say it after the Torah reading, next to the Prayer for the State; Sephardic congregations say it when the Ark is opened.  The congregation stands.  For a Mi Shebeirach for one soldier, see [Soldier](#mi-shebeirach-soldier).
+This prayer was composed by Rabbi Shlomo Goren, then Chief Military Rabbi.  It is usually said after the Torah reading, next to the Prayer for the State.  The congregation stands.  For a Mi Shebeirach for one soldier, see [Soldier](#mi-shebeirach-soldier).
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב,
@@ -17,7 +17,7 @@ The text used today is the one Chief Military Rabbi Shlomo Goren published durin
 וְנֹאמַר אָמֵן.
 :::
 
-NOTE: In the early 2000s the Chief Rabbinate added וְאַנְשֵׁי כֹּחוֹת הַבִּטָּחוֹן ("and the members of the security forces") after the soldiers, and בְּכָל מָקוֹם שֶׁהֵם ("wherever they are") to their location.  Not every congregation adopted these additions, and some have also changed the description of the borders.  Follow the congregation's custom.
+NOTE: Later versions issued by the Chief Rabbinate add וְאַנְשֵׁי כֹּחוֹת הַבִּטָּחוֹן ("and the members of the security forces") after the soldiers, and בְּכָל מָקוֹם שֶׁהֵם ("wherever they are") to their location.  Not every congregation adopted these additions, and some have also changed the description of the borders.  Follow the congregation's custom.
 
 **English translation**
 

@@ -89,7 +89,6 @@ content:
       - intro.md
       - government.md
       - {file: government/us.md, level: 3}
-      - {file: government/canada.md, level: 3}
       - {file: government/uk.md, level: 3}
       - {file: government/other.md, level: 3}
       - israel.md

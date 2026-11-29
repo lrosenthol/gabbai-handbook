@@ -1,6 +1,6 @@
 # United Kingdom / בְּרִיטַנְיָה {#prayer-for-the-government-uk}
 
-This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew names only "our lord the King"; the names of the King and the Royal Family are read in English.  The names below are as published in 2022; use the current list issued by the Chief Rabbi's office.  The Torah is held while it is said, and all stand.
+This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew names only "our lord the King"; the names of the King and the Royal Family are read in English.  The names are left out here because they change; read the current list issued by the Chief Rabbi's office.  In many congregations the congregation stands while it is said.
 
 ::: prayer
 הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים, וּמֶמְשָׁלָה לַנְּסִיכִים,
@@ -8,7 +8,7 @@ This is the form set by the Office of the Chief Rabbi for King Charles III.  The
 הוּא יְבָרֵךְ אֶת אֲדוֹנֵֽינוּ הַמֶּֽלֶךְ
 :::
 
-> Our Sovereign Lord, King Charles, Our Gracious Queen Camilla, the Duke and Duchess of Cornwall and Cambridge, and all the Royal Family.
+> [The King, the Queen and the Royal Family, by name, as issued by the Office of the Chief Rabbi.]
 
 ::: prayer
 מֶֽלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו יְחַיֵּֽיהוּ וְיִשְׁמְרֵֽהוּ,
@@ -23,7 +23,7 @@ This is the form set by the Office of the Chief Rabbi for King Charles III.  The
 
 **English translation**
 
-He who giveth salvation unto kings and dominion unto princes, whose kingdom is an everlasting kingdom, may He bless Our Sovereign Lord, King Charles, Our Gracious Queen Camilla, the Duke and Duchess of Cornwall and Cambridge, and all the Royal Family.
+He who giveth salvation unto kings and dominion unto princes, whose kingdom is an everlasting kingdom, may He bless our Sovereign Lord the King, [and the Queen and the Royal Family, by name].
 May the supreme King of kings in His mercy preserve the King in life, guard him and deliver him from all trouble and sorrow.
 May He bless and protect His Majesty's Armed Forces.
 May He put into his heart and into the hearts of all his counsellors a spirit of wisdom and understanding, that they may uphold the peace of the realm, advance the welfare of the nation, and deal kindly and truly with all Israel.
