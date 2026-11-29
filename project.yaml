@@ -77,6 +77,8 @@ content:
       - half.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
+  - file: hashkavah.md
+    title: "Hashkavah / הַשְׁכָּבָה"
   - file: simchat-torah.md
     title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
   # Annexes: the laws behind the practical chapters.
