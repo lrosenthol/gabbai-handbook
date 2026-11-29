@@ -1,5 +1,7 @@
 # Aliyot / עֲלִיּוֹת
 
+NOTE: In Sephardic and Edot HaMizrach communities a relative's aliyah is often followed by the [Hashkavah](#hashkavah), the memorial prayer for the deceased.
+
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב, הוּא יְבָרֵךְ אֶת [שֵׁם] בֶּן/בַּת [שֵׁם הָאָב]
 בַּעֲבוּר שֶׁעָלָה לַתּוֹרָה לִכְבוֹד הַמָּקוֹם לִכְבוֹד הַתּוֹרָה
