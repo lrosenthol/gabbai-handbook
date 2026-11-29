@@ -200,8 +200,7 @@ def _meta_bool(meta, key, default=False):
 
 def _handle_toc(blocks, classes, kvs, meta):
     """Render a .toc div as an unnumbered Typst outline; the page after it is page 1."""
-    rtl = _meta_bool(meta, "rtl")
-    title = "תוכן העניינים / Contents" if rtl else "Contents / תוכן העניינים"
+    title = "Table of Contents"
     # Each outline entry is rendered as a 3-column grid (body | dots | page)
     # so that the page number lives in its own cell and can never be pulled
     # into the RTL bidi run that ends bilingual headings like

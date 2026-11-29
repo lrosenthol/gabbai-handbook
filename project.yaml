@@ -77,6 +77,8 @@ content:
       - half.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
+  - file: simchat-torah.md
+    title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
   # Annexes: the laws behind the practical chapters.
   - file: aliyot-laws.md
     title: "Annex A: Laws of Aliyot / נִסְפָּח א: הֲלָכוֹת עֲלִיַּת הַתּוֹרָה"
