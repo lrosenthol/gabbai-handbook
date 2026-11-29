@@ -98,31 +98,8 @@ If the oleh began reciting the blessing before the scroll was pointed to the cor
 
 #### The Blessings / בִּרְכוֹת הַתּוֹרָה
 
-The complete text and the congregation's responses are collected in [Torah and Gomel Blessings](#torah-and-gomel-blessings).
+The complete text and the congregation's responses are collected in [Torah Blessings](#torah-and-gomel-blessings).
 
-::: prayer
-(הָעוֹלֶה יַחֲזִיק בִּשְׁתֵּי יְדִיוֹת הַסֵּפֶר וְיֹאמַר בְּקוֹל רָם:)
-
-בָּרְכוּ אֶת ה׳ הַמְבֹרָךְ.
-
-(הַקָּהָל עוֹנֶה:)
-
-בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
-
-(הָעוֹלֶה חוֹזֵר:)
-
-בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
-
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
-אֲשֶׁר בָּחַר־בָּנוּ מִכָּל הָעַמִּים, וְנָתַן־לָנוּ אֶת־תּוֹרָתוֹ.
-בָּרוּךְ אַתָּה ה׳ נוֹתֵן הַתּוֹרָה.
-
-(אַחֲרֵי הַקְּרִיאָה, הָעוֹלֶה יַחֲזִיק בִּשְׁתֵּי יְדִיוֹת הַסֵּפֶר וְיֹאמַר:)
-
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
-אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ.
-בָּרוּךְ אַתָּה ה׳ נוֹתֵן הַתּוֹרָה.
-:::
 
 ### Remaining at the Bimah
 
