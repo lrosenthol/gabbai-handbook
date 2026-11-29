@@ -89,7 +89,7 @@ The *hosafot* come out of the same day's reading.  The total does not grow; the 
 
 When aliyot are added, the last aliyah before half-Kaddish and maftir is called *acharon* ("last").  It completes the portion and is regarded as an honour.  Some congregations treat it, like *shishi*, as an aliyah to give to a person of distinction.[^tr0v]
 
-The aliyot before it are called by number as usual (see [The Aliyot](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *acharon* in place of the number (some congregations use a different word):
+The aliyot before it are called by number as usual (see [The Aliyot](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *acharon* in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon*):[^tr0v1]
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] אַחֲרוֹן
@@ -97,7 +97,7 @@ The aliyot before it are called by number as usual (see [The Aliyot](#calling-nu
 
 If he is a Kohen or Levi, the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before *acharon*.
 
-<!-- Editors: the acharon formula follows common Ashkenazi practice; no printed source for the exact wording has been found.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
+<!-- Editors: the term acharon is attested in Sha'arei Ephraim 1:17; no printed source yet for the spoken formula itself.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
 
 #### Kohanim and Leviim in the Added Aliyot
 
@@ -504,6 +504,7 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr0t]: *Mishnah Berurah* 282:9 (unless he reads at least two new verses).
 [^tr0u]: *Mishnah Berurah* 282:5; *Aruch HaShulchan*, *Orach Chayyim* 282:12, which rejects the *Levush*'s view that the added olim should also be split evenly ("the custom is not like his words").
 [^tr0v]: *Mishnah Berurah* 282:18 ("*acharon* is sold separately, for the last is beloved, since it completes [the portion]"); *Kaf HaChaim*, *Orach Chayyim* 282:32; *Mishnah Berurah* 135:36, citing the *Levush* ("in these generations *acharon* is considered the most important of all").
+[^tr0v1]: The name *acharon* for this aliyah: *Sha'arei Ephraim* 1:17 ("where they add and call *acharon*").
 [^tr0w]: *Rama*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).  The *Rama* there adds that a Kohen called simply as maftir raises no concern about his lineage, since his name is not mentioned.
 [^tr0x]: *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that some authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
 [^tr0y]: Shulchan Aruch, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
