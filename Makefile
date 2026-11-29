@@ -1,4 +1,4 @@
-.PHONY: all draft clean watch deps check FORCE
+.PHONY: all draft clean watch deps check lint FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -34,7 +34,7 @@ endif
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: $(OUTPUT_TGT)
+all: lint $(OUTPUT_TGT)
 
 draft:
 	$(MAKE) all DRAFT=1
@@ -57,8 +57,12 @@ check:
 	@command -v pandoc  >/dev/null 2>&1 && echo "  pandoc:  OK ($(shell pandoc --version | head -1))" || echo "  pandoc:  MISSING — install from https://pandoc.org/"
 	@command -v typst   >/dev/null 2>&1 && echo "  typst:   OK ($(shell typst --version))"            || echo "  typst:   MISSING — install from https://typst.app/"
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
-	@$(PYTHON) scripts/check_divine_name.py
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
+
+# Content checks: maqaf and divine name (run before `make all`)
+lint:
+	$(PYTHON) scripts/check_maqaf.py content
+	$(PYTHON) scripts/check_divine_name.py
 
 # Install Python dependencies
 deps:
