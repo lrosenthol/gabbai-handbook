@@ -87,7 +87,7 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 Before reciting the blessing, the oleh opens the scroll and looks at the place where reading will begin. He should not begin the blessing until he has located the text.[^al31]
 
 ::: note-chabad
-**Chabad custom:** The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he does the same again.  This is the Chabad practice in place of touching the scroll with the tallit, the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
+**Chabad custom:** The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he does the same again.  If the oleh is not wearing a tallit, then they may touch the scroll with the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
 :::
 
 ### Reciting the Blessings
