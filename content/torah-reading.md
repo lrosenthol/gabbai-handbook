@@ -14,7 +14,7 @@ This chapter follows the reading in the order of the service.  The laws behind i
 ### Standard Number
 The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day.[^tr0] The following table documents the standard number of aliyot for the day/category. 
 
-NOTE: Gemara, Megillah 21a–23a The numbers rise with the day's holiness and gives the reasons for 3, 5 and 7. It also asks whether a public fast gets three or four and concludes three (22a–b).  It doesn't discuss Chanukah or Purim; see the note under the table above.
+NOTE: The Gemara (*Megillah* 21a–23a) says the numbers rise with the day's holiness and gives the reasons for 3, 5 and 7.  It also asks whether a public fast gets three or four and concludes three (22a–b).  It doesn't discuss Chanukah or Purim; see the note below the table.
 
 The Maftir column marks the days when the extra maftir/מַפְטִיר reading is added (for the person who will read the haftarah/הַפְטָרָה). 
 
