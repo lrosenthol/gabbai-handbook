@@ -207,7 +207,7 @@ After calling the oleh by name, the gabbai says:
 The congregation answers:
 
 ::: prayer
-וְאַתֶּם הַדְּבֵקִים בַּיהוה אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
+וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
 :::
 
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*

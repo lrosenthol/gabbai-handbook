@@ -53,7 +53,7 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 Psalm 23 may be used as an alternative memorial reading:
 
 ::: prayer
-מִזְמוֹר לְדָוִד יְהֹוָה רֹעִי לֹא אֶחְסָר.
+מִזְמוֹר לְדָוִד ה׳ רֹעִי לֹא אֶחְסָר.
 
 בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנוּחוֹת יְנַהֲלֵנִי.
 
@@ -65,7 +65,7 @@ Psalm 23 may be used as an alternative memorial reading:
 תַּעֲרֹךְ לְפָנַי שֻׁלְחָן נֶגֶד צֹרְרָי דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי כּוֹסִי רְוָיָה.
 
 אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי
-וְשַׁבְתִּי בְּבֵית־יְהֹוָה לְאֹרֶךְ יָמִים.
+וְשַׁבְתִּי בְּבֵית־ה׳ לְאֹרֶךְ יָמִים.
 :::
 
 **English translation**
