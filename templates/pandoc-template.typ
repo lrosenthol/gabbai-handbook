@@ -3,7 +3,7 @@
 // Pandoc fills in all tokens; the output is plain Typst fed to `typst compile`.
 //
 // Variables set by build.py via YAML front matter:
-//   title, title-he, subtitle, author, date
+//   title, title-he, subtitle, author, date, issue-date, draft (bool)
 //   rtl (bool), hebrew-font, latin-font, code-font
 //   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
 //   top-margin, bottom-margin, right-margin, left-margin, two-sided
@@ -42,6 +42,18 @@ $endif$
   base-font:    "$latin-font$",
 )
 
+// ── Draft marking ────────────────────────────────────────────────────────────
+// `publication.draft: true` in project.yaml marks the cover (see the
+// cover-page handler in scripts/typst_filter.py), the running header and the
+// footer of every page.  `draft-mark` is empty for a final build.
+
+#let draft-color = rgb("#c0392b")
+$if(draft)$
+#let draft-mark = text(fill: draft-color, weight: "bold", tracking: 0.15em)[DRAFT]
+$else$
+#let draft-mark = []
+$endif$
+
 // ── Page layout ──────────────────────────────────────────────────────────────
 
 #set page(
@@ -58,26 +70,35 @@ $endif$
   // Page numbers run consecutively through the whole book: the counter is
   // reset once, after the table of contents, and never per chapter.  Pages
   // set with `numbering: none` (cover, TOC, `typst-page-unnumbered`) get no
-  // running header.  The footer is disabled so the number appears only here.
+  // running header.  The page number appears only in the header; the footer
+  // is used only to mark drafts (on every page, including unnumbered ones).
   numbering: "1",
   header: context {
     if here().page-numbering() != none [
       #set text(size: 0.85em)
       #if calc.odd(counter(page).get().first()) [
-        #grid(columns: (1fr, 1fr),
+        #grid(columns: (1fr, auto, 1fr),
           align(left)[#counter(page).display()],
+          draft-mark,
           align(right)[$title$],
         )
       ] else [
-        #grid(columns: (1fr, 1fr),
+        #grid(columns: (1fr, auto, 1fr),
           align(left)[$title$],
+          draft-mark,
           align(right)[#counter(page).display()],
         )
       ]
       #line(length: 100%, stroke: 0.4pt)
     ]
   },
+$if(draft)$
+  footer: align(center, text(size: 0.85em, fill: draft-color)[
+    #draft-mark #h(0.5em) $issue-date$
+  ]),
+$else$
   footer: none,
+$endif$
 )
 
 // ── Typography ────────────────────────────────────────────────────────────────

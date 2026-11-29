@@ -6,13 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 make all        # full build: Markdown → Pandoc → Typst → PDF
+make DRAFT=1    # build marked as a draft (same as `make draft`)
 make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
 ```
 
-The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [project.yaml]`.
+The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
+`--draft` overrides `publication.draft` for that build only. The Makefile
+records the draft setting and build date in `build/.build-state` and rebuilds
+when either changes, even if no source file did.
 
 ## Pipeline architecture
 
@@ -45,9 +49,15 @@ processed by pandoc; only the wrapper changes.
 **Block divs** — use a fenced div with the class:
 
 The `cover-page` div is filled entirely from the `publication:` block of
-`project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`); do not put
-title text in `content/00-cover.md`. For RTL publications the Hebrew title is
-shown first. Any paragraphs inside the div are rendered centred below the date.
+`project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`,
+`issue_date`); do not put title text in `content/00-cover.md`. For RTL
+publications the Hebrew title is shown first. `issue_date` is a full date shown
+under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
+inside the div are rendered centred below the dates.
+
+Setting `publication.draft: true` marks the build as a draft: a DRAFT watermark
+on the cover, DRAFT in the centre of every running header, and a "DRAFT
+<issue date>" footer on every page (including unnumbered ones).
 
 ```markdown
 ::: cover-page
