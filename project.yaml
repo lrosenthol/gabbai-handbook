@@ -37,7 +37,7 @@ layout:
   two_sided: true
 
 output:
-  filename: "publication.pdf"
+  filename: "Gabbai's Handbook.pdf"
 
 # Ordered list of content files relative to the content/ directory.
 # title is optional; if omitted, the first H1 in the file is used.

@@ -3,7 +3,10 @@
 PYTHON     := python3
 BUILD_DIR  := build
 PROJECT    := project.yaml
-OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo publication.pdf)
+OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Gabbai's Handbook.pdf")
+# Make can't handle spaces in target names unless they're backslash-escaped.
+space      := $(subst ,, )
+OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
 # Source dependencies
 MD_FILES   := $(shell find content -name '*.md')
@@ -26,17 +29,17 @@ TODAY      := $(shell date +%Y-%m-%d)
 STATE      := $(BUILD_DIR)/.build-state
 STATE_TEXT := draft=$(if $(DRAFT_FLAG),1,0) date=$(TODAY)
 ifneq ($(shell cat $(STATE) 2>/dev/null),$(STATE_TEXT))
-$(OUTPUT): FORCE
+$(OUTPUT_TGT): FORCE
 endif
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: $(OUTPUT)
+all: $(OUTPUT_TGT)
 
 draft:
 	$(MAKE) all DRAFT=1
 
-$(OUTPUT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
+$(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
 	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(PROJECT)
 	@echo "$(STATE_TEXT)" > $(STATE)
 
@@ -46,7 +49,7 @@ FORCE:
 
 clean:
 	rm -rf $(BUILD_DIR)
-	rm -f $(OUTPUT)
+	rm -f "$(OUTPUT)"
 
 # Check that required tools are installed
 check:

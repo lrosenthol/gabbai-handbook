@@ -31,7 +31,7 @@ project.yaml  ──►  scripts/build.py
                         │         → build/document.typ
                         │
                         └─ typst compile
-                                  → publication.pdf
+                                  → Gabbai's Handbook.pdf
 ```
 
 **`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running header and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.

@@ -254,7 +254,7 @@ def main() -> None:
     project      = load_project(project_file)
     if args.draft:
         project.setdefault("publication", {})["draft"] = True
-    output_pdf   = ROOT / project.get("output", {}).get("filename", "publication.pdf")
+    output_pdf   = ROOT / project.get("output", {}).get("filename", "Gabbai's Handbook.pdf")
 
     ensure_dirs()
     copy_assets()
