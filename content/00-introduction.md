@@ -13,7 +13,7 @@ The practical chapters come first, in roughly the order the gabbai needs them:
 - [Torah Reading](#torah-reading) follows the reading through the service: the number of aliyot, how to call each oleh, maftir, hagbah and gelilah, reading from more than one scroll, and correcting errors.
 - [Torah and Gomel Blessings](#torah-and-gomel-blessings) and [Haftarah Blessings](#haftarah-blessings) give the blessings said by the oleh and the maftir.
 - [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, the sick, families and other occasions.
-- [Kaddishim](#kaddishim) gives each form of Kaddish and when it is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer.
+- [Kaddishim](#kaddishim) gives each form of Kaddish and when it is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer, with the Sephardic [Hashkavah](#hashkavah).
 
 The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order, and how the oleh conducts himself) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties, and fairness in giving out honours).
 

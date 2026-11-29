@@ -2,6 +2,8 @@
 
 This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.
 
+The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
+
 ## לְזָכָר (for a male)
 
 ::: prayer
