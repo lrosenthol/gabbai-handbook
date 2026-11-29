@@ -40,7 +40,7 @@ The maftir is called in addition to the number of aliyot shown.  On Yom Kippur a
 
 NOTE: The mishnah's rule (*zeh ha-klal*) is that a day with a Musaf offering that isn't Yom Tov gets four. That's why Rosh Chodesh and Chol HaMoed are grouped together.
 
-NOTE: Chanukah and Purim are read like an ordinary weekday: three *olim* (Kohen, Levi, Yisrael), no maftir and no haftarah.  The mishnah gives only the passages read (the offerings of the *nesi'im* on Chanukah, *Vayavo Amalek* on Purim), not the number of *olim*.[^tr0c]  The Gemara in *Megillah* 21a–23a doesn't discuss either day.  The number comes from the codes.  On Chanukah, the Shulchan Aruch divides each day's reading among Kohen, Levi and Yisrael.  On Purim, *Vayavo Amalek* has only nine verses, and the custom is not to repeat a verse to reach the usual minimum of ten.[^tr0d]  When Rosh Chodesh Tevet falls on a weekday, there are four *olim*: three read Rosh Chodesh from the first scroll and the fourth reads Chanukah from the second.[^tr0e]  Shabbat Chanukah follows the Shabbat row, with maftir read from the second scroll.
+NOTE: Chanukah and Purim are read like an ordinary weekday: three *olim* (Kohen, Levi, Yisrael), no maftir and no haftarah.  The mishnah gives only the passages read (the offerings of the *nesi'im* on Chanukah, *Vayavo Amalek* on Purim), not the number of *olim*.[^tr0c]  The Gemara in *Megillah* 21a–23a doesn't discuss either day.  The number comes from the codes.  On Chanukah, the Shulchan Aruch divides each day's reading among Kohen, Levi and Yisrael, so the number three is inferred rather than stated.  On Purim, *Vayavo Amalek* has only nine verses; the Shulchan Aruch notes that the last verse could be repeated to reach the usual minimum of ten, but records that the custom is not to.[^tr0d]  When Rosh Chodesh Tevet falls on a weekday, there are four *olim*: three read Rosh Chodesh from the first scroll and the fourth reads Chanukah from the second.[^tr0e]  Shabbat Chanukah follows the Shabbat row: the weekly portion is read from the first scroll and the maftir reads the Chanukah passage from the second.[^tr0e1]
 
 NOTE: Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.  
 
@@ -48,7 +48,7 @@ NOTE: Ta'anit Esther is read like the others: *Vayechal* at *Shacharit* and *Min
 
 ### Adding Aliyot (*Hosafot*) {#adding-aliyot}
 
-The mishnah that sets the numbers in the table also says whether the gabbai may go beyond them.  For Monday, Thursday and Shabbat *Mincha* (three) and for Rosh Chodesh and Chol HaMoed (four), it says אֵין פּוֹחֲתִין וְאֵין מוֹסִיפִין עֲלֵיהֶן: "one may neither decrease the number nor add to them."  On those days there is also no haftarah.  For Yom Tov (five), Yom Kippur (six) and Shabbat (seven), it says אֵין פּוֹחֲתִין מֵהֶן, אֲבָל מוֹסִיפִין עֲלֵיהֶן: "one may not decrease them, but one may add to them."[^tr0f]  The extra aliyot are called *hosafot* (הוֹסָפוֹת).  On a weekday, adding is ruled out so as not to keep people from their work.[^tr0g]
+The mishnah that sets the numbers in the table also says whether the gabbai may go beyond them.  For Monday, Thursday and Shabbat *Mincha* (three), it says אֵין פּוֹחֲתִין וְאֵין מוֹסִיפִין עֲלֵיהֶן: "one may neither decrease the number nor add to them."  For Rosh Chodesh and Chol HaMoed (four), the wording is almost the same: אֵין פּוֹחֲתִין מֵהֶן וְאֵין מוֹסִיפִין עֲלֵיהֶן.  On those days there is also no haftarah.  For Yom Tov (five), Yom Kippur (six) and Shabbat (seven), it says אֵין פּוֹחֲתִין מֵהֶן, אֲבָל מוֹסִיפִין עֲלֵיהֶן: "one may not decrease them, but one may add to them."[^tr0f]  The extra aliyot are called *hosafot* (הוֹסָפוֹת).  On a weekday, adding is ruled out so as not to keep people from their work.[^tr0g]
 
 #### When Aliyot May Be Added
 
@@ -61,16 +61,16 @@ The mishnah that sets the numbers in the table also says whether the gabbai may 
 | Shabbat morning (including Rosh Chodesh, Chanukah etc.) | Yes                                          |
 | Yom Tov or Rosh Hashanah on Shabbat                     | Yes                                          |
 | Yom Tov or Rosh Hashanah on a weekday                   | Ashkenazim: no.  Shulchan Aruch: yes         |
-| Yom Kippur morning                                      | Ashkenazim: no.  On Shabbat: preferably not  |
+| Yom Kippur morning                                      | Ashkenazim: no (see note).  Shulchan Aruch: yes.  On Shabbat: preferably not |
 | Simchat Torah                                           | Yes, as many as needed                       |
 
-- **Weekdays.** Chanukah, Purim and the fast days are weekday readings, so nothing is added.  At a fast-day or Yom Kippur *Mincha*, the third oleh is the maftir because no aliyah may be added.[^tr0h]  The *Rama* allows a fourth aliyah on a Monday or Thursday when two bridegrooms are present.  The *Mishnah Berurah* says this is not the practice.[^tr0i]
+- **Weekdays.** Chanukah, Purim and the fast days are weekday readings, so nothing is added.  At a fast-day or Yom Kippur *Mincha*, the third oleh is the maftir because no aliyah may be added.[^tr0h]  The *Rama* allows a fourth aliyah on a Monday or Thursday when two bridegrooms are present, since for them it is like Yom Tov, and suggests the same for two fathers at a *brit*.  The *Mishnah Berurah* says later authorities don't follow this, and all the more so not for a *brit*.[^tr0i]
 - **Shabbat.** The Shulchan Aruch rules plainly: "if he wants to add, he adds."[^tr0j]
 - **Yom Tov and Yom Kippur.** The Shulchan Aruch, with the Rambam, allows adding.  The *Rama* records the opinion of the Ran that one does not add on Yom Tov, and says this is the Ashkenazi custom.[^tr0k]  When Yom Tov falls on Shabbat, all agree that one may add, as on any Shabbat.  When Yom Kippur falls on Shabbat, it is better not to add, because the standard divisions are arranged to end on passages about atonement.[^tr0l]  Customs vary: some Ashkenazi communities (Prague, for example) did add on Yom Tov and Yom Kippur.[^tr0m]
-- **Simchat Torah.** Every custom adds, so that everyone present can be called at the completion of the Torah.  Here, and only here, Ashkenazim also repeat the same passage for several olim.[^tr0n]
+- **Simchat Torah.** Ashkenazi and Sephardic custom alike add, so that everyone present can be called at the completion of the Torah.  Here, and only here, Ashkenazim also repeat the same passage for several olim.[^tr0n]
 
 ::: note-sephardic
-**Sephardic custom:** Communities that follow the Shulchan Aruch may add on Yom Tov and Yom Kippur as on Shabbat.  The common practice is to add when there is a bridegroom, the father of a newborn boy, or a *sandak* in the congregation, and to keep to the set number otherwise.  Where the custom is to add, the extra olim may read a passage already read, with the last two olim (*samuch* and *mashlim*) completing the reading.[^tr0o]
+**Sephardic custom:** Communities that follow the Shulchan Aruch may add on Yom Tov and Yom Kippur as on Shabbat.[^tr0o]  The common practice is to add when there is a bridegroom, the father of a newborn boy, or a *sandak* in the congregation, and otherwise to keep to the set number; the reader sometimes repeats for an added oleh what was already read, as also on Simchat Torah.[^tr0o1]  In Egypt the custom was for the added olim to repeat what the fifth had read, with two final olim (*samuch* and *mashlim*) reading new verses to complete the seven.[^tr0o2]
 :::
 
 #### How Many to Add
@@ -83,13 +83,13 @@ The *hosafot* come out of the same day's reading.  The total does not grow; the 
 
 - Each oleh reads at least three verses.[^tr0r]  With the reader, plan the divisions before Shabbat so that every aliyah has enough verses and none starts or ends on a troubling passage.
 - Ashkenazim do not repeat verses for an added oleh (except on Simchat Torah).[^tr0s]  An oleh who reads only what was already read does not count toward the seven.[^tr0t]
-- When two portions are joined and aliyot are added, split the olim evenly between the two portions.[^tr0u]
+- When two portions are joined, divide the first seven between them: the fourth oleh reads the end of the first portion and the start of the second, at least three verses from each.  Added aliyot don't change that division, even though the second portion then has more olim.[^tr0u]
 
 #### The *Acharon* (אַחֲרוֹן) {#acharon}
 
 When aliyot are added, the last aliyah before half-Kaddish and maftir is called *acharon* ("last").  It completes the portion and is regarded as an honour.  Some congregations treat it, like *shishi*, as an aliyah to give to a person of distinction.[^tr0v]
 
-The aliyot before it are called by number as usual (see [The Aliyot](#calling-numbered-aliyot)).  The *acharon* is called with *acharon* in place of the number:
+The aliyot before it are called by number as usual (see [The Aliyot](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *acharon* in place of the number (some congregations use a different word):
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] אַחֲרוֹן
@@ -97,7 +97,7 @@ The aliyot before it are called by number as usual (see [The Aliyot](#calling-nu
 
 If he is a Kohen or Levi, the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before *acharon*.
 
-<!-- Editors: the acharon formula follows common Ashkenazi practice; no printed source for the exact wording has been checked yet.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
+<!-- Editors: the acharon formula follows common Ashkenazi practice; no printed source for the exact wording has been found.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
 
 #### Kohanim and Leviim in the Added Aliyot
 
@@ -480,33 +480,36 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 
 [^tr0]: Mishnah *Megillah*, chapter 4, mishnayot 1–2.
 [^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (*Aneinu* is said as a separate blessing at *Mincha* "even on Ta'anit Esther").  Aruch HaShulchan 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of *Rama* 566:1, which says "public fast" without listing days.
+[^tr0b]: Shulchan Aruch, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 [^tr0c]: Mishnah *Megillah* 3:6 (Gemara *Megillah* 30b; the baraita at 31a).
-[^tr0d]: Shulchan Aruch, *Orach Chayyim* 684:1 (Chanukah: "with a Kohen, a Levi and a Yisrael"); 693:4 (Purim: *Vayavo Amalek*, and "the custom is not to repeat the last verse"); *Mishnah Berurah* 693:10 (the ten-verse minimum doesn't apply where the passage ends).
+[^tr0d]: Shulchan Aruch, *Orach Chayyim* 684:1 (Chanukah: "with a Kohen, a Levi and a Yisrael"); 693:4 (Purim: *Vayavo Amalek*; the last verse is repeated to make ten, "but the custom is not to repeat the last verse"); *Mishnah Berurah* 693:10 (the ten-verse minimum doesn't apply where the passage ends).
 [^tr0e]: Shulchan Aruch, *Orach Chayyim* 684:3.
-[^tr0f]: Mishnah *Megillah* 4:1–2.
+[^tr0e1]: Shulchan Aruch, *Orach Chayyim* 684:2 (two scrolls: the weekly portion in the first and Chanukah in the second, with the haftarah *Roni ve-simchi*).
+[^tr0f]: Mishnah *Megillah* 4:1 (three); 4:2 (four, and Yom Tov, Yom Kippur and Shabbat).
 [^tr0g]: *Mishnah Berurah* 135:2 ("because of the loss of work to the people").
 [^tr0h]: *Rama*, *Orach Chayyim* 282:4 ("on a weekday, when it is forbidden to add to the number of olim, the third is the maftir"); *Aruch HaShulchan*, *Orach Chayyim* 282:13 (Yom Kippur *Mincha*, Tisha B'Av and every public fast at *Mincha*).
 [^tr0i]: Shulchan Aruch, *Orach Chayyim* 135:1, with *Rama*; *Mishnah Berurah* 135:3.
 [^tr0j]: Shulchan Aruch, *Orach Chayyim* 282:1.
-[^tr0k]: Shulchan Aruch and *Rama*, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").
+[^tr0k]: Shulchan Aruch and *Rama*, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").  The *Rama* names only Yom Tov.  The Ashkenazi "no" for Yom Kippur is an extension, not his explicit ruling: the opinion of the Ran that he follows excludes both Yom Tov and Yom Kippur (*Kaf HaChaim*, *Orach Chayyim* 282:12), and *Kaf HaChaim* 282:17 reads the *Rama*'s custom as covering both (noting that Prague added on both).  *Mishnah Berurah* 282:6, which discourages adding even when Yom Kippur falls on Shabbat, assumes the same.
 [^tr0l]: *Mishnah Berurah* 282:6; *Aruch HaShulchan*, *Orach Chayyim* 282:7, which adds that where people insist on being called, the rabbi should not fight over it, "since there is no prohibition."
 [^tr0m]: *Kaf HaChaim*, *Orach Chayyim* 282:17.
 [^tr0n]: *Rama*, *Orach Chayyim* 282:1–2 and 669:1; *Mishnah Berurah* 282:7.
-[^tr0o]: *Kaf HaChaim*, *Orach Chayyim* 282:6, 10–12.
+[^tr0o]: *Kaf HaChaim*, *Orach Chayyim* 282:12.
+[^tr0o1]: *Kaf HaChaim*, *Orach Chayyim* 282:6 (Shabbat with a bridegroom or a *brit*, and Simchat Torah) and 282:10 (citing the *Knesset HaGedolah*: add for a wedding, the father of the boy or the *ba'al brit*, but otherwise heed the *Rashbatz*, who discourages adding).
+[^tr0o2]: *Kaf HaChaim*, *Orach Chayyim* 282:11 ("as is the custom in the lands of Egypt").
 [^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or *brit*, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
 [^tr0q]: *Mishnah Berurah* 282:5.
 [^tr0r]: Shulchan Aruch, *Orach Chayyim* 137:2.
 [^tr0s]: Shulchan Aruch and *Rama*, *Orach Chayyim* 282:2.
 [^tr0t]: *Mishnah Berurah* 282:9 (unless he reads at least two new verses).
-[^tr0u]: *Mishnah Berurah* 282:5; compare *Aruch HaShulchan*, *Orach Chayyim* 282:12, which keeps the usual division among the first seven.
+[^tr0u]: *Mishnah Berurah* 282:5; *Aruch HaShulchan*, *Orach Chayyim* 282:12, which rejects the *Levush*'s view that the added olim should also be split evenly ("the custom is not like his words").
 [^tr0v]: *Mishnah Berurah* 282:18 ("*acharon* is sold separately, for the last is beloved, since it completes [the portion]"); *Kaf HaChaim*, *Orach Chayyim* 282:32; *Mishnah Berurah* 135:36, citing the *Levush* ("in these generations *acharon* is considered the most important of all").
-[^tr0w]: *Rama*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).
+[^tr0w]: *Rama*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).  The *Rama* there adds that a Kohen called simply as maftir raises no concern about his lineage, since his name is not mentioned.
 [^tr0x]: *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that some authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
 [^tr0y]: Shulchan Aruch, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
 [^tr0z]: *Rama*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37.
 [^tr0aa]: *Mishnah Berurah* 135:35; *Kitzur Shulchan Aruch* 78:2.
 [^tr0bb]: *Kitzur Shulchan Aruch* 78:1; *Mishnah Berurah* 135:36.
-[^tr0b]: Shulchan Aruch, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 [^tr1]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §9 (source not yet verified against the text).
 [^tr2]: Talmud Bavli, *Gittin* 59b; Shulchan Aruch, *Orach Chayyim* 135:6.
 [^tr3]: *Rama*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
