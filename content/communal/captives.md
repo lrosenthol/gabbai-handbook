@@ -25,4 +25,4 @@ Because the congregation prays for them, may the Holy One, blessed be He, be fil
 "Let them thank the Lord for His kindness and His wonders for mankind" (Psalms 107:8).
 And may the verse be fulfilled in them: "Those redeemed by the Lord shall return and come to Zion with song, crowned with everlasting joy; they shall attain gladness and joy, and sorrow and sighing shall flee" (Isaiah 35:10).  And let us say: Amen.
 
-*Hebrew: opening line from Hebrew Wikisource (תפילה לשלום השבויים והנעדרים), CC BY-SA 4.0, reproduced here under the same licence; the rest from Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.*
+<!-- *Hebrew: opening line from Hebrew Wikisource (תפילה לשלום השבויים והנעדרים), CC BY-SA 4.0, reproduced here under the same licence; the rest from Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.* -->

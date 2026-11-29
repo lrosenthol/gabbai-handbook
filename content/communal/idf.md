@@ -27,4 +27,4 @@ May the Holy One, blessed be He, guard and rescue our soldiers from every troubl
 May He subdue our enemies under them and crown them with the crown of salvation and the diadem of victory.
 And may the verse be fulfilled in them: "For it is the Lord your God who goes with you, to fight for you against your enemies, to save you" (Deuteronomy 20:4).  And let us say: Amen.
 
-*Hebrew: Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.*
+<!-- *Hebrew: Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.* -->

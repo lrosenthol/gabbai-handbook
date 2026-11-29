@@ -42,4 +42,4 @@ And remember our brethren, the whole House of Israel, in all the lands of their 
 Unite our hearts to love and revere Your name and to keep all the words of Your Torah, and send us quickly the son of David, Your righteous Messiah, to redeem those who await Your salvation.
 Appear in the glory of Your majestic strength to all the inhabitants of Your world, and let everything that has breath say: "The Lord, God of Israel, is King, and His kingship rules over all."  Amen, selah.
 
-*Hebrew: Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.*
+<!-- *Hebrew: Siddur Ashkenaz (Da'at), via Sefaria, public domain.  English: adapted from the Sefaria Community Translation, CC0.* -->

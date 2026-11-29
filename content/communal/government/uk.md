@@ -29,4 +29,4 @@ May He bless and protect His Majesty's Armed Forces.
 May He put into his heart and into the hearts of all his counsellors a spirit of wisdom and understanding, that they may uphold the peace of the realm, advance the welfare of the nation, and deal kindly and truly with all Israel.
 In his days and in ours, may our Heavenly Father spread the protection of peace over all the dwellers on earth; and may the Redeemer come unto Zion; and let us say, Amen.
 
-*Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth (2022), after Chief Rabbi J. H. Hertz's Authorised Daily Prayer Book; via the Open Siddur Project, CC0.*
+<!-- *Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth (2022), after Chief Rabbi J. H. Hertz's Authorised Daily Prayer Book; via the Open Siddur Project, CC0.* -->
