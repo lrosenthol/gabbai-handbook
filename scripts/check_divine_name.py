@@ -2,7 +2,7 @@
 """Fail if content/ spells out the divine name or uses an ASCII/curly apostrophe after ה."""
 import pathlib, re, sys
 M = "[֑-ׇ]*"
-pat = re.compile(f"י{M}ה{M}ו{M}ה|ה['’״\"]")
+pat = re.compile(f"י{M}ה{M}ו{M}ה|ה['\u2019]")
 bad = 0
 for f in sorted(pathlib.Path("content").rglob("*.md")):
     for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
