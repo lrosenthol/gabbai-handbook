@@ -39,6 +39,8 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
+**`scripts/check_maqaf.py`** is a content lint (`make lint`, run automatically by `make all`) that flags Hebrew words joined with an ASCII hyphen instead of the maqaf.
+
 **`scripts/preprocess.py`** currently only rewrites image paths (`../images/` → `images/`). It runs per content file before pandoc.
 
 ## Pandoc filter: semantic layout classes

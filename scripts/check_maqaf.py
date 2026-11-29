@@ -4,6 +4,11 @@
 Hebrew joins words with the maqaf (־, U+05BE), not with "-".  This script
 reports every "-" that sits between a Hebrew letter (or a niqqud/cantillation
 mark) and a following Hebrew letter, and exits non-zero if it finds any.
+U+2010 (hyphen) and U+2011 (non-breaking hyphen) are treated the same way.
+
+Deliberately not flagged: spaced hyphens and en/em dashes (they may be
+punctuation), and a Hebrew prefix joined to non-Hebrew text (ה-Torah).  Code
+spans, URLs and YAML are not skipped, since Hebrew rarely appears in them.
 
 Usage: python3 scripts/check_maqaf.py [--fix] [path ...]   (default: content/)
 """
@@ -14,7 +19,7 @@ from pathlib import Path
 
 MAQAF = "־"
 # A Hebrew letter or point/accent, then "-", then a Hebrew letter.
-PATTERN = re.compile(r"(?<=[֑-ׇא-ת])-(?=[א-ת])")
+PATTERN = re.compile(r"(?<=[֑-ׇא-ת])[-\u2010\u2011](?=[א-ת])")
 
 
 def md_files(paths):
@@ -35,7 +40,8 @@ def main(argv):
             hits = len(PATTERN.findall(line))
             if hits:
                 found += hits
-                print(f"{path}:{lineno}: {line.strip()}")
+                shown = PATTERN.sub(MAQAF, line) if fix else line
+                print(f"{path}:{lineno}: {shown.strip()}")
         if fix and PATTERN.search(text):
             path.write_text(PATTERN.sub(MAQAF, text), encoding="utf-8")
     if found:

@@ -34,7 +34,7 @@ endif
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: $(OUTPUT_TGT)
+all: lint $(OUTPUT_TGT)
 
 draft:
 	$(MAKE) all DRAFT=1
@@ -59,7 +59,7 @@ check:
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
 
-# Check content for typographic mistakes (ASCII hyphen instead of maqaf)
+# Maqaf check: Hebrew words joined with an ASCII hyphen (runs before `make all`)
 lint:
 	$(PYTHON) scripts/check_maqaf.py content
 
