@@ -402,10 +402,6 @@ The gabbai must follow the reading carefully in a *tikkun* (a printed book with 
 
 An error is significant (*me'akev*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.
 
-## Simchat Torah {#simchat-torah}
-
-<!-- TODO: Simchat Torah details. -->
-
 ---
 
 [^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (*Aneinu* is said as a separate blessing at *Mincha* "even on Ta'anit Esther").  Aruch HaShulchan 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of *Rama* 566:1, which says "public fast" without listing days.
