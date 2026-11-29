@@ -267,7 +267,7 @@ The *maftir* is the person called to the final, additional reading, who then rea
 A separate maftir is called on Shabbat morning, Yom Tov, Rosh Hashanah, and Yom Kippur morning, i.e., whenever a haftarah follows the reading.  At *Mincha* on a public fast day (see the list under [The Number of Aliyot](#number-of-aliyot)), at Yom Kippur *Mincha*, and on Tisha B'Av morning, there is no extra aliyah.  The third oleh is the maftir and reads the haftarah after his aliyah.[^tr23]
 
 ::: note-sephardic
-**Sephardic custom:** The haftarah at fast-day *Mincha* comes from the *Rama*'s gloss.  The Shulchan Aruch itself mentions only the Torah reading.  Many Sephardic communities therefore read no haftarah at *Mincha* on an ordinary fast day.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.
+**Sephardic custom:** The haftarah at fast-day *Mincha* comes from the *Rama*'s gloss.  The Shulchan Aruch itself mentions only the Torah reading.  The Sephardic custom (*Beit Yosef*) is therefore not to read a haftarah on ordinary fasts, at Shacharit or Mincha.  On Tisha B'Av the Sephardic custom is to read a haftarah at Mincha as well as in the morning.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.[^tr23a]
 :::
 
 ### Before Calling the Maftir
@@ -378,7 +378,7 @@ Note that weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-M
 
 1. The main aliyot are read from the first scroll.
 2. The second scroll is brought and placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
-3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36]
+3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36a]
 4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 5. Maftir (or the extra reading) is read from the second scroll.
 6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [After the Maftir Reading](#after-maftir)).
@@ -432,7 +432,8 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr20]: Shulchan Aruch, *Orach Chayyim* 135:11.
 [^tr21]: Shulchan Aruch, *Orach Chayyim* 135:12.
 [^tr22]: *Kitzur Shulchan Aruch* 23:9.
-[^tr23]: *Rama*, *Orach Chayyim* 566:1 (haftarah at fast-day Mincha and on Tisha B'Av morning); *Rama*, *Orach Chayyim* 282:4 (on a weekday the third oleh is the maftir). See also *Rama*, *Orach Chayyim* 559:4.
+[^tr23]: *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at fast-day Mincha; no haftarah at Shacharit except on Tisha B'Av); *Rama*, *Orach Chayyim* 559:4 (the Tisha B'Av morning reading and its haftarah); Shulchan Aruch, *Orach Chayyim* 622:2 (at Yom Kippur Mincha three are called and the third reads the haftarah of Yonah); *Rama*, *Orach Chayyim* 282:4 (on a weekday, when no aliyah may be added, the third oleh is the maftir).
+[^tr23a]: *Beit Yosef*, *Orach Chayyim* 575 (following the Rambam and the Abudarham: "the custom of the Sephardim is not to read a haftarah on any fast, neither at Shacharit nor at Mincha, except Tisha B'Av, when they read it at Shacharit and Mincha"); *Kaf HaChaim*, *Orach Chayyim* 566:10; Rambam, *Hilchot Tefillah* 13:18 (mentions a haftarah only on Tisha B'Av morning).  The *Beit Yosef* also cites authorities who record both customs and leave it to local practice.
 [^tr24]: Shulchan Aruch and *Rama*, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20.
 [^tr25]: Shulchan Aruch, *Orach Chayyim* 425:1 (Shabbat Rosh Chodesh); 488:3 (e.g., the first day of Pesach); 684:2–3 (Shabbat Chanukah); 685:1–4 (the Four Parshiyot).
 [^tr26]: *Rama*, *Orach Chayyim* 282:4 (the maftir reads from the last scroll); Shulchan Aruch, *Orach Chayyim* 684:3 (Rosh Chodesh Tevet), 685:1 (Shekalim on Rosh Chodesh Adar), and 669:1 (Simchat Torah).
@@ -447,7 +448,8 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr33]: Rema, *Orach Chayyim* 147:4.
 [^tr34]: Shulchan Aruch, *Orach Chayyim* 144:3; Talmud Bavli, *Yoma* 70a.
 [^tr35]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
-[^tr36]: Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 147:27.
+[^tr36]: Rema, *Orach Chayyim* 282:4 (the maftir is read from the last scroll); *Mishnah Berurah* 147:27.
+[^tr36a]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27 (the second scroll is placed before the Kaddish).
 [^tr37]: Shulchan Aruch, *Orach Chayyim* 147:8.
 [^tr38]: Siddur Ashkenaz, weekday Shacharit, "Unrolling the Torah" (*Vetigaleh Veteraeh*), via Sefaria's Metsudah siddur text.  The text is also prescribed in *Shulchan Aruch, Orach Chayyim* 135.
 [^tr39]: Siddur Ashkenaz, Shabbat Shacharit, "Veyazor Veyagen," via Sefaria's Daat Siddur Ashkenaz text; compare *Shulchan Aruch, Orach Chayyim* 135.

@@ -27,14 +27,14 @@ If a Kohen is present but the gabbai wishes to call a non-Kohen (e.g., for a *ba
 
 Among Yisraelim, the following individuals have precedence for receiving an aliyah, listed from highest to lowest:
 
-1. A *bar mitzvah* boy on the Shabbat of his bar mitzvah[^al8]
-2. A bridegroom (*chatan*) on the Shabbat before or after his wedding[^al9]
+1. A *bar mitzvah* boy on the Shabbat of his bar mitzvah, and a bridegroom (*chatan*) on the Shabbat before his wedding; the two rank equally[^al8]
+2. A bridegroom on the Shabbat after his wedding[^al9]
 3. A mourner (*avel*) within the first year of bereavement — custom varies[^al10]
-4. A father whose son is to be circumcised (*brit milah*) that week[^al11]
-5. A person observing a *yahrzeit*[^al12]
+4. A person observing a *yahrzeit* that Shabbat, or in the coming week[^al12]
+5. A father whose son is to be circumcised (*brit milah*) that week[^al11]
 6. A person who has just returned from a journey at sea or across the desert, recovered from a serious illness, or been released from captivity (*bentching gomel*)[^al13]
 
-These precedences are social conventions (*minhag*) and may be adjusted by the gabbai to maintain communal peace (*shalom ha-tzibbur*).
+This list is simplified; see *Kitzur Shulchan Aruch* 78:11 for the complete order, which also ranks the groom on his wedding day, the *sandak* and the husband of a woman who has given birth, and which places the yahrzeit on the day itself and the father at a milah that day in a different relative order.  These precedences are social conventions (*minhag*) and may be adjusted by the gabbai to maintain communal peace (*shalom ha-tzibbur*).
 
 ## Disqualified Individuals
 
@@ -70,11 +70,11 @@ For when a maftir is called and the order of the service around it, see [Calling
 
 ### Who Typically Receives Maftir {#who-receives-maftir}
 
-Maftir is customarily given to a *bar mitzvah* boy on the Shabbat of his bar mitzvah (see [Precedence Among Yisraelim](#precedence)).  A mourner for a parent customarily takes maftir during the twelve months of mourning.[^al25]  Many communities also give maftir to someone observing a *yahrzeit*.
+Maftir is customarily given to a *bar mitzvah* boy on the Shabbat of his bar mitzvah (see [Precedence Among Yisraelim](#precedence)).  A mourner for a parent customarily takes maftir during the twelve months of mourning.[^al25]  In practice the person observing a *yahrzeit* is often given maftir as well; follow the congregation's custom.[^al25a]
 
 Because the maftir also reads the haftarah, the gabbai must not, *lechatchilah*, call someone who cannot say it.  If such a person was called, another may say the haftarah in his place.[^al26]
 
-A minor may be called for maftir; indeed, where several scrolls are read, a minor reading the additional maftir is the normal custom.[^al2]  Ashkenazic custom nevertheless avoids calling a minor for maftir, at least *lechatchilah*, for Parashat Zachor and Parashat Parah, on the first day of Shavuot, on the seventh day of Pesach, and on Shabbat Shuvah.[^al27]
+A minor may be called for maftir; indeed, where several scrolls are read, a minor reading the additional maftir is the normal custom.[^al2]  Ashkenazic custom nevertheless limits this.  Some are strict not to call a minor for Parashat Zachor and Parashat Parah, since some hold that hearing them is a Torah obligation.  The custom is also not to call a minor for maftir, *lechatchilah*, on the first day of Shavuot, on the seventh day of Pesach, and on Shabbat Shuvah.  Even on other days, a minor should be old enough for *chinuch* and able to read the words accurately.[^al27]
 
 ## The Aliyah Itself {#oleh-conduct}
 
@@ -155,11 +155,11 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al5]: Shulchan Aruch, *Orach Chayyim* 135:3; Talmud Bavli, *Gittin* 59b.
 [^al6]: Shulchan Aruch, *Orach Chayyim* 135:4; *Rama* ad loc.
 [^al7]: *Shulchan Aruch HaRav*, *Orach Chayyim* 135:4; see also *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
-[^al8]: *Rama*, *Orach Chayyim* 282:3.
-[^al9]: Shulchan Aruch, *Orach Chayyim* 282:3.
-[^al10]: Custom varies between communities — some give mourners priority on Shabbat, others do not.  (Source not yet verified; the earlier *Mishnah Berurah* 282:20 citation concerns Kaddish before the maftir.)
-[^al11]: *Rama*, *Orach Chayyim* 282:3.
-[^al12]: Source not yet verified; the earlier *Mishnah Berurah* 282:21 citation could not be confirmed.
+[^al8]: *Magen Avraham* 282:18 (a bar mitzvah boy takes precedence over every other claim except a bridegroom for whom they sing, *she-mezamrin oto*); *Kitzur Shulchan Aruch* 78:11 (the two are equal).  Both refer to a bridegroom marrying for the first time.
+[^al9]: *Kitzur Shulchan Aruch* 78:11, which ranks him below the bar mitzvah, and only where the wedding was on Wednesday or later and the groom or bride was marrying for the first time.
+[^al10]: Custom varies.
+[^al11]: *Magen Avraham* 282:18 ("the father of the child before the milah is last after" the yahrzeit); *Kitzur Shulchan Aruch* 78:11 (on the Shabbat before the milah the *sandak* comes first, then the father, then the *mohel*).
+[^al12]: *Magen Avraham* 282:18 (a yahrzeit for a father or mother that falls on Shabbat is a claim; it is the last of the claims, with only the father before a milah after it); *Kitzur Shulchan Aruch* 78:11 (the yahrzeit on the day itself ranks above a yahrzeit in the coming week, and both above the Shabbat before a milah).
 [^al13]: Talmud Bavli, *Berachot* 54b; Shulchan Aruch, *Orach Chayyim* 219:1.
 [^al14]: *Igrot Moshe*, *Orach Chayyim* 1:23; *Tzitz Eliezer* 12:12; see *Mishnah Berurah* 55:46 regarding communal prayer.
 [^al15]: Shulchan Aruch, *Yoreh Deah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
@@ -172,9 +172,10 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al22]: Talmud Bavli, *Megillah* 23a.
 [^al23]: Talmud Bavli, *Megillah* 23a; Rashi ad loc.
 [^al24]: Shulchan Aruch, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:17.
-[^al25]: *Rama*, *Yoreh De'ah* 376:4.
+[^al25]: *Rama*, *Yoreh De'ah* 376:4 (the custom of saying Kaddish for a parent and of taking the haftarah, *lehaftir ba-navi*); *Kitzur Shulchan Aruch* 26:1.
+[^al25a]: The yahrzeit is itself a claim (*chiyuv*) to an aliyah: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  The custom of a son taking maftir for a parent (*Kitzur Shulchan Aruch* 26:1, with Kaddish and leading the service) is not limited there to the year of mourning.  No source has been found that gives maftir to the yahrzeit as such; this is common practice.
 [^al26]: Shulchan Aruch and *Rama*, *Orach Chayyim* 284:4.
-[^al27]: Shulchan Aruch, *Orach Chayyim* 284:4 (a minor may be maftir); *Mishnah Berurah* 282:23 (the exceptions).
+[^al27]: Shulchan Aruch, *Orach Chayyim* 284:4 (a minor may be maftir); *Rama* 282:4 (a minor may read the Four Parshiyot, "even though some disagree", so the base ruling permits it and the strict view is a stringency); *Mishnah Berurah* 282:23 (the exceptions, and the requirement that the minor read well; it also cites the *Perach Shushan*, who rules that a minor should not be called for any of the Four Parshiyot).
 [^al28]: Shulchan Aruch, *Orach Chayyim* 141:1.
 [^al29]: Talmud Bavli, *Berachot* 6b; *Mishnah Berurah* 141:8.
 [^al30]: *Kitzur Shulchan Aruch* 23:3.
