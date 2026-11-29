@@ -6,6 +6,11 @@ publication:
   subtitle: "A How-To Manual for Gabbi'im"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
+  # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
+  # to use the build date (e.g. "29 November 2026").
+  issue_date: auto
+  # When true, the cover and every page header/footer are marked DRAFT.
+  draft: false
   language: he        # primary language: "he" (Hebrew) or "en" (English)
   direction: rtl      # primary text direction: "rtl" or "ltr"
 
@@ -33,7 +38,6 @@ layout:
 
 output:
   filename: "publication.pdf"
-  draft: false
 
 # Ordered list of content files relative to the content/ directory.
 # title is optional; if omitted, the first H1 in the file is used.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Main build script: Markdown → Pandoc → Typst → PDF."""
 
+import datetime
 import re
 import subprocess
 import sys
@@ -45,6 +46,18 @@ def copy_assets() -> None:
 
 # ── Front-matter construction ─────────────────────────────────────────────────
 
+def issue_date(pub: dict[str, Any]) -> str:
+    """The full date for the cover: publication.issue_date, or today's date
+    (e.g. "29 November 2026") if it is missing or set to "auto"."""
+    value = pub.get("issue_date", "auto")
+    if value in (None, "", "auto"):
+        value = datetime.date.today()
+    if isinstance(value, (datetime.date, datetime.datetime)):
+        # Also covers YAML dates written unquoted, e.g. 2026-11-29.
+        return f"{value.day} {value:%B %Y}"
+    return str(value)
+
+
 def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
     pub   = project.get("publication", {})
     typo  = project.get("typography",  {})
@@ -59,6 +72,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "subtitle": pub.get("subtitle", ""),
         "author":   pub.get("author",   ""),
         "date":     pub.get("date",     ""),
+        "issue-date": issue_date(pub),
+        "draft":    bool(pub.get("draft", False)),
         "lang":     language,
         # Custom template variables
         "title-he":      pub.get("title_he", pub.get("title", "")),

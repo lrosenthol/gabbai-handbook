@@ -264,11 +264,13 @@ def _handle_cover_page(blocks, classes, kvs, meta):
         subtitle  ← publication.subtitle
         author    ← publication.author
         date      ← publication.date
+        issue-date ← publication.issue_date (build.py defaults it to today)
+        draft     ← publication.draft
 
     For RTL publications the Hebrew title comes first; for LTR the English
     title does.  Empty fields are omitted.  Any paragraphs written inside the
     div are rendered as plain centred text below the date (for notes or
-    epigraphs).
+    epigraphs).  For a draft, a large DRAFT watermark is set behind the text.
     """
     rtl = _meta_bool(meta, "rtl")
 
@@ -281,7 +283,8 @@ def _handle_cover_page(blocks, classes, kvs, meta):
         (*second, "#v(3em)"),
         (_meta_text(meta, "subtitle"), "size: 1.2em", "#v(1em)"),
         (_meta_text(meta, "author"),   "size: 1.1em", "#v(0.5em)"),
-        (_meta_text(meta, "date"),     "size: 1em",   ""),
+        (_meta_text(meta, "date"),     "size: 1em",   "#v(0.3em)"),
+        (_meta_text(meta, "issue-date"), "size: 0.9em", ""),
     ]
 
     lines = []
@@ -299,9 +302,19 @@ def _handle_cover_page(blocks, classes, kvs, meta):
                 lines.append("#v(1em)")
                 lines.append(f"#text({_typst_str(extra)})")
 
+    # Placed first so it is drawn beneath the cover text.  `draft-color` is
+    # defined in templates/pandoc-template.typ.
+    watermark = (
+        '  #place(center + horizon, rotate(-35deg, text(size: 110pt, '
+        'weight: "bold", tracking: 0.1em, fill: draft-color.lighten(75%), '
+        '"DRAFT")))\n'
+        if _meta_bool(meta, "draft") else ""
+    )
+
     inner = "\n    ".join(lines)
     typst = (
         "#page(numbering: none)[\n"
+        f"{watermark}"
         "  #v(1fr)\n"
         "  #align(center)[\n"
         f"    {inner}\n"

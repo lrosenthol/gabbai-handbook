@@ -45,9 +45,15 @@ processed by pandoc; only the wrapper changes.
 **Block divs** — use a fenced div with the class:
 
 The `cover-page` div is filled entirely from the `publication:` block of
-`project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`); do not put
-title text in `content/00-cover.md`. For RTL publications the Hebrew title is
-shown first. Any paragraphs inside the div are rendered centred below the date.
+`project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`,
+`issue_date`); do not put title text in `content/00-cover.md`. For RTL
+publications the Hebrew title is shown first. `issue_date` is a full date shown
+under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
+inside the div are rendered centred below the dates.
+
+Setting `publication.draft: true` marks the build as a draft: a DRAFT watermark
+on the cover, DRAFT in the centre of every running header, and a "DRAFT
+<issue date>" footer on every page (including unnumbered ones).
 
 ```markdown
 ::: cover-page
