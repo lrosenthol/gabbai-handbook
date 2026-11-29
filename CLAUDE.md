@@ -11,6 +11,7 @@ make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
+make lint       # check content: Hebrew words joined with "-" instead of maqaf ־
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
@@ -125,6 +126,7 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
+- Join Hebrew words with the maqaf `־` (U+05BE), never an ASCII hyphen `-`. `make lint` (`scripts/check_maqaf.py`) flags mistakes; `--fix` replaces them.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.

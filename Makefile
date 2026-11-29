@@ -1,4 +1,4 @@
-.PHONY: all draft clean watch deps check FORCE
+.PHONY: all draft clean watch deps check lint FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -58,6 +58,10 @@ check:
 	@command -v typst   >/dev/null 2>&1 && echo "  typst:   OK ($(shell typst --version))"            || echo "  typst:   MISSING — install from https://typst.app/"
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
+
+# Check content for typographic mistakes (ASCII hyphen instead of maqaf)
+lint:
+	$(PYTHON) scripts/check_maqaf.py content
 
 # Install Python dependencies
 deps:
