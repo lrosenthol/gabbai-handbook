@@ -3,7 +3,10 @@
 PYTHON     := python3
 BUILD_DIR  := build
 PROJECT    := project.yaml
-OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo publication.pdf)
+OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Gabbai's Handbook.pdf")
+# Make can't handle spaces in target names unless they're backslash-escaped.
+space      := $(subst ,, )
+OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
 # Source dependencies
 MD_FILES   := $(shell find content -name '*.md')
@@ -13,16 +16,16 @@ FONTS      := $(wildcard fonts/*)
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: $(OUTPUT)
+all: $(OUTPUT_TGT)
 
-$(OUTPUT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
+$(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
 	$(PYTHON) scripts/build.py $(PROJECT)
 
 # ── Utility targets ───────────────────────────────────────────────────────────
 
 clean:
 	rm -rf $(BUILD_DIR)
-	rm -f $(OUTPUT)
+	rm -f "$(OUTPUT)"
 
 # Check that required tools are installed
 check:

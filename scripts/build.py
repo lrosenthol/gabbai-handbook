@@ -228,7 +228,7 @@ def _run(cmd: list[str], label: str, cwd: Optional[Path] = None) -> None:
 def main() -> None:
     project_file = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "project.yaml"
     project      = load_project(project_file)
-    output_pdf   = ROOT / project.get("output", {}).get("filename", "publication.pdf")
+    output_pdf   = ROOT / project.get("output", {}).get("filename", "Gabbai's Handbook.pdf")
 
     ensure_dirs()
     copy_assets()

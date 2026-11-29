@@ -31,7 +31,7 @@ make check
 ## Building
 
 ```bash
-make all       # full build → publication.pdf
+make all       # full build → "Gabbai's Handbook.pdf"
 make clean     # remove build/ and output PDF
 make watch     # rebuild on file changes (requires fswatch on macOS)
 ```
