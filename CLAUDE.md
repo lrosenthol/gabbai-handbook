@@ -6,13 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 make all        # full build: Markdown → Pandoc → Typst → PDF
+make DRAFT=1    # build marked as a draft (same as `make draft`)
 make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
 ```
 
-The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [project.yaml]`.
+The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
+`--draft` overrides `publication.draft` for that build only. The Makefile
+records the draft setting and build date in `build/.build-state` and rebuilds
+when either changes, even if no source file did.
 
 ## Pipeline architecture
 

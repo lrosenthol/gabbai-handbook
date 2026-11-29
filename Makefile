@@ -1,4 +1,4 @@
-.PHONY: all clean watch deps check
+.PHONY: all draft clean watch deps check FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -11,12 +11,36 @@ TYP_FILES  := $(wildcard templates/*.typ)
 IMAGES     := $(wildcard images/*)
 FONTS      := $(wildcard fonts/*)
 
+# ── Build options ────────────────────────────────────────────────────────────
+# `make DRAFT=1` (or `make draft`) marks this build as a draft, whatever
+# publication.draft says in project.yaml.
+DRAFT      ?= 0
+DRAFT_FLAG := $(if $(filter 1 yes true,$(DRAFT)),--draft)
+
+# Settings that change the PDF without changing any source file: the draft
+# flag and the build date (the cover's issue date when issue_date is "auto").
+# Each successful build records them in a state file; if they differ from the
+# last build, the PDF is rebuilt.  (The text is compared, not timestamps,
+# which macOS make only resolves to the second.)
+TODAY      := $(shell date +%Y-%m-%d)
+STATE      := $(BUILD_DIR)/.build-state
+STATE_TEXT := draft=$(if $(DRAFT_FLAG),1,0) date=$(TODAY)
+ifneq ($(shell cat $(STATE) 2>/dev/null),$(STATE_TEXT))
+$(OUTPUT): FORCE
+endif
+
 # ── Main target ──────────────────────────────────────────────────────────────
 
 all: $(OUTPUT)
 
+draft:
+	$(MAKE) all DRAFT=1
+
 $(OUTPUT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
-	$(PYTHON) scripts/build.py $(PROJECT)
+	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(PROJECT)
+	@echo "$(STATE_TEXT)" > $(STATE)
+
+FORCE:
 
 # ── Utility targets ───────────────────────────────────────────────────────────
 

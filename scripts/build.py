@@ -241,8 +241,19 @@ def _run(cmd: list[str], label: str, cwd: Optional[Path] = None) -> None:
 # ── Entry point ───────────────────────────────────────────────────────────────
 
 def main() -> None:
-    project_file = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "project.yaml"
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("project", nargs="?", default=ROOT / "project.yaml",
+                        type=Path, help="project file (default: project.yaml)")
+    parser.add_argument("--draft", action="store_true",
+                        help="mark this build as a draft, overriding "
+                             "publication.draft in the project file")
+    args = parser.parse_args()
+
+    project_file = args.project
     project      = load_project(project_file)
+    if args.draft:
+        project.setdefault("publication", {})["draft"] = True
     output_pdf   = ROOT / project.get("output", {}).get("filename", "publication.pdf")
 
     ensure_dirs()
