@@ -68,7 +68,7 @@ Said on every day a haftarah is read.  On a weekday fast and at weekday Yom Kipp
 
 On a public fast day (Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz) the haftarah (*Dirshu*) is read at *Mincha* only.  On Tisha B'Av there is a haftarah at both the morning service and *Mincha*.[^hb5]  The maftir says the blessing before the haftarah and the **first three blessings** after it, ending with *Magen David*.  There is no fourth blessing.[^hb2]
 
-A public fast that would fall on Shabbat is moved to a weekday (for example, Tisha B'Av is postponed to Sunday), so the same rule applies.  The only fast whose haftarah can be read on Shabbat is Yom Kippur (below).
+A public fast that would fall on Shabbat is moved to a weekday (for example, Tisha B'Av is postponed to Sunday, and Ta'anit Esther is brought forward to Thursday), so the same rule applies.  The only fast whose haftarah can be read on Shabbat is Yom Kippur (below).
 
 ::: note-sephardic
 **Sephardic custom:** The Sephardic custom is not to read a haftarah at *Mincha* on an ordinary fast day (see [When There Is a Maftir](#when-there-is-a-maftir) in the *Torah Reading* chapter), so these blessings are said only on Tisha B'Av.  Follow the established custom of the congregation.
@@ -162,4 +162,4 @@ The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* 
 [^hb2]: Tur, *Orach Chayyim* 284 (the three blessings *Tzur*, *Rachem* and *Samchenu* end with *Magen David*; the fourth blessing is the one that mentions Shabbat or the festival, so it is not said on a weekday); *Rama*, *Orach Chayyim* 566:1 (the haftarah is read at fast-day *Mincha*).
 [^hb3]: Shulchan Aruch, *Orach Chayyim* 284:2 (on Shabbat Rosh Chodesh the maftir does not mention Rosh Chodesh; this is the accepted custom); 490:9, *Rema* (on Shabbat Chol Ha-Moed Pesach the haftarah blessing does not mention Pesach, neither in the body nor in the closing; the same applies on Shabbat Chol Ha-Moed Sukkot, whose haftarah, Ezekiel 38, is given in 663:3).
 [^hb4]: Shulchan Aruch, *Orach Chayyim* 622:2: the maftir reads Jonah and says the blessings before and after; "if [Yom Kippur] falls on Shabbat he mentions Shabbat in [the blessings] and concludes with the blessing of Shabbat."  The *Rema* adds that *al ha-Torah ve-al ha-avodah* is not said at *Mincha*.
-[^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av)); *Rema* on 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
+[^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); *Rama*, *Orach Chayyim* 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
