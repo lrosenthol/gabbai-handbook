@@ -249,8 +249,6 @@ If a Kohen or Levi is called for a later aliyah (for example, *acharon* or mafti
 **Sephardic custom:** Many Sephardic communities use the formula *ya'amod* followed only by the person's Hebrew name, without announcing the ordinal number of the aliyah.  The aliyah number is considered already known to the congregation.  Some communities also add the phrase *v'yevarech* ("and may he bless").[^tr1]
 :::
 
-<!-- Chabad wording for calling an oleh: removed until the actual wording is verified in Sefer HaMinhagim or the siddur (the earlier Hayom Yom citation did not check out). -->
-
 ### In Place of a Kohen or Levi (*Bimkom*)
 
 When there is no Kohen, the first oleh is announced *bimkom Kohen* ("in place of a Kohen"); when there is no Levi, the Kohen is called again *bimkom Levi*.  The wording is given with the rules for each case: see [No Kohen Present](#no-kohen-present) and [No Levi Present](#no-levi-present).
