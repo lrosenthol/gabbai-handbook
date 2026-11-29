@@ -1,0 +1,3 @@
+On Shabbat and Yom Tov, after the Haftarah and before the Torah is returned to the Ark, Ashkenazic congregations add prayers for the country they live in, for the State of Israel, for the soldiers of the IDF and for captives.  Sephardic congregations generally say them while the Torah is taken out.  They are usually said by the rabbi or the chazzan, not by the gabbai, but the gabbai should know which ones the congregation says and in what order.  The congregation stands for the Prayer for the State of Israel and the Mi Shebeirach for the IDF.
+
+Which of these prayers are said, and in what form, is a matter of the congregation's custom.  Follow the rabbi.
