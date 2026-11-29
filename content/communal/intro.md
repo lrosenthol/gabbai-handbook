@@ -1,0 +1,3 @@
+On Shabbat and Yom Tov, after the Haftarah and before the Torah is returned to the Ark, Ashkenazic custom is to add prayers for the country they live in, for the State of Israel, for the soldiers of the IDF and for captives.  Sephardic custom is generally to say them while the Torah is taken out.  They are usually said by the rabbi or the chazzan, not by the gabbai, but the gabbai should know which ones the congregation says and in what order.  This is general custom, not a fixed law, and some communities do not say the Israel and IDF prayers at all; the congregation usually stands for them.
+
+Which of these prayers are said, and in what form, is a matter of the congregation's custom.  Follow the rabbi.

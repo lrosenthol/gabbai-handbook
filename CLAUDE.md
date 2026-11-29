@@ -125,6 +125,7 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
+- A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.

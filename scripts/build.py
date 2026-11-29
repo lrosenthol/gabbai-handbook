@@ -150,15 +150,26 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
             parts.append("::: pagebreak\n:::")
             parts.append("")
             parts.append(heading)
-            for filename in entry.get("files", []):
+            prev_level = None
+            for item in entry.get("files", []):
+                # A file is either a bare name (its "#" becomes a level-2
+                # heading) or {file: name, level: n} to nest it deeper, e.g.
+                # level 3 for one variant of a prayer under a parent section.
+                filename = item["file"] if isinstance(item, dict) else item
+                level = item.get("level", 2) if isinstance(item, dict) else 2
                 md_path = folder_path / filename
                 if not md_path.exists():
                     print(f"Warning: {md_path} not found — skipping.", file=sys.stderr)
                     continue
                 raw = md_path.read_text(encoding="utf-8")
-                processed = demote_headings(preprocess(raw, project))
+                processed = demote_headings(preprocess(raw, project), level - 1)
+                # Separate consecutive variants (level 3+) with a rule.
+                if level >= 3 and prev_level is not None and prev_level >= 3:
+                    parts.append("")
+                    parts.append("---")
                 parts.append("")
                 parts.append(processed)
+                prev_level = level
             continue
 
         md_path = CONTENT / entry["file"]
