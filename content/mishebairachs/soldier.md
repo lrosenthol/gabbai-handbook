@@ -1,4 +1,4 @@
-# Soldiers / מִי שֶׁבֵּרַךְ לַחַיָּלִים
+# Soldiers / חַיָּלִים
 
 ## לַחַיָּל יָחִיד (for an individual soldier)
 

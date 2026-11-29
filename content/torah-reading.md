@@ -32,7 +32,7 @@ The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day
 
 In the table, "+ 1" is the maftir.  On Yom Kippur and fast-day Mincha, "2 + 1" means three aliyot in all: the third oleh is the maftir and reads the haftarah (see [Calling the Maftir](#maftir)).
 
-NOTE: Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.
+NOTE: Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.  Ta'anit Esther is read like the others: *Vayechal* at *Shacharit* and *Mincha*, with the haftarah at *Mincha*.[^tr0a]  When Purim falls on Sunday, Ta'anit Esther is brought forward to the Thursday before.  *Vayechal* is then read that Thursday morning in place of the weekly portion.[^tr0b]
 
 ## Calling an *Oleh* {#calling-an-oleh}
 
@@ -230,7 +230,7 @@ A different Kohen is never called for the second aliyah, and a Yisrael is not ca
 
 If the only Kohen present is reciting *Keriat Shema*, its blessings, or the *Amidah*, and may not interrupt, a Yisrael is called in his place.  The gabbai does not wait for him, and does not even delay taking out the Torah.[^tr14]  If the Kohen is between paragraphs (*bein ha-perakim*) and there is no other Kohen, he may be called.[^tr15]  When a Yisrael (or a Levi) is called in place of a Kohen who is in the room, the gabbai announces him *bimkom Kohen* as usual but does not say *ein kan Kohen*, since there is a Kohen here.[^tr16]
 
-On the fasts that follow Pesach and Sukkot (the *Vayechal* fasts), a Kohen who is not fasting is not called.  A Yisrael is called instead, and ideally the Kohen leaves the room so no one wonders why he was passed over.[^tr17]  On the other public fasts the rule is firmer: a Kohen who is not fasting should leave the synagogue, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]  If another Kohen who is fasting is present, the first Kohen need not leave, but he should tell the *shaliach tzibbur* not to call him.[^tr17b]  A Levi who is not fasting is likewise not called; see [No Levi Present](#no-levi-present).
+On the fasts that follow Pesach and Sukkot (the *Vayechal* fasts), a Kohen who is not fasting is not called.  A Yisrael is called instead, and ideally the Kohen leaves the room so no one wonders why he was passed over.[^tr17]  On the other public fasts the rule is firmer: a Kohen who is not fasting should leave the synagogue, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]  If another Kohen who is fasting is present, the first Kohen need not leave, but he should tell the *shaliach tzibbur* not to call him.[^tr17b]  On Ta'anit Esther, which healthy Jews keep by universal custom, the gabbai should treat a non-fasting Kohen like the other public fasts: the cautious course is for him to leave the room, and he is called only if he is fasting.[^tr17c]  A Levi who is not fasting is likewise not called, on every fast including Ta'anit Esther; see [No Levi Present](#no-levi-present).
 
 If the gabbai wants to give the first aliyah to someone else while a Kohen is in the room, the Kohen must first waive his right or leave the room (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A).
 
@@ -267,7 +267,7 @@ The *maftir* is the person called to the final, additional reading, who then rea
 A separate maftir is called on Shabbat morning, Yom Tov, Rosh Hashanah, and Yom Kippur morning, i.e., whenever a haftarah follows the reading.  At *Mincha* on a public fast day (see the list under [The Number of Aliyot](#number-of-aliyot)), at Yom Kippur *Mincha*, and on Tisha B'Av morning, there is no extra aliyah.  The third oleh is the maftir and reads the haftarah after his aliyah.[^tr23]
 
 ::: note-sephardic
-**Sephardic custom:** The haftarah at fast-day *Mincha* comes from the *Rama*'s gloss.  The Shulchan Aruch itself mentions only the Torah reading.  Many Sephardic communities therefore read no haftarah at *Mincha* on an ordinary fast day.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.
+**Sephardic custom:** The haftarah at fast-day *Mincha* comes from the *Rama*'s gloss.  The Shulchan Aruch itself mentions only the Torah reading.  The Sephardic custom (*Beit Yosef*) is therefore not to read a haftarah on ordinary fasts, at Shacharit or Mincha.  On Tisha B'Av the Sephardic custom is to read a haftarah at Mincha as well as in the morning.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.[^tr23a]
 :::
 
 ### Before Calling the Maftir
@@ -330,7 +330,7 @@ For the third scroll, say שְׁלִישִׁי in place of שֵׁנִי.
 The magbi'ah opens the scroll about three columns wide (more if he can lift it safely).  He lifts it high and turns to his right and left, and to the front and back, so that the whole congregation can see the writing.[^tr29]  The congregation stands and says:
 
 ::: prayer
-וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה' בְּיַד מֹשֶׁה
+וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
 Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
@@ -378,7 +378,7 @@ Note that weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-M
 
 1. The main aliyot are read from the first scroll.
 2. The second scroll is brought and placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
-3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36]
+3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36a]
 4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 5. Maftir (or the extra reading) is read from the second scroll.
 6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [After the Maftir Reading](#after-maftir)).
@@ -408,6 +408,8 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 
 ---
 
+[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (*Aneinu* is said as a separate blessing at *Mincha* "even on Ta'anit Esther").  Aruch HaShulchan 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of *Rama* 566:1, which says "public fast" without listing days.
+[^tr0b]: Shulchan Aruch, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 [^tr1]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §9 (source not yet verified against the text).
 [^tr2]: Talmud Bavli, *Gittin* 59b; Shulchan Aruch, *Orach Chayyim* 135:6.
 [^tr3]: *Rama*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
@@ -427,12 +429,14 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr17]: *Rama*, *Orach Chayyim* 135:5; *Mishnah Berurah* 135:18.
 [^tr17a]: Shulchan Aruch, *Orach Chayyim* 566:6 (a Kohen who is not fasting leaves the synagogue, and a fasting Yisrael is called); *Mishnah Berurah* 566:21 (on the Vayechal fasts there is no concern if he stays, "but on the fasts written in Scripture, which everyone fasts except the sick, there is a stigma if he does not leave"); *Taz*, *Orach Chayyim* 135:5; *Kaf HaChaim*, *Orach Chayyim* 135:32 (the *Beit Yosef* is lenient only for the Vayechal fasts; on a public fast even Maran rules that he must leave). The *Mishnah Berurah* adds that if a non-fasting Kohen was called at Mincha anyway, the authorities disagree on whether he goes up (the concern being a blessing in vain), so he should be careful to be out of the room.
 [^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
+[^tr17c]: No source states the non-fasting Kohen rule for Ta'anit Esther explicitly, and none distinguishes a Levi from a Kohen on this point.  The *Mishnah Berurah* 566:21 names only "the fasts written in Scripture," and Ta'anit Esther is not one of them: *Aruch HaShulchan*, *Orach Chayyim* 686:2 argues that *divrei ha-tzomot* (Esther 9:31) does not refer to this fast, and 686:1 says it was accepted by all Israel.  Its reason, though, is that everyone fasts except the sick, and that largely applies here too.  The *Rama*, *Orach Chayyim* 686:2 states that this fast "is not an obligation" (*ein zo chovah*) and is lenient for pregnant and nursing women, someone ill but not in danger, and someone with painful eyes, "but other healthy people should not separate themselves from the community"; this makes it a universal custom rather than an obligation (so more people are exempt than on the four fasts, which is why leaving the room is the cautious ruling).  The *Aruch HaShulchan*, *Orach Chayyim* 566:7 groups Ta'anit Esther with the four fasts as a fast "fixed for all Israel" (see also 686:1).  The *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called.  The *Mishnah Berurah* 566:21 records a dispute on this and tells the Kohen to stay out of the room, so the gabbai should not rely on it to call him.  In case of doubt, ask the rabbi.
 [^tr18]: Shulchan Aruch, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:19–20.
 [^tr19]: Shulchan Aruch, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:21–22.
 [^tr20]: Shulchan Aruch, *Orach Chayyim* 135:11.
 [^tr21]: Shulchan Aruch, *Orach Chayyim* 135:12.
 [^tr22]: *Kitzur Shulchan Aruch* 23:9.
-[^tr23]: *Rama*, *Orach Chayyim* 566:1 (haftarah at fast-day Mincha and on Tisha B'Av morning); *Rama*, *Orach Chayyim* 282:4 (on a weekday the third oleh is the maftir). See also *Rama*, *Orach Chayyim* 559:4.
+[^tr23]: *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at fast-day Mincha; no haftarah at Shacharit except on Tisha B'Av); *Rama*, *Orach Chayyim* 559:4 (the Tisha B'Av morning reading and its haftarah); Shulchan Aruch, *Orach Chayyim* 622:2 (at Yom Kippur Mincha three are called and the third reads the haftarah of Yonah); *Rama*, *Orach Chayyim* 282:4 (on a weekday, when no aliyah may be added, the third oleh is the maftir).
+[^tr23a]: *Beit Yosef*, *Orach Chayyim* 575 (following the Rambam and the Abudarham: "the custom of the Sephardim is not to read a haftarah on any fast, neither at Shacharit nor at Mincha, except Tisha B'Av, when they read it at Shacharit and Mincha"); *Kaf HaChaim*, *Orach Chayyim* 566:10; Rambam, *Hilchot Tefillah* 13:18 (mentions a haftarah only on Tisha B'Av morning).  The *Beit Yosef* also cites authorities who record both customs and leave it to local practice.
 [^tr24]: Shulchan Aruch and *Rama*, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20.
 [^tr25]: Shulchan Aruch, *Orach Chayyim* 425:1 (Shabbat Rosh Chodesh); 488:3 (e.g., the first day of Pesach); 684:2–3 (Shabbat Chanukah); 685:1–4 (the Four Parshiyot).
 [^tr26]: *Rama*, *Orach Chayyim* 282:4 (the maftir reads from the last scroll); Shulchan Aruch, *Orach Chayyim* 684:3 (Rosh Chodesh Tevet), 685:1 (Shekalim on Rosh Chodesh Adar), and 669:1 (Simchat Torah).
@@ -447,7 +451,8 @@ An error is significant (*me'akev*) if it changes the meaning of the text.  The 
 [^tr33]: Rema, *Orach Chayyim* 147:4.
 [^tr34]: Shulchan Aruch, *Orach Chayyim* 144:3; Talmud Bavli, *Yoma* 70a.
 [^tr35]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
-[^tr36]: Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 147:27.
+[^tr36]: Rema, *Orach Chayyim* 282:4 (the maftir is read from the last scroll); *Mishnah Berurah* 147:27.
+[^tr36a]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27 (the second scroll is placed before the Kaddish).
 [^tr37]: Shulchan Aruch, *Orach Chayyim* 147:8.
 [^tr38]: Siddur Ashkenaz, weekday Shacharit, "Unrolling the Torah" (*Vetigaleh Veteraeh*), via Sefaria's Metsudah siddur text.  The text is also prescribed in *Shulchan Aruch, Orach Chayyim* 135.
 [^tr39]: Siddur Ashkenaz, Shabbat Shacharit, "Veyazor Veyagen," via Sefaria's Daat Siddur Ashkenaz text; compare *Shulchan Aruch, Orach Chayyim* 135.

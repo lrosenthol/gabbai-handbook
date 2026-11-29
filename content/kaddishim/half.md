@@ -5,7 +5,7 @@
 
 Said by the *shaliach tzibbur* to mark a transition within the service: before *Barchu*, before the *Amidah* at *Mincha* and *Maariv*, and at *Shacharit* after *Tachanun* or *Hallel*, before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  The lines marked *Aseret Yemei Teshuvah* (in yellow) replace the line printed just above them during the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur.[^kd5]
 
-**Nusach Chabad variant:** After *וְיַמְלִיךְ מַלְכוּתֵהּ* in the opening paragraph, add *וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ* ("may He grow the redemption and bring His anointed close").[^kd14]
+**Nusach Chabad variant:** After וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph, add וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ ("may He grow the redemption and bring His anointed close").[^kd14]
 
 **At the Torah reading**, the order depends on the day:
 

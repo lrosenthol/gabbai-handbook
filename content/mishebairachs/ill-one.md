@@ -1,4 +1,4 @@
-# Sick Person / מִי שֶׁבֵּרַךְ לַחֹלֶה אֶחָד
+# Sick Person / חֹלֶה אֶחָד
 
 ## לְזָכָר (for a male patient)
 
