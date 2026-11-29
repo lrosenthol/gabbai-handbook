@@ -86,6 +86,10 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 
 Before reciting the blessing, the oleh opens the scroll and looks at the place where reading will begin. He should not begin the blessing until he has located the text.[^al31]
 
+::: note-chabad
+**Chabad custom:** The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading, before the closing blessing, he does the same again.[^al31a]
+:::
+
 ### Reciting the Blessings
 
 The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
@@ -131,6 +135,12 @@ After his portion is read, the oleh must remain standing at the bimah until the 
 ### Holding the Torah
 
 The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
+
+He also holds the scroll during the reading.[^al36a] He reads along with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b]
+
+::: note-chabad
+**Chabad custom:** For the blessings the scroll is rolled closed and the oleh holds both handles, one in each hand; the Rebbe held the right handle slightly higher than the left.  During the reading the oleh holds the right handle with his right hand.  He reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
+:::
 
 ## Special Situations
 
@@ -180,11 +190,15 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al29]: Talmud Bavli, *Berachot* 6b; *Mishnah Berurah* 141:8.
 [^al30]: *Kitzur Shulchan Aruch* 23:3.
 [^al31]: Shulchan Aruch, *Orach Chayyim* 139:4.
+[^al31a]: *Sefer HaMinhagim* (Chabad), Laws of Torah Reading (Hebrew edition p. 13); see also *Magen Avraham* 141:8.
 [^al32]: Shulchan Aruch, *Orach Chayyim* 139:6–7.
 [^al33]: *Mishnah Berurah* 139:19.
 [^al34]: Shulchan Aruch, *Orach Chayyim* 141:7; *Rama* ad loc.
 [^al35]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §14.
 [^al36]: Shulchan Aruch, *Orach Chayyim* 147:1; *Mishnah Berurah* 147:3.
+[^al36a]: *Mishnah Berurah* 139:35, citing the *Bach* and *Taz*.
+[^al36b]: Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama* there does not object if he hears himself.
+[^al36c]: *Sefer HaMinhagim* (Chabad), Laws of Torah Reading (Hebrew edition pp. 13–14); *Maaseh Melech*, p. 24 (the Rebbe's practice).  Reading so quietly that he cannot hear himself is the main ruling of Shulchan Aruch, *Orach Chayyim* 141:2.  The Alter Rebbe's *Shulchan Aruch HaRav* on these simanim (132–154) has not survived.
 [^al37]: Shulchan Aruch, *Orach Chayyim* 139:2; *Mishnah Berurah* 139:8.
 [^al38]: *Aruch HaShulchan*, *Orach Chayyim* 139:5.
 [^al39]: Shulchan Aruch, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:22.
