@@ -1,61 +1,97 @@
-# Gabbai Handbook / מדריך הגבאי
+# Gabbai Handbook / מַדְרִיךְ לְגַּבַּאי
 
-A bilingual Hebrew–English handbook for synagogue officers (gabbaim), built with a Markdown → Pandoc → Typst → PDF pipeline.
+*The Gabbai's Handbook: A How-To Manual for Gabbi'im* — a bilingual
+Hebrew–English handbook for synagogue officers (gabbaim), built with a
+Markdown → Pandoc → Typst → PDF pipeline.
+
+## What's in the book
+
+- **Introduction** and table of contents
+- **Torah Reading** — the number of aliyot, adding aliyot, calling an oleh,
+  and what to do when no Kohen or Levi is present
+- **Torah and Gomel Blessings**
+- **Haftarah Blessings**
+- **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
+  or many; male, female or mixed), births (a boy, a girl, or several children,
+  grandparents), bar mitzvah, chatan, new members, soldiers and the va'ad
+- **Communal Prayers** — for the government (US, UK, other countries), the
+  State of Israel, the IDF and captives
+- **Kaddishim** — Mourner's, Full, Rabbis' and Half Kaddish
+- **El Malei Rachamim**
+- **Simchat Torah**
+- **Annex A: Laws of Aliyot** and **Annex B: Laws of the Gabbai**
 
 ## Features
 
-- Write content in Hebrew and English naturally in the same Markdown files
-- Automatic bidirectional text handling via [`auto-bidi`](https://typst.app/universe/package/auto-bidi)
-- Semantic layout classes for cover pages, prayers, and centered blocks
-- Configurable typography (fonts, sizes, margins) via `project.yaml`
-- Outputs a print-ready PDF
+- Hebrew and English written naturally in the same Markdown files, with
+  automatic per-paragraph direction via
+  [`auto-bidi`](https://typst.app/universe/package/auto-bidi)
+- Cover page, running header and PDF metadata generated from `project.yaml`
+- Semantic layout classes: prayer blocks (colour-coded for Shabbat, chaggim
+  and the High Holidays), NOTE/TIP/WARNING-style admonitions, centred and
+  unnumbered pages, small caps
+- Chapters built from folders, with prayer variants nested under their parent
+  section
+- Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
+- Content lints for the maqaf (־) and the divine name (ה׳)
+- Print-ready, two-sided A4 PDF with RTL binding
 
 ## Prerequisites
 
 - [Pandoc](https://pandoc.org/)
-- [Typst](https://typst.app/)
-- Python 3 + [PyYAML](https://pyyaml.org/)
-
-Install Python dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Verify all tools are installed:
+- [Typst](https://typst.app/) (fetches `auto-bidi` from the package registry
+  on first run)
+- Python 3 with [PyYAML](https://pyyaml.org/) and
+  [pandocfilters](https://pypi.org/project/pandocfilters/)
 
 ```bash
-make check
+make deps      # pip install -r requirements.txt
+make check     # verify pandoc, typst, python and pyyaml are installed
 ```
 
 ## Building
 
 ```bash
-make all       # full build → "Gabbai's Handbook.pdf"
-make clean     # remove build/ and output PDF
-make watch     # rebuild on file changes (requires fswatch on macOS)
+make all       # lint, then full build → "Gabbai's Handbook.pdf"
+make draft     # build marked as a draft (same as `make DRAFT=1`)
+make lint      # check maqaf and divine-name spelling in content/
+make clean     # remove build/ and the output PDF
+make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
 
-The build is driven by `scripts/build.py`. It reads `project.yaml`, preprocesses Markdown files, runs Pandoc with a Typst template, and compiles the result with Typst.
+The build is driven by `scripts/build.py` (`python3 scripts/build.py [--draft]
+[project.yaml]`). It reads `project.yaml`, combines and preprocesses the
+Markdown, runs Pandoc with the Typst template and the `typst_filter.py` filter,
+and compiles the result with Typst. The Makefile also rebuilds when the draft
+setting or the build date changes, since the cover shows the issue date.
 
 ## Project structure
 
 ```
-content/          Markdown source files (listed in order in project.yaml)
+content/          Markdown sources; subfolders become chapters
+                  (mishebairachs/, communal/, kaddishim/)
 images/           Images referenced in content
-fonts/            Font files (Shofar, Source Sans 3, Source Code Pro, ...)
-templates/        Pandoc → Typst template
-scripts/          build.py, preprocess.py, typst_filter.py
-project.yaml      Metadata, content order, typography, layout settings
+fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
+templates/        pandoc-template.typ (Pandoc template that renders to Typst)
+scripts/
+  build.py              build driver
+  preprocess.py         image path rewriting
+  typst_filter.py       Pandoc filter for layout classes and admonitions
+  check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
+  check_divine_name.py  lint: divine name written ה׳
+project.yaml      Publication metadata, typography, layout, content order
 ```
 
 ## Customizing
 
-Edit `project.yaml` to change the title, author, fonts, paper size, margins, and the order of content files.
+Edit `project.yaml` to change the title, Hebrew title, subtitle, author, dates,
+draft flag, fonts, sizes, paper, margins and the order of content. A
+`folder:` entry becomes a chapter; `{file: name, level: 3}` nests a file one
+level deeper.
 
-Content files live in `content/` and are standard Markdown. Hebrew and English can be mixed freely; `auto-bidi` detects the direction of each paragraph automatically.
-
-For layout details and the full list of available Markdown classes (cover pages, prayer blocks, etc.) see [CLAUDE.md](CLAUDE.md).
+Content authoring rules (maqaf, divine name, sourcing from
+Sefaria and other references) and the full list of layout classes are in
+[CLAUDE.md](CLAUDE.md).
 
 ## License
 
