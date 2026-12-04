@@ -7,6 +7,7 @@
 //   rtl (bool), hebrew-font, latin-font, code-font
 //   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
 //   top-margin, bottom-margin, right-margin, left-margin, two-sided
+//   notes-style, notes-placement, notes-title, notes-see (read by the filter)
 
 // ── PDF document properties ──────────────────────────────────────────────────
 // Title and author come from project.yaml (publication.title / .author), the
@@ -273,6 +274,19 @@ $endif$
     it
   }
 }
+
+// ── Notes ────────────────────────────────────────────────────────────────────
+// Used by scripts/typst_filter.py; `notes.style` in project.yaml picks one.
+// Both link to a location rather than a label, so the cross-reference rule
+// above does not append a page number.
+
+// Footnotes: the number of an earlier footnote, for "See note N".
+#let note-number(target) = context {
+  link(locate(target), numbering("1", ..counter(footnote).at(target)))
+}
+
+// Endnotes: the superscript marker in the text, linking to the note.
+#let endnote-ref(target, n) = context super(link(locate(target), str(n)))
 
 // ── Body ──────────────────────────────────────────────────────────────────────
 

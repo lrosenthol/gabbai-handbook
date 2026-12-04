@@ -10,7 +10,7 @@ Deliberately not flagged: spaced hyphens and en/em dashes (they may be
 punctuation), and a Hebrew prefix joined to non-Hebrew text (ה-Torah).  Code
 spans, URLs and YAML are not skipped, since Hebrew rarely appears in them.
 
-Usage: python3 scripts/check_maqaf.py [--fix] [path ...]   (default: content/)
+Usage: python3 scripts/check_maqaf.py [--fix] [path ...]   (default: content/ notes/)
 """
 
 import re
@@ -32,7 +32,7 @@ def md_files(paths):
 
 def main(argv):
     fix = "--fix" in argv
-    paths = [a for a in argv if a != "--fix"] or ["content"]
+    paths = [a for a in argv if a != "--fix"] or ["content", "notes"]
     found = 0
     for path in md_files(paths):
         text = path.read_text(encoding="utf-8")

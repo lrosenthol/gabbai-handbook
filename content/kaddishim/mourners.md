@@ -27,7 +27,3 @@ Said by mourners and by those observing a *yahrzeit*, mainly after *Aleinu* and 
 בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 :::
-
-[^kd11]: *Shulchan Aruch, Orach Chayyim* 132:2, *Rama*; *Mishnah Berurah* 132:10 (a Kaddish is always needed after verses are said; this one was assigned to orphans, since many could not lead the service).
-
-[^kd12]: *Rama, Orach Chayyim* 132:2; *Mishnah Berurah* 132:11.

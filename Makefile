@@ -9,7 +9,7 @@ space      := $(subst ,, )
 OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
 # Source dependencies
-MD_FILES   := $(shell find content -name '*.md')
+MD_FILES   := $(shell find content notes -name '*.md')
 TYP_FILES  := $(wildcard templates/*.typ)
 IMAGES     := $(wildcard images/*)
 FONTS      := $(wildcard fonts/*)
@@ -61,7 +61,7 @@ check:
 
 # Content checks: maqaf and divine name (run before `make all`)
 lint:
-	$(PYTHON) scripts/check_maqaf.py content
+	$(PYTHON) scripts/check_maqaf.py content notes
 	$(PYTHON) scripts/check_divine_name.py
 
 # Install Python dependencies
@@ -73,9 +73,9 @@ watch:
 	@echo "Watching for changes (Ctrl-C to stop)..."
 	@$(MAKE) all
 	@if command -v fswatch >/dev/null 2>&1; then \
-		fswatch -o content/ templates/ images/ fonts/ $(PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
+		fswatch -o content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
 	elif command -v inotifywait >/dev/null 2>&1; then \
-		while inotifywait -qre modify content/ templates/ images/ fonts/ $(PROJECT) scripts/; do $(MAKE) all; done; \
+		while inotifywait -qre modify content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/; do $(MAKE) all; done; \
 	else \
 		echo "Install fswatch (macOS: brew install fswatch) or inotify-tools (Linux) for watch support."; \
 	fi

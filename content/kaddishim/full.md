@@ -32,13 +32,3 @@ Said by the *shaliach tzibbur* to close a major section of the service: after th
 בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 :::
-
-[^kd1]: *Shulchan Aruch, Orach Chayyim* 55:3, *Rama* (the full Kaddish after the *Amidah* belongs to the prayer, "for it says *titkabal tzlotehon*"); *OC* 236:2 (Kaddish before the evening *Amidah*); *OC* 132:2 (after *Uva Letziyon*, *Aleinu* and Mourner's Kaddish follow).  The service-by-service order above follows standard Ashkenazic siddurim; check it against your congregation's siddur.
-
-[^kd2]: *Shulchan Aruch, Orach Chayyim* 55:3, *Rama*, as above.
-
-[^kd3]: *Shulchan Aruch, Orach Chayyim* 55:1; *Mishnah Berurah* 55:2.
-
-[^kd5]: *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan, Orach Chayyim* 582:8 (also gives *oseh ha-shalom* at the end of the Kaddish; Ashkenazic custom).
-
-[^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav, Orach Chayyim* 132:1 and 582:1-2 for the Chabad/Arizal forms of the closing *oseh shalom* and the Ten Days replacements.

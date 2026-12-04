@@ -11,7 +11,7 @@ make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
-make lint       # check content: maqaf ־ between Hebrew words, divine name written ה׳
+make lint       # check content/ and notes/: maqaf ־ between Hebrew words, divine name written ה׳
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
@@ -26,7 +26,8 @@ project.yaml  ──►  scripts/build.py
                         │
                         ├─ scripts/preprocess.py  (image path rewriting)
                         │         │
-                        │    content/*.md  (combined into build/combined.md)
+                        │    content/*.md  (combined into build/combined.md;
+                        │    notes/*.md    the notes the text cites are appended)
                         │
                         ├─ pandoc  --template templates/pandoc-template.typ
                         │         → build/document.typ
@@ -39,7 +40,34 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`** and **`scripts/check_divine_name.py`** are content lints (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳.
+**`scripts/check_maqaf.py`** and **`scripts/check_divine_name.py`** are content lints (over `content/` and `notes/`) (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳.
+
+**`notes/`** holds the text of every citation, one file per chapter
+(`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
+ordinary Markdown note definitions: `[^id]: Shulchan Aruch, *Orach Chayyim* 135:1.`
+Content files only mark where a note goes, with `[^id]`. `build.py` loads all
+of `notes/` (so which file a note is in does not affect the build) and appends
+the definition of every note the text uses. It fails if a reference has no
+definition, if an id is defined twice, or if a `[^id]:` definition is left in a
+content file; it warns about notes nothing uses. A note can be cited from any
+chapter. Indent continuation lines to give a note more than one paragraph.
+
+The `notes:` block of `project.yaml` sets one style for the whole book; the
+filter (`_notes` in `scripts/typst_filter.py`) does the layout:
+
+- `style: footnotes` (default): Typst footnotes. A note cited again is not
+  repeated; the later footnote reads "See note N" (`see_note` sets the words).
+  Every chapter that cites a note ends with a horizontal rule.
+- `style: endnotes`: superscript numbers linking to a numbered list.
+  `endnotes_placement: chapter` puts the list on a new page at the end of each
+  chapter (before the next level-1 heading), headed by `chapter_title`
+  ("Notes for {chapter}", with the chapter's heading); numbering restarts and
+  the heading is left out of the TOC. `book` puts one chapter headed `title`
+  ("Notes"), listed in the TOC, at the end of the book. A note cited twice
+  keeps one number.
+
+Pandoc does not keep note ids, so the filter treats notes with identical text
+as the same note.
 
 **`scripts/preprocess.py`** currently only rewrites image paths (`../images/` → `images/`). It runs per content file before pandoc.
 
@@ -134,6 +162,7 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
 - Write the divine name as ה׳ (Hebrew letter he + geresh U+05F3); never spell it out (יהוה / יְהֹוָה) or use an ASCII apostrophe. `make lint` (`scripts/check_divine_name.py`) enforces this.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`). `make lint` checks `notes/` too.
 
 ## Researching and sourcing content
 
@@ -167,8 +196,8 @@ must be copied from a reliable source, never reconstructed.
 
 Guidelines:
 
-- Cite the primary source (book, siman, se'if) in the content where it helps the
-  gabbai. Don't cite a website as the authority.
+- Cite the primary source (book, siman, se'if) where it helps the gabbai, as a
+  note in `notes/` (see above). Don't cite a website as the authority.
 - Check the licence before copying a translation. Many Sefaria and OpenSiddur
   texts are CC-BY or CC-BY-SA and need attribution. Chabad.org content is
   copyrighted, so paraphrase it rather than copying it.
