@@ -42,12 +42,13 @@ output:
 # Citations.  Content marks a note with [^id]; the note's text lives in
 # notes/<chapter>.md as "[^id]: text".  One style is used for the whole book.
 notes:
-  style: endnotes            # "footnotes" or "endnotes"
+  style: endnotes             # "footnotes" or "endnotes"
   # Endnotes only: "chapter" puts a Notes list at the end of each chapter
   # (numbering restarts per chapter); "book" puts one Notes chapter at the end.
   endnotes_placement: chapter
   # Endnotes headings: per chapter (each list starts a new page; {chapter} is
-  # the chapter's title) and for the single list at the end of the book.
+  # the chapter's title, English part only, i.e. before any " / ") and for the
+  # single list at the end of the book.
   chapter_title: "Notes for {chapter}"
   title: "Notes"
   # Footnotes only: a note cited again is printed as "<see_note> N".
@@ -118,8 +119,9 @@ content:
       - half.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
-  - file: simchat-torah.md
-    title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
+  # Not yet written: an empty chapter would print as a blank page.
+  # - file: simchat-torah.md
+  #   title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
   # Annexes: the laws behind the practical chapters.
   - file: aliyot-laws.md
     title: "Annex A: Laws of Aliyot / נִסְפָּח א: הֲלָכוֹת עֲלִיַּת הַתּוֹרָה"

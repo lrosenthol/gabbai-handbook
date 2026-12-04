@@ -426,6 +426,18 @@ def _words(text):
     return out
 
 
+def _english_part(inlines):
+    """The part of a bilingual heading ("English / Hebrew") before the " / "
+    separator; the whole heading if it has none."""
+    for i, inline in enumerate(inlines):
+        if inline.get("t") == "Str" and inline["c"] == "/":
+            head = inlines[:i]
+            while head and head[-1].get("t") in ("Space", "SoftBreak"):
+                head = head[:-1]
+            return head
+    return inlines
+
+
 def _map_notes(node, fn, in_header=False):
     """Replace every Note in node with the inlines fn(note, in_header)
     returns, in document order, recursing into every block and inline
@@ -542,7 +554,7 @@ def _endnotes(blocks, meta):
         if not per_chapter:
             return []
         before, _, after = chapter_title.partition("{chapter}")
-        inlines = _words(before) + (title or []) + _words(after)
+        inlines = _words(before) + _english_part(title or []) + _words(after)
         # Level 2, so the TOC lists it under its chapter.
         return notes_list({"t": "Header",
                            "c": [2, ["", [], []], inlines]})
