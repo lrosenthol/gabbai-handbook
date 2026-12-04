@@ -74,7 +74,7 @@
 
 [^al36b]: Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama* there does not object if he hears himself.
 
-[^al36c]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  Reading so quietly that he cannot hear himself is the primary ruling of Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama*'s leniency is noted in the footnote on the general law.
+[^al36c]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  Reading so quietly that he cannot hear himself is the primary ruling of Shulchan Aruch, *Orach Chayyim* 141:2; the *Rama*'s leniency is noted in the note on the general law.
 
 <!-- Editors: Shulchan Aruch HaRav does not cover simanim 132-154, so it cannot be cited for this law. -->
 

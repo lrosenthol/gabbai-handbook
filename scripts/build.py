@@ -287,9 +287,7 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
             heading = f"# {folder_title}"
             if entry.get("id"):
                 heading += f" {{#{entry['id']}}}"
-            # Start the folder's section on a new page.
-            parts.append("")
-            parts.append("::: pagebreak\n:::")
+            # The filter starts every level-1 heading on a new page.
             parts.append("")
             parts.append(heading)
             prev_level = None

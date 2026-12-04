@@ -1,6 +1,3 @@
-::: pagebreak
-:::
-
 # Annex A: Laws of Aliyot {#annex-a}
 
 This annex sets out the laws behind the practical chapter [Torah Reading](#torah-reading): who may be called, in what order, and how the oleh conducts himself.  The wording the gabbai uses to call each oleh is in [Calling an Oleh](#calling-an-oleh).

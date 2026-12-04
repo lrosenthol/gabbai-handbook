@@ -426,6 +426,18 @@ def _words(text):
     return out
 
 
+def _english_part(inlines):
+    """The part of a bilingual heading ("English / Hebrew") before the " / "
+    separator; the whole heading if it has none."""
+    for i, inline in enumerate(inlines):
+        if inline.get("t") == "Str" and inline["c"] == "/":
+            head = inlines[:i]
+            while head and head[-1].get("t") in ("Space", "SoftBreak"):
+                head = head[:-1]
+            return head
+    return inlines
+
+
 def _map_notes(node, fn, in_header=False):
     """Replace every Note in node with the inlines fn(note, in_header)
     returns, in document order, recursing into every block and inline
@@ -542,10 +554,10 @@ def _endnotes(blocks, meta):
         if not per_chapter:
             return []
         before, _, after = chapter_title.partition("{chapter}")
-        inlines = _words(before) + (title or []) + _words(after)
-        # Level 2 and "unlisted": these headings stay out of the TOC.
+        inlines = _words(before) + _english_part(title or []) + _words(after)
+        # Level 2, so the TOC lists it under its chapter.
         return notes_list({"t": "Header",
-                           "c": [2, ["", ["unlisted"], []], inlines]})
+                           "c": [2, ["", [], []], inlines]})
 
     result = _by_chapter(blocks, on_note, end_chapter)
     if not per_chapter:
@@ -598,6 +610,18 @@ def _transform(key, value, fmt, meta):
     return None
 
 
+def _chapter_breaks(blocks):
+    """Start every chapter (level-1 heading) on a new page.  The break is
+    weak, so it does nothing where the chapter already starts a page (e.g.
+    after an explicit ::: pagebreak or at the end of the TOC)."""
+    result = []
+    for block in blocks:
+        if block.get("t") == "Header" and block["c"][0] == 1:
+            result.append(RawBlock("typst", "#pagebreak(weak: true)"))
+        result.append(block)
+    return result
+
+
 def main():
     """Like pandocfilters.toJSONFilter, but lays out the notes first: that
     needs the whole document (numbering, and endnotes at chapter ends), not
@@ -606,7 +630,7 @@ def main():
     fmt = sys.argv[1] if len(sys.argv) > 1 else ""
     meta = doc.get("meta", {})
     if fmt == "typst":
-        doc["blocks"] = _notes(doc["blocks"], meta)
+        doc["blocks"] = _chapter_breaks(_notes(doc["blocks"], meta))
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)

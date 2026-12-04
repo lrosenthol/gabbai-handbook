@@ -64,8 +64,9 @@ filter (`_notes` in `scripts/typst_filter.py`) does the layout:
 - `style: endnotes`: superscript numbers linking to a numbered list.
   `endnotes_placement: chapter` puts the list on a new page at the end of each
   chapter (before the next level-1 heading), headed by `chapter_title`
-  ("Notes for {chapter}", with the chapter's heading); numbering restarts and
-  the heading is left out of the TOC. `book` puts one chapter headed `title`
+  ("Notes for {chapter}", with the English part of the chapter's heading,
+  i.e. the text before any " / "); numbering restarts and the heading is
+  listed in the TOC under its chapter. `book` puts one chapter headed `title`
   ("Notes"), listed in the TOC, at the end of the book. A note cited twice
   keeps one number.
 
@@ -131,6 +132,10 @@ A paragraph that starts with `NOTE:` (or `TIP:`, `IMPORTANT:`, `WARNING:`,
 `CAUTION:`) is turned into the same admonition automatically; the prefix is
 replaced by the label.  The box itself is the `admonition` function in
 `templates/pandoc-template.typ`.
+
+Every chapter (level-1 heading) starts on a new page: the filter
+(`_chapter_breaks`) puts a weak page break before each one, so content files
+need no `::: pagebreak` of their own (use it only for a break inside a chapter).
 
 Page numbers run consecutively through the book: the counter is reset once,
 at the end of the TOC, so the Introduction is page 1.  Pages created with

@@ -1,6 +1,3 @@
-::: pagebreak
-:::
-
 # Torah Blessings / בִּרְכוֹת הַתּוֹרָה  {#torah-and-gomel-blessings}
 
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
