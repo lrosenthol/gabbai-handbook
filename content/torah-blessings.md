@@ -51,7 +51,7 @@ After the reader or ba'al korei has completed the assigned passage and the scrol
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
-The oleh remains standing at the bimah until the next oleh has completed his opening blessing.  He should not walk away merely because his portion was read.
+The oleh remains at the bimah until the next oleh has come up; the custom is to wait until he begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
 
 ### When a Person Has Already Said the Torah Blessing
 
