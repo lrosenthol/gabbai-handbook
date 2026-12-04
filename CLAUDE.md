@@ -51,6 +51,9 @@ the definition of every note the text uses. It fails if a reference has no
 definition, if an id is defined twice, or if a `[^id]:` definition is left in a
 content file; it warns about notes nothing uses. A note can be cited from any
 chapter. Indent continuation lines to give a note more than one paragraph.
+HTML comments (`<!-- Editors: … -->`) in `notes/` are ignored: put editorial
+remarks there, never in the note text, which prints. A note on a heading is not
+reused by later citations (the heading is repeated in the table of contents).
 
 The `notes:` block of `project.yaml` sets one style for the whole book; the
 filter (`_notes` in `scripts/typst_filter.py`) does the layout:

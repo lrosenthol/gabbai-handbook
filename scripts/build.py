@@ -99,12 +99,23 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
 
 NOTE_STYLES     = ("footnotes", "endnotes")
 NOTE_PLACEMENTS = ("chapter", "book")
+NOTE_KEYS       = ("style", "endnotes_placement", "chapter_title", "title",
+                   "see_note")
 
 
 def notes_settings(project: dict[str, Any]) -> dict[str, str]:
     """The `notes:` block of project.yaml as front-matter variables, which
     typst_filter.py reads to lay out the notes."""
-    notes = project.get("notes") or {}
+    notes = project.get("notes")
+    if notes is None:
+        notes = {}
+    if not isinstance(notes, dict):
+        sys.exit(f"Error: notes in the project file must be a block of "
+                 f"settings, e.g. \"style: endnotes\" (got {notes!r})")
+    unknown = sorted(str(k) for k in set(notes) - set(NOTE_KEYS))
+    if unknown:
+        sys.exit(f"Error: unknown notes setting(s): {', '.join(unknown)} "
+                 f"(expected {', '.join(NOTE_KEYS)})")
     style = notes.get("style", "footnotes")
     placement = notes.get("endnotes_placement", "chapter")
     if style not in NOTE_STYLES:
@@ -131,6 +142,10 @@ def notes_settings(project: dict[str, Any]) -> dict[str, str]:
 
 _NOTE_DEF = re.compile(r"^\[\^([^\]\s]+)\]:")
 _NOTE_REF = re.compile(r"\[\^([^\]\s]+)\](?!:)")
+# Pandoc also reads a definition that is indented or inside a blockquote, so
+# the search for definitions left in content files allows both.
+_STRAY_NOTE_DEF = re.compile(r"^[ >]*\[\^[^\]\s]+\]:")
+_COMMENT = re.compile(r"<!--.*?-->", re.DOTALL)
 
 
 def load_notes() -> dict[str, str]:
@@ -138,6 +153,7 @@ def load_notes() -> dict[str, str]:
 
     A definition starts with "[^id]:" at the start of a line; indented lines
     after it continue it (pandoc's syntax for a note of several paragraphs).
+    HTML comments are ignored, so editors' remarks can sit next to a note.
     Exits on a duplicate id or on a line that belongs to no definition.
     """
     notes: dict[str, str] = {}
@@ -146,7 +162,11 @@ def load_notes() -> dict[str, str]:
     for path in sorted(NOTES.rglob("*.md")) if NOTES.exists() else []:
         rel = path.relative_to(ROOT)
         current = None
-        for n, line in enumerate(path.read_text(encoding="utf-8").split("\n"), 1):
+        # utf-8-sig drops a BOM.  A comment is replaced by its line breaks so
+        # that the line numbers in error messages stay right.
+        source = _COMMENT.sub(lambda c: "\n" * c.group().count("\n"),
+                              path.read_text(encoding="utf-8-sig"))
+        for n, line in enumerate(source.split("\n"), 1):
             m = _NOTE_DEF.match(line)
             if m:
                 current = m.group(1)
@@ -184,7 +204,7 @@ def find_note_definitions(text: str) -> list[int]:
                 fence = marker
             elif marker[0] == fence[0] and len(marker) >= len(fence):
                 fence = None
-        elif fence is None and _NOTE_DEF.match(line):
+        elif fence is None and _STRAY_NOTE_DEF.match(line):
             found.append(n)
     return found
 

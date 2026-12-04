@@ -220,11 +220,14 @@ def _handle_toc(blocks, classes, kvs, meta):
         "      )\n"
         "    ]\n"
         "  }\n"
+        # Entries repeat the headings; heading-note leaves their notes out.
+        "  #in-outline.update(true)\n"
         "  #outline(\n"
         f"    title: [{title}],\n"
         "    depth: 2,\n"
         "    indent: 1em,\n"
         "  )\n"
+        "  #in-outline.update(false)\n"
         # Reset at the end of the (last) TOC page so the following page is
         # numbered 1.  An update placed *after* the TOC would land on the
         # next page after its header was drawn, so that header would still
@@ -423,20 +426,28 @@ def _words(text):
     return out
 
 
-def _map_notes(node, fn):
-    """Replace every Note in node with the inlines fn(note) returns, in
-    document order, recursing into every block and inline container."""
+def _map_notes(node, fn, in_header=False):
+    """Replace every Note in node with the inlines fn(note, in_header)
+    returns, in document order, recursing into every block and inline
+    container.  in_header says whether the note is part of a heading."""
     if isinstance(node, list):
         out = []
         for item in node:
             if isinstance(item, dict) and item.get("t") == "Note":
-                out.extend(fn(item))
+                out.extend(fn(item, in_header))
             else:
-                out.append(_map_notes(item, fn))
+                out.append(_map_notes(item, fn, in_header))
         return out
     if isinstance(node, dict):
-        return {k: _map_notes(v, fn) for k, v in node.items()}
+        in_header = in_header or node.get("t") == "Header"
+        return {k: _map_notes(v, fn, in_header) for k, v in node.items()}
     return node
+
+
+def _heading_note(inline):
+    """A heading's note, left out where the table of contents repeats it."""
+    return [RawInline("typst", "#heading-note["), inline,
+            RawInline("typst", "]")]
 
 
 def _is_pagebreak(block):
@@ -455,7 +466,7 @@ def _by_chapter(blocks, on_note, end_chapter):
             while result and _is_pagebreak(result[-1]):
                 breaks.insert(0, result.pop())
             result += end_chapter(title) + breaks
-            title = _map_notes(block["c"][2], lambda note: [])
+            title = _map_notes(block["c"][2], lambda note, in_header: [])
         result.append(_map_notes(block, on_note))
     return result + end_chapter(title)
 
@@ -465,9 +476,13 @@ def _footnotes(blocks, meta):
     labels = {}
     cited = False   # whether the current chapter cites a note
 
-    def on_note(note):
+    def on_note(note, in_header):
         nonlocal cited
         cited = True
+        # A heading is repeated in the table of contents, which would
+        # duplicate its label, so its notes are never labelled or reused.
+        if in_header:
+            return _heading_note(note)
         key = _note_key(note["c"])
         if key not in labels:
             labels[key] = f"note-{len(labels) + 1}"
@@ -493,14 +508,15 @@ def _endnotes(blocks, meta):
     numbers = {}   # note content → its number in the current section
     pending = []   # the current section's notes, in number order
 
-    def on_note(note):
+    def on_note(note, in_header):
         key = _note_key(note["c"])
         if key not in numbers:
             numbers[key] = len(numbers) + 1
             pending.append(note["c"])
-        return [RawInline("typst",
-                          f"#endnote-ref(<endnote-{section}-{numbers[key]}>, "
-                          f"{numbers[key]})")]
+        ref = RawInline("typst",
+                        f"#endnote-ref(<endnote-{section}-{numbers[key]}>, "
+                        f"{numbers[key]})")
+        return _heading_note(ref) if in_header else [ref]
 
     def notes_list(heading):
         nonlocal section

@@ -7,7 +7,7 @@
 //   rtl (bool), hebrew-font, latin-font, code-font
 //   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
 //   top-margin, bottom-margin, right-margin, left-margin, two-sided
-//   notes-style, notes-placement, notes-title, notes-see (read by the filter)
+//   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
 
 // ── PDF document properties ──────────────────────────────────────────────────
 // Title and author come from project.yaml (publication.title / .author), the
@@ -287,6 +287,10 @@ $endif$
 
 // Endnotes: the superscript marker in the text, linking to the note.
 #let endnote-ref(target, n) = context super(link(locate(target), str(n)))
+// A note on a heading is left out of the table of contents, which repeats
+// the heading (the TOC handler in the filter sets this state).
+#let in-outline = state("in-outline", false)
+#let heading-note(body) = context if not in-outline.get() { body }
 
 // ── Body ──────────────────────────────────────────────────────────────────────
 
