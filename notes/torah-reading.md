@@ -1,6 +1,6 @@
 [^tr0]: Mishnah *Megillah*, chapter 4, mishnayot 1–2.
 
-[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (*Aneinu* is said as a separate blessing at *Mincha* "even on Ta'anit Esther").  Aruch HaShulchan 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of *Rama* 566:1, which says "public fast" without listing days.
+[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (the rule for the priestly blessing at a public fast's *Mincha* extends "even to Ta'anit Esther", and to any fast on which *Aneinu* is a separate blessing).  Aruch HaShulchan 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of *Rama* 566:1, which says "public fast" without listing days.
 
 [^tr0b]: Shulchan Aruch, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 
@@ -18,7 +18,7 @@
 
 [^trn3]: Shulchan Aruch, *Orach Chayyim* 423:1 (Rosh Chodesh: four, no more and no fewer, and no haftarah); 663:1 (Chol HaMoed Sukkot: four); 490:6 (Chol HaMoed Pesach: the fourth reads from the second scroll).  This is the Diaspora practice; the Israeli arrangement of the Chol HaMoed Sukkot reading differs (see the *Rama* on 663:1).
 
-[^trn4]: Shulchan Aruch, *Orach Chayyim* 490:5–6 (Pesach: *Ra'eh Atah* on Shabbat Chol HaMoed, with the maftir reading the day's offering from the second scroll) and 663:3 (Sukkot: two scrolls, *Ra'eh Atah*, and the maftir reads the day's offering from the second).  The number seven is that of every Shabbat (282:1).
+[^trn4]: Shulchan Aruch, *Orach Chayyim* 490:5 (*Ra'eh Atah* on Shabbat Chol HaMoed Pesach) and 490:6 (on Chol HaMoed the day's offering is read from a second scroll); 663:3 (Shabbat Chol HaMoed Sukkot: two scrolls, *Ra'eh Atah*, and the maftir reads the day's offering).  The number seven is that of every Shabbat (282:1).
 
 [^trn5]: Shulchan Aruch, *Orach Chayyim* 488:3 (five in the first scroll and the maftir in the second).
 
@@ -32,7 +32,7 @@
 
 [^trn10]: Shulchan Aruch, *Orach Chayyim* 622:2 (three are called "and the third is maftir" with Yonah).
 
-[^trn11]: Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* at *Shacharit* and *Mincha*); 566:2 (the Monday/Thursday fasts and the fasts after Pesach and Sukkot, where *Vayechal* is read at *Shacharit* but the weekly portion is not displaced) and the *Rama* there (the haftarah *Dirshu* at *Mincha*; no haftarah at *Shacharit* except on Tisha B'Av).
+[^trn11]: Shulchan Aruch, *Orach Chayyim* 566:1 (*Vayechal* at *Shacharit* and *Mincha*); *Rama*, *Orach Chayyim* 566:2 (when a decreed fast falls on Monday or Thursday, the weekly portion is not displaced at *Shacharit* and *Vayechal* is read only at *Mincha*; but on the Monday, Thursday and Monday fasts after Pesach and Sukkot, *Vayechal* is read both morning and evening); *Rama*, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at *Mincha*; no haftarah at *Shacharit* except on Tisha B'Av).
 
 [^trn12]: *Rama*, *Orach Chayyim* 559:4 (*Ki Tolid Banim* with the haftarah *Asof Asifem*); *Rama*, *Orach Chayyim* 566:1; *Rama*, *Orach Chayyim* 282:4 (on a weekday, where adding olim is forbidden, the third oleh is the maftir).
 
@@ -102,8 +102,6 @@
 
 [^tr0bb]: *Kitzur Shulchan Aruch* 78:1; *Mishnah Berurah* 135:36.
 
-[^tr1]: *Ben Ish Chai*, *Parashat Toldot*, year 1, §9 (source not yet verified against the text).
-
 [^tr2]: Talmud Bavli, *Gittin* 59b; Shulchan Aruch, *Orach Chayyim* 135:6.
 
 [^tr3]: *Rama*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
@@ -140,7 +138,7 @@
 
 [^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
 
-[^tr17c]: No source states the non-fasting Kohen rule for Ta'anit Esther explicitly, and none distinguishes a Levi from a Kohen on this point.  The *Mishnah Berurah* 566:21 names only "the fasts written in Scripture," and Ta'anit Esther is not one of them: *Aruch HaShulchan*, *Orach Chayyim* 686:2 argues that *divrei ha-tzomot* (Esther 9:31) does not refer to this fast, and 686:1 says it was accepted by all Israel.  Its reason, though, is that everyone fasts except the sick, and that largely applies here too.  The *Rama*, *Orach Chayyim* 686:2 states that this fast "is not an obligation" (*ein zo chovah*) and is lenient for pregnant and nursing women, someone ill but not in danger, and someone with painful eyes, "but other healthy people should not separate themselves from the community"; this makes it a universal custom rather than an obligation (so more people are exempt than on the four fasts, which is why leaving the room is the cautious ruling).  The *Aruch HaShulchan*, *Orach Chayyim* 566:7 groups Ta'anit Esther with the four fasts as a fast "fixed for all Israel" (see also 686:1).  The *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called.  The *Mishnah Berurah* 566:21 records a dispute on this and tells the Kohen to stay out of the room, so the gabbai should not rely on it to call him.  In case of doubt, ask the rabbi.
+[^tr17c]: *Rama*, *Orach Chayyim* 686:2 says this fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community".  *Mishnah Berurah* 566:21 names only the fasts written in Scripture; applying its rule to Ta'anit Esther is the cautious course.  *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called, but *Mishnah Berurah* 566:21 records a dispute and tells the Kohen to stay out of the room.  In case of doubt, ask the rabbi.
 
 [^tr18]: Shulchan Aruch, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:19–20.
 
@@ -162,7 +160,7 @@
 
 [^tr26]: *Rama*, *Orach Chayyim* 282:4 (the maftir reads from the last scroll); Shulchan Aruch, *Orach Chayyim* 684:3 (Rosh Chodesh Tevet), 685:1 (Shekalim on Rosh Chodesh Adar), and 669:1 (Simchat Torah).
 
-[^tr27]: Shulchan Aruch, *Orach Chayyim* 147:7; *Mishnah Berurah* 147:12.
+[^tr27]: Shulchan Aruch, *Orach Chayyim* 147:7; *Mishnah Berurah* 147:22.
 
 [^tr28]: *Shulchan Aruch*, *Orach Chayyim* 134:2 (the *mechaber* prescribes hagbah before the reading, the Sephardic practice); *Rama* ad loc. (records the Ashkenazic practice of hagbah after the reading); *Mishnah Berurah* 134:8.
 
@@ -190,12 +188,18 @@
 
 [^tr37]: Shulchan Aruch, *Orach Chayyim* 147:8.
 
-[^tr38]: Siddur Ashkenaz, weekday Shacharit, "Unrolling the Torah" (*Vetigaleh Veteraeh*), via Sefaria's Metsudah siddur text.  The text is also prescribed in *Shulchan Aruch, Orach Chayyim* 135.
+[^tr38]: *The Metsudah Siddur* (Ashkenaz, 1981), weekday Shacharit, "Vetigaleh Veteraeh".
 
-[^tr39]: Siddur Ashkenaz, Shabbat Shacharit, "Veyazor Veyagen," via Sefaria's Daat Siddur Ashkenaz text; compare *Shulchan Aruch, Orach Chayyim* 135.
+[^tr38a]: *Rama*, *Orach Chayyim* 134:2.
 
-[^tr40]: Siddur Ashkenaz, Shabbat Minchah, "Vetigaleh Veteraeh," via Sefaria's Daat Siddur Ashkenaz text.  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
+[^tr39]: Daat Siddur Ashkenaz, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 
-[^tr41]: The same weekday *Vetigaleh ve-teraeh* sequence is used for Yom Tov and Chol HaMoed in Ashkenaz practice; consult the congregation's siddur for any local or nusach-specific additions.
+[^tr40]: Daat Siddur Ashkenaz, Shabbat Minchah, "Vetigaleh Veteraeh".  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
+
+[^tr41]: *The Metsudah Machzor* (Ashkenaz) for Rosh Hashanah and Yom Kippur: *ve-ya'azor* at the morning reading, *ve-tigaleh* at Yom Kippur *Mincha*.
 
 [^tr42]: Shulchan Aruch, *Orach Chayyim* 142:1; *Mishnah Berurah* 142:4.
+
+[^tr43]: *Rama*, *Orach Chayyim* 142:1 (the reader is sent back only for a change that alters the meaning; for an error in cantillation or vowels he is not sent back, but is rebuked); *Mishnah Berurah* 142:4 (a vowel or cantillation error that does change the meaning is corrected).
+
+[^tr44]: Shulchan Aruch, *Orach Chayyim* 142:1.

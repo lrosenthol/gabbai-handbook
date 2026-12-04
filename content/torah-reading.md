@@ -115,7 +115,7 @@ If he is a Kohen or Levi, the gabbai adds *ha-Kohen* or *ha-Levi* after his name
 The first two aliyot always go to a Kohen and a Levi.  The question is whether a Kohen or Levi may be called again later.
 
 - **Ashkenazi custom.** A Kohen or Levi is not called within the required number (seven on Shabbat, five on Yom Tov).  Once that number is complete, he may be called.[^tr0w]  In practice this means only the *acharon* or the maftir.  The *acharon* is not taken as a sign of doubt about his lineage, and the half-Kaddish separates it from the maftir.  For the same reason, one Kohen may be *acharon* and another maftir.[^tr0x]
-- **Shulchan Aruch.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the first was not a proper Kohen or Levi.[^tr0y]  The *Rama* allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.[^tr0z]
+- **Shulchan Aruch.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal*).[^tr0y]  The *Rama* allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.[^tr0z]
 - **If a Kohen or Levi is called by mistake** for one of the required aliyot, he waits at the bimah while a Yisrael is called in his place, and he takes the *acharon* or the maftir.  If he has already gone up, he does not come down; he says the blessings.[^tr0aa]
 - **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah*, one as *Chatan Bereishit* and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim or HaChodesh that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^tr0bb]
 
@@ -131,7 +131,7 @@ Which name to use for a convert, or for someone whose father is unknown, is cove
 
 Before the first call, the gabbai begins with the form customary for the day.  Congregations vary, and the following headings distinguish only the principal contexts; follow the congregation's established siddur and nusach.
 
-#### Weekdays
+#### Weekdays {#opening-weekdays}
 
 On a weekday, the gabbai begins:[^tr38]
 
@@ -156,14 +156,10 @@ The gabbai then calls the Kohen according to the formulas [below](#calling-numbe
 At Shabbat morning, begin with the Shabbat opening:[^tr39]
 
 ::: prayer-shabbat
-וְיַעֲזֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ,
-וְיִגְלֶה מַלְכוּתוֹ עָלֵינוּ בִּזְמַן קָרוֹב,
-וְיִשְׁמַע אֶת כָּל עַמּוֹ יִשְׂרָאֵל וְאֶת תְּפִלּוֹתֵינוּ יִשְׁמַע בְּרַחֲמִים וּלְרָצוֹן.
-
-וְנֹאמַר אָמֵן.
+וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
 :::
 
-*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo, ve-yigaleh malkhuto aleinu bi-zman karov, ve-yishma et kol amo Yisrael ve-et tefilloteinu bi-rachamim u-li-ratzon. Ve-nomar Amen.*
+*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*
 
 The gabbai continues:
 
@@ -193,21 +189,25 @@ The gabbai then calls the Kohen according to the formulas [below](#calling-numbe
 
 #### Festivals
 
-On Yom Tov and Chol HaMoed, Siddur Ashkenaz uses the weekday introductory reading. [^tr38][^tr41]
+On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat opening, *ve-ya'azor ve-yagen*.[^tr41]  For Pesach, Shavuot and Sukkot, follow the congregation's machzor.
+
+<!-- Editors: needs a rabbi's review.  The festival openings for Pesach, Shavuot and Sukkot (probably ve-ya'azor, as on Rosh Hashanah) and for weekday Chol HaMoed (probably the weekday ve-tigaleh) have not been checked against a printed machzor. -->
 
 ::: prayer-chaggim
-וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵינוּ בִּזְמַן קָרוֹב וְיָחוֹן פְּלֵיטָתֵנוּ וּפְלֵיטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְחֶסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן.
+וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
 
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
-*Ve-tigaleh ve-teraeh malkhuto aleinu bi-zman karov ve-yachon pleitateinu u-fleitat amo Beit Yisrael le-chen u-le-chesed u-le-rachamim u-li-ratzon ve-nomar Amen. Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
+*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen. Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
+
+On weekday Chol HaMoed, and at Yom Kippur *Mincha*, use the weekday opening, *ve-tigaleh ve-teraeh* (see [Weekdays](#opening-weekdays)).
 
 The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
 
 ### After the Call
 
-After calling the oleh by name, the gabbai says:
+After calling the oleh by name, the gabbai says:[^tr38a]
 
 ::: prayer
 בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
@@ -245,9 +245,7 @@ From the third aliyah onward, the gabbai announces the number of the aliyah:
 
 If a Kohen or Levi is called for a later aliyah (for example, *acharon* or maftir), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number.  For when this is allowed, and for the *acharon* formula, see [Adding Aliyot](#adding-aliyot).
 
-::: note-sephardic
-**Sephardic custom:** Many Sephardic communities use the formula *ya'amod* followed only by the person's Hebrew name, without announcing the ordinal number of the aliyah.  The aliyah number is considered already known to the congregation.  Some communities also add the phrase *v'yevarech* ("and may he bless").[^tr1]
-:::
+<!-- Editors: a Sephardic note (call by name only, without the aliyah number; some add "v'yevarech") was removed: the source given, Ben Ish Chai, Toldot §9, is about the morning hand-washing water.  Restore it only with a real source. -->
 
 ### In Place of a Kohen or Levi (*Bimkom*)
 
@@ -315,7 +313,7 @@ If the only Kohen present is reciting *Keriat Shema*, its blessings, or the *Ami
 
 On the fasts that follow Pesach and Sukkot (the *Vayechal* fasts), a Kohen who is not fasting is not called.  A Yisrael is called instead, and ideally the Kohen leaves the room so no one wonders why he was passed over.[^tr17]  On the other public fasts the rule is firmer: a Kohen who is not fasting should leave the synagogue, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]  If another Kohen who is fasting is present, the first Kohen need not leave, but he should tell the *shaliach tzibbur* not to call him.[^tr17b]  On Ta'anit Esther, which healthy Jews keep by universal custom, the gabbai should treat a non-fasting Kohen like the other public fasts: the cautious course is for him to leave the room, and he is called only if he is fasting.[^tr17c]  A Levi who is not fasting is likewise not called, on every fast including Ta'anit Esther; see [No Levi Present](#no-levi-present).
 
-If the gabbai wants to give the first aliyah to someone else while a Kohen is in the room, the Kohen must first waive his right or leave the room (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A).
+The gabbai may not give the first aliyah to someone else while a Kohen is in the room and able to go up: at the public reading the Kohen cannot waive his precedence (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A).
 
 ### A Kohen Who Arrives Late
 
@@ -483,4 +481,8 @@ On Simchat Torah, the order is often different, depending on local custom (many 
 
 The gabbai must follow the reading carefully in a *tikkun* (a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*) when a significant error (*taut me'akev*) occurs.[^tr42]
 
-An error is significant (*me'akev*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.
+An error is significant (*me'akev*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]
+
+::: note-sephardic
+**Sephardic custom:** The Shulchan Aruch itself sends the reader back even for an error in a single letter's *dikduk* (grammatical detail); the leniency above is the *Rama*'s.  Follow the established custom of the congregation.[^tr44]
+:::
