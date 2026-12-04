@@ -130,8 +130,9 @@ $endif$
 // biggest-looking glyphs in prayer text.  H2 and H1 then step up
 // geometrically, H1 = heading-scale x H3.
 //
-// H4 and deeper may be smaller than prayer text; they use body size and are
-// distinguished by weight/style only.
+// H4 and deeper may be smaller than prayer text.  H4 sits a full
+// heading-scale step below H3 (so the H3 -> H4 drop is not much larger than
+// H2 -> H3); H5 and H6 use body size and are distinguished by weight/style.
 //
 // Shofar registers its bold face with an expanded stretch (112.5%), and
 // Typst matches stretch before weight, so "bold" alone silently selects the
@@ -149,7 +150,7 @@ $endif$
 )).height
 
 #let heading-size(level) = {
-  if level >= 4 { return $body-size$ }
+  if level >= 5 { return $body-size$ }
   let hebrew = _ink("$hebrew-font$", "ה")
   let latin  = _ink("$latin-font$", "x")
   // Make the smallest heading glyph match the largest prayer glyph.  The
@@ -157,6 +158,7 @@ $endif$
   let prayer-ink = calc.max(hebrew * (prayer-hebrew-size / 100pt),
                             latin  * (prayer-size / 100pt))
   let h3 = 100pt * (prayer-ink / calc.min(hebrew, latin))
+  if level == 4 { return h3 / $heading-scale$ }
   h3 * calc.pow($heading-scale$, (3 - level) / 2)
 }
 
@@ -165,32 +167,38 @@ $endif$
 
 #show heading.where(level: 1): it => context block(above: heading-above(1), below: heading-below(1))[
   #set text(size: heading-size(1), ..heading-text)
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
 #show heading.where(level: 2): it => context block(above: heading-above(2), below: heading-below(2))[
   #set text(size: heading-size(2), ..heading-text)
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
 #show heading.where(level: 3): it => context block(above: heading-above(3), below: heading-below(3))[
   #set text(size: heading-size(3), ..heading-text)
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
-#show heading.where(level: 4): it => block(above: heading-above(4), below: heading-below(4))[
+#show heading.where(level: 4): it => context block(above: heading-above(4), below: heading-below(4))[
   #set text(size: heading-size(4), ..heading-text)
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
 #show heading.where(level: 5): it => block(above: heading-above(5), below: heading-below(5))[
   #set text(size: heading-size(5), weight: "semibold", style: "italic")
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
 #show heading.where(level: 6): it => block(above: heading-above(6), below: heading-below(6))[
   #set text(size: heading-size(6), weight: "semibold", style: "italic")
-  #set par(leading: 0em)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
   #it.body
 ]
 
