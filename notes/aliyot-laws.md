@@ -46,7 +46,9 @@
 
 [^al25]: *Rama*, *Yoreh De'ah* 376:4 (the custom of saying Kaddish for a parent and of taking the haftarah, *lehaftir ba-navi*); *Kitzur Shulchan Aruch* 26:1.
 
-[^al25a]: The yahrzeit is itself a claim (*chiyuv*) to an aliyah: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  The custom of a son taking maftir for a parent (*Kitzur Shulchan Aruch* 26:1, with Kaddish and leading the service) is not limited there to the year of mourning.  No source has been found that gives maftir to the yahrzeit as such; this is common practice.
+[^al25a]: The yahrzeit is itself a claim (*chiyuv*) to an aliyah: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  The custom of a son taking maftir for a parent (*Kitzur Shulchan Aruch* 26:1, with Kaddish and leading the service) is not limited there to the year of mourning.  Giving maftir to a *yahrzeit* as such is common practice.
+
+<!-- Editors: no source found that gives maftir to the yahrzeit as such. -->
 
 [^al26]: Shulchan Aruch and *Rama*, *Orach Chayyim* 284:4.
 

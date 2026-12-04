@@ -127,7 +127,7 @@ Said on the first and last days of Pesach, Shavuot, the first days of Sukkot, an
 
 ### Yom Tov on Shabbat
 
-When Yom Tov falls on Shabbat, both Shabbat and the festival are mentioned, and the blessing ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb3]  Insert the name of the festival as in the table above.  The same form, with חַג הַסֻּכּוֹת, is used on Shabbat Chol Ha-Moed Sukkot, except in Chabad, where only the closing changes (see above).[^hb6]
+When Yom Tov falls on Shabbat, both Shabbat and the festival are mentioned, and the blessing ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb9]  Insert the name of the festival as in the table above.  The same form, with חַג הַסֻּכּוֹת, is used on Shabbat Chol Ha-Moed Sukkot, except in Chabad, where only the closing changes (see above).[^hb6]
 
 ::: prayer-shabbat-chaggim
 עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, וְעַל יוֹם [חַג הַמַּצּוֹת / חַג הַשָּׁבֻעוֹת / חַג הַסֻּכּוֹת / הַשְּׁמִינִי חַג הָעֲצֶרֶת] הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים.

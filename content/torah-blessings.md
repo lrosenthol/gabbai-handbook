@@ -39,7 +39,7 @@ The oleh repeats the congregation's response, then continues:
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
 
-The blessing is said only after the oleh has opened the scroll and found the place where he is to begin.  He should hold at least one handle with both hands if possible.  If he began before the scroll was positioned correctly, he does not repeat the blessing.[^tgb2]
+The blessing is said only after the oleh has opened the scroll and found the place where he is to begin.  He should hold at least one handle with both hands if possible.  If he said the blessing and the scroll then has to be rolled to a different place, authorities disagree whether he repeats it; the practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him.[^tgb2]
 
 ### After the Reading
 

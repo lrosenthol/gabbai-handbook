@@ -10,7 +10,8 @@ Said by the *shaliach tzibbur* to mark a transition within the service: before *
 **At the Torah reading**, the order depends on the day:
 
 - **Shabbat and Yom Tov morning:** half-Kaddish is said after the last required aliyah and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^kd7]  With one scroll, the maftir is read from the same scroll and hagbah and gelilah follow the maftir.  With a second scroll, half-Kaddish is said with both scrolls on the bimah, then hagbah and gelilah of the first scroll, then the maftir.[^kd8]
-- **Weekdays, including Chol HaMoed (the maftir is one of the counted aliyot):** half-Kaddish follows the last aliyah, once the scroll has been returned to the ark.[^kd9]
+- **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): half-Kaddish follows the last aliyah directly.  In the Ashkenaz siddur it comes before *hagbah*.[^kd9]
+- **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^kd15]
 - **Shabbat and fast-day *Mincha*:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud*, just before the *Amidah*.[^kd10]
 
 Customs differ on the exact order, so follow the practice of your congregation.  See [Calling the Maftir](#maftir) (the Kaddish step) and [When More Than One Torah Is Read](#multiple-scrolls) in the *Torah Reading* chapter.

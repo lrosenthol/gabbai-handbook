@@ -10,16 +10,22 @@
 
 [^kd5]: *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan, Orach Chayyim* 582:8 (also gives *oseh ha-shalom* at the end of the Kaddish; Ashkenazic custom).
 
-[^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav, Orach Chayyim* 132:1 and 582:1-2 for the Chabad/Arizal forms of the closing *oseh shalom* and the Ten Days replacements.
+[^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav, Orach Chayyim* 132:1 for the Chabad/Arizal forms.
+
+<!-- Editors: Shulchan Aruch HaRav 132:1 has not been checked.  582:1-2, formerly cited with it, is about ha-Melekh ha-Kadosh in the Amidah. -->
 
 [^kd13]: *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).
 
-[^kd6]: *Shulchan Aruch, Orach Chayyim* 54:3, *Rama* (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  I did not find a source for the after-*Hallel* and after-*Tachanun* placement; it follows the common Ashkenazic siddur and should be confirmed.
+[^kd6]: *Shulchan Aruch, Orach Chayyim* 54:3, *Rama* (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  The placement after *Hallel* and after *Tachanun* follows the common Ashkenazic siddur.
+
+<!-- Editors: no source yet for the after-Hallel and after-Tachanun placement; confirm it. -->
 
 [^kd7]: *Shulchan Aruch, Orach Chayyim* 282:4 and *Rama*; *Mishnah Berurah* 282:19, 282:20, 282:26.
 
 [^kd8]: *Mishnah Berurah* 147:27 (the second scroll is placed on the bimah before the Kaddish so that it is said over both; then hagbah and gelilah of the first).  Hagbah after the reading is the Ashkenazic custom: *Shulchan Aruch, Orach Chayyim* 134:2, *Rama*.
 
-[^kd9]: *Mishnah Berurah* 282:26 (on weekdays Kaddish is said after the maftir, that is, after the scroll is returned to the ark; on Chol HaMoed after the fourth aliyah).  Many congregations say it as the scroll is dressed, before it is returned.  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
+[^kd9]: *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday *Shacharit* (half-Kaddish before *hagbah*).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
+
+[^kd15]: *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
 
 [^kd10]: *Mishnah Berurah* 292:4.

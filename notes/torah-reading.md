@@ -170,7 +170,9 @@
 
 [^tr30a]: Custom of the Arizal, as recorded in *Sefer HaMinhagim* (Chabad); sources as in the following note.
 
-[^tr30b]: Five-step order: the Lag BaOmer 5707 farbrengen as recorded in a *hanachah* (a student's notes, not an edited text), *Hisvaaduyos 5683–5710*, p. 103.  Lifting open and then closed, "according to every opinion", and not pointing: *Sefer HaMinhagim* (Chabad), p. 15 of the Hebrew edition (Shulchan Aruch HaRav cites it at pp. 32–33 of the English edition).  The Rebbe's insistence on returning the scroll to the table: *Igrot Kodesh* vol. 19, letter 7282 (to Rabbi Zevin, Erev Rosh Chodesh Iyar 5720), and a separate letter of 14 Sivan 5720, which notes that the *Aruch HaShulchan* praises this custom (volume and number not yet identified).  Tractate *Soferim* ch. 14 is the earliest source for showing the writing to all sides.  Secondary: Chabadpedia, "Hagbahah" ([permalink](https://chabadpedia.com/index.php?title=Hagbahah&oldid=116810)); note that Chabadpedia says 770 does not strictly follow this order.
+[^tr30b]: Five-step order: the Lag BaOmer 5707 farbrengen as recorded in a *hanachah* (a student's notes, not an edited text), *Hisvaaduyos 5683–5710*, p. 103.  Lifting open and then closed, "according to every opinion", and not pointing: *Sefer HaMinhagim* (Chabad), p. 15 of the Hebrew edition (Shulchan Aruch HaRav cites it at pp. 32–33 of the English edition).  The Rebbe's insistence on returning the scroll to the table: *Igrot Kodesh* vol. 19, letter 7282 (to Rabbi Zevin, Erev Rosh Chodesh Iyar 5720), and a separate letter of 14 Sivan 5720, which notes that the *Aruch HaShulchan* praises this custom.  Tractate *Soferim* ch. 14 is the earliest source for showing the writing to all sides.  Secondary: Chabadpedia, "Hagbahah" ([permalink](https://chabadpedia.com/index.php?title=Hagbahah&oldid=116810)); note that Chabadpedia says 770 does not strictly follow this order.
+
+<!-- Editors: volume and number of the 14 Sivan letter not yet identified. -->
 
 [^tr31]: Shulchan Aruch, *Orach Chayyim* 147:3.
 

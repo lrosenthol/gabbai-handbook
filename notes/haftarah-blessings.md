@@ -1,6 +1,6 @@
-[^hb1]: Tur, *Orach Chayyim* 284 (one blessing before and four after the haftarah; the first three after end *Magen David*); *Masechet Soferim* 13:9–14 (the text of the blessings); Shulchan Aruch, *Orach Chayyim* 284.
+[^hb1]: Tur, *Orach Chayyim* 284 (one blessing before and four after the haftarah; the third of those after ends *Magen David*, so the first three conclude with it); *Masechet Soferim* 13:9–14 (the text of the blessings); Shulchan Aruch, *Orach Chayyim* 284.
 
-[^hb2]: Tur, *Orach Chayyim* 284 (the three blessings *Tzur*, *Rachem* and *Samchenu* end with *Magen David*; the fourth blessing is the one that mentions Shabbat or the festival, so it is not said on a weekday); *Rama*, *Orach Chayyim* 566:1 (the haftarah is read at fast-day *Mincha*).
+[^hb2]: Tur, *Orach Chayyim* 284 (the third blessing after the haftarah, *Samchenu*, ends *Magen David*, so the three blessings conclude with it); Rambam, *Hilchot Tefillah* 12:15 (the fourth closes with the sanctity of the day, from which it follows that it is not said on an ordinary weekday); *Rama*, *Orach Chayyim* 566:1 (the haftarah is read at fast-day *Mincha*).
 
 [^hb3]: Shulchan Aruch, *Orach Chayyim* 284:2 (on Shabbat Rosh Chodesh the maftir does not mention Rosh Chodesh; this is the accepted custom); 490:9, *Rema* (on Shabbat Chol Ha-Moed Pesach the haftarah blessing does not mention Pesach, neither in the body nor in the closing); Mishnah Berurah 490:15 (on the weekdays of Chol Ha-Moed there is no haftarah, so on Shabbat Chol Ha-Moed Pesach it is read only because it is Shabbat, and the blessing is the ordinary Shabbat one).
 
@@ -13,3 +13,5 @@
 [^hb8]: *Shulchan Aruch HaRav*, *Orach Chayyim* 490:16 (the closing only); *Sefer HaMinhagim* (Chabad), p. 68; the Rebbe Rashab's glosses on the siddur.
 
 [^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); *Rama*, *Orach Chayyim* 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
+
+[^hb9]: Rambam, *Hilchot Tefillah* 12:15 (the fourth blessing closes with the sanctity of the day, as in the *Amidah*); Shulchan Aruch, *Orach Chayyim* 487:1 (that closing when the festival falls on Shabbat: *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*).
