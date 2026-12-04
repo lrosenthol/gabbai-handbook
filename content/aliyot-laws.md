@@ -133,6 +133,24 @@ Two brothers, or a father and son, should not receive consecutive aliyot, to avo
 
 The gabbai should not skip aliyot — for example, calling a third and fifth aliyah while omitting the fourth. If an aliyah was accidentally skipped and not noticed until later, the readings already performed are not invalidated, but the skipped aliyah must be made up if possible.[^al41]
 
+### Mourners (Avelim) {#mourners}
+
+**During shiva on a weekday.**  A mourner (*avel*) is not called to the Torah during the seven days of shiva.  A mourner may not study Torah, because Torah study brings joy, and an aliyah is Torah reading.[^al42]  This holds even if he is the only Kohen present; a Yisrael is called in his place.[^al43]  It applies at every weekday reading: Monday and Thursday, Rosh Chodesh and fast days.  There are two exceptions.  On Tisha B'Av, when everyone is in mourning, a mourner may be called and may read the haftarah.[^al44]  And if the seventh day of shiva is a public fast day, he may be called at Mincha.[^al45]
+
+**On Shabbat during shiva.**  Shabbat counts as one of the seven days, but mourning is not shown in public on Shabbat.  Torah study counts as private (*devarim she-be-tzin'a*), so it remains forbidden, and the gabbai should not call a mourner.  If he is called anyway, he must go up, since refusing would be a public display of mourning.  Rabbeinu Tam, who was called for *shelishi* every Shabbat, went up on his own when the chazzan skipped him during his mourning, because the congregation would have noticed.[^al46]  The *Rama* permits calling a mourner on purpose only when he is the only Kohen present; otherwise it is forbidden.  Even then, it is better that he leave the synagogue before the Torah is taken out, where that would not draw attention.[^al47]
+
+Authorities disagree when a mourner has a claim (*chiyuv*) on that Shabbat, such as a yahrzeit, or a son's brit milah where the father is customarily called.  Some hold he should be called, since passing him over would itself be public mourning.  Others hold that simply not calling him is not public mourning, and the *Aruch HaShulchan* doubts that Rabbeinu Tam's case applies to an ordinary member of the congregation.[^al48]  The gabbai should ask the rabbi.
+
+::: note-chabad
+**Chabad custom (the Rebbeim):** The Rebbe, who was called to the Torah every Shabbat, continued to take his aliyah on Shabbat during shiva.  This applies Rabbeinu Tam's reasoning: a man who is called every week would be conspicuous by his absence.  The Previous Rebbe (Rabbi Yosef Yitzchak Schneersohn) is recorded as also taking an aliyah on a weekday during his mourning.  The Rebbe wrote that he had found no basis for the weekday aliyah, and so took one only on Shabbat.[^al48a]  This is the Rebbeim's own practice, not a separate ruling for ordinary mourners, who follow the general law above.
+:::
+
+**Yom Tov and Chol HaMoed.**  Shiva is not observed on a festival.  If the mourner began mourning before the festival, even for an hour, the festival cancels the rest of shiva.  Rosh Hashanah and Yom Kippur do the same.  After the festival he is no longer in shiva and is treated as described under *After shiva* below.[^al49]  If the burial was during the festival, shiva begins only after it, but he keeps the private observances during the festival, which include not studying Torah.  He should therefore not, *lechatchilah*, be counted among the required olim on Yom Tov or Chol HaMoed.[^al50]  On Shemini Atzeret or Simchat Torah, where the custom is to call every man in the congregation, some permit him to go up, since being left out would be noticed.[^al51]
+
+**After shiva.**  Once shiva ends, no law of the Shulchan Aruch bars a mourner from an aliyah, and a mourner for a parent customarily takes maftir during the twelve months (see [Who Typically Receives Maftir](#who-receives-maftir)).  Some congregations have a local custom of not calling a mourner until the end of shloshim (or, for a parent, the twelve months).  This is a local custom, not a ruling of the Shulchan Aruch; follow the congregation and its rabbi.
+
+**Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do *hagbah* and *gelilah*, open the ark, and carry the scroll, even during shiva on a weekday.[^al52]
+
 ---
 
 [^al1]: Mishnah Berachot 3:3; Shulchan Aruch, *Orach Chayyim* 282:3.
@@ -182,3 +200,15 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 [^al39]: Shulchan Aruch, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:22.
 [^al40]: *Aruch HaShulchan*, *Orach Chayyim* 141:10.
 [^al41]: *Mishnah Berurah* 137:1.
+[^al42]: Shulchan Aruch, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).
+[^al43]: Shulchan Aruch, *Yoreh De'ah* 384:2; *Kitzur Shulchan Aruch* 210:3; *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (even if he was called, and even if there is no other Kohen or Levi).
+[^al44]: *Kitzur Shulchan Aruch* 124:4.
+[^al45]: *Sha'arei Ephraim* 8:109 (at Mincha of a public fast day, when *Vayechal* is read, on the seventh day of shiva).
+[^al46]: Shulchan Aruch, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2.  Shabbat counting towards the seven days, with only private mourning observed, is in the same se'if.
+[^al47]: *Rama*, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2 (better that he leave before the Torah is taken out); *Sha'arei Ephraim* 8:109.  The English edition of the *Kitzur* notes that the *Tashbetz* (2:276) holds that leaving would itself be public mourning.
+[^al48]: For calling him: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 7 (yahrzeit, or a wife who has given birth); *Kitzur Shulchan Aruch* 219:2 (a son's brit milah where the father's aliyah is a *chiyuv*, though it is better that he not be in the synagogue during the reading).  Against: Responsa *Maharshal*, cited by the *Taz* and by *Aruch HaShulchan*, *Yoreh De'ah* 400:8, which also questions extending Rabbeinu Tam's case.
+[^al48a]: *Igrot Kodesh* (the Rebbe) vol. 6, p. 103; *Reshimot HaYoman* p. 413; both collected in *Shulchan Menachem* vol. 5, p. 270.  For the principle, see Shulchan Aruch, *Yoreh De'ah* 400:1 (Rabbeinu Tam).
+[^al49]: Shulchan Aruch, *Yoreh De'ah* 399:1; Shulchan Aruch, *Orach Chayyim* 548:7 and 548:11 (Rosh Hashanah and Yom Kippur).
+[^al50]: Shulchan Aruch, *Orach Chayyim* 548:1 and 548:4 (private observances apply during the festival); *Mishnah Berurah* 548:16 ("regarding going up to the Torah on the festival, to count him among the required number of olim, it seems that *lechatchilah* this is not advisable").
+[^al51]: *Pitchei Teshuva*, *Yoreh De'ah* 399:1, citing Responsa *Dat Esh* 7.
+[^al52]: *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.
