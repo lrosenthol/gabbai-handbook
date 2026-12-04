@@ -1,6 +1,3 @@
-::: pagebreak
-:::
-
 # Torah Reading / קְרִיאַת הַתּוֹרָה {#torah-reading}
 
 ## Overview

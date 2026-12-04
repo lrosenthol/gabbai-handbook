@@ -1,6 +1,3 @@
-::: pagebreak
-:::
-
 # Haftarah Blessings / בִּרְכוֹת הַהַפְטָרָה {#haftarah-blessings}
 
 ## Overview

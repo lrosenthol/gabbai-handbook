@@ -42,7 +42,7 @@ output:
 # Citations.  Content marks a note with [^id]; the note's text lives in
 # notes/<chapter>.md as "[^id]: text".  One style is used for the whole book.
 notes:
-  style: footnotes            # "footnotes" or "endnotes"
+  style: endnotes            # "footnotes" or "endnotes"
   # Endnotes only: "chapter" puts a Notes list at the end of each chapter
   # (numbering restarts per chapter); "book" puts one Notes chapter at the end.
   endnotes_placement: chapter
