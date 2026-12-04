@@ -32,6 +32,3 @@ Said after learning a passage of the Oral Law that includes some *aggadah* (non-
 בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 :::
-
-[^kd13]: *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).
-

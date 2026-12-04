@@ -32,6 +32,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
   unnumbered pages, small caps
 - Chapters built from folders, with prayer variants nested under their parent
   section
+- Citations kept apart from the text in `notes/`, set as footnotes or as
+  endnotes (per chapter or at the end of the book) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
 - Content lints for the maqaf (־) and the divine name (ה׳)
 - Print-ready, two-sided A4 PDF with RTL binding
@@ -54,7 +56,7 @@ make check     # verify pandoc, typst, python and pyyaml are installed
 ```bash
 make all       # lint, then full build → "Gabbai's Handbook.pdf"
 make draft     # build marked as a draft (same as `make DRAFT=1`)
-make lint      # check maqaf and divine-name spelling in content/
+make lint      # check maqaf and divine-name spelling in content/ and notes/
 make clean     # remove build/ and the output PDF
 make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
@@ -70,6 +72,7 @@ setting or the build date changes, since the cover shows the issue date.
 ```
 content/          Markdown sources; subfolders become chapters
                   (mishebairachs/, communal/, kaddishim/)
+notes/            Citation text, one file per chapter ([^id]: …)
 images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
@@ -88,6 +91,16 @@ Edit `project.yaml` to change the title, Hebrew title, subtitle, author, dates,
 draft flag, fonts, sizes, paper, margins and the order of content. A
 `folder:` entry becomes a chapter; `{file: name, level: 3}` nests a file one
 level deeper.
+
+Citations are marked in the text with `[^id]`; their text goes in
+`notes/<chapter>.md` as `[^id]: Shulchan Aruch, *Orach Chayyim* 135:1.`
+The `notes:` block of `project.yaml` chooses how they are printed:
+
+```yaml
+notes:
+  style: endnotes             # or footnotes (the default)
+  endnotes_placement: book    # or chapter
+```
 
 Content authoring rules (maqaf, divine name, sourcing from
 Sefaria and other references) and the full list of layout classes are in

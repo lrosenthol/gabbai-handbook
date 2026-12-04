@@ -32,8 +32,10 @@ block or inline syntax directly in the markdown:
     [some text]{=typst}   ← inline raw (rarely needed)
 """
 
+import io
+import json
 import sys
-from pandocfilters import toJSONFilter, RawBlock, RawInline, stringify, Para
+from pandocfilters import walk, RawBlock, RawInline, stringify, Para, Str, Space
 
 
 # ── Prayer blocks ─────────────────────────────────────────────────────────────
@@ -218,11 +220,14 @@ def _handle_toc(blocks, classes, kvs, meta):
         "      )\n"
         "    ]\n"
         "  }\n"
+        # Entries repeat the headings; heading-note leaves their notes out.
+        "  #in-outline.update(true)\n"
         "  #outline(\n"
         f"    title: [{title}],\n"
         "    depth: 2,\n"
         "    indent: 1em,\n"
         "  )\n"
+        "  #in-outline.update(false)\n"
         # Reset at the end of the (last) TOC page so the following page is
         # numbered 1.  An update placed *after* the TOC would land on the
         # next page after its header was drawn, so that header would still
@@ -381,6 +386,180 @@ def _process_blocks(blocks, meta):
     return result
 
 
+# ── Notes: footnotes or endnotes ──────────────────────────────────────────────
+# build.py appends the text of every note the content uses (from notes/), so
+# pandoc hands us ordinary Note elements.  project.yaml's `notes:` block,
+# passed in as metadata, chooses the layout:
+#
+#   footnotes  Each note is a Typst footnote.  A note cited again later is
+#              not printed again: the later footnote says "See note N".  A
+#              chapter that cites any note ends with a horizontal rule.
+#   endnotes   Each note becomes a superscript number linking to a numbered
+#              list.  With `endnotes_placement: chapter` the list starts a new
+#              page at the end of every chapter, headed "Notes for <chapter>"
+#              (`chapter_title`), and numbering restarts with each chapter;
+#              with `book` there is one "Notes" chapter (`title`) at the end
+#              of the book.  A note cited more than once keeps its number.
+#
+# A chapter is everything from one top-level level-1 heading to the next.
+# Pandoc does not keep the [^id] of a note, so a repeated citation is
+# recognised by its content: two notes with identical text are one note.
+# The Typst helpers (note-number, endnote-ref) are in the template.
+
+def _meta_str(meta, key, default):
+    value = meta.get(key)
+    return stringify(value) if value else default
+
+
+def _note_key(blocks):
+    return json.dumps(blocks, sort_keys=True)
+
+
+def _words(text):
+    """Plain text as pandoc inlines (Str and Space)."""
+    out = []
+    for i, word in enumerate(text.split(" ")):
+        if i:
+            out.append(Space())
+        if word:
+            out.append(Str(word))
+    return out
+
+
+def _map_notes(node, fn, in_header=False):
+    """Replace every Note in node with the inlines fn(note, in_header)
+    returns, in document order, recursing into every block and inline
+    container.  in_header says whether the note is part of a heading."""
+    if isinstance(node, list):
+        out = []
+        for item in node:
+            if isinstance(item, dict) and item.get("t") == "Note":
+                out.extend(fn(item, in_header))
+            else:
+                out.append(_map_notes(item, fn, in_header))
+        return out
+    if isinstance(node, dict):
+        in_header = in_header or node.get("t") == "Header"
+        return {k: _map_notes(v, fn, in_header) for k, v in node.items()}
+    return node
+
+
+def _heading_note(inline):
+    """A heading's note, left out where the table of contents repeats it."""
+    return [RawInline("typst", "#heading-note["), inline,
+            RawInline("typst", "]")]
+
+
+def _is_pagebreak(block):
+    return (block.get("t") == "Div" and "pagebreak" in block["c"][0][1])
+
+
+def _by_chapter(blocks, on_note, end_chapter):
+    """Pass every note to on_note, and insert the blocks end_chapter(title)
+    returns at the end of each chapter, before any page break that opens the
+    next one.  title is the chapter's heading (inlines, notes removed), or
+    None for anything before the first heading."""
+    result, title = [], None
+    for block in blocks:
+        if block.get("t") == "Header" and block["c"][0] == 1:
+            breaks = []
+            while result and _is_pagebreak(result[-1]):
+                breaks.insert(0, result.pop())
+            result += end_chapter(title) + breaks
+            title = _map_notes(block["c"][2], lambda note, in_header: [])
+        result.append(_map_notes(block, on_note))
+    return result + end_chapter(title)
+
+
+def _footnotes(blocks, meta):
+    see = _meta_str(meta, "notes-see", "See note")
+    labels = {}
+    cited = False   # whether the current chapter cites a note
+
+    def on_note(note, in_header):
+        nonlocal cited
+        cited = True
+        # A heading is repeated in the table of contents, which would
+        # duplicate its label, so its notes are never labelled or reused.
+        if in_header:
+            return _heading_note(note)
+        key = _note_key(note["c"])
+        if key not in labels:
+            labels[key] = f"note-{len(labels) + 1}"
+            return [note, RawInline("typst", f"<{labels[key]}>")]
+        para = Para(_words(see + " ")
+                    + [RawInline("typst", f"#note-number(<{labels[key]}>)"), Str(".")])
+        return [{"t": "Note", "c": [para]}]
+
+    def end_chapter(title):
+        nonlocal cited
+        rule = [{"t": "HorizontalRule"}] if cited else []
+        cited = False
+        return rule
+
+    return _by_chapter(blocks, on_note, end_chapter)
+
+
+def _endnotes(blocks, meta):
+    per_chapter = _meta_str(meta, "notes-placement", "chapter") == "chapter"
+    book_title = _meta_str(meta, "notes-title", "Notes")
+    chapter_title = _meta_str(meta, "notes-chapter-title", "Notes for {chapter}")
+    section = 1
+    numbers = {}   # note content → its number in the current section
+    pending = []   # the current section's notes, in number order
+
+    def on_note(note, in_header):
+        key = _note_key(note["c"])
+        if key not in numbers:
+            numbers[key] = len(numbers) + 1
+            pending.append(note["c"])
+        ref = RawInline("typst",
+                        f"#endnote-ref(<endnote-{section}-{numbers[key]}>, "
+                        f"{numbers[key]})")
+        return _heading_note(ref) if in_header else [ref]
+
+    def notes_list(heading):
+        nonlocal section
+        if not pending:
+            return []
+        items = []
+        for n, body in enumerate(pending, 1):
+            anchor = RawInline("typst", f"#metadata(none)<endnote-{section}-{n}>")
+            body = list(body)
+            if body and body[0].get("t") in ("Para", "Plain"):
+                body[0] = {"t": body[0]["t"], "c": [anchor] + body[0]["c"]}
+            else:
+                body.insert(0, {"t": "Plain", "c": [anchor]})
+            items.append(body)
+        pending.clear()
+        numbers.clear()
+        section += 1
+        return [RawBlock("typst", "#pagebreak(weak: true)"), heading,
+                {"t": "OrderedList",
+                 "c": [[1, {"t": "Decimal"}, {"t": "Period"}], items]}]
+
+    def end_chapter(title):
+        if not per_chapter:
+            return []
+        before, _, after = chapter_title.partition("{chapter}")
+        inlines = _words(before) + (title or []) + _words(after)
+        # Level 2 and "unlisted": these headings stay out of the TOC.
+        return notes_list({"t": "Header",
+                           "c": [2, ["", ["unlisted"], []], inlines]})
+
+    result = _by_chapter(blocks, on_note, end_chapter)
+    if not per_chapter:
+        result += notes_list({"t": "Header",
+                              "c": [1, ["", [], []], _words(book_title)]})
+    return result
+
+
+def _notes(blocks, meta):
+    if _meta_str(meta, "notes-style", "footnotes") == "endnotes":
+        return _endnotes(blocks, meta)
+    return _footnotes(blocks, meta)
+
+
 # ── Filter entry point ────────────────────────────────────────────────────────
 
 def _transform(key, value, fmt, meta):
@@ -419,5 +598,19 @@ def _transform(key, value, fmt, meta):
     return None
 
 
+def main():
+    """Like pandocfilters.toJSONFilter, but lays out the notes first: that
+    needs the whole document (numbering, and endnotes at chapter ends), not
+    one element at a time."""
+    doc = json.load(io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8"))
+    fmt = sys.argv[1] if len(sys.argv) > 1 else ""
+    meta = doc.get("meta", {})
+    if fmt == "typst":
+        doc["blocks"] = _notes(doc["blocks"], meta)
+    doc = walk(doc, _transform, fmt, meta)
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+    json.dump(doc, sys.stdout)
+
+
 if __name__ == "__main__":
-    toJSONFilter(_transform)
+    main()

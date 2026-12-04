@@ -19,6 +19,7 @@ from preprocess import preprocess  # noqa: E402
 ROOT       = Path(__file__).resolve().parent.parent
 BUILD_DIR  = ROOT / "build"
 CONTENT    = ROOT / "content"
+NOTES      = ROOT / "notes"
 IMAGES     = ROOT / "images"
 FONTS      = ROOT / "fonts"
 TEMPLATES  = ROOT / "templates"
@@ -92,7 +93,139 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "left-margin":   layout.get("left_margin",   "2cm"),
         "two-sided":     layout.get("two_sided",     True),
     }
+    fm.update(notes_settings(project))
     return fm
+
+
+NOTE_STYLES     = ("footnotes", "endnotes")
+NOTE_PLACEMENTS = ("chapter", "book")
+NOTE_KEYS       = ("style", "endnotes_placement", "chapter_title", "title",
+                   "see_note")
+
+
+def notes_settings(project: dict[str, Any]) -> dict[str, str]:
+    """The `notes:` block of project.yaml as front-matter variables, which
+    typst_filter.py reads to lay out the notes."""
+    notes = project.get("notes")
+    if notes is None:
+        notes = {}
+    if not isinstance(notes, dict):
+        sys.exit(f"Error: notes in the project file must be a block of "
+                 f"settings, e.g. \"style: endnotes\" (got {notes!r})")
+    unknown = sorted(str(k) for k in set(notes) - set(NOTE_KEYS))
+    if unknown:
+        sys.exit(f"Error: unknown notes setting(s): {', '.join(unknown)} "
+                 f"(expected {', '.join(NOTE_KEYS)})")
+    style = notes.get("style", "footnotes")
+    placement = notes.get("endnotes_placement", "chapter")
+    if style not in NOTE_STYLES:
+        sys.exit(f"Error: notes.style must be one of {', '.join(NOTE_STYLES)} "
+                 f"(got {style!r})")
+    if placement not in NOTE_PLACEMENTS:
+        sys.exit(f"Error: notes.endnotes_placement must be one of "
+                 f"{', '.join(NOTE_PLACEMENTS)} (got {placement!r})")
+    return {
+        "notes-style":     style,
+        "notes-placement": placement,
+        "notes-title":     str(notes.get("title", "Notes")),
+        "notes-chapter-title": str(notes.get("chapter_title", "Notes for {chapter}")),
+        "notes-see":       str(notes.get("see_note", "See note")),
+    }
+
+
+# ── Notes ─────────────────────────────────────────────────────────────────────
+# Content files mark a note with [^id]; the note text lives in notes/, one
+# file per chapter, as ordinary Markdown note definitions ("[^id]: text").
+# The build appends the definition of every note the text uses, so pandoc
+# sees an ordinary footnote; typst_filter.py then sets it as a footnote or
+# an endnote according to project.yaml.
+
+_NOTE_DEF = re.compile(r"^\[\^([^\]\s]+)\]:")
+_NOTE_REF = re.compile(r"\[\^([^\]\s]+)\](?!:)")
+# Pandoc also reads a definition that is indented or inside a blockquote, so
+# the search for definitions left in content files allows both.
+_STRAY_NOTE_DEF = re.compile(r"^[ >]*\[\^[^\]\s]+\]:")
+_COMMENT = re.compile(r"<!--.*?-->", re.DOTALL)
+
+
+def load_notes() -> dict[str, str]:
+    """Read every notes/**/*.md file into {id: definition text}.
+
+    A definition starts with "[^id]:" at the start of a line; indented lines
+    after it continue it (pandoc's syntax for a note of several paragraphs).
+    HTML comments are ignored, so editors' remarks can sit next to a note.
+    Exits on a duplicate id or on a line that belongs to no definition.
+    """
+    notes: dict[str, str] = {}
+    where: dict[str, str] = {}
+    errors = []
+    for path in sorted(NOTES.rglob("*.md")) if NOTES.exists() else []:
+        rel = path.relative_to(ROOT)
+        current = None
+        # utf-8-sig drops a BOM.  A comment is replaced by its line breaks so
+        # that the line numbers in error messages stay right.
+        source = _COMMENT.sub(lambda c: "\n" * c.group().count("\n"),
+                              path.read_text(encoding="utf-8-sig"))
+        for n, line in enumerate(source.split("\n"), 1):
+            m = _NOTE_DEF.match(line)
+            if m:
+                current = m.group(1)
+                if current in notes:
+                    errors.append(f"{rel}:{n}: note [^{current}] is already "
+                                  f"defined at {where[current]}")
+                    current = None
+                    continue
+                notes[current] = line
+                where[current] = f"{rel}:{n}"
+            elif not line.strip():
+                if current:
+                    notes[current] += "\n"
+            elif line.startswith(("    ", "\t")) and current:
+                notes[current] += "\n" + line
+            else:
+                errors.append(f"{rel}:{n}: not part of a note definition "
+                              f"(start a note with [^id]: and indent any "
+                              f"continuation lines)")
+                current = None
+    if errors:
+        sys.exit("Error in notes/:\n  " + "\n  ".join(errors))
+    return {k: v.rstrip() for k, v in notes.items()}
+
+
+def find_note_definitions(text: str) -> list[int]:
+    """Line numbers of note definitions ("[^id]: ...") outside code fences.
+    Note text belongs in notes/, never in content files."""
+    found, fence = [], None
+    for n, line in enumerate(text.split("\n"), 1):
+        m = _FENCE.match(line)
+        if m:
+            marker = m.group(1)
+            if fence is None:
+                fence = marker
+            elif marker[0] == fence[0] and len(marker) >= len(fence):
+                fence = None
+        elif fence is None and _STRAY_NOTE_DEF.match(line):
+            found.append(n)
+    return found
+
+
+def append_notes(text: str) -> str:
+    """Append the definition of every note referenced in *text*, in order of
+    first use.  Exits if a reference has no definition; warns about notes in
+    notes/ that the text never uses."""
+    notes = load_notes()
+    used = list(dict.fromkeys(_NOTE_REF.findall(text)))
+    missing = [i for i in used if i not in notes]
+    if missing:
+        sys.exit("Error: notes referenced but not defined in notes/: "
+                 + ", ".join(f"[^{i}]" for i in missing))
+    unused = sorted(set(notes) - set(used))
+    if unused:
+        print("Warning: notes defined in notes/ but never used: "
+              + ", ".join(f"[^{i}]" for i in unused), file=sys.stderr)
+    if not used:
+        return text
+    return text + "\n\n" + "\n\n".join(notes[i] for i in used) + "\n"
 
 
 # ── Markdown assembly ─────────────────────────────────────────────────────────
@@ -127,10 +260,19 @@ def demote_headings(text: str, levels: int = 1) -> str:
     return "\n".join(out)
 
 
+def read_content(md_path: Path, errors: list[str]) -> str:
+    """Read a content file, recording any note definitions left in it."""
+    raw = md_path.read_text(encoding="utf-8")
+    for n in find_note_definitions(raw):
+        errors.append(f"{md_path.relative_to(ROOT)}:{n}")
+    return raw
+
+
 def assemble_markdown(project: dict[str, Any]) -> Path:
     """Combine content files in project order into one markdown document."""
     fm = build_front_matter(project)
     entries = project.get("content", [])
+    stray_notes: list[str] = []
 
     parts = [
         "---",
@@ -161,7 +303,7 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
                 if not md_path.exists():
                     print(f"Warning: {md_path} not found — skipping.", file=sys.stderr)
                     continue
-                raw = md_path.read_text(encoding="utf-8")
+                raw = read_content(md_path, stray_notes)
                 processed = demote_headings(preprocess(raw, project), level - 1)
                 # Separate consecutive variants (level 3+) with a rule.
                 if level >= 3 and prev_level is not None and prev_level >= 3:
@@ -177,13 +319,17 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
             print(f"Warning: {md_path} not found — skipping.", file=sys.stderr)
             continue
 
-        raw = md_path.read_text(encoding="utf-8")
+        raw = read_content(md_path, stray_notes)
         processed = preprocess(raw, project)
         parts.append("")
         parts.append(processed)
 
+    if stray_notes:
+        sys.exit("Error: note definitions belong in notes/, not in content "
+                 "files:\n  " + "\n  ".join(stray_notes))
+
     combined_path = BUILD_DIR / "combined.md"
-    text = "\n".join(parts)
+    text = append_notes("\n".join(parts))
     check_internal_links(text)
     combined_path.write_text(text, encoding="utf-8")
     return combined_path
