@@ -1,3 +1,22 @@
 # Family / מִשְׁפָּחָה
 
-Said for members of the oleh's family (or anyone the donor names), after the oleh's own Mi Shebeirach.  The text follows the Ashkenazi formulas for the oleh and for the sick: the family are blessed "because [the donor] pledges charity for them".  Choose the form by whether the donor is a man or a woman.
+Said for a man and his family.  The text follows the Ashkenazi formulas for the oleh and for the sick: he and his family are blessed "because he pledges charity for them".
+
+::: prayer
+מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב,
+הוּא יְבָרֵךְ אֶת [שֵׁם] בֶּן [שֵׁם הָאָב]
+וְאֶת [שְׁמוֹת בְּנֵי הַמִּשְׁפָּחָה]
+בַּעֲבוּר שֶׁהוּא נוֹדֵר צְדָקָה בַּעֲבוּרָם.
+בִּשְׂכַר זֶה הַקָּדוֹשׁ בָּרוּךְ הוּא יִשְׁמְרֵם וְיַצִּילֵם מִכָּל צָרָה וְצוּקָה וּמִכָּל נֶגַע וּמַחֲלָה,
+וְיִשְׁלַח בְּרָכָה וְהַצְלָחָה בְּכָל מַעֲשֵׂה יְדֵיהֶם
+
+::: prayer-chaggim
+ביו"ט: וְיִזְכּוּ לַעֲלוֹת לָרֶגֶל
+:::
+
+::: prayer-high-holidays
+בר"ה ויוה"כ: וְיִכָּתְבוּ וְיֵחָתְמוּ לְחַיִּים טוֹבִים בְּיוֹם הַדִּין הַזֶּה
+:::
+
+עִם כָּל יִשְׂרָאֵל אֲחֵיהֶם, וְנֹאמַר אָמֵן.
+:::

@@ -78,8 +78,6 @@ content:
       - aliyot.md
       - hagbah-gelilah.md
       - family.md
-      - {file: family/male.md, level: 3}
-      - {file: family/female.md, level: 3}
       - ill-one.md
       - {file: ill-one/male.md, level: 3}
       - {file: ill-one/female.md, level: 3}
