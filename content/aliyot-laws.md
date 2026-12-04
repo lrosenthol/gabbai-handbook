@@ -92,6 +92,8 @@ Before reciting the blessing, the oleh opens the scroll and looks at the place w
 
 ### Reciting the Blessings
 
+The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
+
 The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
 
 If the oleh began reciting the blessing before the scroll was pointed to the correct place, he does not repeat the blessing.[^al33]
@@ -101,22 +103,20 @@ If the oleh began reciting the blessing before the scroll was pointed to the cor
 The complete text and the congregation's responses are collected in [Torah Blessings](#torah-and-gomel-blessings).
 
 
+### During the Reading
+
+He also holds the scroll during the reading.[^al36a] He reads along (from the Torah scroll) with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
+
+::: note-chabad
+**Chabad custom:** The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
+:::
+
 ### Remaining at the Bimah
 
 After his portion is read, the oleh must remain standing at the bimah until the next oleh has finished his opening blessing.[^al34] He should not return to his seat until the next oleh's blessing is complete, as it would appear as though he is walking away from the Torah disrespectfully.
 
 ::: note-sephardic
 **Sephardic custom:** Many Sephardic communities permit the oleh to return to his seat immediately after completing his closing blessing, before the next person comes up. This is the ruling of the *Ben Ish Chai*.[^al35]
-:::
-
-### Holding the Torah
-
-The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
-
-He also holds the scroll during the reading.[^al36a] He reads along with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
-
-::: note-chabad
-**Chabad custom:** The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
 :::
 
 ## Special Situations
