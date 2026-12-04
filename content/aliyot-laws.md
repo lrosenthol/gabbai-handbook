@@ -7,9 +7,11 @@ This annex sets out the laws behind the practical chapter [Torah Reading](#torah
 
 ## Who Is Eligible for an Aliyah
 
-Any male Jew who has reached the age of majority (*bar mitzvah*, thirteen years and one day) is eligible to receive an aliyah.[^al1] A minor may be called for *maftir*, but not for a numbered aliyah; the exceptions are in [Who Typically Receives Maftir](#who-receives-maftir).[^al2]
+Any male Jew who has reached the age of majority (*bar mitzvah*, thirteen years and one day) is eligible to receive an aliyah.  The Shulchan Aruch counts even a minor who knows to whom one blesses among the seven, but the current custom is to call a minor only for *maftir*.[^al1] A minor may be called for *maftir*, but not for a numbered aliyah; the exceptions are in [Who Typically Receives Maftir](#who-receives-maftir).[^al2]
 
 A person who is deaf-mute (*cheresh*) in both hearing and speech, or who lacks mental capacity (*shoteh*), may not receive an aliyah because they cannot recite the blessings meaningfully.[^al3] One who is deaf but can speak, or mute but can hear, follows a lenient ruling in most communities.[^al4]
+
+<!-- Editors: needs a rabbi's review.  SA 55:8 is about counting for a minyan, not about aliyot, and Igrot Moshe 4:23 has not been checked. -->
 
 ### Kohen, Levi, and Yisrael {#kohen-levi-yisrael}
 
@@ -17,11 +19,13 @@ The first aliyah is given to a *Kohen*, the second to a *Levi*, and all remainin
 
 If no Kohen or no Levi is present, the order changes; see [When a Kohen or Levi Isn't Present](#no-kohen-or-levi).
 
-If a Kohen is present but the gabbai wishes to call a non-Kohen (e.g., for a *bar mitzvah* boy who is a Yisrael), the Kohen must be formally asked to leave the synagogue or declare that he waives his precedence (*mechilah*) before the first aliyah is called.[^al6]
+The Kohen's precedence applies even to an unlearned Kohen before a great scholar, and at the public Torah reading it cannot be waived: the Sages fixed the order for the sake of peace.  If someone else has a pressing claim to the first aliyah (for example, a *bar mitzvah* boy who is a Yisrael), ask the rabbi.[^al6]
 
 ::: note-chabad
 **Chabad custom (Lubavitch):** The Rebbe (Rabbi Menachem Mendel Schneerson) ruled that it is preferable that the Kohen himself declare his waiver (*mechilah*) aloud before the first aliyah is called, and that asking him to leave the room is not the preferred method. The Kohen remains present but explicitly yields precedence.[^al7]
 :::
+
+<!-- Editors: needs a rabbi's review.  The Chabad box above allows a waiver, against Mishnah Berurah 135:9 and Kitzur 23:9, and its sources have not been checked.  Confirm it or remove it. -->
 
 ### Precedence Among Yisraelim {#precedence}
 
@@ -44,7 +48,9 @@ One who publicly desecrates the Shabbat — meaning regularly and openly, in a m
 
 ### Apostates and Non-Jews
 
-An apostate (*meshumad*) who has converted to another religion is not called to the Torah.[^al15] A non-Jew may not receive an aliyah under any circumstances.[^al16]
+An apostate (*meshumad*) who has converted to another religion is not called to the Torah.[^al15] A non-Jew may not receive an aliyah under any circumstances.
+
+<!-- Editors: no source for the statement that a non-Jew may not receive an aliyah; the one given (Gittin 45b-46a, SA 135:14) was about other matters. -->
 
 ### A Person Under *Cherem*
 
@@ -62,7 +68,7 @@ A convert (*ger*) is called בֶּן אַבְרָהָם (son of Abraham), since 
 
 ## Laws of Maftir {#laws-of-maftir}
 
-Maftir is treated as a separate aliyah. The maftir section slightly overlaps with the final aliyah (*shevi'i* on Shabbat), repeating the last several verses.[^al22] This was instituted so that those called for maftir would not appear to be receiving a lesser honour.[^al23]
+Maftir is treated as a separate aliyah. The maftir section slightly overlaps with the final aliyah (*shevi'i* on Shabbat), repeating the last several verses.[^al22] The one who reads the haftarah first reads from the Torah out of honour for the Torah, so that the honour of the Prophets is not made equal to that of the Torah.[^al23]
 
 A Kohen or Levi may receive maftir without displacing the regular sequence, since maftir is an addition rather than one of the seven required aliyot.[^al24]
 
@@ -80,7 +86,9 @@ A minor may be called for maftir; indeed, where several scrolls are read, a mino
 
 ### Approaching the Torah
 
-The oleh should approach the *bimah* promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29] Some authorities require him to use a gartel (sash) if he is not already wearing one.[^al30]
+The oleh should approach the *bimah* promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29] Some authorities require him to use a gartel (sash) if he is not already wearing one.
+
+<!-- Editors: no source for the gartel requirement; Kitzur 23:3, formerly cited, does not mention a gartel. -->
 
 ### Looking at the Place in the Scroll
 
@@ -96,7 +104,7 @@ The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessi
 
 The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
 
-If the oleh began reciting the blessing before the scroll was pointed to the correct place, he does not repeat the blessing.[^al33]
+If the oleh said the blessing over one place and the reading is in another, so that the scroll must be rolled, authorities disagree whether he repeats the blessing.  The practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him when he blessed.[^al33]
 
 #### The Blessings / בִּרְכוֹת הַתּוֹרָה
 
@@ -119,15 +127,17 @@ After his portion is read, the oleh does not leave the bimah until the next oleh
 
 ### A Person Who Cannot Read Hebrew
 
-An oleh who cannot follow the reading is still permitted to receive an aliyah, provided he recites the blessings correctly. The ba'al korei (Torah reader) reads on his behalf.[^al37] However, *lechatchilah* (ideally) one should not call someone who cannot follow along at all, if it can be avoided.[^al38]
+The Shulchan Aruch rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^al37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the *ba'al korei* reads on his behalf; he should repeat the words after the reader if he can.[^al38]
 
 ### Two Brothers or a Father and Son in Succession
 
-Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (evil eye). Some authorities extend this to any two close relatives.[^al39] In small communities where this is unavoidable, the custom is more lenient.[^al40]
+Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (evil eye). Some authorities extend this to any two close relatives.[^al39] One who has already been called and gone up does not come down.  Where there is a need there is more room for leniency, for example with a grandfather and grandson.[^al40]
 
 ### Skipping an Aliyah
 
-The gabbai should not skip aliyot — for example, calling a third and fifth aliyah while omitting the fourth. If an aliyah was accidentally skipped and not noticed until later, the readings already performed are not invalidated, but the skipped aliyah must be made up if possible.[^al41]
+The gabbai should not skip aliyot — for example, calling a third and fifth aliyah while omitting the fourth. If an aliyah was accidentally skipped and not noticed until later, the readings already performed are not invalidated, but the skipped aliyah must be made up if possible.
+
+<!-- Editors: needs a source for the rules on a skipped aliyah; Mishnah Berurah 137:1, formerly cited, is about reading fewer than ten verses. -->
 
 ### Mourners (Avelim) {#mourners}
 

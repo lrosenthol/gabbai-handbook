@@ -14,8 +14,12 @@ The synagogue gabbai (*gabbai beit ha-knesset*) is a communal officer responsibl
 A gabbai must be:
 
 - A Jewish adult male (*bar mitzvah* and above)
-- Of sound mind and able to conduct his duties reliably[^gb1]
-- Familiar with the order of the service and the laws of Torah reading[^gb2]
+- Of sound mind and able to conduct his duties reliably
+- Familiar with the order of the service and the laws of Torah reading
+
+<!-- Editors: needs a source; Aruch HaShulchan 139:1, formerly cited, is about the reader preparing the portion. -->
+
+<!-- Editors: needs a source; Mishnah Berurah 53:4, formerly cited, is about a latecomer to prayers. -->
 
 Some authorities require that a gabbai be personally Shabbat-observant, since he exercises authority over the sacred service and publicly represents the congregation.[^gb3]
 
@@ -23,7 +27,9 @@ Some authorities require that a gabbai be personally Shabbat-observant, since he
 
 ### Knowing the Names {#knowing-the-names}
 
-The gabbai is responsible for knowing the Hebrew names (including father's name) of those receiving aliyot before the service begins.[^gb4] He should confirm names beforehand and not guess or improvise during the reading, as announcing an incorrect name is embarrassing for the oleh.[^gb5]  For which names are used, see [Names Used When Calling an Oleh](#names-in-announcement) in Annex A; for the announcement itself, see [Calling an Oleh](#calling-an-oleh).
+The gabbai is responsible for knowing the Hebrew names (including father's name) of those receiving aliyot before the service begins.[^gb4] He should confirm names beforehand and not guess or improvise during the reading, as announcing an incorrect name is embarrassing for the oleh.  For which names are used, see [Names Used When Calling an Oleh](#names-in-announcement) in Annex A; for the announcement itself, see [Calling an Oleh](#calling-an-oleh).
+
+<!-- Editors: needs a source on getting names right; Aruch HaShulchan 139:3 is about an oleh who cannot read, and Mishnah Berurah 139:12 about a blind oleh. -->
 
 ### Maintaining Order
 
@@ -41,15 +47,23 @@ The gabbai follows the reading and corrects the reader (*ba'al korei*) when a si
 
 The gabbai is responsible for the honour and safety of the Torah scroll during the service. He should ensure:
 
-- The scroll is dressed (belt or *gartel*, mantle, breastplate, crown) properly before and after reading[^gb7]
-- The scroll is not left unattended while open[^gb8]
+- The scroll is dressed (belt or *gartel*, mantle, breastplate, crown) properly before and after reading
+- The scroll is not left unattended while open
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
+
+<!-- Editors: needs a source on not leaving an open scroll unattended; Kitzur 23:3 is about how the oleh holds it. -->
+
+<!-- Editors: needs a source on dressing the scroll; SA 147:4 and MB 147:16 are about the direction of rolling. -->
 
 ## Distributing Aliyot and Honours
 
 ### The Obligation to Distribute Fairly
 
-The gabbai has an obligation to distribute synagogue honours fairly and without playing personal favourites beyond established halachic priorities.[^gb10] Withholding an aliyah from someone who has a legitimate claim — such as a mourner or a *bar mitzvah* — without good reason is considered a slight both to the individual and to the dignity of the Torah.[^gb11]
+The gabbai has an obligation to distribute synagogue honours fairly and without playing personal favourites beyond established halachic priorities. Withholding an aliyah from someone who has a legitimate claim — such as a mourner or a *bar mitzvah* — without good reason is considered a slight both to the individual and to the dignity of the Torah.
+
+<!-- Editors: needs a source on withholding an aliyah being a slight; SA 282:3 and MB 282:20-21 do not say it. -->
+
+<!-- Editors: needs a source on distributing honours fairly; Aruch HaShulchan 282:8 is about repeating verses for added olim. -->
 
 At the same time, the gabbai has discretion to maintain communal peace (*shalom ha-tzibbur*). If calling a particular person would cause a dispute or embarrassment, he may redirect the honour to another.[^gb12]
 
@@ -62,18 +76,22 @@ In many communities aliyot are sold or auctioned, particularly on Yom Tov. The g
 :::
 
 ::: note-sephardic
-**Sephardic custom:** Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChayyim* discusses the correct procedure and notes that the auction itself, when conducted with decorum, adds to the honour of the Torah.[^gb15]
+**Sephardic custom:** Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChayyim* records that where the honours are sold for charity, the buyer may call whom he wishes, provided each is honoured properly so that no dispute results.[^gb15]
+
+<!-- Editors: needs a rabbi's review.  No source yet for "widely practiced" or "on Yom Tov". -->
 :::
 
 ### Cannot Refuse an Oleh
 
-Once an individual has been publicly called to the Torah (*ya'amod*), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.[^gb17]
+Once an individual has been publicly called to the Torah (*ya'amod*), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.
+
+<!-- Editors: needs a source for the oleh called by mistake still going up; Aruch HaShulchan 139:4 does not address it. -->
 
 ## The Gabbai's Personal Conduct
 
 ### Standing During the Reading
 
-The gabbai should stand throughout the Torah reading, out of respect for the Torah.[^gb18] He should not sit, lean, or engage in conversation while the Torah is being read.
+A gabbai who stands at the bimah to call the olim should remain standing with the reader.  Others are not required to stand during the reading, though some are strict and do.[^gb18]  The gabbai should not engage in conversation while the Torah is being read.
 
 ### Attention During the Reading
 
@@ -85,7 +103,9 @@ The gabbai must pay attention to the reading — both to correct errors and to f
 
 ### Receiving an Aliyah
 
-A gabbai may receive an aliyah himself, but should be careful not to monopolise the honours he distributes. Some authorities recommend that he call himself modestly and without self-promotion.[^gb21]
+A gabbai may receive an aliyah himself, but should be careful not to monopolise the honours he distributes. Some authorities recommend that he call himself modestly and without self-promotion.
+
+<!-- Editors: needs a source on the gabbai taking an aliyah himself; Aruch HaShulchan 282:8 is about repeating verses. -->
 
 ### Respect for the Rabbi and Community Leadership
 
