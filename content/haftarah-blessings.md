@@ -21,7 +21,7 @@ The colours used below are:
 | Black  | Every day / weekdays                     |
 | Red    | Shabbat                                  |
 | Green  | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret) |
-| Purple | Yom Tov on Shabbat                       |
+| Purple | Yom Tov on Shabbat; Shabbat Chol Ha-Moed Sukkot |
 | Yellow | Rosh Hashanah and Yom Kippur             |
 
 ## Which Form to Use
@@ -29,7 +29,8 @@ The colours used below are:
 | Day                                                      | After the haftarah                  | Closes with (*chatima*)             |
 | -------------------------------------------------------- | ----------------------------------- | ----------------------------------- |
 | Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah, the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
-| Shabbat Chol Ha-Moed (Pesach and Sukkot)                 | Three blessings + Shabbat (festival not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Shabbat Chol Ha-Moed Pesach                              | Three blessings + Shabbat (Pesach not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Shabbat Chol Ha-Moed Sukkot                              | Three blessings + Yom Tov on Shabbat (Sukkot mentioned)[^hb6] | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
 | Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
 | Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh Yisrael ve-yom ha-zikaron*) |
@@ -40,7 +41,13 @@ The colours used below are:
 | Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
 
-**Rosh Chodesh, Chanukah and Chol Ha-Moed on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*).  Only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
+**Rosh Chodesh, Chanukah and Chol Ha-Moed Pesach on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*).  Only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
+
+**Shabbat Chol Ha-Moed Sukkot is different.**  The maftir mentions Sukkot and ends מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*), exactly as when Yom Tov falls on Shabbat.  Each day of Sukkot has its own Musaf offerings and the full Hallel, so each day is treated as a festival in its own right.  The days of Pesach do not have this, so Pesach is not mentioned.  If the maftir uses the wrong form, he does not repeat the blessing.[^hb6]
+
+::: note-sephardic
+**Sephardic custom:** Sephardic communities are divided on Shabbat Chol Ha-Moed Sukkot.  Many, following the *Birkei Yosef*, use the regular Shabbat form and end *mekadesh ha-Shabbat*, as on Shabbat Chol Ha-Moed Pesach.  Others (for example the old communities of Izmir, Constantinople, Livorno and Baghdad) mention Sukkot and end *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*, as Ashkenazim do.  Follow the established custom of the congregation.[^hb7]
+:::
 
 ::: note
 The closings above follow the Ashkenaz text, as given in the blessings below.  Each is the wording after *Baruch atah Adonai*.  Other communities (Sefard, Edot HaMizrach) may differ in wording; follow the siddur of the congregation.
@@ -93,7 +100,7 @@ The exact wording of this shortened text varies among *machzorim*.  Check it aga
 
 ### Shabbat
 
-Also used on Shabbat Rosh Chodesh, Shabbat Chanukah, Shabbat Chol Ha-Moed, the Four Parshiyot and every other Shabbat that is not Yom Tov.
+Also used on Shabbat Rosh Chodesh, Shabbat Chanukah, Shabbat Chol Ha-Moed Pesach, the Four Parshiyot and every other Shabbat that is not Yom Tov.
 
 ::: prayer-shabbat
 עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת.
@@ -116,7 +123,7 @@ Said on the first and last days of Pesach, Shavuot, the first days of Sukkot, an
 
 ### Yom Tov on Shabbat
 
-When Yom Tov falls on Shabbat, both Shabbat and the festival are mentioned, and the blessing ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb3]  Insert the name of the festival as in the table above.
+When Yom Tov falls on Shabbat, both Shabbat and the festival are mentioned, and the blessing ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb3]  Insert the name of the festival as in the table above.  The same form, with חַג הַסֻּכּוֹת, is used on Shabbat Chol Ha-Moed Sukkot.[^hb6]
 
 ::: prayer-shabbat-chaggim
 עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, וְעַל יוֹם [חַג הַמַּצּוֹת / חַג הַשָּׁבֻעוֹת / חַג הַסֻּכּוֹת / הַשְּׁמִינִי חַג הָעֲצֶרֶת] הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים.
@@ -164,6 +171,8 @@ The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* 
 
 [^hb1]: Tur, *Orach Chayyim* 284 (one blessing before and four after the haftarah; the first three after end *Magen David*); *Masechet Soferim* 13:9–14 (the text of the blessings); Shulchan Aruch, *Orach Chayyim* 284.
 [^hb2]: Tur, *Orach Chayyim* 284 (the three blessings *Tzur*, *Rachem* and *Samchenu* end with *Magen David*; the fourth blessing is the one that mentions Shabbat or the festival, so it is not said on a weekday); *Rama*, *Orach Chayyim* 566:1 (the haftarah is read at fast-day *Mincha*).
-[^hb3]: Shulchan Aruch, *Orach Chayyim* 284:2 (on Shabbat Rosh Chodesh the maftir does not mention Rosh Chodesh; this is the accepted custom); 490:9, *Rema* (on Shabbat Chol Ha-Moed Pesach the haftarah blessing does not mention Pesach, neither in the body nor in the closing; the same applies on Shabbat Chol Ha-Moed Sukkot, whose haftarah, Ezekiel 38, is given in 663:3).
+[^hb3]: Shulchan Aruch, *Orach Chayyim* 284:2 (on Shabbat Rosh Chodesh the maftir does not mention Rosh Chodesh; this is the accepted custom); 490:9, *Rema* (on Shabbat Chol Ha-Moed Pesach the haftarah blessing does not mention Pesach, neither in the body nor in the closing); Mishnah Berurah 490:15 (on the weekdays of Chol Ha-Moed there is no haftarah, so on Shabbat Chol Ha-Moed Pesach it is read only because it is Shabbat, and the blessing is the ordinary Shabbat one).
 [^hb4]: Shulchan Aruch, *Orach Chayyim* 622:2: the maftir reads Jonah and says the blessings before and after; "if [Yom Kippur] falls on Shabbat he mentions Shabbat in [the blessings] and concludes with the blessing of Shabbat."  The *Rema* adds that *al ha-Torah ve-al ha-avodah* is not said at *Mincha*.
+[^hb6]: *Magen Avraham* 663:2; Mishnah Berurah 663:9 (on Shabbat Chol Ha-Moed Sukkot the maftir mentions Sukkot in the middle of the blessing, as on the first day of Sukkot, and ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*); *Arukh HaShulchan*, *Orach Chayyim* 663:4; *Shulchan Aruch HaRav*, *Orach Chayyim* 490:16 (Chabad practice is the same: on Shabbat Chol Ha-Moed Pesach the closing is *mekadesh ha-Shabbat* alone, but on Shabbat Chol Ha-Moed Sukkot "in these lands" it also says *ve-Yisrael ve-ha-zemanim*, "because each day of Chol Ha-Moed Sukkot is like a festival in its own right").  The reason given for Pesach (without Shabbat there would be no haftarah) would apply to Sukkot too, "but that is not the custom": the days of Sukkot differ from each other in their Musaf offerings and the full Hallel is said on each of them, which is not so on Pesach (*Arukh HaShulchan*, *Orach Chayyim* 490:5, citing *Magen Avraham* 490:7; the *Maharil* and the *Levush* 663:3 give the same reasons).  If the maftir leaves out the festival, in the middle or in the closing, he does not repeat the blessing (*Kaf HaChayyim*, *Orach Chayyim* 490:79, citing *Bikkurei Yaakov* 663).
+[^hb7]: *Kaf HaChayyim*, *Orach Chayyim* 490:78, which records both customs: the *Birkei Yosef* 425:2, the *Ma'amar Mordechai* 663:3 and the *Shemen HaMishchah* (Jerusalem custom) end with Shabbat alone; the *Yafeh LaLev* 2:663:2 reports that Izmir, Adrianople, Constantinople and Livorno mention Sukkot, and the *Kaf HaChayyim* adds Baghdad and several communities in Jerusalem in his own day.
 [^hb5]: *Rama*, *Orach Chayyim* 566:1 (at a fast-day *Mincha* the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); *Rama*, *Orach Chayyim* 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
