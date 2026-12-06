@@ -6,21 +6,24 @@ This handbook is for synagogue officers (*gabbaim*) and those who help them run 
 
 The gabbai has a central role in the service.  A well-prepared gabbai keeps the reading moving, gives out honours fairly, and corrects errors in the reading with care and without embarrassing the reader.
 
-## How to Use This Handbook 
+## How to Use This Handbook
 
 The practical chapters come first, in roughly the order the gabbai needs them:
 
-- [Torah Reading](#torah-reading) follows the reading through the service: the number of aliyot, how to call each oleh, maftir, hagbah and gelilah, reading from more than one scroll, and correcting errors.
-- [Torah and Gomel Blessings](#torah-and-gomel-blessings) and [Haftarah Blessings](#haftarah-blessings) give the blessings said by the oleh and the maftir.
-- [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, the sick, families and other occasions.
-- [Communal Prayers](#communal-prayers) gives the prayers for the government, the State of Israel, the soldiers of the IDF and captives.
-- [Kaddishim](#kaddishim) gives each form of Kaddish and when it is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer.
+- [Torah Reading](#torah-reading) follows the reading through the service: how many aliyot there are and when more may be added, the readings said as the Torah is taken out, how to call each oleh (including a bar mitzvah), what to do when no Kohen or Levi is present, maftir, hagbah and gelilah, reading from more than one scroll, and correcting errors.
+- [Torah and Gomel Blessings](#torah-and-gomel-blessings) gives the blessings the oleh says before and after his aliyah, and *Birkat HaGomel*.
+- [Haftarah Blessings](#haftarah-blessings) gives the blessings the maftir says before and after the haftarah, and which form of the closing blessing to use on each day.
+- [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, for hagbah and gelilah, for a family, for the sick, after a birth, for a bar or bat mitzvah, for a groom, for a new member, for a soldier and for the synagogue board.  Where the wording changes for a man or a woman, or for one person or several, each form is printed separately.
+- [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the State of Israel, for the soldiers of the IDF and for captives.
+- [Kaddishim](#kaddishim) gives the Mourner's, Full, Rabbis' and Half Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
 
-The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order, and how the oleh conducts himself) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties, and fairness in giving out honours).
+The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order and by what name, the laws of maftir, how the oleh conducts himself, and special cases such as mourners) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).
 
 Each topic is covered in one place.  Where a practical section depends on a law, or a law has a practical side, a cross-reference gives the section name and its page number.  Hebrew terms are given next to their English equivalents, because the gabbai will hear both in the synagogue.
 
-In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and yellow for the High Holidays and the Ten Days of Repentance.
+In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and yellow for the High Holidays and the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
+
+The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.
 
 ## Customs Followed
 
