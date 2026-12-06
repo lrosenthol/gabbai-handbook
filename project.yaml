@@ -1,5 +1,5 @@
 publication:
-  # Single source of truth for the cover page, running header and PDF
+  # Single source of truth for the cover page, running footer and PDF
   # document properties.  content/00-cover.md contains no literals.
   title: "The Gabbai's Handbook"
   title_he: "מַדְרִיךְ לְגַּבַּאי"
@@ -9,7 +9,7 @@ publication:
   # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
   # to use the build date (e.g. "29 November 2026").
   issue_date: auto
-  # When true, the cover and every page header/footer are marked DRAFT.
+  # When true, the cover and every page footer are marked DRAFT.
   draft: false
   language: he        # primary language: "he" (Hebrew) or "en" (English)
   direction: rtl      # primary text direction: "rtl" or "ltr"

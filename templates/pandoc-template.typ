@@ -45,7 +45,7 @@ $endif$
 
 // ── Draft marking ────────────────────────────────────────────────────────────
 // `publication.draft: true` in project.yaml marks the cover (see the
-// cover-page handler in scripts/typst_filter.py), the running header and the
+// cover-page handler in scripts/typst_filter.py) and the
 // footer of every page.  `draft-mark` is empty for a final build.
 
 #let draft-color = rgb("#c0392b")
@@ -54,6 +54,33 @@ $if(draft)$
 $else$
 #let draft-mark = []
 $endif$
+
+// ── Running header / footer helpers ──────────────────────────────────────────
+
+// The footer row.  Final build: the book's title, centred.  Draft: the title
+// on the left, DRAFT in the centre and the issue date (red) on the right.
+// Unnumbered pages show only the draft marking.
+$if(draft)$
+#let footer-row(numbered) = grid(columns: (1fr, auto, 1fr), column-gutter: 1em,
+  align(left)[#if numbered [$title$]],
+  draft-mark,
+  align(right, text(fill: draft-color)[$issue-date$]),
+)
+$else$
+#let footer-row(numbered) = if numbered { align(center)[$title$] }
+$endif$
+
+// The title of the chapter (level-1 heading listed in the TOC) the current
+// page belongs to: one that starts on this page, else the last one before it.
+#let current-chapter() = {
+  let page = here().page()
+  let chapters = query(heading.where(level: 1, outlined: true))
+  let starting = chapters.filter(h => h.location().page() == page)
+  let chapter = if starting.len() > 0 { starting.first() } else {
+    chapters.filter(h => h.location().page() < page).at(-1, default: none)
+  }
+  if chapter != none { chapter.body }
+}
 
 // ── Page layout ──────────────────────────────────────────────────────────────
 
@@ -71,35 +98,39 @@ $endif$
   // Page numbers run consecutively through the whole book: the counter is
   // reset once, after the table of contents, and never per chapter.  Pages
   // set with `numbering: none` (cover, TOC, `typst-page-unnumbered`) get no
-  // running header.  The page number appears only in the header; the footer
-  // is used only to mark drafts (on every page, including unnumbered ones).
+  // running header or footer, except the draft marking (see below).
+  //
+  // Header: page number on the outer side, the current chapter's title on
+  // the inner side; a rule underneath.
+  // Footer: a rule, then `footer-row` (book title; DRAFT and date in drafts).
   numbering: "1",
   header: context {
     if here().page-numbering() != none [
       #set text(size: 0.85em)
+      #let chapter = current-chapter()
       #if calc.odd(counter(page).get().first()) [
-        #grid(columns: (1fr, auto, 1fr),
+        #grid(columns: (auto, 1fr), column-gutter: 1em,
           align(left)[#counter(page).display()],
-          draft-mark,
-          align(right)[$title$],
+          align(right)[#chapter],
         )
       ] else [
-        #grid(columns: (1fr, auto, 1fr),
-          align(left)[$title$],
-          draft-mark,
+        #grid(columns: (1fr, auto), column-gutter: 1em,
+          align(left)[#chapter],
           align(right)[#counter(page).display()],
         )
       ]
       #line(length: 100%, stroke: 0.4pt)
     ]
   },
-$if(draft)$
-  footer: align(center, text(size: 0.85em, fill: draft-color)[
-    #draft-mark #h(0.5em) $issue-date$
-  ]),
-$else$
-  footer: none,
-$endif$
+  footer: context {
+    set text(size: 0.85em)
+    if here().page-numbering() != none [
+      #line(length: 100%, stroke: 0.4pt)
+      #footer-row(true)
+    ] else [
+      #footer-row(false)
+    ]
+  },
 )
 
 // ── Typography ────────────────────────────────────────────────────────────────

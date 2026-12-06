@@ -36,7 +36,7 @@ project.yaml  ──►  scripts/build.py
                                   → Gabbai's Handbook.pdf
 ```
 
-**`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running header and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.
+**`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running footer (title; issue date in drafts) and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
@@ -91,8 +91,9 @@ under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
 inside the div are rendered centred below the dates.
 
 Setting `publication.draft: true` marks the build as a draft: a DRAFT watermark
-on the cover, DRAFT in the centre of every running header, and a "DRAFT
-<issue date>" footer on every page (including unnumbered ones).
+on the cover, and DRAFT (centre) and the issue date (right, in red) in the
+footer of every page (including unnumbered ones, which otherwise have no
+footer).  The running header is never marked, so long chapter titles fit.
 
 ```markdown
 ::: cover-page
@@ -139,7 +140,10 @@ need no `::: pagebreak` of their own (use it only for a break inside a chapter).
 
 Page numbers run consecutively through the book: the counter is reset once,
 at the end of the TOC, so the Introduction is page 1.  Pages created with
-`numbering: none` (cover, TOC, `typst-page-unnumbered`) have no running header.
+`numbering: none` (cover, TOC, `typst-page-unnumbered`) have no running header
+or footer.  The running header has the page number on the outer side and the
+current chapter's title (its level-1 heading) on the inner side, over a rule;
+the footer has a rule over the book's title (centred; on the left in a draft).
 
 **Inline spans** — add a class to bracketed text:
 
