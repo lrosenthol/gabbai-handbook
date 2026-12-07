@@ -201,6 +201,18 @@ must be copied from a reliable source, never reconstructed.
   claims against the cited source before relying on them, and label the
   result as Chabad custom. Check its Terms of Use before copying any text;
   paraphrase by default.
+- **[Shulchan Aruch HaRav](https://shulchanaruchharav.com/)**: Rabbi Yaakov
+  Goldstein's English summaries of halacha according to the Alter Rebbe's
+  Shulchan Aruch, with Chabad custom noted and sources in the footnotes. Use it
+  to find the Chabad ruling and practice on a question and the source it rests
+  on; cite that primary source (e.g. Shulchan Aruch HaRav, *Orach Chayim*
+  282:1), not the site. The content is copyrighted, so paraphrase it.
+- **[Sefer HaMinhagim](https://www.chabad.org/library/article_cdo/aid/4125811/jewish/Sefer-HaMinhagim.htm)**:
+  the standard compilation of Chabad customs, in English on Chabad.org,
+  arranged by the order of the day and the year (prayer, Torah reading,
+  Shabbat, festivals). Use it as the primary reference for a Chabad minhag and
+  cite it by section (e.g. *Sefer HaMinhagim*, "Torah Reading"). Chabad.org
+  content is copyrighted, so paraphrase it.
 - **[OpenSiddur](https://opensiddur.org/)**: freely licensed siddur texts and
   translations. Its source repository
   ([github.com/opensiddur/opensiddur](https://github.com/opensiddur/opensiddur))
