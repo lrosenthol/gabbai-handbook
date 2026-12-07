@@ -201,6 +201,18 @@ must be copied from a reliable source, never reconstructed.
   claims against the cited source before relying on them, and label the
   result as Chabad custom. Check its Terms of Use before copying any text;
   paraphrase by default.
+- **[Shulchan Aruch HaRav](https://shulchanaruchharav.com/)**: Rabbi Yaakov
+  Goldstein's English summaries of halacha according to the Alter Rebbe's
+  Shulchan Aruch, with Chabad custom noted and sources in the footnotes. Use it
+  to find the Chabad ruling and practice on a question and the source it rests
+  on; cite that primary source (e.g. Shulchan Aruch HaRav, *Orach Chayim*
+  282:1), not the site. The content is copyrighted, so paraphrase it.
+- **[Sefer HaMinhagim](https://www.chabad.org/library/article_cdo/aid/4125811/jewish/Sefer-HaMinhagim.htm)**:
+  the standard compilation of Chabad customs, in English on Chabad.org,
+  arranged by the order of the day and the year (prayer, Torah reading,
+  Shabbat, festivals). Use it as the primary reference for a Chabad minhag and
+  cite it by section (e.g. *Sefer HaMinhagim*, "Torah Reading"). Chabad.org
+  content is copyrighted, so paraphrase it.
 - **[OpenSiddur](https://opensiddur.org/)**: freely licensed siddur texts and
   translations. Its source repository
   ([github.com/opensiddur/opensiddur](https://github.com/opensiddur/opensiddur))
@@ -211,6 +223,11 @@ Guidelines:
 
 - Cite the primary source (book, siman, se'if) where it helps the gabbai, as a
   note in `notes/` (see above). Don't cite a website as the authority.
+  *Sefer HaMinhagim* has no siman or se'if, so cite it by title and section
+  (`[^tr12]: *Sefer HaMinhagim*, "Torah Reading".`); cite Shulchan Aruch HaRav
+  by siman and se'if (`[^al3]: Shulchan Aruch HaRav, *Orach Chayim* 282:1.`).
+- When sources disagree on a Chabad custom, prefer *Sefer HaMinhagim*, then
+  Shulchan Aruch HaRav, and finally Chabadpedia (a wiki, so a last resort).
 - Check the licence before copying a translation. Many Sefaria and OpenSiddur
   texts are CC-BY or CC-BY-SA and need attribution. Chabad.org content is
   copyrighted, so paraphrase it rather than copying it.
