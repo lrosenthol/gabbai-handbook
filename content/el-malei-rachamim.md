@@ -2,6 +2,12 @@
 
 This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.
 
+Many congregations say it after the Torah reading, for example near a yahrzeit.  Whether, and on which days, the dead are recalled after the reading depends on the custom of each place.[^em1]
+
+::: note-chabad
+**Chabad custom:** El Malei Rachamim is not said on Shabbat or Yom Tov, including at Yizkor.[^em2]  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  In Chabad, the yahrzeit is marked on that Shabbat by giving the person observing it maftir.[^em3]
+:::
+
 ## לְזָכָר (for a male)
 
 ::: prayer
