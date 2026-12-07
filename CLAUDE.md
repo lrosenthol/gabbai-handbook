@@ -120,7 +120,7 @@ Same as prayer, coloured green.
 :::
 
 ::: prayer-high-holidays
-Same as prayer, coloured yellow.
+Same as prayer, coloured blue.
 :::
 
 ::: note
