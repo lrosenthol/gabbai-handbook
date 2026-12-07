@@ -113,10 +113,10 @@ content:
     title: "Kaddishim / קדישים"
     id: kaddishim   # anchor for cross-references ([text](#kaddishim))
     files:
-      - mourners.md
+      - half.md
       - full.md
       - rabbis.md
-      - half.md
+      - mourners.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
   # Not yet written: an empty chapter would print as a blank page.

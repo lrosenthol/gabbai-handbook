@@ -15,18 +15,18 @@ The practical chapters come first, in roughly the order the gabbai needs them:
 - [Haftarah Blessings](#haftarah-blessings) gives the blessings the maftir says before and after the haftarah, and which form of the closing blessing to use on each day.
 - [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, for hagbah and gelilah, for a family, for the sick, after a birth, for a bar or bat mitzvah, for a groom, for a new member, for a soldier and for the synagogue board.  Where the wording changes for a man or a woman, or for one person or several, each form is printed separately.
 - [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the State of Israel, for the soldiers of the IDF and for captives.
-- [Kaddishim](#kaddishim) gives the Mourner's, Full, Rabbis' and Half Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
+- [Kaddishim](#kaddishim) gives the Half, Full, Rabbis' and Mourner's Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
 
 The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order and by what name, the laws of maftir, how the oleh conducts himself, and special cases such as mourners) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).
 
 Each topic is covered in one place.  Where a practical section depends on a law, or a law has a practical side, a cross-reference gives the section name and its page number.  Hebrew terms are given next to their English equivalents, because the gabbai will hear both in the synagogue.
 
-In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
+In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where only a few words change, the other wording follows them in brackets, labelled with the day and in that day's colour, for example (בעשי״ת: …) in the Kaddishim; say it instead of the words just before it on that day.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
 
 The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.
 
 ## Customs Followed
 
-Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz*.  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
+Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz*.  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the Chabad wording of a prayer differs by only a few words, those words are printed inline in brackets, labelled חב״ד and in the blue of the Chabad boxes.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
 
 A gabbai who knows the *halacha* and the custom of his congregation can do his job with confidence.
