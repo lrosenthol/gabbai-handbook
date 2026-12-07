@@ -66,7 +66,7 @@ haftarah-blessings/before.md
 
 ### The First Three Blessings
 
-Said on every day a haftarah is read.  On a weekday fast and at weekday Yom Kippur *Mincha*, the maftir stops after *Magen David*.
+Said on every day a haftarah is read.  The brachot stop after *Magen David*.
 
 ```{.include}
 haftarah-blessings/after.md
@@ -84,24 +84,10 @@ A public fast that would fall on Shabbat is moved to a weekday (for example, Tis
 
 ### Yom Kippur Mincha
 
-At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4]
+At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4] . The maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
 
-- **On a weekday**, the maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
-- **On Shabbat**, the maftir says the first three blessings and then a **shortened fourth blessing**: Shabbat is mentioned and the blessing ends *mekadesh ha-Shabbat*.  Following the Rema, *al ha-Torah ve-al ha-avodah* is left out, because those words are not said at *Mincha*.
 
-```{.include}
-haftarah-blessings/yom-kippur-mincha-shabbat.md
-```
 
-The exact wording of this shortened text varies among *machzorim*.  Check it against the congregation's *machzor* before Yom Kippur.
-
-### Shabbat
-
-Also used on Shabbat Rosh Chodesh, Shabbat Chanukah, Shabbat Chol Ha-Moed Pesach, the Four Parshiyot and every other Shabbat that is not Yom Tov.
-
-```{.include}
-haftarah-blessings/shabbat.md
-```
 
 ### Yom Tov
 
