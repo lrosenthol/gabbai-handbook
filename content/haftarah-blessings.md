@@ -19,7 +19,7 @@ The colours used below are:
 | Red    | Shabbat                                  |
 | Green  | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret) |
 | Purple | Yom Tov on Shabbat; Shabbat Chol Ha-Moed Sukkot |
-| Yellow | Rosh Hashanah and Yom Kippur             |
+| Blue   | Rosh Hashanah and Yom Kippur             |
 
 ## Which Form to Use
 

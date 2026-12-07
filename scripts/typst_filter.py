@@ -106,7 +106,7 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "\n]\n",
     ),
     "prayer-high-holidays": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: yellow, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
+        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: navy, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
         "\n]\n",
     ),
     "prayer-shabbat-chaggim": (

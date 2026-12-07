@@ -21,7 +21,7 @@ The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#
 
 Each topic is covered in one place.  Where a practical section depends on a law, or a law has a practical side, a cross-reference gives the section name and its page number.  Hebrew terms are given next to their English equivalents, because the gabbai will hear both in the synagogue.
 
-In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and yellow for the High Holidays and the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
+In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
 
 The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.
 
