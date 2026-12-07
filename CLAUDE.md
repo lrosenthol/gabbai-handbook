@@ -223,6 +223,11 @@ Guidelines:
 
 - Cite the primary source (book, siman, se'if) where it helps the gabbai, as a
   note in `notes/` (see above). Don't cite a website as the authority.
+  *Sefer HaMinhagim* has no siman or se'if, so cite it by title and section
+  (`[^tr12]: *Sefer HaMinhagim*, "Torah Reading".`); cite Shulchan Aruch HaRav
+  by siman and se'if (`[^al3]: Shulchan Aruch HaRav, *Orach Chayim* 282:1.`).
+- When sources disagree on a Chabad custom, prefer *Sefer HaMinhagim*, then
+  Shulchan Aruch HaRav, and finally Chabadpedia (a wiki, so a last resort).
 - Check the licence before copying a translation. Many Sefaria and OpenSiddur
   texts are CC-BY or CC-BY-SA and need attribution. Chabad.org content is
   copyrighted, so paraphrase it rather than copying it.
