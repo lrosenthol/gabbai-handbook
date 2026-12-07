@@ -268,17 +268,31 @@ def demote_headings(text: str, levels: int = 1) -> str:
 #   haftarah-blessings/shabbat.md
 #   ```
 #
-# Includes are expanded here, before pandoc, so that everything else that reads
-# the Markdown text (the notes, heading demotion, the link check) sees them.
-_INCLUDE_OPEN = re.compile(r"^\s{0,3}(`{3,}|~{3,})\s*\{\s*\.include\s*\}\s*$")
+# `{.include shift-heading-level-by=1}` demotes the headings of the files it
+# lists, as in pandoc's filter.  Includes are expanded here, before pandoc, so
+# that everything else that reads the Markdown text (the notes, heading
+# demotion, the link check) sees them.
+_INCLUDE_OPEN = re.compile(
+    r"^\s{0,3}(`{3,}|~{3,})\s*\{\s*\.include((?:\s+[\w-]+=\S+)*)\s*\}\s*$")
+# A fence that looks like an include but is not one we understand: an error
+# rather than a silent code block in the PDF.
+_INCLUDE_LIKE = re.compile(r"^\s{0,3}(?:`{3,}|~{3,})\s*\{?[^`]*\binclude\b")
+
+
+def _rel(path: Path) -> Path:
+    """*path* relative to the repository root when it is inside it."""
+    try:
+        return path.relative_to(ROOT)
+    except ValueError:
+        return path
 
 
 def expand_includes(text: str, md_path: Path, errors: list[str],
                     stack: tuple[Path, ...] = ()) -> str:
     """Replace every ```{.include} block in *text* (read from *md_path*) with
     the contents of the files it lists, recursively.  Records note
-    definitions found in included files in *errors*; exits on a missing file
-    or an include cycle."""
+    definitions found in included files in *errors*; exits on a missing file,
+    a file outside the repository, an include cycle or a malformed block."""
     stack = stack + (md_path.resolve(),)
     out: list[str] = []
     lines = text.split("\n")
@@ -287,30 +301,54 @@ def expand_includes(text: str, md_path: Path, errors: list[str],
     while i < len(lines):
         line = lines[i]
         inc = _INCLUDE_OPEN.match(line) if fence is None else None
+        if fence is None and not inc and _INCLUDE_LIKE.match(line):
+            sys.exit(f"Error: {_rel(md_path)}:{i + 1}: malformed include "
+                     f"block; use ```{{.include}} (optionally with "
+                     f"shift-heading-level-by=N)")
         if inc:
+            start = i + 1
             marker = inc.group(1)
+            attrs = dict(a.split("=", 1) for a in inc.group(2).split())
+            unknown = set(attrs) - {"shift-heading-level-by"}
+            if unknown:
+                sys.exit(f"Error: {_rel(md_path)}:{start}: unknown include "
+                         f"attribute {', '.join(sorted(unknown))}")
+            try:
+                shift = int(attrs.get("shift-heading-level-by", 0))
+            except ValueError:
+                sys.exit(f"Error: {_rel(md_path)}:{start}: "
+                         f"shift-heading-level-by must be an integer")
             i += 1
             targets = []
             while i < len(lines):
                 m = _FENCE.match(lines[i])
                 if (m and m.group(1)[0] == marker[0]
                         and len(m.group(1)) >= len(marker)
-                        and not lines[i].strip().strip(marker[0])):
+                        and lines[i].strip() == m.group(1)):
                     break
                 if lines[i].strip():
                     targets.append(lines[i].strip())
                 i += 1
             else:
-                sys.exit(f"Error: {md_path.relative_to(ROOT)}: unclosed "
+                sys.exit(f"Error: {_rel(md_path)}:{start}: unclosed "
                          f"{{.include}} block")
             for target in targets:
                 path = (md_path.parent / target).resolve()
-                where = f"{md_path.relative_to(ROOT)}: include {target}"
+                where = f"{_rel(md_path)}:{start}: include {target}"
+                if not path.is_relative_to(ROOT):
+                    sys.exit(f"Error: {where}: outside the repository")
                 if not path.is_file():
                     sys.exit(f"Error: {where}: file not found")
                 if path in stack:
                     sys.exit(f"Error: {where}: file includes itself")
-                out.append(read_content(path, errors, stack).rstrip("\n"))
+                body = read_content(path, errors, stack).rstrip("\n")
+                if shift:
+                    body = demote_headings(body, shift)
+                # Blank lines keep the text from merging with its neighbours.
+                if out and out[-1].strip():
+                    out.append("")
+                out.append(body)
+                out.append("")
             i += 1
             continue
         m = _FENCE.match(line)
@@ -330,7 +368,7 @@ def read_content(md_path: Path, errors: list[str],
     definitions left in it or in a file it includes."""
     raw = md_path.read_text(encoding="utf-8")
     for n in find_note_definitions(raw):
-        errors.append(f"{md_path.relative_to(ROOT)}:{n}")
+        errors.append(f"{_rel(md_path)}:{n}")
     return expand_includes(raw, md_path, errors, stack)
 
 
