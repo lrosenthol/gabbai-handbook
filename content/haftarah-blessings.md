@@ -6,8 +6,7 @@ The maftir says one blessing before the haftarah and a set of blessings after it
 
 - **The first three blessings after the haftarah** (*Tzur kol ha-olamim*, *Rachem al Tziyon* and *Samchenu*) are the same every time.
 - **The fourth blessing** (*Al ha-Torah*) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah and one for Yom Kippur, and each of these has a Shabbat form.
-- **On a weekday** (fast-day *Mincha*, Tisha B'Av morning and *Mincha*, Yom Kippur *Mincha*), the fourth blessing is left out.  The maftir ends with *Magen David*.[^hb2]
-- **Yom Kippur *Mincha* on Shabbat** is the exception: the fourth blessing is said in a shortened form that mentions only Shabbat and ends *mekadesh ha-Shabbat*.[^hb4]
+- **At fast-day *Mincha*, Tisha B'Av (morning and *Mincha*) and Yom Kippur *Mincha*,** the fourth blessing is left out.  The maftir ends with *Magen David*.[^hb2]
 
 The congregation answers *Amen* after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
@@ -34,8 +33,7 @@ The colours used below are:
 | Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
 | Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh Yisrael ve-yom ha-Kippurim*) |
 | Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
-| Yom Kippur (*Mincha*), weekday                           | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
-| Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Yom Kippur (*Mincha*)                                    | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
 | Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
 
 **Rosh Chodesh, Chanukah and Chol Ha-Moed Pesach on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*).  Apart from Shabbat Chol Ha-Moed Sukkot (below), only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
@@ -84,10 +82,15 @@ A public fast that would fall on Shabbat is moved to a weekday (for example, Tis
 
 ### Yom Kippur Mincha
 
-At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4] . The maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
+At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4]  The maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
 
+### Shabbat
 
+Also used on Shabbat Rosh Chodesh, Shabbat Chanukah, Shabbat Chol Ha-Moed Pesach, the Four Parshiyot and every other Shabbat that is not Yom Tov.
 
+```{.include}
+haftarah-blessings/shabbat.md
+```
 
 ### Yom Tov
 
