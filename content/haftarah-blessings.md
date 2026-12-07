@@ -6,8 +6,7 @@ The maftir says one blessing before the haftarah and a set of blessings after it
 
 - **The first three blessings after the haftarah** (*Tzur kol ha-olamim*, *Rachem al Tziyon* and *Samchenu*) are the same every time.
 - **The fourth blessing** (*Al ha-Torah*) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah and one for Yom Kippur, and each of these has a Shabbat form.
-- **On a weekday** (fast-day *Mincha*, Tisha B'Av morning and *Mincha*, Yom Kippur *Mincha*), the fourth blessing is left out.  The maftir ends with *Magen David*.[^hb2]
-- **Yom Kippur *Mincha* on Shabbat** is the exception: the fourth blessing is said in a shortened form that mentions only Shabbat and ends *mekadesh ha-Shabbat*.[^hb4]
+- **At fast-day *Mincha*, Tisha B'Av (morning and *Mincha*) and Yom Kippur *Mincha*,** the fourth blessing is left out.  The maftir ends with *Magen David*.[^hb2]
 
 The congregation answers *Amen* after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
@@ -34,8 +33,7 @@ The colours used below are:
 | Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |
 | Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh Yisrael ve-yom ha-Kippurim*) |
 | Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim*) |
-| Yom Kippur (*Mincha*), weekday                           | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
-| Yom Kippur (*Mincha*) on Shabbat                         | Three blessings + shortened Shabbat blessing (no *al ha-Torah ve-al ha-avodah*) | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Yom Kippur (*Mincha*)                                    | Three blessings only                | מָגֵן דָּוִד (*Magen David*) |
 | Public fast days (*Mincha*) and Tisha B'Av (morning haftarah and *Mincha*) | Three blessings only | מָגֵן דָּוִד (*Magen David*) |
 
 **Rosh Chodesh, Chanukah and Chol Ha-Moed Pesach on Shabbat are not mentioned.**  The maftir uses the regular Shabbat form and ends מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*).  Apart from Shabbat Chol Ha-Moed Sukkot (below), only Yom Tov itself (and Rosh Hashanah and Yom Kippur) is mentioned in the haftarah blessing.[^hb3]
@@ -58,23 +56,19 @@ The closings above follow the Ashkenaz text, as given in the blessings below.  E
 
 Said on every day a haftarah is read.
 
-::: prayer
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים, וְרָצָה בְדִבְרֵיהֶם הַנֶּאֱמָרִים בֶּאֱמֶת. בָּרוּךְ אַתָּה ה׳, הַבּוֹחֵר בַּתּוֹרָה וּבְמֹשֶׁה עַבְדּוֹ, וּבְיִשְׂרָאֵל עַמּוֹ, וּבִנְבִיאֵי הָאֱמֶת וָצֶדֶק.
-:::
+```{.include}
+haftarah-blessings/before.md
+```
 
 ## The Blessings After the Haftarah
 
 ### The First Three Blessings
 
-Said on every day a haftarah is read.  On a weekday fast and at weekday Yom Kippur *Mincha*, the maftir stops after *Magen David*.
+Said on every day a haftarah is read.  The brachot stop after *Magen David*.
 
-::: prayer
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, צוּר כָּל הָעוֹלָמִים, צַדִּיק בְּכָל הַדּוֹרוֹת, הָאֵל הַנֶּאֱמָן, הָאוֹמֵר וְעֹשֶׂה, הַמְדַבֵּר וּמְקַיֵּם, שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶדֶק. נֶאֱמָן אַתָּה הוּא ה׳ אֱלֹהֵינוּ, וְנֶאֱמָנִים דְּבָרֶיךָ, וְדָבָר אֶחָד מִדְּבָרֶיךָ אָחוֹר לֹא יָשׁוּב רֵיקָם, כִּי אֵל מֶלֶךְ נֶאֱמָן וְרַחֲמָן אָתָּה. בָּרוּךְ אַתָּה ה׳, הָאֵל הַנֶּאֱמָן בְּכָל דְּבָרָיו.
-
-רַחֵם עַל צִיּוֹן כִּי הִיא בֵּית חַיֵּינוּ, וְלַעֲלוּבַת נֶפֶשׁ תּוֹשִׁיעַ בִּמְהֵרָה בְיָמֵינוּ. בָּרוּךְ אַתָּה ה׳, מְשַׂמֵּחַ צִיּוֹן בְּבָנֶיהָ.
-
-שַׂמְּחֵנוּ ה׳ אֱלֹהֵינוּ בְּאֵלִיָּהוּ הַנָּבִיא עַבְדֶּךָ, וּבְמַלְכוּת בֵּית דָּוִד מְשִׁיחֶךָ, בִּמְהֵרָה יָבֹא וְיָגֵל לִבֵּנוּ. עַל כִּסְאוֹ לֹא יֵשֶׁב זָר, וְלֹא יִנְחֲלוּ עוֹד אֲחֵרִים אֶת כְּבוֹדוֹ, כִּי בְשֵׁם קָדְשְׁךָ נִשְׁבַּעְתָּ לּוֹ, שֶׁלֹּא יִכְבֶּה נֵרוֹ לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מָגֵן דָּוִד.
-:::
+```{.include}
+haftarah-blessings/after.md
+```
 
 ### Fast Days and Tisha B'Av
 
@@ -88,24 +82,15 @@ A public fast that would fall on Shabbat is moved to a weekday (for example, Tis
 
 ### Yom Kippur Mincha
 
-At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4]
-
-- **On a weekday**, the maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
-- **On Shabbat**, the maftir says the first three blessings and then a **shortened fourth blessing**: Shabbat is mentioned and the blessing ends *mekadesh ha-Shabbat*.  Following the Rema, *al ha-Torah ve-al ha-avodah* is left out, because those words are not said at *Mincha*.
-
-::: prayer-shabbat
-עַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת.
-:::
-
-The exact wording of this shortened text varies among *machzorim*.  Check it against the congregation's *machzor* before Yom Kippur.
+At Yom Kippur *Mincha* the haftarah is the Book of Jonah, with the blessing before and after.[^hb4]  The maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
 
 ### Shabbat
 
 Also used on Shabbat Rosh Chodesh, Shabbat Chanukah, Shabbat Chol Ha-Moed Pesach, the Four Parshiyot and every other Shabbat that is not Yom Tov.
 
-::: prayer-shabbat
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת.
-:::
+```{.include}
+haftarah-blessings/shabbat.md
+```
 
 ### Yom Tov
 
@@ -118,47 +103,47 @@ Said on the first and last days of Pesach, Shavuot, the first days of Sukkot, an
 | Sukkot                              | חַג הַסֻּכּוֹת הַזֶּה              |
 | Shemini Atzeret / Simchat Torah     | הַשְּׁמִינִי חַג הָעֲצֶרֶת הַזֶּה      |
 
-::: prayer-chaggim
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם [חַג הַמַּצּוֹת / חַג הַשָּׁבֻעוֹת / חַג הַסֻּכּוֹת / הַשְּׁמִינִי חַג הָעֲצֶרֶת] הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים.
-:::
+```{.include}
+haftarah-blessings/yom-tov.md
+```
 
 ### Yom Tov on Shabbat
 
 When Yom Tov falls on Shabbat, both Shabbat and the festival are mentioned, and the blessing ends *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb9]  Insert the name of the festival as in the table above.  The same form, with חַג הַסֻּכּוֹת, is used on Shabbat Chol Ha-Moed Sukkot, except in Chabad, where only the closing changes (see above).[^hb6]
 
-::: prayer-shabbat-chaggim
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, וְעַל יוֹם [חַג הַמַּצּוֹת / חַג הַשָּׁבֻעוֹת / חַג הַסֻּכּוֹת / הַשְּׁמִינִי חַג הָעֲצֶרֶת] הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה ה׳, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים.
-:::
+```{.include}
+haftarah-blessings/yom-tov-shabbat.md
+```
 
 ### Rosh Hashanah
 
 Said on both days of Rosh Hashanah when they fall on a weekday.
 
-::: prayer-high-holidays
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַזִּכָּרוֹן הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. וּדְבָרְךָ אֱמֶת וְקַיָּם לָעַד. בָּרוּךְ אַתָּה ה׳, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
-:::
+```{.include}
+haftarah-blessings/rosh-hashanah.md
+```
 
 ### Rosh Hashanah on Shabbat
 
 When the first day of Rosh Hashanah falls on Shabbat.
 
-::: prayer-high-holidays
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, וְעַל יוֹם הַזִּכָּרוֹן הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. וּדְבָרְךָ אֱמֶת וְקַיָּם לָעַד. בָּרוּךְ אַתָּה ה׳, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן.
-:::
+```{.include}
+haftarah-blessings/rosh-hashanah-shabbat.md
+```
 
 ### Yom Kippur (Morning)
 
 Said after the morning haftarah (Isaiah 57–58) when Yom Kippur falls on a weekday.
 
-::: prayer-high-holidays
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַכִּפֻּרִים הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה, וְלִמְחָל בּוֹ אֶת כָּל עֲוֹנוֹתֵינוּ, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. וּדְבָרְךָ אֱמֶת וְקַיָּם לָעַד. בָּרוּךְ אַתָּה ה׳, מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
-:::
+```{.include}
+haftarah-blessings/yom-kippur.md
+```
 
 ### Yom Kippur on Shabbat (Morning)
 
-::: prayer-high-holidays
-עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, וְעַל יוֹם הַכִּפֻּרִים הַזֶּה, שֶׁנָּתַתָּ לָּנוּ ה׳ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה, וְלִמְחָל בּוֹ אֶת כָּל עֲוֹנוֹתֵינוּ, לְכָבוֹד וּלְתִפְאָרֶת. עַל הַכֹּל ה׳ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. וּדְבָרְךָ אֱמֶת וְקַיָּם לָעַד. בָּרוּךְ אַתָּה ה׳, מֶלֶךְ מוֹחֵל וְסוֹלֵחַ לַעֲוֹנוֹתֵינוּ וְלַעֲוֹנוֹת עַמּוֹ בֵּית יִשְׂרָאֵל, וּמַעֲבִיר אַשְׁמוֹתֵינוּ בְּכָל שָׁנָה וְשָׁנָה, מֶלֶךְ עַל כָּל הָאָרֶץ, מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים.
-:::
+```{.include}
+haftarah-blessings/yom-kippur-shabbat.md
+```
 
 ## Variations in Wording
 

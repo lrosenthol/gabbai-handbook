@@ -24,6 +24,7 @@ when either changes, even if no source file did.
 ```
 project.yaml  ──►  scripts/build.py
                         │
+                        ├─ includes expanded ({.include} blocks)
                         ├─ scripts/preprocess.py  (image path rewriting)
                         │         │
                         │    content/*.md  (combined into build/combined.md;
@@ -181,6 +182,15 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
 - A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators.
+- Any content file can include another with a fenced code block of class `include`, one path per line, relative to the including file (the syntax of pandoc's include-files Lua filter):
+
+  ````markdown
+  ```{.include}
+  haftarah-blessings/shabbat.md
+  ```
+  ````
+
+  `expand_includes` in `scripts/build.py` replaces the block with the file's text before anything else reads it, so notes cited in an included file, heading demotion and the link check all work as if the text were written in place. Includes may nest; `{.include shift-heading-level-by=1}` demotes the included headings. A missing file, a file outside the repository, an include cycle or a malformed `include` block (unknown attribute, no braces) stops the build. An included file is not listed in `project.yaml`. Use this for a text that stands on its own, such as each blessing in `content/haftarah-blessings/` (included by `content/haftarah-blessings.md`). An include block inside another code block is left alone.
 - Join Hebrew words with the maqaf `־` (U+05BE), never an ASCII hyphen `-`. `make lint` (`scripts/check_maqaf.py`) flags mistakes; `--fix` replaces them.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
