@@ -1,3 +1,6 @@
+::: pagebreak
+:::
+
 # Mourner's Kaddish / קַדִּישׁ יָתוֹם
 
 Said by mourners and by those observing a *yahrzeit*, mainly after *Aleinu* and after the Psalm of the Day, and after other verses or psalms that end the service.[^kd11]  Even if there is no mourner in the synagogue, someone who has lost both parents says it, and others may say it if their parents do not object.[^kd12]  A minyan is required.[^kd3]  It is the same text as the Full Kaddish, but without *titkabal*.  The congregation answers along with the mourners (the responses marked קָהָל וַאֲבֵלִים).  The text follows *Nusach Ashkenaz*.  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]

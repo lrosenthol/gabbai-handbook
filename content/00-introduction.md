@@ -15,7 +15,7 @@ The practical chapters come first, in roughly the order the gabbai needs them:
 - [Haftarah Blessings](#haftarah-blessings) gives the blessings the maftir says before and after the haftarah, and which form of the closing blessing to use on each day.
 - [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, for hagbah and gelilah, for a family, for the sick, after a birth, for a bar or bat mitzvah, for a groom, for a new member, for a soldier and for the synagogue board.  Where the wording changes for a man or a woman, or for one person or several, each form is printed separately.
 - [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the State of Israel, for the soldiers of the IDF and for captives.
-- [Kaddishim](#kaddishim) gives the Mourner's, Full, Rabbis' and Half Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
+- [Kaddishim](#kaddishim) gives the Half, Full, Rabbis' and Mourner's Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
 
 The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order and by what name, the laws of maftir, how the oleh conducts himself, and special cases such as mourners) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).
 
