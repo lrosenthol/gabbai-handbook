@@ -197,7 +197,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 - Write the divine name as ה׳ (Hebrew letter he + geresh U+05F3); never spell it out (יהוה / יְהֹוָה) or use an ASCII apostrophe. `make lint` (`scripts/check_divine_name.py`) enforces this.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
 - Keep `content/00-introduction.md` up to date. Its "How to Use This Handbook" section describes every chapter and annex (with a link to each chapter's anchor), the colour coding of prayer blocks, the Chabad/Sephardic note boxes and where the notes are printed. When a change adds, removes, renames or reorders a chapter or a major section, adds a prayer colour or box style, or changes the `notes:` style or placement in `project.yaml`, update the introduction in the same change.
-- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`). `make lint` checks `notes/` too.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`). `make lint` checks `notes/` too.
 
 ## Researching and sourcing content
 
