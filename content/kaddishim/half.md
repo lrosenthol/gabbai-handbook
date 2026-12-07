@@ -2,7 +2,7 @@
 
 Said by the *shaliach tzibbur* to mark a transition within the service: before *Barchu*, before the *Amidah* at *Mincha* and *Maariv*, and at *Shacharit* after *Tachanun* or *Hallel*, before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
-**Nusach Chabad:** the bracketed words marked חב״ד, after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph, are added in the Chabad wording.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
 
 **At the Torah reading**, the order depends on the day:
 

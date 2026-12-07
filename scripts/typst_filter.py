@@ -388,6 +388,7 @@ def _process_blocks(blocks, meta):
             if not matched:
                 result.append(block)
         elif block.get('t') == 'Table':
+            block = walk(block, _span, "typst", meta)
             result.append(_auto_table_widths(block['c']))
         else:
             block = walk(block, _span, "typst", meta)
