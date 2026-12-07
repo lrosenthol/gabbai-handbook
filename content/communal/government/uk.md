@@ -1,32 +1,41 @@
 # United Kingdom / בְּרִיטַנְיָה {#prayer-for-the-government-uk}
 
-This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew names only "our lord the King"; the names of the King and the Royal Family are read in English.  The names are left out here because they change; read the current list issued by the Chief Rabbi's office.  In many congregations the congregation stands while it is said.
+This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew ends its opening at הוּא יְבָרֵךְ; the King and the Royal Family are then named in English, and the Hebrew continues.  The names change, so check them against the current list issued by the Chief Rabbi's office.  In many congregations the congregation stands while it is said.
 
 ::: prayer
-הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים, וּמֶמְשָׁלָה לַנְּסִיכִים,
-מַלְכוּתוֹ מַלְכוּת כׇּל עוֹלָמִים,
-הוּא יְבָרֵךְ אֶת אֲדוֹנֵֽינוּ הַמֶּֽלֶךְ
+הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים וּמֶמְשָׁלָה לַנְּסִיכִים, מַלְכוּתוֹ מַלְכוּת כׇּל־עוֹלָמִים.
+הוּא יְבָרֵךְ
 :::
 
-> [The King, the Queen and the Royal Family, by name, as issued by the Office of the Chief Rabbi.]
+::: typst-centered
+| [Our Sovereign Lord, King Charles,]{.typst-sc}
+| [Our Gracious Queen Camilla,]{.typst-sc}
+| [The Prince and Princess of Wales,]{.typst-sc}
+| [and all the Royal Family.]{.typst-sc}
+:::
 
 ::: prayer
-מֶֽלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו יְחַיֵּֽיהוּ וְיִשְׁמְרֵֽהוּ,
-וּמִכׇּל־צָרָה וְיָגוֹן יַצִּילֵֽהוּ.
+מֶֽלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו, יְחַיֵּֽהוּ, וְיִשְׁמְרֵֽהוּ, וּמִכׇּל־צָרָה וְיָגוֹן יַצִּילֵֽהוּ.
 וִיבָרֵךְ וְיִשְׁמֹר אֶת צְבָא הַמֶּֽלֶךְ.
-וְיִתֵּן בְּלִבּוֹ וּבְלֵב כׇּל־יוֹעֲצָיו רֽוּחַ חָכְמָה וּבִינָה,
-לְהַחֲזִיק שְׁלוֹם הַמַּלְכוּת וְשַׁלְוַת עַמּוֹ,
-וְלַעֲשׂוֹת חֶֽסֶד וֶאֶמֶת עִם־כׇּל־יִשְׂרָאֵל.
-בְּיָמָיו וּבְיָמֵֽינוּ יִפְרֹשׂ אָבִֽינוּ שֶׁבַּשָּׁמַֽיִם סֻכַּת שָׁלוֹם עַל־כׇּל־יוֹשְׁבֵי תֵבֵל,
-וּבָא לְצִיּוֹן גּוֹאֵל, וְנֹאמַר אָמֵן.
+וְיִתֵּן בְּלִבּוֹ וּבְלֵב כׇּל־יוֹעֲצָיו, רֽוּחַ חָכְמָה וּבִינָה, לְהַחֲזִיק שְׁלוֹם הַמַּלְכוּת, וְשַׁלְוַת עַמּוֹ, וְלַעֲשׂוֹת חֶֽסֶד וֶאֱמֶת עִם־כׇּל־יִשְׂרָאֵל.
+בְּיָמָיו, וּבְיָמֵֽינוּ, יִפְרֹשׂ אָבִֽינוּ שֶׁבַּשָּׁמַֽיִם סֻכַּת שָׁלוֹם עַל־כׇּל־יוֹשְׁבֵי תֵבֵל, וּבָא לְצִיּוֹן גּוֹאֵל.
+וְנֹאמַר אָמֵן.
 :::
 
 **English translation**
 
-He who giveth salvation unto kings and dominion unto princes, whose kingdom is an everlasting kingdom, may He bless our Sovereign Lord the King, [and the Queen and the Royal Family, by name].
-May the supreme King of kings in His mercy preserve the King in life, guard him and deliver him from all trouble and sorrow.
-May He bless and protect His Majesty's Armed Forces.
-May He put into his heart and into the hearts of all his counsellors a spirit of wisdom and understanding, that they may uphold the peace of the realm, advance the welfare of the nation, and deal kindly and truly with all Israel.
-In his days and in ours, may our Heavenly Father spread the protection of peace over all the dwellers on earth; and may the Redeemer come unto Zion; and let us say, Amen.
+He who gives salvation to kings and dominion to princes, whose kingdom is an everlasting kingdom – may He bless
 
-<!-- *Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth (2022), after Chief Rabbi J. H. Hertz's Authorised Daily Prayer Book; via the Open Siddur Project, CC0.* -->
+::: typst-centered
+| [Our Sovereign Lord, King Charles,]{.typst-sc}
+| [Our Gracious Queen Camilla,]{.typst-sc}
+| [The Prince and Princess of Wales,]{.typst-sc}
+| [and all the Royal Family.]{.typst-sc}
+:::
+
+May the supreme King of kings in His mercy preserve the King in life, guard him and deliver him from all trouble and sorrow.
+May He bless and protect his Majesty's Armed Forces.
+May He put a spirit of wisdom and understanding into his heart and into the hearts of all his counsellors, that they may uphold the peace of the realm, advance the welfare of the nation, and deal kindly and justly with all the House of Israel.
+In his days and in ours may our Heavenly Father spread the tabernacle of peace over all the dwellers on earth; and may the redeemer come to Zion; and let us say Amen.
+
+<!-- *Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth, Memorial Service for Her Late Majesty Queen Elizabeth II (2022), p. 6; "Queen Consort Camilla" updated to "Queen Camilla" after the 2023 coronation.* -->
