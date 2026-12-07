@@ -151,6 +151,18 @@ the footer has a rule over the book's title (centred; on the left in a draft).
 [some text]{.typst-sc}   ← small caps
 ```
 
+The prayer colour classes (`prayer-shabbat`, `prayer-chaggim`,
+`prayer-high-holidays`, `prayer-shabbat-chaggim`) also work on a few words
+inside a prayer line, and `nusach-chabad` (blue, like the Chabad boxes) marks
+the Chabad wording.  The span changes only the colour; the words keep the
+prayer block's size and weight.  Use them where a day or nusach changes only
+a few words, in the ArtScroll style: the other wording follows the words it
+replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
+
+```markdown
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו
+```
+
 **Extending the filter** — open `scripts/typst_filter.py` and add to:
 - `DIV_WRAPPERS` for a simple before/after Typst wrapper around block content
 - `ADMONITIONS` for another NOTE-style box (label + colour)

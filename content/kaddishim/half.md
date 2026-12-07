@@ -3,9 +3,9 @@
 
 # Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
 
-Said by the *shaliach tzibbur* to mark a transition within the service: before *Barchu*, before the *Amidah* at *Mincha* and *Maariv*, and at *Shacharit* after *Tachanun* or *Hallel*, before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  The lines marked *Aseret Yemei Teshuvah* (in blue) replace the line printed just above them during the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur.[^kd5]
+Said by the *shaliach tzibbur* to mark a transition within the service: before *Barchu*, before the *Amidah* at *Mincha* and *Maariv*, and at *Shacharit* after *Tachanun* or *Hallel*, before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
-**Nusach Chabad variant:** After וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph, add וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ ("may He grow the redemption and bring His anointed close").[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד, after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph, are added in the Chabad wording.[^kd14]
 
 **At the Torah reading**, the order depends on the day:
 
@@ -19,15 +19,11 @@ Customs differ on the exact order, so follow the practice of your congregation. 
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
-בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
+בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
 
 קָהָל וְחַזָּן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
 
 יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא. (קָהָל: בְּרִיךְ הוּא)
 
-לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
-
-::: prayer-high-holidays
-בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): לְעֵלָּא לְעֵלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
-:::
+לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
 :::

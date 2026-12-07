@@ -3,32 +3,24 @@
 
 # Full Kaddish / קַדִּישׁ שָׁלֵם
 
-Said by the *shaliach tzibbur* to close a major section of the service: after the *Amidah* at *Maariv*; after the *Amidah* and *Tachanun* at *Mincha*; and after *Uva Letziyon* at *Shacharit* and *Musaf*.[^kd1]  (After *Tachanun* at *Shacharit*, and after *Hallel*, the Kaddish is a half-Kaddish, said before the Torah reading; see *Half Kaddish*.)  It adds *titkabal*, the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabal*.[^kd2]  A minyan of ten adult men is required.[^kd3]  The lines marked *Aseret Yemei Teshuvah* (in blue) replace the line printed just above them during the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur.[^kd5]
+Said by the *shaliach tzibbur* to close a major section of the service: after the *Amidah* at *Maariv*; after the *Amidah* and *Tachanun* at *Mincha*; and after *Uva Letziyon* at *Shacharit* and *Musaf*.[^kd1]  (After *Tachanun* at *Shacharit*, and after *Hallel*, the Kaddish is a half-Kaddish, said before the Torah reading; see *Half Kaddish*.)  It adds *titkabal*, the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabal*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
-**Nusach Chabad variants:** After וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph, add וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ ("may He grow the redemption and bring His anointed close").  At the close, use עֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו (instead of עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו) throughout the year, and during the Ten Days of Repentance use לְעֵלָּא לְעֵלָּא מִכָּל בִּרְכָתָא and עֹשֶׂה הַשָּׁלוֹם as the two marked replacements.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
 
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
-בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
+בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
 
 קָהָל וְחַזָּן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
 
 יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא. (קָהָל: בְּרִיךְ הוּא)
 
-לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
-
-::: prayer-high-holidays
-בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): לְעֵלָּא לְעֵלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
-:::
+לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
 
 תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא, וְאִמְרוּ אָמֵן.
 
 יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 
-עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
-
-::: prayer-high-holidays
-בעשי״ת (replaces the line above / בִּמְקוֹם הַשּׁוּרָה שֶׁלְמַעְלָה): עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
-:::
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::

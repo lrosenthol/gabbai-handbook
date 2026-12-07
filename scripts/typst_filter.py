@@ -18,7 +18,8 @@ Adding new layouts
 
 • Inline styling (e.g. a styled run of text): add an entry to SPAN_STYLES.
   The value is a Typst template string; use {text} as the placeholder for
-  the span's plain-text content.
+  the span's plain-text content.  For a colour that keeps the span's
+  markup (e.g. a few words inside a prayer line), add it to PRAYER_COLOURS.
 
 Native Typst pass-through
 ──────────────────────────
@@ -67,6 +68,31 @@ def _prayer_wrapper(fill: str = "") -> tuple[str, str]:
     )
 
 
+# ── Prayer colours ────────────────────────────────────────────────────────────
+# The colour of the words said only on particular days.  Each class works on a
+# whole block (::: prayer-shabbat) or on a few words inside a line
+# ([words]{.prayer-high-holidays}); the span keeps the surrounding prayer
+# block's size and weight and changes only the colour.  nusach-chabad is
+# span-only: it marks the Chabad wording, in the colour of the Chabad boxes.
+
+PRAYER_COLOURS: dict[str, str] = {
+    "prayer-shabbat":         "red",
+    "prayer-chaggim":         "green",
+    "prayer-high-holidays":   "navy",
+    "prayer-shabbat-chaggim": "purple",
+    "nusach-chabad":          "blue",
+}
+
+
+def _prayer_div(colour: str = "") -> tuple[str, str]:
+    fill = f", fill: {colour}" if colour else ""
+    return (
+        f'#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold"{fill}, dir: rtl)\n'
+        '  #set par(justify: false)\n  #set align(right)\n',
+        "\n]\n",
+    )
+
+
 # ── Simple div wrappers ───────────────────────────────────────────────────────
 # Each entry: css-class → (typst_before, typst_after)
 # The inner content is converted to Typst by pandoc's writer as normal.
@@ -93,26 +119,9 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#page(numbering: none)[\n",
         "\n]\n",
     ),
-    "prayer": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-shabbat": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: red, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-chaggim": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: green, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-high-holidays": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: navy, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-shabbat-chaggim": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: purple, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
+    "prayer": _prayer_div(),
+    **{cls: _prayer_div(colour) for cls, colour in PRAYER_COLOURS.items()
+       if cls.startswith("prayer-")},
     # Community-specific note boxes
     "note-chabad": (
         '#block(stroke: (left: 2pt + blue), inset: (left: 8pt), width: 100%)[\n'
@@ -381,9 +390,28 @@ def _process_blocks(blocks, meta):
         elif block.get('t') == 'Table':
             result.append(_auto_table_widths(block['c']))
         else:
+            block = walk(block, _span, "typst", meta)
             converted = _admonition_para(block)
             result.extend(converted if converted is not None else [block])
     return result
+
+
+def _span(key, value, fmt, meta):
+    """Inline styles.  Called from _transform and, because walk does not
+    reach blocks inside a replaced Div, from _process_blocks too."""
+    if key != "Span":
+        return None
+    attrs, inlines = value
+    _, classes, _ = attrs
+    for cls in classes:
+        if cls in PRAYER_COLOURS:
+            inner = walk(inlines, _span, fmt, meta)
+            return ([RawInline("typst", f"#text(fill: {PRAYER_COLOURS[cls]})[")]
+                    + inner + [RawInline("typst", "]")])
+        if cls in SPAN_STYLES:
+            text = stringify(inlines)
+            return RawInline("typst", SPAN_STYLES[cls].format(text=text))
+    return None
 
 
 # ── Notes: footnotes or endnotes ──────────────────────────────────────────────
@@ -600,12 +628,7 @@ def _transform(key, value, fmt, meta):
         return _admonition_para({"t": key, "c": value})
 
     if key == "Span":
-        attrs, inlines = value
-        _, classes, _ = attrs
-        for cls in classes:
-            if cls in SPAN_STYLES:
-                text = stringify(inlines)
-                return RawInline("typst", SPAN_STYLES[cls].format(text=text))
+        return _span(key, value, fmt, meta)
 
     return None
 
