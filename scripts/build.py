@@ -260,12 +260,78 @@ def demote_headings(text: str, levels: int = 1) -> str:
     return "\n".join(out)
 
 
-def read_content(md_path: Path, errors: list[str]) -> str:
-    """Read a content file, recording any note definitions left in it."""
+# An include is a fenced code block with the class "include" (the syntax of
+# pandoc's include-files Lua filter); each non-blank line in it is the path of
+# a Markdown file, relative to the including file:
+#
+#   ```{.include}
+#   haftarah-blessings/shabbat.md
+#   ```
+#
+# Includes are expanded here, before pandoc, so that everything else that reads
+# the Markdown text (the notes, heading demotion, the link check) sees them.
+_INCLUDE_OPEN = re.compile(r"^\s{0,3}(`{3,}|~{3,})\s*\{\s*\.include\s*\}\s*$")
+
+
+def expand_includes(text: str, md_path: Path, errors: list[str],
+                    stack: tuple[Path, ...] = ()) -> str:
+    """Replace every ```{.include} block in *text* (read from *md_path*) with
+    the contents of the files it lists, recursively.  Records note
+    definitions found in included files in *errors*; exits on a missing file
+    or an include cycle."""
+    stack = stack + (md_path.resolve(),)
+    out: list[str] = []
+    lines = text.split("\n")
+    fence = None   # marker of an ordinary code block we are inside
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        inc = _INCLUDE_OPEN.match(line) if fence is None else None
+        if inc:
+            marker = inc.group(1)
+            i += 1
+            targets = []
+            while i < len(lines):
+                m = _FENCE.match(lines[i])
+                if (m and m.group(1)[0] == marker[0]
+                        and len(m.group(1)) >= len(marker)
+                        and not lines[i].strip().strip(marker[0])):
+                    break
+                if lines[i].strip():
+                    targets.append(lines[i].strip())
+                i += 1
+            else:
+                sys.exit(f"Error: {md_path.relative_to(ROOT)}: unclosed "
+                         f"{{.include}} block")
+            for target in targets:
+                path = (md_path.parent / target).resolve()
+                where = f"{md_path.relative_to(ROOT)}: include {target}"
+                if not path.is_file():
+                    sys.exit(f"Error: {where}: file not found")
+                if path in stack:
+                    sys.exit(f"Error: {where}: file includes itself")
+                out.append(read_content(path, errors, stack).rstrip("\n"))
+            i += 1
+            continue
+        m = _FENCE.match(line)
+        if m:
+            if fence is None:
+                fence = m.group(1)
+            elif m.group(1)[0] == fence[0] and len(m.group(1)) >= len(fence):
+                fence = None
+        out.append(line)
+        i += 1
+    return "\n".join(out)
+
+
+def read_content(md_path: Path, errors: list[str],
+                 stack: tuple[Path, ...] = ()) -> str:
+    """Read a content file and expand its includes, recording any note
+    definitions left in it or in a file it includes."""
     raw = md_path.read_text(encoding="utf-8")
     for n in find_note_definitions(raw):
         errors.append(f"{md_path.relative_to(ROOT)}:{n}")
-    return raw
+    return expand_includes(raw, md_path, errors, stack)
 
 
 def assemble_markdown(project: dict[str, Any]) -> Path:

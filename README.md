@@ -32,6 +32,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
   unnumbered pages, small caps
 - Chapters built from folders, with prayer variants nested under their parent
   section
+- Includes: a prayer text kept in its own file and pulled into a chapter with
+  a `{.include}` block
 - Citations kept apart from the text in `notes/`, set as footnotes or as
   endnotes (per chapter or at the end of the book) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
@@ -91,6 +93,15 @@ Edit `project.yaml` to change the title, Hebrew title, subtitle, author, dates,
 draft flag, fonts, sizes, paper, margins and the order of content. A
 `folder:` entry becomes a chapter; `{file: name, level: 3}` nests a file one
 level deeper.
+
+To pull another Markdown file into a content file, list its path (relative to
+the including file) in an `include` block:
+
+````markdown
+```{.include}
+haftarah-blessings/shabbat.md
+```
+````
 
 Citations are marked in the text with `[^id]`; their text goes in
 `notes/<chapter>.md` as `[^id]: Shulchan Aruch, *Orach Chayyim* 135:1.`
