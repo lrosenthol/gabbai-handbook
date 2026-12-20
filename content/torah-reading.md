@@ -85,12 +85,10 @@ The mishnah that sets the numbers in the table also says whether the gabbai may 
 ::: note-sephardic
 Communities that follow the *Shulchan Aruch* may add on Yom Tov and Yom Kippur as on Shabbat.[^tr0o]  The common practice is to add when there is a bridegroom, the father of a newborn boy, or a *sandak* in the congregation, and otherwise to keep to the set number; the reader sometimes repeats for an added oleh what was already read, as also on Simchat Torah.[^tr0o1]  In Egypt the custom was for the added olim to repeat what the fifth had read, with two final olim (*samuch* and *mashlim*) reading new verses to complete the seven.[^tr0o2]
 
-The *Shulchan Aruch* allows calling many olim even when one rereads what another has already read.  The Rema forbids this except on Simchat Torah.  *Kaf HaChaim* says that communities that follow the *Shulchan Aruch* here should not be stopped.  Even so, a careful person should not go up unless new verses are read for him, and a rabbi whose word is followed should have every added oleh read some new verses.[^tr0o3]
+The *Shulchan Aruch* allows calling many olim even when one rereads what another has already read.  The Rema records that some forbid this, and Ashkenazim follow them except on Simchat Torah.  *Kaf HaChaim* says that communities that follow the *Shulchan Aruch* here should not be stopped.  Even so, a careful person should not go up unless new verses are read for him, and a rabbi whose word is followed should have every added oleh read some new verses.[^tr0o3]
 
-In Sephardic usage the oleh who completes the portion is called the *mashlim* (מַשְׁלִים, "the one who completes").  The oleh before him is the *samuch* (סָמוּךְ, "the one next to it").[^tr0o4]  The half-Kaddish is said after the *mashlim*, as it is after the *acharon* (see [Before Calling the Maftir](#before-calling-maftir)).
+In the Egyptian custom the two final olim are called the *samuch* (סָמוּךְ, "the one next to it") and the *mashlim* (מַשְׁלִים, "the one who completes"); they read new verses and complete the seven.[^tr0o4]  The half-Kaddish is said only once the day's reading is complete, as it is after the *acharon* (see [Before Calling the Maftir](#before-calling-maftir)).[^tr24]
 :::
-
-<!-- Editors: Yalkut Yosef (Kriat HaTorah, siman 282) should be cited here for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it has not been checked yet (issue #96). -->
 
 #### How Many to Add
 
