@@ -30,16 +30,51 @@ The Kohen's precedence applies even to an unlearned Kohen before a great scholar
 
 ### Precedence Among Yisraelim {#precedence}
 
-Among Yisraelim, the following individuals have precedence for receiving an aliyah, listed from highest to lowest:
+Long-standing custom gives certain people a claim (*chiyuv*) to an aliyah on particular occasions, and the gabbai must call them ahead of others.[^al53]  When there are more claims than aliyot, they are called in this order, highest first:
 
-1. A *bar mitzvah* boy on the Shabbat of his bar mitzvah, and a bridegroom (*chatan*) on the Shabbat before his wedding; the two rank equally[^al8]
-2. A bridegroom on the Shabbat after his wedding[^al9]
-3. A mourner (*avel*) within the first year of bereavement — custom varies[^al10]
-4. A person observing a *yahrzeit* that Shabbat, or in the coming week[^al12]
-5. A father whose son is to be circumcised (*brit milah*) that week[^al11]
-6. A person who has just returned from a journey at sea or across the desert, recovered from a serious illness, or been released from captivity (*bentching gomel*)[^al13]
+1. A bridegroom (*chatan*) on his wedding day, when the wedding is on a weekday.  He comes before every other claim, even a *bar mitzvah* that day.[^al54]
+2. A bridegroom on the Shabbat before his wedding, for whom the congregation sings, and a *bar mitzvah* boy on the Shabbat of his bar mitzvah.  The two rank equally; if both are present and only one can be called, they draw lots.[^al8]
+3. A husband whose wife has given birth, to a son or a daughter, on the first Shabbat she comes to the synagogue.[^al55]
+4. A bridegroom on the Shabbat after his wedding, if the wedding was on Wednesday or later and it was the first marriage of the groom or of the bride.[^al9]
+5. A person observing the *yahrzeit* of his father or mother on that Shabbat.[^al12]
+6. The father of a baby boy on the Shabbat before the *brit milah*.[^al11]
 
-This list is simplified; see *Kitzur Shulchan Aruch* 78:11 for the complete order, which also ranks the groom on his wedding day, the *sandak* and the husband of a woman who has given birth, and which places the yahrzeit on the day itself and the father at a milah that day in a different relative order.  These precedences are social conventions (*minhag*) and may be adjusted by the gabbai to maintain communal peace (*shalom ha-tzibbur*).
+Where two people have equal claims, they draw lots, but a Torah scholar (*talmid chacham*) comes first.  A visitor who is not a member of the community does not displace a member's claim.[^al56]
+
+Some details of these claims:
+
+- **The groom before his wedding.**  His claim holds even if the wedding will be in another town and not in the coming week.  A widower, for whom the congregation does not sing, has no claim, but if no one else has one he should still be called ahead of others.  The groom's father is customarily called as well, but he displaces no claim.[^al57]
+- **The bar mitzvah boy.**  If the boy is passed over because of other claims, he is called on a weekday after the Shabbat, and then has no claim on the following Shabbat.[^al58]  He has no claim on the Shabbat before his thirteenth birthday, since he cannot yet be counted among the olim, but many congregations give him maftir then (see [Who Typically Receives Maftir](#who-receives-maftir)).
+- **The husband of a woman who has given birth.**  If she is unwell and cannot come to the synagogue, his claim begins after forty days for a son or eighty days for a daughter, the time of her offering in the Temple.  The claim also applies after a stillbirth or late miscarriage.[^al55]
+- **The groom after his wedding.**  A groom married earlier in the week, or one who is not marrying for the first time and whose bride is not marrying for the first time either, has no claim, but should still be called ahead of others where possible.[^al59]
+- **A yahrzeit in the coming week.**  A yahrzeit that falls in the coming week rather than on Shabbat itself gives no claim, but the custom is to call the person observing it when no one has a claim, and many give him maftir.[^al60]
+- **The father before a *brit*.**  If the baby is weak and the brit is put off, the father's claim moves to the Shabbat before the brit actually takes place.  In some places the *sandak* and the *mohel* also have a claim (the sandak before the father, and the father before the mohel); elsewhere they are honoured with hagbah and gelilah instead.[^al61]
+- **Rosh Hashanah and Yom Kippur.**  The one who blows the shofar, and in some places the chazzan for *Musaf*, has a claim on that day, but only if he serves without pay.[^al62]
+
+::: note-chabad
+The Alter Rebbe directed that, where possible, a bar mitzvah boy be called for his first aliyah on the Monday or Thursday morning, or at Shabbat *Mincha*, after his birthday.[^al58a]
+:::
+
+::: note-chabad
+A person observing a yahrzeit on that Shabbat or in the coming week is called for maftir.[^al60a]
+:::
+
+The *Kitzur Shulchan Aruch* gives a longer order that also ranks claims on a weekday, such as the *sandak* and the father on the day of the brit and a yahrzeit on the day itself.[^al63]  These precedences rest on custom (*minhag*), and the gabbai may adjust them to keep the peace of the community (*shalom ha-tzibbur*).
+
+NOTE: Some congregations also give a mourner (*avel*) a claim during the year of mourning.  The codes do not list a mourner among the claims; the established custom is that a mourner for a parent takes maftir (see [Who Typically Receives Maftir](#who-receives-maftir) and [Mourners](#mourners)).  Follow the congregation's custom.[^al10]
+
+### Other Occasions for an Aliyah {#other-occasions}
+
+Besides the claims above, it is customary to call:
+
+- A person who must say *Birkat HaGomel*, for example after recovering from a serious illness or surviving a dangerous journey.  He is called ahead of others, because the custom is to say the blessing at the Torah reading, but he does not displace a claim.  If he cannot be given an aliyah, he says *HaGomel* before the congregation without one, since the blessing needs only a minyan, not an aliyah (see [Birkat HaGomel](#birkat-hagomel)).[^al13]
+- The father of a newborn daughter, on the day she is named.
+- A person about to leave on a journey that will keep him away from the synagogue for more than a week, or one who has just returned from such a journey.
+- A distinguished guest.
+
+None of these displaces a claim.[^al64]
+
+<!-- Editors: no source found for the aliyah at the naming of a daughter; it is not in Biur Halacha 136 or Kitzur 78:11, and the other handbook gives none.  It is common practice.  "More than a week" for the traveller is from the other handbook; Biur Halacha 136 and Kitzur 78:11 say only "one who is about to leave on a journey". -->
 
 ## Disqualified Individuals
 
@@ -87,7 +122,7 @@ A minor may be called for maftir; indeed, where several scrolls are read, a mino
 
 ### Approaching the Torah
 
-The oleh should approach the *bimah* promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29] Some authorities require him to use a gartel (sash) if he is not already wearing one.
+The oleh should approach the *bimah* promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29]  If the two paths are the same length, he goes up by the one on his right and comes down by the other.[^al65] Some authorities require him to use a gartel (sash) if he is not already wearing one.
 
 <!-- Editors: no source for the gartel requirement; Kitzur 23:3, formerly cited, does not mention a gartel. -->
 
@@ -99,11 +134,13 @@ Before reciting the blessing, the oleh opens the scroll and looks at the place w
 The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (cloth), as is commonly done elsewhere.
 :::
 
-### Reciting the Blessings
+### Reciting the Blessings {#reciting-the-blessings}
 
-The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
+The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]  Following the Arizal, some hold the scroll with both hands during the blessings and with the right hand only during the reading.[^al66]
 
-The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
+So that he does not seem to be reading the blessing from the scroll, he either turns his face to the side (the Rema says to the left), faces the scroll with his eyes closed, or rolls the scroll closed before blessing.  All three customs are followed today.[^tgb15]
+
+The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]  This matters: if the congregation did not hear him say *Barchu*, they may not answer *Baruch H' ha-m'vorach*, even if they heard the chazzan or others answer.  Someone who did not hear the oleh may answer with the congregation only if a minyan did hear him.[^al67]
 
 If the oleh said the blessing over one place and the reading is in another, so that the scroll must be rolled, authorities disagree whether he repeats the blessing.  The practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him when he blessed.[^al33]
 
@@ -114,7 +151,9 @@ The complete text and the congregation's responses are collected in [Torah Bless
 
 ### During the Reading
 
-The oleh continues to hold the scroll during the reading.[^al36a] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
+The oleh continues to hold the scroll during the reading, usually one handle, with the ba'al korei holding the other.[^al36a]  The ba'al korei and the oleh must stand during the reading, and may not even lean on the reading desk or a wall, unless the person is very heavy.[^al68] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
+
+In the time of the Talmud each oleh read his own portion aloud, and Yemenite communities still do so.  Ashkenazic custom has long been for a ba'al korei to read for everyone, which is why the oleh must still read along quietly.[^al69]
 
 ::: note-chabad
 The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
@@ -122,7 +161,7 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 
 ### After the Reading
 
-After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words) and recites the closing blessing.
+After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words).  The scroll is rolled closed, and he recites the closing blessing.[^tgb16]  If the reading will not continue at once, for example when a long *Mi Shebeirach* is said, the scroll is covered.[^tgb10]
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
@@ -156,7 +195,7 @@ The *Shulchan Aruch* rules that one who cannot read should be stopped from going
 
 ### Two Brothers or a Father and Son in Succession
 
-Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (evil eye). Some authorities extend this to any two close relatives.[^al39] One who has already been called and gone up does not come down.  Where there is a need there is more room for leniency, for example with a grandfather and grandson.[^al40]
+Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (evil eye).  On Shabbat this applies even to the seventh oleh and the maftir.[^al39]  Some are strict even with a grandfather and grandson, though where there is a need this may be permitted.  One who has already been called and gone up does not come down.[^al40]  Where the maftir reads from a second scroll, as on Yom Tov, a relative may be called as maftir after the last oleh.[^al70]
 
 ### Skipping an Aliyah
 
