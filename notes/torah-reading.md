@@ -80,8 +80,6 @@
 
 [^tr0o3]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:2; *Kaf HaChaim*, *Orach Chayyim* 282:19 (citing the *Birkei Yosef*: the *Shulchan Aruch* follows the Rivash, whom the Rashbatz and some later authorities dispute).
 
-[^tr0o4]: *Kaf HaChaim*, *Orach Chayyim* 282:11 (the *samuch* and *mashlim* read new verses and complete the seven, as in the lands of Egypt).  For the same terms on Shabbat Rosh Chodesh Tevet, see 282:19; for where Kaddish is said when the *mashlim* is also the maftir, see 282:57.
-
 <!-- Editors: *Yalkut Yosef* (Kriat HaTorah, siman 282) should be cited for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it is not on Sefaria and has not been checked (issue #96). -->
 
 [^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or *brit*, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
