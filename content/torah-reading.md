@@ -347,7 +347,7 @@ If everyone present is a Kohen, Kohanim are called one after another.  No one dr
 
 ## Prayer for the Sick (Cholim)
 
-At some point during the reading, the gabbai (or sometimes the rabbi) will read the mi'shebairachs for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  
 
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
 
