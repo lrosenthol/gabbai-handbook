@@ -89,7 +89,7 @@ The congregation answers:
 
 *Mi she-gemalcha tov, hu yigmalcha kol tov sela.*
 
-Some say *Migomel tov* or use *kol tov* instead of *tov*, according to their siddur.  The congregation should answer at an audible volume so that the person blessing can hear the response.
+The wording above is that of the *Kitzur Shulchan Aruch*; the *Shulchan Aruch* has *kol tov* in both places, and the *Tur* begins *asher gemalcha*. Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
 
 ::: note-sephardic
 Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]

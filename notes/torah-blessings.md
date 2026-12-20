@@ -17,3 +17,5 @@
 [^tgb9]: *Shulchan Aruch*, *Orach Chayyim* 282:1–2 (Shabbat and Yom Tov Torah-reading aliyot); *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1–2; *Sefer HaMinhagim* (Chabad), "Torah Reading".  Local usage and the congregation's rav determine special or weekday requests.
 
 [^tgb10]: *Sefer HaMinhagim* (Chabad), "Torah Reading" (the customary *Mi Shebeirach* and charity wording); *Siddur Tehilat Hashem* (Nusach Chabad), the full sick-person, family and occasion formulas.  For a specific community or doubt, follow that community's siddur and rabbi.
+
+[^tgb11]: *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).
