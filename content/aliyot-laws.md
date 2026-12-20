@@ -87,12 +87,12 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 
 <!-- Editors: no source for the gartel requirement; Kitzur 23:3, formerly cited, does not mention a gartel. -->
 
-### Looking at the Place in the Scroll
+### Looking at the Place in the Scroll {#looking-at-the-place-in-the-scroll}
 
 Before reciting the blessing, the oleh opens the scroll and looks at the place where reading will begin. He should not begin the blessing until he has located the text.[^al31]
 
 ::: note-chabad
-**Chabad custom:** The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he does the same again.  If the oleh is not wearing a tallit, then they may touch the scroll with the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
+The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  If the oleh is not wearing a tallit, then they may touch the scroll with the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
 :::
 
 ### Reciting the Blessings
@@ -113,12 +113,32 @@ The complete text and the congregation's responses are collected in [Torah Bless
 The oleh continues to hold the scroll during the reading.[^al36a] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
 
 ::: note-chabad
-**Chabad custom:** The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
+The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
 :::
+
+### After the Reading
+
+After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words) and recites the closing blessing.
+
+::: note-chabad
+The oleh does not touch the parchment with his hand.  Before the first blessing he  at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he touches the scroll with his *tzitzit* (or with the Torah's gartel), at the end where it ended and then where it began.
+:::
+
 
 ### Remaining at the Bimah {#remaining-at-the-bimah}
 
-After his portion is read, the oleh does not leave the bimah until the next oleh has come up, so that the Torah is not left on its own.  The custom is to wait until the next oleh begins his opening blessing; the scrupulous wait until the next oleh's portion has been read, and go down between one aliyah and the next.[^al34]  When he leaves, he walks back unhurriedly, not as if glad to be rid of a burden.
+After his portion is read, the oleh does not leave the bimah until the next oleh has come up, so that the Torah is not left on its own.  He should stay until the next oleh's portion has been read and his closing blessing said, and go down between one aliyah and the next, so that he does not miss any of the reading while walking back.  Some wait only until the next oleh begins his opening blessing, but the scrupulous wait until the aliyah is complete.[^al34]  When he leaves, he walks back unhurriedly, not as if glad to be rid of a burden.
+
+### When a Person Has Already Said the Torah Blessing
+
+Someone who said the Torah blessing before coming to the bimah, for example during personal prayer, does not use that blessing to avoid the public blessing.  When he is called to the Torah, he says *Asher bachar banu* again, because it is recited for the public reading.[^tgb3]
+
+Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.
+
+::: note-sephardic
+Communities commonly use the standard formula above and answer *Baruch H' ha-m'vorach l'olam va-ed*.  Some Sephardic siddurim write *eloheinu* or *Elokenu* in slightly different vocalizations, and some write *noten ha-Torah* as *notein ha-Torah*.  The meaning and structure are the same.  Use the exact nusach and version of the *H'* Name printed in the congregation's siddur.
+:::
+
 
 ## Special Situations
 

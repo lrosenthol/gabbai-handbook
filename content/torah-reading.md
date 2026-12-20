@@ -341,6 +341,12 @@ If everyone present is a Kohen, Kohanim are called one after another.  No one dr
 | Levi, no Kohen         | Yisrael or Levi, *bimkom Kohen*   | Yisrael (not a Levi)      |
 | Neither Kohen nor Levi | Yisrael, *bimkom Kohen*           | Yisrael                   |
 
+## Prayer for the Sick (Cholim)
+
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the mi'shebairachs for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  
+
+There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
+
 ## Calling the Maftir (מַפְטִיר) {#maftir}
 
 The *maftir* is the person called to the final, additional reading, who then reads (or chants) the *haftarah*/הַפְטָרָה from the Prophets.  For who may receive maftir and who customarily does, see [Laws of Maftir](#laws-of-maftir) in Annex A.
@@ -437,7 +443,7 @@ The magbi'ah then sits down holding the scroll, and the golel rolls it closed.
 NOTE: The gabbai should have the chair ready behind the magbi'ah while he is lifting.  
 
 ::: note-chabad
-**Chabad custom:** Hagbah is done after the reading, as in Ashkenazic communities, but the scroll is lifted twice: first open and then closed, so that the honour is done according to every opinion.  The magbi'ah:
+Hagbah is done after the reading, as in Ashkenazic communities, but the scroll is lifted twice: first open and then closed, so that the honour is done according to every opinion.  The magbi'ah:
 
 1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it.
 2. Presses down and lifts, opening it a little more in the air so that three columns show.

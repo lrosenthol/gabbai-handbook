@@ -41,7 +41,7 @@ The colours used below are:
 **Shabbat Chol Ha-Moed Sukkot is different.**  The maftir mentions Sukkot and ends מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*), exactly as when Yom Tov falls on Shabbat.  Each day of Sukkot has its own Musaf offerings and the full Hallel, so each day is treated as a festival in its own right.  The days of Pesach do not have this, so Pesach is not mentioned.  If the maftir uses the wrong form, he does not repeat the blessing.[^hb6]
 
 ::: note-chabad
-**Chabad custom:** On Shabbat Chol Ha-Moed Sukkot, Sukkot is not mentioned in the body of the blessing; only the closing adds *ve-Yisrael ve-ha-zemanim*, ending *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb8]
+On Shabbat Chol Ha-Moed Sukkot, Sukkot is not mentioned in the body of the blessing; only the closing adds *ve-Yisrael ve-ha-zemanim*, ending *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*.[^hb8]
 :::
 
 ::: note-sephardic

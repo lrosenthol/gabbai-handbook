@@ -11,3 +11,9 @@
 [^tgb6]: *Shulchan Aruch*, *Orach Chayyim* 219:4–5 (recitation in the presence of ten and being included in another person's blessing).
 
 [^tgb7]: *Shulchan Aruch*, *Orach Chayyim* 219:6 (delay and the three-day reminder); *Mishnah Berurah* 219:19–20.
+
+[^tgb8]: *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1 (Torah readings on Shabbat and Yom Tov and the number of olim); *Sefer HaMinhagim* (Chabad), "Torah Reading" (the customary public practice).
+
+[^tgb9]: *Shulchan Aruch*, *Orach Chayyim* 282:1–2 (Shabbat and Yom Tov Torah-reading aliyot); *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1–2; *Sefer HaMinhagim* (Chabad), "Torah Reading".  Local usage and the congregation's rav determine special or weekday requests.
+
+[^tgb10]: *Sefer HaMinhagim* (Chabad), "Torah Reading" (the customary *Mi Shebeirach* and charity wording); *Siddur Tehilat Hashem* (Nusach Chabad), the full sick-person, family and occasion formulas.  For a specific community or doubt, follow that community's siddur and rabbi.

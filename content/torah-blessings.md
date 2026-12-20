@@ -1,12 +1,18 @@
 # Torah Blessings / בִּרְכוֹת הַתּוֹרָה  {#torah-and-gomel-blessings}
 
+NOTE: For the detailed halachot of taking an aliyah, see [The Aliyah Itself ](#oleh-conduct).
+
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
 
 Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh opens or locates the scroll, holds both handles (*atzim*), and says the blessing aloud.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
-The transliterations below follow a common Ashkenazic pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
+The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
 ### Before the Reading
+
+The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin. The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should then close the Torah, and hold at least one handle if possible, before beginning the bracha. 
+
+NOTE: See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) for more details.
 
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
 
@@ -36,11 +42,9 @@ The oleh repeats the congregation's response, then continues:
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
 
-The blessing is said only after the oleh has opened the scroll and found the place where he is to begin.  He should hold at least one handle with both hands if possible.  If he said the blessing and the scroll then has to be rolled to a different place, authorities disagree whether he repeats it; the practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him.[^tgb2]
-
 ### After the Reading
 
-After the reader or ba'al korei has completed the assigned passage and the scroll has been raised and covered according to the congregation's custom, the oleh says:
+After the ba'al korei has completed reaading the assigned passage, the oleh again touches the Torah (at the closing words) with their tallit (or gartel), kisses the tallit (or gartel) and says:
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -48,17 +52,20 @@ After the reader or ba'al korei has completed the assigned passage and the scrol
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
-The oleh remains at the bimah until the next oleh has come up; the custom is to wait until he begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
+The oleh remains at the bimah until the next oleh has completed their aliyah, so as not to miss any of the reading; some wait only until the next oleh begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
 
-### When a Person Has Already Said the Torah Blessing
+## Mi'shebarachs
 
-Someone who said the Torah blessing before coming to the bimah, for example during personal prayer, does not use that blessing to avoid the public blessing.  When he is called to the Torah, he says *Asher bachar banu* again, because it is recited for the public reading.[^tgb3]
+*Mi Shebeirach* is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).[^tgb8]
 
-Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.
+### When to Say It
 
-::: note-sephardic
-Communities commonly use the standard formula above and answer *Baruch H' ha-m'vorach l'olam va-ed*.  Some Sephardic siddurim write *eloheinu* or *Elokenu* in slightly different vocalizations, and some write *noten ha-Torah* as *notein ha-Torah*.  The meaning and structure are the same.  Use the exact nusach and version of the *H'* Name printed in the congregation's siddur.
-:::
+Most congregations say a *Mi Shebeirach* for an oleh during Shabbat, Yom Tov and other public Torah readings because the Torah-reading aliyah is itself the occasion of honour.  In communities that reserve the practice for special occasions, it is still normally said for a bar or bat mitzvah, a *ḥatan* or *kallah*, a birth or a *piḳuach nefesh* request.  On Monday and Thursday, Rosh Chodesh, fast days and *Mincha* readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay or interrupt the Torah reading; arrange the name and wording before the reading begins.[^tgb9]
+
+### Family and Special Requests
+
+For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).[^tgb10]
+
 
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
 

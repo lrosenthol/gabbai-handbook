@@ -1,4 +1,4 @@
-# Bar / Bat Mitzvah / בַר מִצְוָה / בַּת מִצְוָה
+# Bar / Bat Mitzvah / בַר מִצְוָה / בַּת מִצְוָה {#mi-shebeirach-barmitzvah}
 
 ## לְבַר מִצְוָה (for a Bar Mitzvah)
 
