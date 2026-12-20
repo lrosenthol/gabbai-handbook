@@ -29,3 +29,9 @@
 [^kd15]: *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
 
 [^kd10]: *Mishnah Berurah* 292:4.
+
+[^kd16]: *Siddur Edot HaMizrach*, weekday *Shacharit*: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+
+[^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday *Shacharit*, the Kaddishim after *Korbanot*, after *Uva Letziyon* and after *Aleinu*.  Hebrew text via Sefaria, CC-BY.
+
+[^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (many may say Kaddish together; one who says it quietly with others who say it aloud finishes with them, so that the congregation's *amen* answers all of them).

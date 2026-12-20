@@ -6,6 +6,18 @@ Said by the *shaliach tzibbur* to mark a transition within the service: before *
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
 :::
 
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
+
+::: note-sephardic
+**Nusach Sefard and Edot HaMizrach:** in *Nusach Sefard* (the Chassidic siddur) the opening paragraph adds the words also said by Chabad: וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ.  The rest follows the text below.[^kd17]
+
+In *Edot HaMizrach* (the Sephardic and Mizrachi siddur) the opening paragraph reads:[^kd16]
+
+בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
+
+The congregation also answers אָמֵן after וִיקָרֵב מְשִׁיחֵהּ, and after שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא it answers אָמֵן, not בְּרִיךְ הוּא.  Spelling and vocalization differ slightly elsewhere; read from the congregation's siddur.
+:::
+
 **At the Torah reading**, the order depends on the day:
 
 - **Shabbat and Yom Tov morning:** half-Kaddish is said after the last required aliyah and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^kd7]  With one scroll, the maftir is read from the same scroll and hagbah and gelilah follow the maftir.  With a second scroll, half-Kaddish is said with both scrolls on the bimah, then hagbah and gelilah of the first scroll, then the maftir.[^kd8]
