@@ -74,6 +74,8 @@
 
 [^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).
 
+[^al35]: *Shulchan Aruch*, *Orach Chayyim* 139:8 (one who has already said the Torah blessing and is then called says *Asher bachar banu* again) and 139:9 (the converse).
+
 [^al36]: *Shulchan Aruch*, *Orach Chayyim* 139:11 (he holds the scroll during the blessing); *Mishnah Berurah* 139:35 (that is, he holds the handles; some hold the parchment itself through a cloth); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not hold a bare Torah scroll).
 
 [^al36a]: *Mishnah Berurah* 139:35, citing the *Bach* and *Taz*.
