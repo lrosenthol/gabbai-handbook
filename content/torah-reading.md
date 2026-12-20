@@ -378,7 +378,7 @@ At some point during the reading, the gabbai (or sometimes the rabbi) will read 
 
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
 
-Say them after the reading, before *Ashrei*.  Some congregations have the chazzan hold the scroll after *Ashrei* and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
+NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 
 ## Calling the Maftir (מַפְטִיר) {#maftir}
 
