@@ -45,7 +45,7 @@ The colours used below are:
 :::
 
 ::: note-sephardic
-**Sephardic custom:** Sephardic communities are divided on Shabbat Chol Ha-Moed Sukkot.  Some, following the *Birkei Yosef*, use the regular Shabbat form and end *mekadesh ha-Shabbat*, as on Shabbat Chol Ha-Moed Pesach.  Others (for example Izmir, Constantinople, Livorno and Baghdad) mention Sukkot and end *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*, as Ashkenazim do.  Follow the established custom of the congregation.[^hb7]
+Sephardic communities are divided on Shabbat Chol Ha-Moed Sukkot.  Some, following the *Birkei Yosef*, use the regular Shabbat form and end *mekadesh ha-Shabbat*, as on Shabbat Chol Ha-Moed Pesach.  Others (for example Izmir, Constantinople, Livorno and Baghdad) mention Sukkot and end *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*, as Ashkenazim do.  Follow the established custom of the congregation.[^hb7]
 :::
 
 ::: note
@@ -77,7 +77,7 @@ On a public fast day (Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asa
 A public fast that would fall on Shabbat is moved to a weekday (for example, Tisha B'Av is postponed to Sunday, and Ta'anit Esther is brought forward to Thursday), so the same rule applies.  The only fast whose haftarah can be read on Shabbat is Yom Kippur (below).
 
 ::: note-sephardic
-**Sephardic custom:** The Sephardic custom is not to read a haftarah at *Mincha* on an ordinary fast day (see [When There Is a Maftir](#when-there-is-a-maftir) in the *Torah Reading* chapter), so these blessings are said only on Tisha B'Av.  Follow the established custom of the congregation.
+The Sephardic custom is not to read a haftarah at *Mincha* on an ordinary fast day (see [When There Is a Maftir](#when-there-is-a-maftir) in the *Torah Reading* chapter), so these blessings are said only on Tisha B'Av.  Follow the established custom of the congregation.
 :::
 
 ### Yom Kippur Mincha
@@ -150,5 +150,5 @@ haftarah-blessings/yom-kippur-shabbat.md
 The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* differ in small details.  For example, some omit *ve-rachaman* (וְרַחֲמָן) in the first blessing after the haftarah, and some add *malkenu* (מַלְכֵּנוּ) in *u-devarcha emet* on Rosh Hashanah and Yom Kippur.  None of these changes the form required for the day.  If the congregation uses a particular siddur, the maftir should follow its wording.
 
 ::: note-sephardic
-**Sephardic custom:** Sephardic siddurim have the same structure (one blessing before, three after, and a fourth that mentions the day), with small differences in wording.  Use the congregation's siddur.
+Sephardic siddurim have the same structure (one blessing before, three after, and a fourth that mentions the day), with small differences in wording.  Use the congregation's siddur.
 :::

@@ -57,7 +57,7 @@ Someone who said the Torah blessing before coming to the bimah, for example duri
 Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.
 
 ::: note-sephardic
-**Sephardic custom:** Communities commonly use the standard formula above and answer *Baruch H' ha-m'vorach l'olam va-ed*.  Some Sephardic siddurim write *eloheinu* or *Elokenu* in slightly different vocalizations, and some write *noten ha-Torah* as *notein ha-Torah*.  The meaning and structure are the same.  Use the exact nusach and version of the *H'* Name printed in the congregation's siddur.
+Communities commonly use the standard formula above and answer *Baruch H' ha-m'vorach l'olam va-ed*.  Some Sephardic siddurim write *eloheinu* or *Elokenu* in slightly different vocalizations, and some write *noten ha-Torah* as *notein ha-Torah*.  The meaning and structure are the same.  Use the exact nusach and version of the *H'* Name printed in the congregation's siddur.
 :::
 
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
@@ -85,7 +85,7 @@ The congregation answers:
 Some say *Migomel tov* or use *kol tov* instead of *tov*, according to their siddur.  The congregation should answer at an audible volume so that the person blessing can hear the response.
 
 ::: note-sephardic
-**Sephardic custom:** Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]
+Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]
 :::
 
 If several people are saying *Gomel*, each may say it after his own aliyah, or the congregation may arrange for them to be called together.  If one person recited *Gomel* and another heard and intended to discharge his obligation, the latter may be covered if he also answered *Amen* or, according to some authorities, without *Amen*; consult the rabbi for a mixed or unusual situation.[^tgb6]

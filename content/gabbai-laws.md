@@ -73,7 +73,7 @@ In many communities aliyot are sold or auctioned, particularly on Yom Tov. The g
 :::
 
 ::: note-sephardic
-**Sephardic custom:** Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChayyim* records that where the honours are sold for charity, the buyer may call whom he wishes, provided each is honoured properly so that no dispute results.[^gb15]
+Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChaim* records that where the honours are sold for charity, the buyer may call whom he wishes, provided each is honoured properly so that no dispute results.[^gb15]
 
 <!-- Editors: needs a rabbi's review.  No source yet for "widely practiced" or "on Yom Tov". -->
 :::
