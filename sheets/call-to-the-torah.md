@@ -1,0 +1,78 @@
+<!--
+Editors: the texts on this sheet are copied from "Calling an Oleh" in
+content/torah-reading.md, which has the sources.  Keep the two in step.
+-->
+
+# Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
+
+## Opening
+
+### Weekdays
+
+::: prayer
+וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵינוּ בִּזְמַן קָרוֹב וְיָחוֹן פְּלֵיטָתֵנוּ וּפְלֵיטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְחֶסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן.
+
+הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
+:::
+
+*Ve-tigaleh ve-teraeh malkhuto aleinu bi-zman karov ve-yachon pleitateinu u-fleitat amo Beit Yisrael le-chen u-le-chesed u-le-rachamim u-li-ratzon ve-nomar Amen. Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
+
+Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
+
+### Shabbat Morning and Festivals
+
+::: prayer-shabbat
+וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
+
+הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
+:::
+
+*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen. Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
+
+Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
+
+## Calling the Oleh
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
+:::
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי
+:::
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
+:::
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] מַפְטִיר
+:::
+
+A Kohen or Levi called for a later aliyah or maftir: add *ha-Kohen* or *ha-Levi* after his name.
+
+No Kohen present:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
+:::
+
+No Levi present (the same Kohen is called again):
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
+:::
+
+## After the Call
+
+The gabbai:
+
+::: prayer
+בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
+:::
+
+The congregation:
+
+::: prayer
+וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
+:::

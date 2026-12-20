@@ -21,6 +21,17 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Simchat Torah**
 - **Annex A: Laws of Aliyot** and **Annex B: Laws of the Gabbai**
 
+## Gabbai Bimah Sheets
+
+A second publication, *Gabbai Bimah Sheets*, is built by the same pipeline:
+large-type reference sheets for the gabbai to keep on the bimah.  Its settings
+are in `sheets.yaml` and its sources in `sheets/`.  It has a cover, a table of
+contents and these sheets:
+
+- **Call to the Torah** — the opening for weekdays, Shabbat and festivals, the
+  call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), and the
+  response after the call
+
 ## Features
 
 - Hebrew and English written naturally in the same Markdown files, with
@@ -56,15 +67,18 @@ make check     # verify pandoc, typst, python and pyyaml are installed
 ## Building
 
 ```bash
-make all       # lint, then full build → "Gabbai's Handbook.pdf"
-make draft     # build marked as a draft (same as `make DRAFT=1`)
-make lint      # check maqaf and divine-name spelling in content/ and notes/
-make clean     # remove build/ and the output PDF
+make all       # lint, then build both publications
+make handbook  # lint, then build "Gabbai's Handbook.pdf" only
+make sheets    # lint, then build "Gabbai Bimah Sheets.pdf" only
+make draft     # build both marked as drafts (same as `make DRAFT=1`)
+make sheets-draft  # build the bimah sheets as a draft (`make sheets DRAFT=1`)
+make lint      # check maqaf and divine-name spelling in content/, notes/ and sheets/
+make clean     # remove build/ and the output PDFs
 make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
 
 The build is driven by `scripts/build.py` (`python3 scripts/build.py [--draft]
-[project.yaml]`). It reads `project.yaml`, combines and preprocesses the
+[project.yaml | sheets.yaml]`). It reads the project file, combines and preprocesses the
 Markdown, runs Pandoc with the Typst template and the `typst_filter.py` filter,
 and compiles the result with Typst. The Makefile also rebuilds when the draft
 setting or the build date changes, since the cover shows the issue date.
@@ -77,6 +91,7 @@ content/          Markdown sources; subfolders become chapters
 notes/            Citation text, one file per chapter ([^id]: …)
 images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
+sheets/           Markdown sources of the Gabbai Bimah Sheets
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
 scripts/
   build.py              build driver
@@ -84,7 +99,8 @@ scripts/
   typst_filter.py       Pandoc filter for layout classes and admonitions
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
-project.yaml      Publication metadata, typography, layout, content order
+project.yaml      Handbook metadata, typography, layout, content order
+sheets.yaml       The same for the Gabbai Bimah Sheets
 ```
 
 ## Customizing
@@ -92,7 +108,9 @@ project.yaml      Publication metadata, typography, layout, content order
 Edit `project.yaml` to change the title, Hebrew title, subtitle, author, dates,
 draft flag, fonts, sizes, paper, margins and the order of content. A
 `folder:` entry becomes a chapter; `{file: name, level: 3}` nests a file one
-level deeper.
+level deeper.  `sheets.yaml` does the same for the bimah sheets; its `paths:`
+block points the build at `sheets/` (content), `sheets/notes/` (citations) and
+`build/sheets/` instead of the defaults `content/`, `notes/` and `build/`.
 
 To pull another Markdown file into a content file, list its path (relative to
 the including file) in an `include` block:
