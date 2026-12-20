@@ -1,4 +1,4 @@
-# New Resident / Member / תוֹשָׁב חָדָשׁ
+# New Resident / Member / תוֹשָׁב חָדָשׁ {#mi-shebeirach-new-member}
 
 
 ::: prayer

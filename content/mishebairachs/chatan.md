@@ -1,4 +1,4 @@
-# Groom /  חָתָן
+# Groom /  חָתָן {#mi-shebeirach-chatan}
 
 ## לַחָתָן לִפְנֵי חֲתוּנָּתוֹ (for a groom before his wedding)
 

@@ -45,7 +45,7 @@ project.yaml  ──►  scripts/build.py
 
 **`notes/`** holds the text of every citation, one file per chapter
 (`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
-ordinary Markdown note definitions: `[^id]: Shulchan Aruch, *Orach Chayyim* 135:1.`
+ordinary Markdown note definitions: `[^id]: *Shulchan Aruch*, *Orach Chayyim* 135:1.`
 Content files only mark where a note goes, with `[^id]`. `build.py` loads all
 of `notes/` (so which file a note is in does not affect the build) and appends
 the definition of every note the text uses. It fails if a reference has no
@@ -198,6 +198,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
 - Keep `content/00-introduction.md` up to date. Its "How to Use This Handbook" section describes every chapter and annex (with a link to each chapter's anchor), the colour coding of prayer blocks, the Chabad/Sephardic note boxes and where the notes are printed. When a change adds, removes, renames or reorders a chapter or a major section, adds a prayer colour or box style, or changes the `notes:` style or placement in `project.yaml`, update the introduction in the same change.
 - Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`). `make lint` checks `notes/` too.
+- Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
 ## Researching and sourcing content
 
@@ -206,7 +207,7 @@ references rather than relying on memory. Hebrew liturgical text in particular
 must be copied from a reliable source, never reconstructed.
 
 - **[Sefaria](https://www.sefaria.org/)**: the main source for primary texts:
-  Tanakh, Talmud, Mishnah Berurah, Shulchan Aruch, Kitzur Shulchan Aruch,
+  Tanakh, Talmud, *Mishnah Berurah*, *Shulchan Aruch*, *Kitzur Shulchan Aruch*,
   siddurim and commentaries, in Hebrew with English translations. Use it to
   check citations (e.g. `Shulchan Aruch, Orach Chayim 135–149` for Torah reading
   laws) and to get exact Hebrew wording. Its public API returns text as JSON,
@@ -219,15 +220,15 @@ must be copied from a reliable source, never reconstructed.
 - **[Chabadpedia](https://chabadpedia.com)**: a wiki of Chabad customs
   (minhagim), practice and Chabad literature. Use it to look up a specific
   Chabad custom and to find the primary source it rests on (e.g. the Alter
-  Rebbe's Shulchan Aruch or the Rebbe's *Hayom Yom*). It is a wiki, so verify
+  Rebbe's *Shulchan Aruch* or the Rebbe's *Hayom Yom*). It is a wiki, so verify
   claims against the cited source before relying on them, and label the
   result as Chabad custom. Check its Terms of Use before copying any text;
   paraphrase by default.
 - **[Shulchan Aruch HaRav](https://shulchanaruchharav.com/)**: Rabbi Yaakov
   Goldstein's English summaries of halacha according to the Alter Rebbe's
-  Shulchan Aruch, with Chabad custom noted and sources in the footnotes. Use it
+  *Shulchan Aruch*, with Chabad custom noted and sources in the footnotes. Use it
   to find the Chabad ruling and practice on a question and the source it rests
-  on; cite that primary source (e.g. Shulchan Aruch HaRav, *Orach Chayim*
+  on; cite that primary source (e.g. *Shulchan Aruch HaRav*, *Orach Chayyim*
   282:1), not the site. The content is copyrighted, so paraphrase it.
 - **[Sefer HaMinhagim](https://www.chabad.org/library/article_cdo/aid/4125811/jewish/Sefer-HaMinhagim.htm)**:
   the standard compilation of Chabad customs, in English on Chabad.org,
@@ -246,10 +247,10 @@ Guidelines:
 - Cite the primary source (book, siman, se'if) where it helps the gabbai, as a
   note in `notes/` (see above). Don't cite a website as the authority.
   *Sefer HaMinhagim* has no siman or se'if, so cite it by title and section
-  (`[^tr12]: *Sefer HaMinhagim*, "Torah Reading".`); cite Shulchan Aruch HaRav
-  by siman and se'if (`[^al3]: Shulchan Aruch HaRav, *Orach Chayim* 282:1.`).
+  (`[^tr12]: *Sefer HaMinhagim*, "Torah Reading".`); cite *Shulchan Aruch HaRav*
+  by siman and se'if (`[^al3]: *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1.`).
 - When sources disagree on a Chabad custom, prefer *Sefer HaMinhagim*, then
-  Shulchan Aruch HaRav, and finally Chabadpedia (a wiki, so a last resort).
+  *Shulchan Aruch HaRav*, and finally Chabadpedia (a wiki, so a last resort).
 - Check the licence before copying a translation. Many Sefaria and OpenSiddur
   texts are CC-BY or CC-BY-SA and need attribution. Chabad.org content is
   copyrighted, so paraphrase it rather than copying it.

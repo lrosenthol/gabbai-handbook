@@ -40,6 +40,10 @@ The gabbai must ensure that aliyot are distributed with proper dignity. He must 
 
 The gabbai follows the reading and corrects the reader (*ba'al korei*) when a significant error occurs; see [Correcting Errors](#correcting-errors).
 
+::: note-chabad
+The Rebbeim were particular about who reads the Torah in public, especially that the reader pronounce every word precisely and render the cantillation faithfully.  Members of the congregation should follow the reading in a *Chumash*.[^gb6a]
+:::
+
 ### Responsibility for the Torah Scroll
 
 The gabbai is responsible for the honour and safety of the Torah scroll during the service. He should ensure:
@@ -69,11 +73,11 @@ At the same time, the gabbai has discretion to maintain communal peace (*shalom 
 In many communities aliyot are sold or auctioned, particularly on Yom Tov. The gabbai oversees this process. Funds raised typically go to the synagogue or to charity. The gabbai must ensure that the sale does not disturb the dignity of the service.[^gb13]
 
 ::: note-chabad
-**Chabad custom:** The practice of selling aliyot through public auction on Yom Tov is not the Chabad custom. Aliyot are distributed by the gabbai according to communal need and priority, without a public sale. Pledges (*neder*) made at the Torah are still recorded and donated.[^gb14]
+The practice of selling aliyot through public auction on Yom Tov is not the Chabad custom. Aliyot are distributed by the gabbai according to communal need and priority, without a public sale. Pledges (*neder*) made at the Torah are still recorded and donated.[^gb14]
 :::
 
 ::: note-sephardic
-**Sephardic custom:** Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChayyim* records that where the honours are sold for charity, the buyer may call whom he wishes, provided each is honoured properly so that no dispute results.[^gb15]
+Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *Kaf HaChaim* records that where the honours are sold for charity, the buyer may call whom he wishes, provided each is honoured properly so that no dispute results.[^gb15]
 
 <!-- Editors: needs a rabbi's review.  No source yet for "widely practiced" or "on Yom Tov". -->
 :::
@@ -95,7 +99,7 @@ A gabbai who stands at the bimah to call the olim should remain standing with th
 The gabbai must pay attention to the reading — both to correct errors and to follow the text. Conversing during the Torah reading is prohibited for all congregants, and the gabbai sets an example.[^gb19]
 
 ::: note-chabad
-**Chabad custom:** It is specifically noted in Chabad practice that the gabbai should not speak at all during the Torah reading, even in whispers. Any communication with the oleh or the ba'al korei should be done by gesture or written note if possible.[^gb20]
+It is specifically noted in Chabad practice that the gabbai should not speak at all during the Torah reading, even in whispers. Any communication with the oleh or the ba'al korei should be done by gesture or written note if possible.[^gb20]
 :::
 
 ### Receiving an Aliyah

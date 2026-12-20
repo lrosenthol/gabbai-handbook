@@ -1,4 +1,4 @@
-# Synagogue Board / וַעַד בֵּית הַכְּנֶסֶת
+# Synagogue Board / וַעַד בֵּית הַכְּנֶסֶת {#mi-shebeirach-vaad}
 
 ## לְוַעַד יוֹצֵא (for the outgoing board)
 
