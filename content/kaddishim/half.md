@@ -9,13 +9,13 @@ Said by the *shaliach tzibbur* to mark a transition within the service: before *
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
 ::: note-sephardic
-**Nusach Sefard and Edot HaMizrach:** in *Nusach Sefard* (the Chassidic siddur) the opening paragraph adds the words also said by Chabad: וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ.  The rest follows the text below.[^kd17]
+**Nusach Sefard and Edot HaMizrach:**
 
-In *Edot HaMizrach* (the Sephardic and Mizrachi siddur) the opening paragraph reads:[^kd16]
+```{.include}
+sephardic-opening.md
+```
 
-בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
-
-The congregation also answers אָמֵן after וִיקָרֵב מְשִׁיחֵהּ, and after שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא it answers אָמֵן, not בְּרִיךְ הוּא.  Spelling and vocalization differ slightly elsewhere; read from the congregation's siddur.
+In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra*.[^kd16]
 :::
 
 **At the Torah reading**, the order depends on the day:

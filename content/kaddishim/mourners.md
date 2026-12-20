@@ -12,13 +12,11 @@ Said by mourners and by those observing a *yahrzeit*, mainly after *Aleinu* and 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
 ::: note-sephardic
-**Nusach Sefard and Edot HaMizrach:** in *Nusach Sefard* (the Chassidic siddur) the opening paragraph adds the words also said by Chabad: וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ.  The rest follows the text below.[^kd17]
+**Nusach Sefard and Edot HaMizrach:**
 
-In *Edot HaMizrach* (the Sephardic and Mizrachi siddur) the opening paragraph reads:[^kd16]
-
-בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
-
-The congregation also answers אָמֵן after וִיקָרֵב מְשִׁיחֵהּ, and after שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא it answers אָמֵן, not בְּרִיךְ הוּא.  Spelling and vocalization differ slightly elsewhere; read from the congregation's siddur.
+```{.include}
+sephardic-opening.md
+```
 
 The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 
@@ -26,7 +24,8 @@ The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 
 עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
 
-**Who says it:** the limits above on who may say Mourner's Kaddish come from the Rema, and so are Ashkenazic.  The *Kaf HaChaim* records the Sephardic custom that several people, three or four, say Kaddish together as one, and that anyone who wishes may join them.[^kd18]
+**Who says it:** the priority and permission rules above come from the Rema.  The only Sephardic source cited here is the *Kaf HaChaim*, which records the Sephardic custom that three or four mourners say Kaddish together as one, and that anyone else who wishes may join them.[^kd18]  This handbook cites no Sephardic source on who qualifies as a mourner (for example, a relative other than a parent, or for how many months); follow the practice of the congregation and its rabbi.
+
 :::
 
 ::: prayer

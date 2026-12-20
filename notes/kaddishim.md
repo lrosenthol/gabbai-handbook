@@ -30,8 +30,8 @@
 
 [^kd10]: *Mishnah Berurah* 292:4.
 
-[^kd16]: *Siddur Edot HaMizrach*, weekday *Shacharit*: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+[^kd16]: *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday *Shacharit*: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
 
-[^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday *Shacharit*, the Kaddishim after *Korbanot*, after *Uva Letziyon* and after *Aleinu*.  Hebrew text via Sefaria, CC-BY.
+[^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday *Shacharit*: *Uva Letziyon* (full Kaddish, including the *Titkabal* line), *Kaveh* (Rabbis' Kaddish) and *Aleinu* (Mourner's Kaddish).  Sefaria labels this siddur *Siddur Sefard*.  Hebrew text via Sefaria, CC-BY.
 
-[^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (many may say Kaddish together; one who says it quietly with others who say it aloud finishes with them, so that the congregation's *amen* answers all of them).
+[^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim, all of whom wish to say Kaddish, may do so even if fewer than ten; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.
