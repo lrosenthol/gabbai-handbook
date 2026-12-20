@@ -206,11 +206,11 @@
 
 [^trcv3]: Rema, *Orach Chayyim* 139:5 (in Ashkenazic lands the scroll is rolled closed between olim, "and that is the main practice"); *Mishnah Berurah* 139:21, citing the *Taz* (where it is rolled closed, no cover is needed); *Aruch HaShulchan* 139:16.
 
-[^trcv4]: *Shulchan Aruch*, *Orach Chayyim* 139:5; *Kaf HaChaim* 139:32–33 (most places spread a mappah over the open scroll between olim; some also roll it closed; a scroll in a *tik* is closed between the last aliyah and maftir).
+[^trcv4]: *Shulchan Aruch*, *Orach Chayyim* 139:5; *Kaf HaChaim* 139:32–33 (most places spread a *mappah* over the open scroll between olim; the cloth is spread before the closing blessing, and on the view of the *Shaar HaKavanot* before the opening blessing too; where wooden cases (*tik*) are used, the case is closed between the last aliyah and maftir). The practice of both rolling closed and covering is reported there, citing the *Taz*, as needless effort.
 
-[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (cover the scroll during the kaddish after the reading); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as singing for a *chatan* or a long *Mi Shebeirach*); *Kaf HaChaim* 139:33, citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
+[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (se'if katan 6, on *Shulchan Aruch* 139:5; cover the scroll during the kaddish before maftir); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as a long *Mi Shebeirach*); *Kaf HaChaim* 139:33 (including singing for a *chatan*), citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
 
-[^trcv6]: *Mishnah Berurah* 284:15, citing the *Pri Megadim*.
+[^trcv6]: *Mishnah Berurah* 284:15 (closing portion; the *Pri Megadim* is cited after the sentence on the custom).
 
 [^tr39]: *Daat Siddur Ashkenaz*, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 

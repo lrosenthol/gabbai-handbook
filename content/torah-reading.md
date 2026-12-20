@@ -351,17 +351,17 @@ A Torah scroll should not lie open while no one is reading from it: it is no hon
 
 ### Between Aliyot
 
-After his portion has been read, the oleh rolls the scroll closed and then says the closing blessing.[^trcv2]  In Ashkenazic communities the scroll stays closed until the next oleh opens it to find where his reading begins; the Rema calls this the main practice.  A scroll that is rolled closed does not also need to be covered between one oleh and the next.[^trcv3]
+After his portion has been read, the oleh rolls the scroll closed and then says the closing blessing.[^trcv2]  In Ashkenazic communities the scroll stays closed until the next oleh opens it to find where his reading begins; the Rema calls this the main practice.  A scroll that is rolled closed does not also need to be covered between one oleh and the next.  Some also cover a scroll that is already rolled closed, but this is not needed.[^trcv3]
 
 ::: note-sephardic
-The *Shulchan Aruch* records the custom of leaving the scroll open and covering the writing with a cloth between one oleh and the next.  This is the practice in most Sephardic communities: the mappah is spread over the open scroll instead of rolling it closed.  Some communities both roll the scroll closed and cover it.  Where the scroll stands in a wooden case (*tik*), the case is closed between the last aliyah and maftir.[^trcv4]
+The *Shulchan Aruch* records the custom of leaving the scroll open and covering the writing with a cloth between one oleh and the next.  Most Sephardic communities follow it: the *mappah* (a cloth) is spread over the open scroll instead of rolling it closed.  The cloth is spread before the oleh says the closing blessing; some also spread it before the opening blessing.  Where the scroll stands in a wooden case (*tik*), the case is closed between the last aliyah and maftir.[^trcv4]
 :::
 
 ### During a Pause in the Reading
 
 Whenever the reading stops for some time, the scroll is covered (with its mappah or a cloth), even if it is already rolled closed.  This includes:[^trcv5]
 
-- the kaddish after the reading;
+- the half-kaddish before maftir (the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
 - a long *Mi Shebeirach*, or a series of them (for the olim, for the sick, after a birth);
 - singing for a *chatan* or a bar mitzvah;
 - any other long pause at the bimah.
@@ -374,11 +374,11 @@ The gabbai makes sure that:
 
 ## Prayer for the Sick (Cholim)
 
-At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  Cover the scroll while they are said (see [Covering the Scroll Between Readings](#covering-the-scroll)).
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll Between Readings](#covering-the-scroll)).
 
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
 
-Say them during the reading itself.  Some congregations have the chazzan hold the scroll after *Ashrei* and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
+Say them after the reading, before *Ashrei*.  Some congregations have the chazzan hold the scroll after *Ashrei* and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 
 ## Calling the Maftir (מַפְטִיר) {#maftir}
 

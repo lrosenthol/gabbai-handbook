@@ -122,7 +122,7 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 
 ### After the Reading
 
-After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words), rolls the scroll closed and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
+After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words), rolls the scroll closed (in Ashkenazic practice; Sephardim leave it open and spread a cloth over it) and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
