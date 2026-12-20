@@ -4,13 +4,13 @@ NOTE: For the detailed halachot of taking an aliyah (approaching, locating and h
 
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
 
-Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh opens and locates the scroll, holds both handles (*atzei chayyim* / *atzim*), and says the blessing aloud.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
+Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding the handles of the scroll.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
 The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
 ### Before the Reading
 
-The oleh (or *ba'al korei*) opens the scroll and locates the place where the reading will begin.[^tgb2]  In common practice, he touches that place with his *tallit* (or the *gartel*/cloth if not wearing one) and kisses it, without touching the bare parchment, then holds both handles (or closes the scroll first, according to community custom) before beginning the blessing.
+The oleh (or *ba'al korei*) opens the scroll and locates the place where the reading will begin.[^tgb2]  For how he marks the place and which way he faces, see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
 
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
 
@@ -42,7 +42,7 @@ The oleh repeats the congregation's response, then continues:
 
 ### After the Reading
 
-After the *ba'al korei* finishes reading the assigned passage, the oleh again kisses the Torah at the closing words (touching it with his *tallit* or *gartel*/cloth) and says:
+After the *ba'al korei* finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -50,11 +50,7 @@ After the *ba'al korei* finishes reading the assigned passage, the oleh again ki
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
-The oleh remains at the bimah until the next oleh begins or finishes his aliyah, according to community custom (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
-
-::: note-sephardic
-Communities commonly use the standard formula above and answer *Baruch H' ha-m'vorach l'olam va-ed*.  Some Sephardic siddurim write *eloheinu* or *Elokenu* in slightly different vocalizations, and some write *noten ha-Torah* as *notein ha-Torah*.  The meaning and structure are the same.  Use the exact nusach and version of the *H'* Name printed in the congregation's siddur.
-:::
+He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-at-the-bimah).
 
 ## Mi Shebeirach {#mi-shebeirach-at-the-reading}
 

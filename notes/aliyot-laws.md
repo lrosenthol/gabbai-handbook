@@ -62,9 +62,15 @@
 
 [^al31]: *Shulchan Aruch*, *Orach Chayyim* 139:4.
 
+[^al31c]: Rema, *Orach Chayyim* 139:4, citing the *Kol Bo* (so that he not appear to be blessing from the Torah); he turns his face to his left.  *Sefer HaMinhagim* (Chabad) has the oleh turn slightly to the right; see the Chabad note below.
+
+[^al31d]: Custom rather than a ruling of the *Shulchan Aruch*, which says only that he opens the scroll and finds the place (139:4); on not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
+
 [^al31a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the older custom of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
 [^al31b]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35.
+
+[^al36e]: *Mishnah Berurah* 139:35 (kissing the scroll after the reading); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not touch a bare scroll).
 
 [^al32]: *Shulchan Aruch*, *Orach Chayyim* 139:6–7.
 

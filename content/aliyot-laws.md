@@ -93,7 +93,7 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 
 ### Looking at the Place in the Scroll {#looking-at-the-place-in-the-scroll}
 
-Before reciting the blessing, the oleh (or *ba'al korei*) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  In common practice, he touches the beginning of the passage with his *tallit* (or *gartel* or cloth) and kisses it, without touching the bare parchment.
+Before reciting the blessing, the oleh (or *ba'al korei*) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  While saying the first blessing he turns his face to the side, so that it does not look as though he is reading the blessing from the Torah; the Rema adds that this is to his left.[^al31c]  Custom varies as to how he marks the place: a widespread practice is to touch it with the *tallit* (or *gartel* or cloth) and kiss that cloth, never touching the bare parchment.[^al31d]
 
 ::: note-chabad
 The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (cloth), as is commonly done elsewhere.
@@ -101,7 +101,7 @@ The oleh takes hold of the handles with his tallit and opens the scroll.  He doe
 
 ### Reciting the Blessings
 
-The oleh holds the two handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
+The oleh holds the handles (*atzei chayyim*) of the scroll during the blessings. He should not hold the parchment itself with bare hands.[^al36]
 
 The oleh recites the blessing before the reading (*brachah rishonah*) and the blessing after the reading (*brachah achronah*). He must recite them aloud, and the congregation responds *Amen*.[^al32]
 
@@ -118,9 +118,9 @@ The oleh continues to hold the scroll during the reading.[^al36a] He reads along
 The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
 :::
 
-### After the Reading
+### After the Reading {#oleh-after-the-reading}
 
-After the *ba'al korei* has completed the assigned passage, the oleh again kisses the Torah at the closing words (touching the text with his *tallit* or *gartel*/cloth) and recites the closing blessing.
+After the *ba'al korei* has completed the assigned passage, the oleh marks the closing words in the same way, touching them with his *tallit* (or *gartel*/cloth) and kissing that cloth, not the parchment,[^al36e] and recites the closing blessing.
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
@@ -139,7 +139,7 @@ Chabad custom follows the stricter practice: the oleh waits on the bimah until t
 
 Someone who said the Torah blessing before coming to the bimah, for example during personal prayer, does not use that blessing to avoid the public blessing.  When he is called to the Torah, he says *Asher bachar banu* again, because it is recited for the public reading.[^al35]
 
-Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.
+Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.[^al35]
 
 
 ## Special Situations
