@@ -120,7 +120,7 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 
 ### After the Reading {#oleh-after-the-reading}
 
-After the *ba'al korei* has completed the assigned passage, the oleh marks the closing words in the same way, touching them with his *tallit* (or *gartel*/cloth) and kissing that cloth, not the parchment,[^al36e] and recites the closing blessing.
+After the *ba'al korei* has completed the assigned passage, the oleh marks the closing words in the same way, touching them with his *tallit* (or *gartel*/cloth) and kissing it, not the parchment,[^al36e] and recites the closing blessing.
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
