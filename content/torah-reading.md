@@ -486,29 +486,29 @@ NOTE: Weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-Moed 
 
 All the scrolls for the day are taken out of the ark together, so that the congregation does not have to stand a second time.  The second scroll is held until the first reading is over.[^tr37a]  The person given the honour of taking out the first scroll hands it to the chazzan, who holds it in his right arm and carries it to the bimah.  Whoever takes out the second scroll (and the third, on a day with three) walks behind the chazzan to the bimah.[^tr37b]  There he hands it to someone who holds it until it is needed.  That person should be an adult who understands the honour, not a young boy.  He should stand a little to the side, so that he is not holding the scroll behind the readers.[^tr37c]
 
-Before the service, the gabbai should:
+Before the service, the gabbai (or someone else from the congregation whom he asks) should:
 
 1. Give the honour of taking out each scroll, and tell each person which scroll is his (first, second or third, as marked).
-2. Choose who will hold the second (and third) scroll at the bimah, and tell him where to stand.
+2. Choose who will hold the second scroll at the bimah and, on a day with three scrolls, who will hold the third, and tell each where to stand.  With three scrolls, the second and third scrolls are held at the bimah by two different people, since the third is not needed until after the second has been read.
 
 If the second scroll was forgotten in the ark, it is not taken out in the middle of the first reading.  It is brought out once the first reading is finished.[^tr37d]
 
 ### Order with two scrolls
 
 1. The main aliyot are read from the first scroll.
-2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
+2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]  **With three scrolls**, the order from here on is different (kaddish is not said yet); follow [Order with three scrolls](#order-three-scrolls) below instead of steps 3 to 5.
 3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36a]
 4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 5. Maftir (or the extra reading) is read from the second scroll.
 6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [After the Maftir Reading](#after-maftir)).
 
-### Order with three scrolls
+### Order with three scrolls {#order-three-scrolls}
 
 1. The main aliyot are read from the first scroll.
-2. The second scroll is placed on the bimah.  **No kaddish is said yet.**
+2. The second scroll, held at the bimah since the scrolls were taken out, is placed on the bimah.  **No kaddish is said yet.**
 3. Hagbah and gelilah of the first scroll.
 4. The next aliyah is read from the second scroll.
-5. The third scroll is placed on the bimah next to the second, and half-kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
+5. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second, and half-kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
 6. Hagbah and gelilah of the second scroll.
 7. Maftir is read from the third scroll.
 8. Hagbah and gelilah of the third scroll.  Then the haftarah.
