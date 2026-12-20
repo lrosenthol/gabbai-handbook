@@ -482,10 +482,21 @@ NOTE: Weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-Moed 
 
 **Prepare every scroll before the service.**  Each scroll should be rolled to its reading ahead of time, and it should be clearly marked which scroll is first, second and third.  The gabbai should check this before the service, since a wrong scroll means rolling in front of the congregation.  He should also tell each magbi'ah and golel *before the service* which scroll is theirs.  This helps the reading go smoothly.
 
+### Taking the Scrolls Out {#taking-scrolls-out}
+
+All the scrolls for the day are taken out of the ark together, so that the congregation does not have to stand a second time.  The second scroll is held until the first reading is over.[^tr37a]  The person given the honour of taking out the first scroll hands it to the chazzan, who holds it in his right arm and carries it to the bimah.  Whoever takes out the second scroll (and the third, on a day with three) walks behind the chazzan to the bimah.[^tr37b]  There he hands it to someone who holds it until it is needed.  That person should be an adult who understands the honour, not a young boy.  He should stand a little to the side, so that he is not holding the scroll behind the readers.[^tr37c]
+
+Before the service, the gabbai should:
+
+1. Give the honour of taking out each scroll, and tell each person which scroll is his (first, second or third, as marked).
+2. Choose who will hold the second (and third) scroll at the bimah, and tell him where to stand.
+
+If the second scroll was forgotten in the ark, it is not taken out in the middle of the first reading.  It is brought out once the first reading is finished.[^tr37d]
+
 ### Order with two scrolls
 
 1. The main aliyot are read from the first scroll.
-2. The second scroll is brought and placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
+2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
 3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36a]
 4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 5. Maftir (or the extra reading) is read from the second scroll.
@@ -503,6 +514,18 @@ NOTE: Weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-Moed 
 8. Hagbah and gelilah of the third scroll.  Then the haftarah.
 
 On Simchat Torah, the order is often different, depending on local custom (many aliyot from the first scroll, *Chatan Torah*, *Chatan Bereishit* and maftir).  The gabbai should agree the plan with the rabbi ahead of time.
+
+### Returning the Scrolls {#returning-scrolls}
+
+When the scrolls are returned to the ark (on Shabbat and Yom Tov, after *Ashrei*), the chazzan takes **the last scroll that was read**, the one from which maftir was read, and says *Yehallelu*.  On a weekday with two scrolls and no maftir (Rosh Chodesh Tevet during Chanukah, Chol Ha-Moed Pesach), he takes the second scroll.  If he has already picked up a different scroll by mistake, he does not hand it back to exchange it.  He says *Yehallelu* with the scroll he is holding.[^tr37e]
+
+On the way to the ark, the other scrolls are carried behind the chazzan, and the magbi'ah and golel follow them.  They stay at the ark until the scrolls are put away.[^tr37f]
+
+NOTE: Before the scrolls are returned, the gabbai should see that the last scroll read is ready to be handed to the chazzan, and that each of the other scrolls is with the person who will carry it back.
+
+::: note-sephardic
+Sephardic congregations also take all the scrolls out together.[^tr37a]  The order for returning them given above comes from Ashkenazic sources; follow the established custom of the congregation for which scroll the chazzan carries back.
+:::
 
 ## Correcting Errors {#correcting-errors}
 

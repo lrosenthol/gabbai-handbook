@@ -196,6 +196,18 @@
 
 [^tr37]: *Shulchan Aruch*, *Orach Chayyim* 147:8.
 
+[^tr37a]: Rema, *Orach Chayyim* 147:8; *Kaf HaChaim* 147:43 (the custom of the Sephardim as well, so as not to trouble the congregation to stand twice).
+
+[^tr37b]: *Sha'arei Ephraim* 10:2, 10:6; Rema, *Orach Chayyim* 134:2 (the scroll is held in the right arm).
+
+[^tr37c]: *Sha'arei Ephraim* 10:6; *Mishnah Berurah* 147:29.
+
+[^tr37d]: *Kaf HaChaim* 147:43.
+
+[^tr37e]: *Sha'arei Ephraim* 10:41.
+
+[^tr37f]: *Sha'arei Ephraim* 10:42; Rema, *Orach Chayyim* 149:1.
+
 [^tr38]: *The Metsudah Siddur* (Ashkenaz, 1981), weekday Shacharit, "Vetigaleh Veteraeh".
 
 [^tr38a]: Rema, *Orach Chayyim* 134:2.
