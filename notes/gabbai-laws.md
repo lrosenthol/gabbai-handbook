@@ -4,6 +4,8 @@
 
 [^gb6]: *Shulchan Aruch*, *Orach Chayyim* 135:1; 282:1.
 
+[^gb6a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30, citing *Likkutei Dibburim* and *Sefer HaKuntreisim*).
+
 [^gb9]: *Mishnah Berurah* 147:7 (hagbah is not given to someone who cannot hold the scroll up).
 
 [^gb12]: Talmud Bavli, *Gittin* 59b–60a (principle of *darkei shalom*); *Shulchan Aruch*, *Orach Chayyim* 135:3.

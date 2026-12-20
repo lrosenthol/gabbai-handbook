@@ -40,6 +40,10 @@ The gabbai must ensure that aliyot are distributed with proper dignity. He must 
 
 The gabbai follows the reading and corrects the reader (*ba'al korei*) when a significant error occurs; see [Correcting Errors](#correcting-errors).
 
+::: note-chabad
+The Rebbeim were particular about who reads the Torah in public, especially that the reader pronounce every word precisely and render the cantillation faithfully.  Members of the congregation should follow the reading in a *Chumash*.[^gb6a]
+:::
+
 ### Responsibility for the Torah Scroll
 
 The gabbai is responsible for the honour and safety of the Torah scroll during the service. He should ensure:

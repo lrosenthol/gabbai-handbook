@@ -40,7 +40,7 @@ The Maftir column marks the days when a maftir (מַפְטִיר) is called.  Th
 | Tisha B'Av (Morning)[^trn12]                     | 2                  | YES    |
 | Fast Days, including Tisha B'Av (Afternoon)      | 2                  | YES\*  |
 
-The maftir is called in addition to the number of aliyot shown.  On Shabbat, Yom Tov, Rosh Hashanah and Yom Kippur morning, this is an extra aliyah after the required ones.  At Yom Kippur *Mincha*, on Tisha B'Av morning and at fast-day *Mincha*, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The one exception is *Mincha* with two *chatanim* in the synagogue, where the Rema allows a fourth aliyah.[^trn20]
+The maftir is called in addition to the number of aliyot shown.  On Shabbat, Yom Tov, Rosh Hashanah and Yom Kippur morning, this is an extra aliyah after the required ones.  At Yom Kippur *Mincha*, on Tisha B'Av morning and at fast-day *Mincha*, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The exception is *Mincha* with two *chatanim* in the synagogue, where the Rema allows a fourth aliyah, since for them the day is like Yom Tov; he applies the same to two fathers celebrating a *brit*.[^trn20]
 
 ::: note-sephardic
 Many Sephardic communities read no haftarah at *Mincha* of an ordinary fast, so the third oleh there is not a maftir (see the Sephardic note under [Calling the Maftir](#maftir)).
@@ -106,12 +106,12 @@ The aliyot before it are called by number as usual (see [The Aliyot](#calling-nu
 
 <!-- Editors: the term acharon is attested in Sha'arei Ephraim 1:17; no printed source yet for the spoken formula itself.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
 
-#### Kohanim and Leviim in the Added Aliyot
+#### Kohanim and Leviim in the Added Aliyot {#kohanim-leviim-added-aliyot}
 
 The first two aliyot always go to a Kohen and a Levi.  The question is whether a Kohen or Levi may be called again later.
 
 - **Ashkenazi custom.** A Kohen or Levi is not called within the required number (seven on Shabbat, five on Yom Tov).  Once that number is complete, he may be called.[^tr0w]  In practice this means only the *acharon* or the maftir.  The *acharon* is not taken as a sign of doubt about his lineage, and the half-Kaddish separates it from the maftir.  For the same reason, one Kohen may be *acharon* and another maftir.[^tr0x]
-- **_Shulchan Aruch_.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal*).[^tr0y]  The Rema allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.[^tr0z]
+- ***Shulchan Aruch*.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal*).[^tr0y]  The Rema allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.[^tr0z]
 - **If a Kohen or Levi is called by mistake** for one of the required aliyot, he waits at the bimah while a Yisrael is called in his place, and he takes the *acharon* or the maftir.  If he has already gone up, he does not come down; he says the blessings.[^tr0aa]
 - **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah*, one as *Chatan Bereishit* and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim or HaChodesh that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^tr0bb]
 
@@ -199,6 +199,10 @@ On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat o
 
 On weekday Chol HaMoed, and at Yom Kippur *Mincha*, use the weekday opening, *ve-tigaleh ve-teraeh* (see [Weekdays](#opening-weekdays)).
 
+::: note-chabad
+Chabad custom uses *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav*) on weekdays and at Shabbat *Mincha*, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.[^tr41a]
+:::
+
 The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
 
 ### After the Call
@@ -242,10 +246,10 @@ From the third aliyah onward, the gabbai announces the number of the aliyah:
 If calling an *acharon*, the gabbai announces:
 
 ::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַאַחֲרוֹן
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-If a Kohen or Levi is called for a later aliyah (for example, *acharon* or *maftir*), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *ha'acharon* or *ha'maftir*.  For when this is allowed, and for the *acharon* formula, see [Adding Aliyot](#adding-aliyot).
+If a Kohen or Levi is called for a later aliyah (for example, *acharon* or *maftir*), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *hacharon* or *hamaftir*.  For when this is allowed, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot); for the *acharon* itself, see [The *Acharon*](#acharon).
 
 <!-- Editors: a Sephardic note (call by name only, without the aliyah number; some add "v'yevarech") was removed: the source given, Ben Ish Chai, Toldot §9, is about the morning hand-washing water.  Restore it only with a real source. -->
 
@@ -258,7 +262,7 @@ When there is no Kohen, the first oleh is announced *bimkom Kohen* ("in place of
 The maftir is called with the word *maftir* in place of the aliyah number:
 
 ::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַפְטִיר
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
 If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.

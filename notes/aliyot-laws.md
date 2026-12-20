@@ -8,6 +8,8 @@
 
 [^al5]: *Shulchan Aruch*, *Orach Chayyim* 135:3; Talmud Bavli, *Gittin* 59b.
 
+[^al5a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30, citing *Likkutei Dibburim*).
+
 [^al6]: *Shulchan Aruch*, *Orach Chayyim* 135:4, with Rema; *Mishnah Berurah* 135:9 (for the reading in the synagogue the Kohen and Levi cannot waive); *Kitzur Shulchan Aruch* 23:9 (waiver does not help).
 
 [^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
@@ -60,13 +62,17 @@
 
 [^al31]: *Shulchan Aruch*, *Orach Chayyim* 139:4.
 
-[^al31a]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35 (which mentions kissing only, not *tzitzit*).
+[^al31a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the older custom of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
+
+[^al31b]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35.
 
 [^al32]: *Shulchan Aruch*, *Orach Chayyim* 139:6–7.
 
 [^al33]: *Shulchan Aruch*, *Orach Chayyim* 140:3 (two opinions); *Mishnah Berurah* 140:8–9.
 
-[^al34]: *Shulchan Aruch*, *Orach Chayyim* 141:7 (he does not go down until the next reader has come up); *Mishnah Berurah* 141:26 (the custom of waiting until the next oleh begins the blessing, the scrupulous who wait until he has finished his reading, and walking back slowly).
+[^al34]: Rema, *Orach Chayyim* 141:7, citing the Mordechai (he does not go down until the next reader has come up); *Mishnah Berurah* 141:26 (the custom of waiting until the next oleh begins the blessing, the scrupulous who wait until he has finished his reading, and walking back slowly).
+
+[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).
 
 [^al36]: *Shulchan Aruch*, *Orach Chayyim* 139:11 (he holds the scroll during the blessing); *Mishnah Berurah* 139:35 (that is, he holds the handles; some hold the parchment itself through a cloth); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not hold a bare Torah scroll).
 

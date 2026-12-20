@@ -12,10 +12,10 @@
 
 [^tgb7]: *Shulchan Aruch*, *Orach Chayyim* 219:6 (delay and the three-day reminder); *Mishnah Berurah* 219:19–20.
 
-[^tgb8]: *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1 (Torah readings on Shabbat and Yom Tov and the number of olim); *Sefer HaMinhagim* (Chabad), "Torah Reading" (the customary public practice).
+[^tgb8]: Rema, *Orach Chayyim* 306:6 (the custom of a *Mi Shebeirach* for the one called to the Torah, who pledges to charity; the custom allows him to name the amount on Shabbat); *Mishnah Berurah* 306:32 (the stricter view: he asks for a *Mi Shebeirach* without naming a sum).
 
-[^tgb9]: *Shulchan Aruch*, *Orach Chayyim* 282:1–2 (Shabbat and Yom Tov Torah-reading aliyot); *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1–2; *Sefer HaMinhagim* (Chabad), "Torah Reading".  Local usage and the congregation's rav determine special or weekday requests.
+[^tgb9]: Rema, *Orach Chayyim* 284:7 (blessing those who serve the community after the reading, "each place according to its custom"); Rema, *Orach Chayyim* 288:10 (a person who is dangerously ill may be blessed on Shabbat); *Mishnah Berurah* 288:28 (for one not in danger, the *Mi Shebeirach* adds *Shabbat hi mi-liz'ok*).
 
-[^tgb10]: *Sefer HaMinhagim* (Chabad), "Torah Reading" (the customary *Mi Shebeirach* and charity wording); *Siddur Tehilat Hashem* (Nusach Chabad), the full sick-person, family and occasion formulas.  For a specific community or doubt, follow that community's siddur and rabbi.
+[^tgb10]: *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
 
 [^tgb11]: *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).

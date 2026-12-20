@@ -16,6 +16,10 @@ The first aliyah is given to a *Kohen*, the second to a *Levi*, and all remainin
 
 If no Kohen or no Levi is present, the order changes; see [When a Kohen or Levi Isn't Present](#no-kohen-or-levi).
 
+::: note-chabad
+The Rebbeim insisted that the order of Kohen, Levi and Yisrael be kept at every reading, including Monday, Thursday and Shabbat *Mincha*.[^al5a]
+:::
+
 The Kohen's precedence applies even to an unlearned Kohen before a great scholar, and at the public Torah reading it cannot be waived: the Sages fixed the order for the sake of peace.  If someone else has a pressing claim to the first aliyah (for example, a *bar mitzvah* boy who is a Yisrael), ask the rabbi.[^al6]
 
 ::: note-chabad
@@ -92,7 +96,7 @@ The oleh should approach the *bimah* promptly.[^al28] He should take the shorter
 Before reciting the blessing, the oleh opens the scroll and looks at the place where reading will begin. He should not begin the blessing until he has located the text.[^al31]
 
 ::: note-chabad
-The oleh does not touch the parchment with his hand.  Before the first blessing he touches the scroll with his *tzitzit* (or with the Torah's gartel) at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  If the oleh is not wearing a tallit, then they may touch the scroll with the gartel or a *mappah* (cloth), as is commonly done elsewhere.[^al31a]
+The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (cloth), as is commonly done elsewhere.
 :::
 
 ### Reciting the Blessings
@@ -121,13 +125,17 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 After the ba'al korei has completed the assigned passage, the oleh again kisses the Torah (at the closing words) and recites the closing blessing.
 
 ::: note-chabad
-The oleh does not touch the parchment with his hand.  Before the first blessing he  at the place where the reading will begin and at the place where it will end, and kisses the *tzitzit*.  After the reading he touches the scroll with his *tzitzit* (or with the Torah's gartel), at the end where it ended and then where it began.
+After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
 :::
 
 
 ### Remaining at the Bimah {#remaining-at-the-bimah}
 
 After his portion is read, the oleh does not leave the bimah until the next oleh has come up, so that the Torah is not left on its own.  He should stay until the next oleh's portion has been read and his closing blessing said, and go down between one aliyah and the next, so that he does not miss any of the reading while walking back.  Some wait only until the next oleh begins his opening blessing, but the scrupulous wait until the aliyah is complete.[^al34]  When he leaves, he walks back unhurriedly, not as if glad to be rid of a burden.
+
+::: note-chabad
+Chabad custom follows the stricter practice: the oleh waits on the bimah until the next reading is finished, and steps down before the following oleh comes up.[^al34a]
+:::
 
 ### When a Person Has Already Said the Torah Blessing
 

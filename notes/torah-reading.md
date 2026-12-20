@@ -52,7 +52,7 @@
 
 [^trn19]: Rema, *Orach Chayyim* 282:4 (on a weekday, when it is forbidden to add to the number of olim, the third is the maftir).
 
-[^trn20]: Rema, *Orach Chayyim* 135:1 (two *chatanim* in the synagogue who are Yisraelim; for them it is like Yom Tov, when adding is permitted).
+[^trn20]: Rema, *Orach Chayyim* 135:1 (two *chatanim* in the synagogue who are Yisraelim; for them it is like Yom Tov, when adding is permitted; "it seems the same applies to two *ba'alei brit*").
 
 [^tr0f]: Mishnah *Megillah* 4:1 (three); 4:2 (four, and Yom Tov, Yom Kippur and Shabbat).
 
@@ -203,6 +203,8 @@
 [^tr39]: *Daat Siddur Ashkenaz*, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 
 [^tr40]: *Daat Siddur Ashkenaz*, Shabbat Minchah, "Vetigaleh Veteraeh".  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
+
+[^tr41a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and note 101).
 
 [^tr41]: *The Metsudah Machzor* (Ashkenaz) for Rosh Hashanah and Yom Kippur: *ve-ya'azor* at the morning reading, *ve-tigaleh* at Yom Kippur *Mincha*.
 

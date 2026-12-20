@@ -10,7 +10,7 @@ The transliterations below follow a common Israeli pronunciation.  Pronunciation
 
 ### Before the Reading
 
-The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin. The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should then close the Torah, and hold at least one handle if possible, before beginning the bracha. 
+The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin. The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should then close the Torah, and hold at least one handle if possible, before beginning the bracha.  If, after the blessing, the scroll has to be rolled to a different place, the authorities disagree whether he must repeat it; the practice is to repeat it, unless the correct passage was already open before him when he blessed.[^tgb2]
 
 NOTE: See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) for more details.
 
@@ -44,7 +44,7 @@ The oleh repeats the congregation's response, then continues:
 
 ### After the Reading
 
-After the ba'al korei has completed reaading the assigned passage, the oleh again touches the Torah (at the closing words) with their tallit (or gartel), kisses the tallit (or gartel) and says:
+After the ba'al korei has completed reading the assigned passage, the oleh again touches the Torah (at the closing words) with his tallit (or gartel), kisses the tallit (or gartel) and says:
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -52,19 +52,19 @@ After the ba'al korei has completed reaading the assigned passage, the oleh agai
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
-The oleh remains at the bimah until the next oleh has completed their aliyah, so as not to miss any of the reading; some wait only until the next oleh begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
+The oleh remains at the bimah until the next oleh has completed his aliyah, so as not to miss any of the reading; some wait only until the next oleh begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
 
-## Mi'shebarachs
+## Mi Shebeirach {#mi-shebeirach-at-the-reading}
 
-*Mi Shebeirach* is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).[^tgb8]
+*Mi Shebeirach* is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
 
 ### When to Say It
 
-Most congregations say a *Mi Shebeirach* for an oleh during Shabbat, Yom Tov and other public Torah readings because the Torah-reading aliyah is itself the occasion of honour.  In communities that reserve the practice for special occasions, it is still normally said for a bar or bat mitzvah, a *ḥatan* or *kallah*, a birth or a *piḳuach nefesh* request.  On Monday and Thursday, Rosh Chodesh, fast days and *Mincha* readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay or interrupt the Torah reading; arrange the name and wording before the reading begins.[^tgb9]
+Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tgb8]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tgb9]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a *chatan* or *kallah*, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and *Mincha* readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime.[^tgb10]
 
 ### Family and Special Requests
 
-For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).[^tgb10]
+For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).
 
 
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
