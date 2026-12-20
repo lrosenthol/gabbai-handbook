@@ -200,6 +200,18 @@
 
 [^tr38a]: Rema, *Orach Chayyim* 134:2.
 
+[^trcv1]: *Mishnah Berurah* 139:22.
+
+[^trcv2]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17.
+
+[^trcv3]: Rema, *Orach Chayyim* 139:5 (in Ashkenazic lands the scroll is rolled closed between olim, "and that is the main practice"); *Mishnah Berurah* 139:21, citing the *Taz* (where it is rolled closed, no cover is needed); *Aruch HaShulchan* 139:16.
+
+[^trcv4]: *Shulchan Aruch*, *Orach Chayyim* 139:5; *Kaf HaChaim* 139:32–33 (most places spread a mappah over the open scroll between olim; some also roll it closed; a scroll in a *tik* is closed between the last aliyah and maftir).
+
+[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (cover the scroll during the kaddish after the reading); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as singing for a *chatan* or a long *Mi Shebeirach*); *Kaf HaChaim* 139:33, citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
+
+[^trcv6]: *Mishnah Berurah* 284:15, citing the *Pri Megadim*.
+
 [^tr39]: *Daat Siddur Ashkenaz*, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 
 [^tr40]: *Daat Siddur Ashkenaz*, Shabbat Minchah, "Vetigaleh Veteraeh".  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
