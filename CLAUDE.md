@@ -212,6 +212,21 @@ must be copied from a reliable source, never reconstructed.
   check citations (e.g. `Shulchan Aruch, Orach Chayim 135–149` for Torah reading
   laws) and to get exact Hebrew wording. Its public API returns text as JSON,
   e.g. `https://www.sefaria.org/api/v3/texts/Shulchan_Arukh,_Orach_Chayim.135`.
+- **[Shulchan Aruch HaRav on Sefaria](https://www.sefaria.org/Shulchan_Arukh_HaRav?tab=contents)**:
+  the Alter Rebbe's *Shulchan Aruch* in Hebrew, the primary source for the
+  Chabad ruling. Use it to check any *Shulchan Aruch HaRav* citation and to
+  read the ruling itself. The title in API references is `Shulchan Arukh HaRav`
+  (note the spelling), e.g.
+  `https://www.sefaria.org/api/texts/Shulchan_Arukh_HaRav,_Orach_Chayim.282.1?context=0&commentary=0`.
+  Use the older `/api/texts/` endpoint; `/api/v3/texts/` did not return it.
+  Coverage of *Orach Chayyim* is incomplete: there is no text for simanim 132–154
+  (which include 134, 135–147 and 149, the Torah reading laws), and a siman
+  with no text returns an empty list, not an error. Check
+  `https://www.sefaria.org/api/shape/Shulchan_Arukh_HaRav,_Orach_Chayim`
+  (a zero in `chapters` means no text) before concluding that the Alter Rebbe
+  says nothing on a point. When Sefaria has no text, do not cite
+  *Shulchan Aruch HaRav* for that siman; use the English summaries below to
+  find the ruling and say in the PR that Sefaria could not confirm it.
 - **[Chabad.org Knowledge Base](https://www.chabad.org/search/default_cdo/aid/67250/jewish/Knowledge-Base.htm)**:
   plain-language explanations of practice and custom (aliyot, Kaddish, Mi
   Sheberach, haftarah, holiday readings). Good for explanatory prose and for
