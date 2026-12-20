@@ -160,6 +160,8 @@
 
 [^tr24]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20.
 
+[^tr24a]: *Sha'arei Ephraim* 10:9 (the custom is that if the oleh who completes the reading has a yahrzeit that day, he says this Kaddish, and some do the same when he is a mourner within twelve months for a parent).
+
 [^tr25]: *Shulchan Aruch*, *Orach Chayyim* 425:1 (Shabbat Rosh Chodesh); 488:3 (e.g., the first day of Pesach); 684:2–3 (Shabbat Chanukah); 685:1–4 (the Four Parshiyot).
 
 [^tr26]: Rema, *Orach Chayyim* 282:4 (the maftir reads from the last scroll); *Shulchan Aruch*, *Orach Chayyim* 684:3 (Rosh Chodesh Tevet), 685:1 (Shekalim on Rosh Chodesh Adar), and 669:1 (Simchat Torah).
