@@ -10,7 +10,7 @@ The transliterations below follow a common Israeli pronunciation.  Pronunciation
 
 ### Before the Reading
 
-The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin.[^tgb13] The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use.  He holds both handles while he says the blessing.[^tgb14]
+The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin.[^tgb13] The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^tgb17]  He holds both handles while he says the blessing.[^tgb14]
 
 So that he does not seem to be reading the blessing from the scroll, there are three customs, all followed today: he turns his face to the side (the Rema says to the left); or he faces the scroll with his eyes closed; or he rolls the scroll closed before blessing.  Follow the congregation's custom.[^tgb15]
 

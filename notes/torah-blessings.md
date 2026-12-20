@@ -26,9 +26,10 @@
 
 [^tgb14]: *Shulchan Aruch*, *Orach Chayyim* 139:11; *Mishnah Berurah* 139:35 (he holds the handles).  For the Arizal's custom on which hand, see [Reciting the Blessings](#reciting-the-blessings) in Annex A.
 
-<!-- Editors: no printed source yet for the warning against rubbing the script; it is from the other handbook, which gives none. -->
+<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Feldheim footnote, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy. -->
 
 [^tgb15]: Rema, *Orach Chayyim* 139:4 (turn the face to the left); *Mishnah Berurah* 139:19 (some later authorities hold that turning away is not right, and it is better to close the eyes); *Biur Halacha* 139:4 (some hold it is better to roll the scroll closed and then bless, and some places do so; "each river follows its course").
 
-[^tgb16]: *Shulchan Aruch*, *Orach Chayyim* 139:4 (after the reading he rolls the scroll closed and blesses); Rema, *Orach Chayyim* 139:5.
+[^tgb16]: *Shulchan Aruch*, *Orach Chayyim* 139:4 (after the reading he rolls the scroll closed and blesses); *Kitzur Shulchan Aruch* 23:3 (he takes hold with both hands, rolls the scroll closed and says the last blessing); *Mishnah Berurah* 139:21.
 
+[^tgb17]: *Kitzur Shulchan Aruch* 23:3, with the footnote citing *Sha'arei Ephraim* 4:3 (touching the place with the tallit and kissing it; others prohibit this lest letters be erased).

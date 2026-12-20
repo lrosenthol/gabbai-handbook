@@ -90,7 +90,7 @@
 
 [^al38]: *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
 
-[^al39]: *Shulchan Aruch*, *Orach Chayyim* 141:6 (even if one is the seventh and the other the maftir); *Mishnah Berurah* 141:18–19 (it is not forbidden by law, only avoided because of the evil eye; brothers from the same father or the same mother alike).
+[^al39]: *Shulchan Aruch*, *Orach Chayyim* 141:6 (even if one is the seventh and the other the maftir); *Mishnah Berurah* 141:18–19 (it is not forbidden by law, only avoided because of the evil eye; brothers from the same father or the same mother alike).  *Shulchan Aruch* 141:6 (Maharil): when they are the seventh and the maftir, the second is not called by name.
 
 [^al40]: *Mishnah Berurah* 141:18 (if he has gone up, he does not come down) and 141:19 (some are strict with a grandfather and grandson; where needed, it may be permitted); see *Aruch HaShulchan*, *Orach Chayyim* 141:8.
 
@@ -138,19 +138,23 @@
 
 <!-- Editors: no explicit source for the custom of giving maftir on the Shabbat before the bar mitzvah; the other handbook says it "can be inferred from the poskim".  It rests on a minor being allowed maftir (Shulchan Aruch 284:4). -->
 
-[^al58a]: *Sefer HaMinhagim* (Chabad), "Bar Mitzvah".
+[^al58a]: *Sefer HaMinhagim* (Chabad), "Customs related to a bar mitzvah" (English edition p. 173).
+
+<!-- Editors: page number and the Monday/Thursday/Shabbat Mincha wording were taken from a review comment and not checked against the printed book; the "Alter Rebbe directed" attribution was removed because it could not be confirmed there. -->
 
 [^al59]: *Sha'arei Ephraim* 2:6 (a first marriage comes before marrying a widow, and a widow before a divorcée).
 
 [^al60]: *Sha'arei Ephraim* 2:7; *Biur Halacha* 136:1.
 
-[^al60a]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals".
+[^al60a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah".
+
+<!-- Editors: add the English edition page number from the printed book; the section heading was aligned with the other Chabad notes. -->
 
 [^al61]: *Sha'arei Ephraim* 2:1 and 2:8; *Magen Avraham* 282:18 (the order of sandak, father and mohel; the claim moves with a postponed brit); *Kitzur Shulchan Aruch* 78:11.
 
 <!-- Editors: the other handbook makes the mohel's claim depend on his serving without pay, citing Sha'arei Ephraim 2:15 with "cf."; 2:15 is about the shofar blower and chazzan, so the condition is left out. -->
 
-[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1; *Magen Avraham* 282:18 (in Posen; in some places this is not the custom).
+[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1; *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the *Musaf* chazzan on Rosh Hashanah and Yom Kippur); *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah).
 
 [^al63]: *Kitzur Shulchan Aruch* 78:11.
 
@@ -158,13 +162,13 @@
 
 [^al65]: *Shulchan Aruch*, *Orach Chayyim* 141:7.
 
-[^al66]: *Magen Avraham* 139:13, which records two versions of the Arizal's practice: holding both handles before the blessing and only the right during it, or holding the parchment with both hands, through a cloth, during the blessing and removing the left hand afterwards.
+[^al66]: *Magen Avraham* 139:13 and *Kitzur Shulchan Aruch* 23:3 (the version in the text, which also has him take hold with the left hand again after the reading).  *Magen Avraham* records two versions of the Arizal's practice: holding both handles before the blessing and only the right during it, or holding the parchment with both hands, through a cloth, during the blessing and removing the left hand afterwards.
 
 <!-- Editors: the other handbook cites this as "Magen Avraham 159:13", a misprint; 159:13 is about immersion. -->
 
-[^al67]: Rema, *Orach Chayyim* 139:6 (if the congregation did not hear the one blessing, they do not answer with the chazzan, only *Amen*); *Mishnah Berurah* 57:2 (one who did not hear *Barchu* but heard the congregation answer may answer with them); *Biur Halacha* 57:1 (this holds only where at least nine heard the one blessing, and a warning about olim who bless too quietly to be heard).
+[^al67]: Rema, *Orach Chayyim* 139:6 (if the congregation did not hear the one blessing, they do not answer with the chazzan, only *Amen*); *Mishnah Berurah* 57:2 (one who did not hear *Barchu* but heard the congregation answer may answer with them); *Biur Halacha* 57:1 (this holds only where at least nine heard the one blessing, and a warning about olim who bless too quietly to be heard); *Kitzur Shulchan Aruch* 23:3 (the same rule; the oleh should bless loudly enough for the whole congregation).
 
-[^al68]: *Shulchan Aruch*, *Orach Chayyim* 141:1, with Rema (the one who calls the olim also stands).
+[^al68]: *Shulchan Aruch*, *Orach Chayyim* 141:1, with Rema (the reader must stand, and the one who calls the olim stands with him); *Mishnah Berurah* 141:1 (the oleh stands as well, from "*ve-atah po amod imadi*"; one who read sitting has fulfilled his duty after the fact).
 
 [^al69]: *Shulchan Aruch*, *Orach Chayyim* 139:1 (the two customs, an oleh who reads himself and a chazzan who reads) and 141:2 (two may not read aloud together, so the oleh reads quietly with the reader).
 
@@ -172,3 +176,4 @@
 
 [^al70]: *Ba'er Hetev*, *Orach Chayyim* 141:6, citing the *Knesset HaGedolah*: the concern is only when both read from the same scroll.
 
+[^al71]: *Magen Avraham* 282:18 (the husband of a woman who gave birth to a daughter comes before the father of a boy); *Kitzur Shulchan Aruch* 78:11, item 5 (the translators' note limits this to a daughter who is named together with the father's aliyah, tracing it to *Sha'arei Ephraim* ch. 2).
