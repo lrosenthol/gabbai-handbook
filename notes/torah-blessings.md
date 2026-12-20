@@ -19,3 +19,16 @@
 [^tgb10]: *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
 
 [^tgb11]: *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).
+
+[^tgb12]: Ruth 2:4; Mishnah *Berakhot* 9:5 (the Sages ordained that one greet another with the divine name, citing Boaz's greeting to the reapers).
+
+[^tgb13]: *Kaf HaChaim*, *Orach Chayyim* 139:35 (the oleh says *Hashem imachem* quietly and the chazzan answers *yevarechecha Hashem*; he does not pronounce the name outright, because it is not good to say it as the first word), citing *Chesed LaAlafim* 139:19 and the *Zohar*, *Yitro* 87b.
+<!-- Editors: the issue also names the Ben Ish Chai and Yalkut Yosef as possible sources for this custom; neither was checked, so they are not cited. -->
+
+[^tgb14]: Rema, *Orach Chayyim* 139:11 (citing the *Beit Yosef* in the name of the *Orchot Chayim*).
+
+[^tgb15]: *Kaf HaChaim*, *Orach Chayyim* 139:56 (*chazak u-varuch*, answered *chizku ve-imtzu*; also said to a chazzan who led the prayers and to one who said *Kaddish* after a lesson), citing the *Knesset HaGedolah* and the *Yafeh LaLev* 139:15.
+<!-- Editors: the issue also mentions the answers "chazak ve-ematz" and "baruch tihyeh"; the Kaf HaChaim gives only "chizku ve-imtzu", so the others are not printed. -->
+
+[^tgb16]: The greeting comes from *Shabbat* 87a, where Resh Lakish reads "which you broke" (Exodus 34:1) as God's approval of Moses for breaking the tablets: *yishar kochacha she-shibarta*.  No code fixes a reply to it; *baruch tihyeh* is the usual answer to a good wish.  The same words are the halachic reply to one who wishes a person good health when he sneezes (*Mishnah Berurah* 230:7; *Kitzur Shulchan Aruch* 61:5; *Kaf HaChaim*, *Orach Chayyim* 230:20).
+<!-- Editors: Maharitz (R. Yichya Tzalach), *Etz Chaim*, reportedly records the Yemenite custom that the chazzan says "chazak" and "baruch tihyeh" to the reader after his reading (he has fulfilled "blessed is he who upholds" [Deut. 27:26], and "whoever blesses is blessed"). Known only from a shiur transcript at maharitz.co.il (ArticleID=2896); not checked against the book, so not cited. -->
