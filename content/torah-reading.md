@@ -363,7 +363,7 @@ The *Shulchan Aruch* records the custom of leaving the scroll open and covering 
 
 Whenever the reading stops for some time, the scroll is covered (with its mappah or a cloth), even if it is already rolled closed.  This includes:[^trcv5]
 
-- the half-kaddish before maftir (the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
+- the half-kaddish before maftir (see [Before Calling the Maftir](#before-calling-maftir); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
 - a long *Mi Shebeirach*, or a series of them (for the olim, for the sick, after a birth);
 - singing for a *chatan* or a bar mitzvah;
 - any other long pause at the bimah.
