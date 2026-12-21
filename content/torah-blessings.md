@@ -10,7 +10,11 @@ The transliterations below follow a common Israeli pronunciation.  Pronunciation
 
 ### Before the Reading
 
-The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin. The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should then close the Torah, and hold at least one handle if possible, before beginning the bracha.  If, after the blessing, the scroll has to be rolled to a different place, the authorities disagree whether he must repeat it; the practice is to repeat it, unless the correct passage was already open before him when he blessed.[^tgb2]
+The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin.[^tgb13] The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^tgb17]  He holds both handles while he says the blessing.[^tgb14]
+
+So that he does not seem to be reading the blessing from the scroll, there are three customs, all followed today: he turns his face to the side (the Rema says to the left); or he faces the scroll with his eyes closed; or he rolls the scroll closed before blessing.  Follow the congregation's custom.[^tgb15]
+
+If, after the blessing, the scroll has to be rolled to a different place, the authorities disagree whether he must repeat it; the practice is to repeat it, unless the correct passage was already open before him when he blessed.[^tgb2]
 
 NOTE: See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) for more details.
 
@@ -44,7 +48,7 @@ The oleh repeats the congregation's response, then continues:
 
 ### After the Reading
 
-After the ba'al korei has completed reading the assigned passage, the oleh again touches the Torah (at the closing words) with his tallit (or gartel), kisses the tallit (or gartel) and says:
+After the ba'al korei has completed reading the assigned passage, the oleh again touches the Torah (at the closing words) with his tallit (or gartel) and kisses the tallit (or gartel).  The scroll is rolled closed, and then he says:[^tgb16]
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -67,13 +71,13 @@ Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often w
 For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).
 
 
-## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
+## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל {#birkat-hagomel}
 
 Four categories of people are traditionally obligated to recite the blessing of thanksgiving: one who crossed a desert or sea, one who recovered from a serious illness, and one released from prison.  Many authorities and Sephardic communities apply the sea and desert rules broadly when a journey involved danger; in an ordinary short journey or a routine illness, consult the congregation's rabbi.[^tgb4]
 
 The blessing is recited publicly, preferably after the Torah reading, where a minyan is present.  In the usual Ashkenazic custom, the gabbai calls the person to an aliyah and he says *Birkat HaGomel* after the reading and his ordinary blessing.  The community then answers.
 
-Before the Torah is read, the gabbai should make clear to the person that he will not simply say *Birkat HaGomel* on its own: he must receive an aliyah and recite the ordinary Torah blessings as well.
+The gabbai should call him ahead of others where he can, but he does not displace anyone with a claim to an aliyah (see [Other Occasions for an Aliyah](#other-occasions)).  If he cannot be given an aliyah, he goes up before the congregation after the reading and says *Birkat HaGomel* without one: the blessing needs a minyan, not an aliyah.[^tgb12]
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַגּוֹמֵל לְחַיָּבִים טוֹבוֹת שֶׁגְּמָלַנִי כָּל טוֹב.

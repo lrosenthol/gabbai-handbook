@@ -14,17 +14,17 @@
 
 [^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
 
-[^al8]: *Magen Avraham* 282:18 (a bar mitzvah boy takes precedence over every other claim except a bridegroom for whom they sing, *she-mezamrin oto*); *Kitzur Shulchan Aruch* 78:11 (the two are equal).  Both refer to a bridegroom marrying for the first time.
+[^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  Both refer to a bridegroom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
 
-[^al9]: *Kitzur Shulchan Aruch* 78:11, which ranks him below the bar mitzvah, and only where the wedding was on Wednesday or later and the groom or bride was marrying for the first time.
+[^al9]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:6 (he displaces the yahrzeit and the father before a brit); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
-[^al10]: Custom varies.
+[^al10]: The lists of claims in *Magen Avraham* 282:18, *Biur Halacha* 136:1, *Sha'arei Ephraim* chapter 2 and *Kitzur Shulchan Aruch* 78:11 do not include a mourner.  For maftir, see Rema, *Yoreh De'ah* 376:4, and *Kitzur Shulchan Aruch* 26:1.
 
-[^al11]: *Magen Avraham* 282:18 ("the father of the child before the milah is last after" the yahrzeit); *Kitzur Shulchan Aruch* 78:11 (on the Shabbat before the milah the *sandak* comes first, then the father, then the *mohel*).
+[^al11]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:1 and 2:7 (the yahrzeit comes before the father before a brit, since the father will have a claim again when his wife comes to the synagogue); *Magen Avraham* 282:18 ("the yahrzeit is the last of all the claims, and the father before the milah is last after it").
 
-[^al12]: *Magen Avraham* 282:18 (a yahrzeit for a father or mother that falls on Shabbat is a claim; it is the last of the claims, with only the father before a milah after it); *Kitzur Shulchan Aruch* 78:11 (the yahrzeit on the day itself ranks above a yahrzeit in the coming week, and both above the Shabbat before a milah).
+[^al12]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:7; *Magen Avraham* 282:18.  *Kitzur Shulchan Aruch* 78:11 ranks a yahrzeit on the day itself above one in the coming week, and both above the Shabbat before a milah.
 
-[^al13]: Talmud Bavli, *Berachot* 54b; *Shulchan Aruch*, *Orach Chayyim* 219:1 (who must give thanks); *Biur Halakhah* 136 (one who must say *HaGomel* is called ahead of others, but displaces no *chiyuv*).
+[^al13]: *Sha'arei Ephraim* 2:11 and *Biur Halacha* 136:1 (he is called ahead of others, since the custom is to bless at the Torah reading, but displaces no claim, since he may bless before ten without an aliyah); *Shulchan Aruch*, *Orach Chayyim* 219:3 (the blessing is said before ten, and the custom is to say it after the Torah reading, where ten are present).  Who must say it: Talmud Bavli, *Berachot* 54b; *Shulchan Aruch*, *Orach Chayyim* 219:1.
 
 [^al14]: *Igrot Moshe*, *Orach Chayyim* 1:23; *Tzitz Eliezer* 12:12; see *Mishnah Berurah* 55:46 regarding communal prayer.
 
@@ -76,7 +76,7 @@
 
 [^al36]: *Shulchan Aruch*, *Orach Chayyim* 139:11 (he holds the scroll during the blessing); *Mishnah Berurah* 139:35 (that is, he holds the handles; some hold the parchment itself through a cloth); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not hold a bare Torah scroll).
 
-[^al36a]: *Mishnah Berurah* 139:35, citing the *Bach* and *Taz*.
+[^al36a]: *Mishnah Berurah* 139:35, citing the *Bach* and *Taz* (he holds the scroll during the reading as well).
 
 [^al36b]: *Shulchan Aruch*, *Orach Chayyim* 141:2; the Rema there does not object if he hears himself.
 
@@ -90,9 +90,9 @@
 
 [^al38]: *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
 
-[^al39]: *Shulchan Aruch*, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:18–19.
+[^al39]: *Shulchan Aruch*, *Orach Chayyim* 141:6 (even if one is the seventh and the other the maftir); *Mishnah Berurah* 141:18–19 (it is not forbidden by law, only avoided because of the evil eye; brothers from the same father or the same mother alike).  *Shulchan Aruch* 141:6 (Maharil): when they are the seventh and the maftir, the second is not called by name.
 
-[^al40]: *Mishnah Berurah* 141:18–19; see *Aruch HaShulchan*, *Orach Chayyim* 141:8.
+[^al40]: *Mishnah Berurah* 141:18 (if he has gone up, he does not come down) and 141:19 (some are strict with a grandfather and grandson; where needed, it may be permitted); see *Aruch HaShulchan*, *Orach Chayyim* 141:8.
 
 [^al42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).
 
@@ -123,3 +123,57 @@
 <!-- Editors: no written source for the longer local custom; it is reported from observed practice. -->
 
 [^al52]: *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.
+
+[^al53]: *Biur Halacha* 136:1, following the *Levush* and *Magen Avraham* 282:18; *Sha'arei Ephraim* 2:1.
+
+[^al54]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2; *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
+
+[^al55]: *Magen Avraham* 282:18 (in place of the offering; forty and eighty days; after a miscarriage, unless it was an unformed foetus); *Sha'arei Ephraim* 2:4–5 (he comes before the groom after his wedding and the yahrzeit; if his wife has died, he has no claim); *Biur Halacha* 136:1.
+
+[^al56]: *Biur Halacha* 136:1 (lots, "unless one is a Torah scholar, who comes first"; a boy who is not a member of the community displaces no member's claim); *Kitzur Shulchan Aruch* 78:11 (equal claims are left to the gabbai's judgment or decided by lots; one without the standing of a member displaces no claim).
+
+[^al57]: *Sha'arei Ephraim* 2:3; *Biur Halacha* 136:1; *Magen Avraham* 282:18.
+
+[^al58]: *Sha'arei Ephraim* 2:10.  A boy under thirteen may be called only for maftir: *Mishnah Berurah* 282:12.
+
+<!-- Editors: no explicit source for the custom of giving maftir on the Shabbat before the bar mitzvah; the other handbook says it "can be inferred from the poskim".  It rests on a minor being allowed maftir (Shulchan Aruch 284:4). -->
+
+[^al58a]: *Sefer HaMinhagim* (Chabad), "Customs related to a bar mitzvah" (English edition p. 173).
+
+<!-- Editors: page number and the Monday/Thursday/Shabbat Mincha wording were taken from a review comment and not checked against the printed book; the "Alter Rebbe directed" attribution was removed because it could not be confirmed there. -->
+
+[^al59]: *Sha'arei Ephraim* 2:6 (a first marriage comes before marrying a widow, and a widow before a divorcée).
+
+[^al60]: *Sha'arei Ephraim* 2:7; *Biur Halacha* 136:1.
+
+[^al60a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah".
+
+<!-- Editors: add the English edition page number from the printed book; the section heading was aligned with the other Chabad notes. -->
+
+[^al61]: *Sha'arei Ephraim* 2:1 and 2:8; *Magen Avraham* 282:18 (the order of sandak, father and mohel; the claim moves with a postponed brit); *Kitzur Shulchan Aruch* 78:11.
+
+<!-- Editors: the other handbook makes the mohel's claim depend on his serving without pay, citing Sha'arei Ephraim 2:15 with "cf."; 2:15 is about the shofar blower and chazzan, so the condition is left out. -->
+
+[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1; *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the *Musaf* chazzan on Rosh Hashanah and Yom Kippur); *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah).
+
+[^al63]: *Kitzur Shulchan Aruch* 78:11.
+
+[^al64]: *Biur Halacha* 136:1; *Kitzur Shulchan Aruch* 78:11 (one about to leave on a journey or just back, and a distinguished guest, "but no claim is displaced").
+
+[^al65]: *Shulchan Aruch*, *Orach Chayyim* 141:7.
+
+[^al66]: *Magen Avraham* 139:13 and *Kitzur Shulchan Aruch* 23:3 (the version in the text, which also has him take hold with the left hand again after the reading).  *Magen Avraham* records two versions of the Arizal's practice: holding both handles before the blessing and only the right during it, or holding the parchment with both hands, through a cloth, during the blessing and removing the left hand afterwards.
+
+<!-- Editors: the other handbook cites this as "Magen Avraham 159:13", a misprint; 159:13 is about immersion. -->
+
+[^al67]: Rema, *Orach Chayyim* 139:6 (if the congregation did not hear the one blessing, they do not answer with the chazzan, only *Amen*); *Mishnah Berurah* 57:2 (one who did not hear *Barchu* but heard the congregation answer may answer with them); *Biur Halacha* 57:1 (this holds only where at least nine heard the one blessing, and a warning about olim who bless too quietly to be heard); *Kitzur Shulchan Aruch* 23:3 (the same rule; the oleh should bless loudly enough for the whole congregation).
+
+[^al68]: *Shulchan Aruch*, *Orach Chayyim* 141:1, with Rema (the reader must stand, and the one who calls the olim stands with him); *Mishnah Berurah* 141:1 (the oleh stands as well, from "*ve-atah po amod imadi*"; one who read sitting has fulfilled his duty after the fact).
+
+[^al69]: *Shulchan Aruch*, *Orach Chayyim* 139:1 (the two customs, an oleh who reads himself and a chazzan who reads) and 141:2 (two may not read aloud together, so the oleh reads quietly with the reader).
+
+<!-- Editors: the Yemenite custom is stated from the other handbook (which cites Beis Yosef to Tur 141 and the Rosh); not yet checked in a printed source. -->
+
+[^al70]: *Ba'er Hetev*, *Orach Chayyim* 141:6, citing the *Knesset HaGedolah*: the concern is only when both read from the same scroll.
+
+[^al71]: *Magen Avraham* 282:18 (the husband of a woman who gave birth to a daughter comes before the father of a boy); *Kitzur Shulchan Aruch* 78:11, item 5 (the translators' note limits this to a daughter who is named together with the father's aliyah, tracing it to *Sha'arei Ephraim* ch. 2).
