@@ -84,6 +84,8 @@ The mishnah that sets the numbers in the table also says whether the gabbai may 
 
 ::: note-sephardic
 Communities that follow the *Shulchan Aruch* may add on Yom Tov and Yom Kippur as on Shabbat.[^tr0o]  The common practice is to add when there is a bridegroom, the father of a newborn boy, or a *sandak* in the congregation, and otherwise to keep to the set number; the reader sometimes repeats for an added oleh what was already read, as also on Simchat Torah.[^tr0o1]  In Egypt the custom was for the added olim to repeat what the fifth had read, with two final olim (*samuch* and *mashlim*) reading new verses to complete the seven.[^tr0o2]
+
+The *Shulchan Aruch* allows calling many olim even when one rereads what another has already read.  The Rema records that some forbid this, and Ashkenazim follow them except on Simchat Torah.  *Kaf HaChaim* says that communities that follow the *Shulchan Aruch* here should not be stopped.  Even so, a careful person should not go up unless new verses are read for him, and a rabbi whose word is followed should have every added oleh read some new verses.[^tr0o3]
 :::
 
 #### How Many to Add
@@ -95,7 +97,7 @@ Adding is permitted, not required, and each added aliyah means another pair of b
 The *hosafot* come out of the same day's reading.  The total does not grow; the reading is split into more parts.
 
 - Each oleh reads at least three verses.[^tr0r]  With the reader, plan the divisions before Shabbat so that every aliyah has enough verses and none starts or ends on a troubling passage.
-- Ashkenazim do not repeat verses for an added oleh (except on Simchat Torah).[^tr0s]  An oleh who reads only what was already read does not count toward the seven.[^tr0t]
+- Ashkenazim do not repeat verses for an added oleh (except on Simchat Torah).[^tr0s]  For the Sephardic custom, see the box above.  An oleh who reads only what was already read does not count toward the seven.[^tr0t]
 - When two portions are joined, divide the first seven between them: the fourth oleh reads the end of the first portion and the start of the second, at least three verses from each.  Added aliyot don't change that division, even though the second portion then has more olim.[^tr0u]
 
 #### The *Acharon* (אַחֲרוֹן) {#acharon}
@@ -345,11 +347,40 @@ If everyone present is a Kohen, Kohanim are called one after another.  No one dr
 | Levi, no Kohen         | Yisrael or Levi, *bimkom Kohen*   | Yisrael (not a Levi)      |
 | Neither Kohen nor Levi | Yisrael, *bimkom Kohen*           | Yisrael                   |
 
+## Covering the Scroll Between Readings {#covering-the-scroll}
+
+A Torah scroll should not lie open while no one is reading from it: it is no honour to the Torah to lie open, waiting for the next oleh.[^trcv1]
+
+### Between Aliyot
+
+After his portion has been read, the oleh rolls the scroll closed and then says the closing blessing.[^trcv2]  In Ashkenazic communities the scroll stays closed until the next oleh opens it to find where his reading begins; the Rema calls this the main practice.  A scroll that is rolled closed does not also need to be covered between one oleh and the next.  Some also cover a scroll that is already rolled closed, but this is not needed.[^trcv3]
+
+::: note-sephardic
+The *Shulchan Aruch* records the custom of leaving the scroll open and covering the writing with a cloth between one oleh and the next.  Most Sephardic communities follow it: the *mappah* (a cloth) is spread over the open scroll instead of rolling it closed.  The cloth is spread before the oleh says the closing blessing; some also spread it before the opening blessing.  Where the scroll stands in a wooden case (*tik*), the case is closed between the last aliyah and maftir.[^trcv4]
+:::
+
+### During a Pause in the Reading
+
+Whenever the reading stops for some time, the scroll is covered (with its mappah or a cloth), even if it is already rolled closed.  This includes:[^trcv5]
+
+- the half-kaddish before maftir (see [Before Calling the Maftir](#before-calling-maftir); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
+- a long *Mi Shebeirach*, or a series of them (for the olim, for the sick, after a birth);
+- singing for a *chatan* or a bar mitzvah;
+- any other long pause at the bimah.
+
+The gabbai makes sure that:
+
+1. The cover is within reach on the bimah before the reading begins.
+2. When a pause begins, the cover is laid over the writing (where the custom is to roll the scroll closed between aliyot, it is rolled closed first).
+3. When the reading resumes, the cover is removed so that the next oleh can open the scroll and find the place.
+
 ## Prayer for the Sick (Cholim)
 
-At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll Between Readings](#covering-the-scroll)).
 
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
+
+NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 
 ## Calling the Maftir (מַפְטִיר) {#maftir}
 
@@ -363,10 +394,10 @@ A separate maftir is called on Shabbat morning, Yom Tov, Rosh Hashanah, and Yom 
 The haftarah at fast-day *Mincha* comes from the Rema's gloss.  The *Shulchan Aruch* itself mentions only the Torah reading.  The Sephardic custom (*Beit Yosef*) is therefore not to read a haftarah on ordinary fasts, at Shacharit or Mincha.  On Tisha B'Av the Sephardic custom is to read a haftarah at Mincha as well as in the morning.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.[^tr23a]
 :::
 
-### Before Calling the Maftir
+### Before Calling the Maftir {#before-calling-maftir}
 
 1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot, and other special Shabbatot) and that he is prepared to read it and say its blessings.
-2. **Half-Kaddish (*chatzi kaddish*).**  After the last required aliyah ends, the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
+2. **Half-Kaddish (*chatzi kaddish*).**  After the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
 NOTE: Some congregations will have a mourner recite it instead, to give them an additional kaddish.[^tr24a]
 3. **When a second scroll is used.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, and the order of kaddish, hagbah and gelilah with each, see [When More Than One Torah Is Read](#multiple-scrolls) below.
 4. **Call the maftir.**  For the wording, see [Maftir](#calling-maftir) and [A Bar Mitzvah](#calling-bar-mitzvah) under Calling an Oleh.
@@ -482,27 +513,50 @@ NOTE: Weekday Chol Ha-Moed **Sukkot** uses only one scroll, unlike Chol Ha-Moed 
 
 **Prepare every scroll before the service.**  Each scroll should be rolled to its reading ahead of time, and it should be clearly marked which scroll is first, second and third.  The gabbai should check this before the service, since a wrong scroll means rolling in front of the congregation.  He should also tell each magbi'ah and golel *before the service* which scroll is theirs.  This helps the reading go smoothly.
 
+### Taking the Scrolls Out {#taking-scrolls-out}
+
+All the scrolls for the day are taken out of the ark together, so that the congregation does not have to stand a second time.  The second scroll is held until the first reading is over.[^tr37a]  The person given the honour of taking out the first scroll hands it to the chazzan, who holds it in his right arm and carries it to the bimah.  Whoever takes out the second scroll (and the third, on a day with three) walks behind the chazzan to the bimah.[^tr37b]  There he hands it to someone who holds it until it is needed.  That person should be an adult who understands the honour, not a young boy.  He should stand a little to the side, so that he is not holding the scroll behind the readers.[^tr37c]
+
+Before the service, the gabbai (or someone else from the congregation whom he asks) should:
+
+1. Give the honour of taking out each scroll, and tell each person which scroll is his (first, second or third, as marked).
+2. Choose who will hold the second scroll at the bimah and, on a day with three scrolls, who will hold the third, and tell each where to stand.  With three scrolls, the second and third scrolls are held at the bimah by two different people, since the third is not needed until after the second has been read.
+
+If the second scroll was forgotten in the ark, it is not taken out in the middle of the first reading.  It is brought out once the first reading is finished.[^tr37d]
+
 ### Order with two scrolls
 
 1. The main aliyot are read from the first scroll.
-2. The second scroll is brought and placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]
+2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]  **With three scrolls**, the order from here on is different (kaddish is not said yet); follow [Order with three scrolls](#order-three-scrolls) below instead of steps 3 to 5.
 3. Half-kaddish is recited, with both scrolls on the bimah.[^tr36a]
 4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 5. Maftir (or the extra reading) is read from the second scroll.
 6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [After the Maftir Reading](#after-maftir)).
 
-### Order with three scrolls
+### Order with three scrolls {#order-three-scrolls}
 
 1. The main aliyot are read from the first scroll.
-2. The second scroll is placed on the bimah.  **No kaddish is said yet.**
+2. The second scroll, held at the bimah since the scrolls were taken out, is placed on the bimah.  **No kaddish is said yet.**
 3. Hagbah and gelilah of the first scroll.
 4. The next aliyah is read from the second scroll.
-5. The third scroll is placed on the bimah next to the second, and half-kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
+5. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second, and half-kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
 6. Hagbah and gelilah of the second scroll.
 7. Maftir is read from the third scroll.
 8. Hagbah and gelilah of the third scroll.  Then the haftarah.
 
 On Simchat Torah, the order is often different, depending on local custom (many aliyot from the first scroll, *Chatan Torah*, *Chatan Bereishit* and maftir).  The gabbai should agree the plan with the rabbi ahead of time.
+
+### Returning the Scrolls {#returning-scrolls}
+
+When the scrolls are returned to the ark (on Shabbat and Yom Tov, after *Ashrei*), the chazzan takes **the last scroll that was read**, the one from which maftir was read, and says *Yehallelu*.  On a weekday with two scrolls and no maftir (Rosh Chodesh Tevet during Chanukah, Chol Ha-Moed Pesach), he takes the second scroll.  If he has already picked up a different scroll by mistake, he does not hand it back to exchange it.  He says *Yehallelu* with the scroll he is holding.[^tr37e]
+
+On the way to the ark, the other scrolls are carried behind the chazzan, and the magbi'ah and golel follow them.  They stay at the ark until the scrolls are put away.[^tr37f]
+
+NOTE: Before the scrolls are returned, the gabbai should see that the last scroll read is ready to be handed to the chazzan, and that each of the other scrolls is with the person who will carry it back.
+
+::: note-sephardic
+Sephardic congregations also take all the scrolls out together.[^tr37a]  The order for returning them given above comes from Ashkenazic sources; follow the established custom of the congregation for which scroll the chazzan carries back.
+:::
 
 ## Correcting Errors {#correcting-errors}
 

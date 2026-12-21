@@ -78,6 +78,10 @@
 
 [^tr0o2]: *Kaf HaChaim*, *Orach Chayyim* 282:11 ("as is the custom in the lands of Egypt").
 
+[^tr0o3]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:2; *Kaf HaChaim*, *Orach Chayyim* 282:19 (citing the *Birkei Yosef*: the *Shulchan Aruch* follows the Rivash, whom the Rashbatz and some later authorities dispute).
+
+<!-- Editors: *Yalkut Yosef* (Kriat HaTorah, siman 282) should be cited for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it is not on Sefaria and has not been checked (issue #96). -->
+
 [^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or *brit*, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
 
 [^tr0q]: *Mishnah Berurah* 282:5.
@@ -158,7 +162,7 @@
 
 [^tr23a]: *Beit Yosef*, *Orach Chayyim* 575 (following the Rambam and the Abudarham: "the custom of the Sephardim is not to read a haftarah on any fast, neither at Shacharit nor at Mincha, except Tisha B'Av, when they read it at Shacharit and Mincha"); *Kaf HaChaim*, *Orach Chayyim* 566:10; Rambam, *Hilchot Tefillah* 13:18 (mentions a haftarah only on Tisha B'Av morning).  The *Beit Yosef* also cites authorities who record both customs and leave it to local practice.
 
-[^tr24]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20.
+[^tr24]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20; *Kaf HaChaim*, *Orach Chayyim* 282:33 (Kaddish is not said in the middle of the reading, only once the day's reading is complete).
 
 [^tr24a]: *Sha'arei Ephraim* 10:9 (the custom is that if the oleh who completes the reading has a yahrzeit that day, he says this Kaddish, and some do the same when he is a mourner within twelve months for a parent).
 
@@ -196,9 +200,33 @@
 
 [^tr37]: *Shulchan Aruch*, *Orach Chayyim* 147:8.
 
+[^tr37a]: Rema, *Orach Chayyim* 147:8; *Kaf HaChaim* 147:43 (the custom of the Sephardim as well, so as not to trouble the congregation to stand twice).
+
+[^tr37b]: *Sha'arei Ephraim* 10:2, 10:6; Rema, *Orach Chayyim* 134:2 (the scroll is held in the right arm).
+
+[^tr37c]: *Sha'arei Ephraim* 10:6; *Mishnah Berurah* 147:29.
+
+[^tr37d]: *Kaf HaChaim* 147:43.
+
+[^tr37e]: *Sha'arei Ephraim* 10:41.
+
+[^tr37f]: *Sha'arei Ephraim* 10:42; Rema, *Orach Chayyim* 149:1.
+
 [^tr38]: *The Metsudah Siddur* (Ashkenaz, 1981), weekday Shacharit, "Vetigaleh Veteraeh".
 
 [^tr38a]: Rema, *Orach Chayyim* 134:2.
+
+[^trcv1]: *Mishnah Berurah* 139:22.
+
+[^trcv2]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17.
+
+[^trcv3]: Rema, *Orach Chayyim* 139:5 (in Ashkenazic lands the scroll is rolled closed between olim, "and that is the main practice"); *Mishnah Berurah* 139:21, citing the *Taz* (where it is rolled closed, no cover is needed); *Aruch HaShulchan* 139:16.
+
+[^trcv4]: *Shulchan Aruch*, *Orach Chayyim* 139:5; *Kaf HaChaim* 139:32–33 (most places spread a *mappah* over the open scroll between olim; the cloth is spread before the closing blessing, and on the view of the *Shaar HaKavanot* before the opening blessing too; where wooden cases (*tik*) are used, the case is closed between the last aliyah and maftir). The practice of both rolling closed and covering is reported there, citing the *Taz*, as needless effort.
+
+[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (se'if katan 6, on *Shulchan Aruch* 139:5; cover the scroll during the kaddish before maftir); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as a long *Mi Shebeirach*); *Kaf HaChaim* 139:33 (including singing for a *chatan*), citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
+
+[^trcv6]: *Mishnah Berurah* 284:15 (closing portion; the *Pri Megadim* is cited after the sentence on the custom).
 
 [^tr39]: *Daat Siddur Ashkenaz*, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 

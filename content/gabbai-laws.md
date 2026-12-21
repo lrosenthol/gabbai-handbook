@@ -50,6 +50,7 @@ The gabbai is responsible for the honour and safety of the Torah scroll during t
 
 - The scroll is dressed (belt or *gartel*, mantle, breastplate, crown) properly before and after reading
 - The scroll is not left unattended while open
+- The scroll is not left lying open, or uncovered, during a pause in the reading (see [Covering the Scroll Between Readings](#covering-the-scroll))[^gb9a]
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
 
 <!-- Editors: needs a source on not leaving an open scroll unattended; Kitzur 23:3 is about how the oleh holds it. -->
@@ -96,7 +97,9 @@ A gabbai who stands at the bimah to call the olim should remain standing with th
 
 ### Attention During the Reading
 
-The gabbai must pay attention to the reading — both to correct errors and to follow the text. Conversing during the Torah reading is prohibited for all congregants, and the gabbai sets an example.[^gb19]
+The gabbai must pay attention to the reading — both to correct errors and to follow the text. Conversing during the Torah reading is prohibited for all congregants, even about words of Torah, and the gabbai sets an example.[^gb19]
+
+It is also forbidden to leave the synagogue while the Torah is being read, even for someone who has already heard the reading elsewhere.  If he must leave, he may go out in the pause between one aliyah and the next, provided a minyan remains.[^gb23]
 
 ::: note-chabad
 It is specifically noted in Chabad practice that the gabbai should not speak at all during the Torah reading, even in whispers. Any communication with the oleh or the ba'al korei should be done by gesture or written note if possible.[^gb20]

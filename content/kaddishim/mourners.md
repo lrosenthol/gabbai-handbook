@@ -9,6 +9,25 @@ Said by mourners and by those observing a *yahrzeit*, mainly after *Aleinu* and 
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
 :::
 
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
+
+::: note-sephardic
+**Nusach Sefard and Edot HaMizrach:**
+
+```{.include}
+sephardic-opening.md
+```
+
+The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
+
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+
+עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+
+**Who says it:** the priority and permission rules above come from the Rema.  The only Sephardic source cited here is the *Kaf HaChaim*, which records the Sephardic custom that three or four mourners say Kaddish together as one, and that anyone else who wishes may join them.[^kd18]  This handbook cites no Sephardic source on who qualifies as a mourner (for example, a relative other than a parent, or for how many months); follow the practice of the congregation and its rabbi.
+
+:::
+
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
