@@ -23,7 +23,7 @@ Each topic is covered in one place.  Where a practical section depends on a law,
 
 In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where only a few words change, the other wording follows them in brackets, labelled with the day and in that day's colour, for example (בעשי״ת: …) in the Kaddishim; say it instead of the words just before it on that day.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
 
-The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.
+The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite: its author, when it was written and why it matters to the gabbai.
 
 ## Customs Followed
 
