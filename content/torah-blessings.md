@@ -1,22 +1,16 @@
 # Torah Blessings / בִּרְכוֹת הַתּוֹרָה  {#torah-and-gomel-blessings}
 
-NOTE: For the detailed halachot of taking an aliyah, see [The Aliyah Itself ](#oleh-conduct).
+NOTE: For the detailed halachot of taking an aliyah (approaching, locating and holding the scroll, reading along, and leaving the bimah), see [The Aliyah Itself](#oleh-conduct).
 
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
 
-Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh opens or locates the scroll, holds both handles (*atzim*), and says the blessing aloud.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
+Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
 The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
 ### Before the Reading
 
-The oleh (or ba'al korei) should open the scroll and locate the place where he is to begin.[^tgb13] The oleh then touches that section of the Torah with his tallit (or the gartel/wrap if not wearing one) and kisses it.  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^tgb17]  He holds both handles while he says the blessing.[^tgb14]
-
-So that he does not seem to be reading the blessing from the scroll, there are three customs, all followed today: he turns his face to the side (the Rema says to the left); or he faces the scroll with his eyes closed; or he rolls the scroll closed before blessing.  Follow the congregation's custom.[^tgb15]
-
-If, after the blessing, the scroll has to be rolled to a different place, the authorities disagree whether he must repeat it; the practice is to repeat it, unless the correct passage was already open before him when he blessed.[^tgb2]
-
-NOTE: See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) for more details.
+The oleh (or *ba'al korei*) opens the scroll and locates the place where the reading will begin.[^tgb2]  For how he marks the place, which way he faces while blessing, and what to do if the scroll must then be rolled to another place, see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) and [Reciting the Blessings](#reciting-the-blessings).
 
 ::: note-sephardic
 Before *Barchu*, the oleh greets the congregation with ה׳ עִמָּכֶם (*Hashem imachem*, "the Lord be with you"), and the chazzan answers יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*, "the Lord bless you").  These are the words Boaz and his reapers exchanged (Ruth 2:4), on which the Mishnah bases greeting one another with the divine name.[^tgb18]  The *Kaf HaChaim* recommends (it is not an obligation) saying the greeting quietly, and saying *Hashem* rather than pronouncing the divine name, since the name should not be the first word spoken, following the *Zohar*.[^tgb19]  Follow the congregation's custom.
@@ -52,7 +46,7 @@ The oleh repeats the congregation's response, then continues:
 
 ### After the Reading
 
-After the ba'al korei has completed reading the assigned passage, the oleh again touches the Torah (at the closing words) with his tallit (or gartel) and kisses the tallit (or gartel).  The scroll is rolled closed, and then he says:[^tgb16]
+After the *ba'al korei* finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -66,7 +60,7 @@ In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* when he fin
 After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to the one called to the Torah, in his honor, to a chazzan who has led the prayers and to one who has said *Kaddish* after a lesson.[^tgb21]  The wording varies between communities; follow the congregation's custom.
 :::
 
-The oleh remains at the bimah until the next oleh has completed his aliyah, so as not to miss any of the reading; some wait only until the next oleh begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
+He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-at-the-bimah).
 
 ## Mi Shebeirach {#mi-shebeirach-at-the-reading}
 

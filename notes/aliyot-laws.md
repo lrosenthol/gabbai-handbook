@@ -62,9 +62,19 @@
 
 [^al31]: *Shulchan Aruch*, *Orach Chayyim* 139:4.
 
+[^al31c]: Rema, *Orach Chayyim* 139:4, citing the *Kol Bo* (turn the face to the left, so that he not appear to be blessing from the Torah); *Mishnah Berurah* 139:19 (some later authorities hold that turning away is not right, and it is better to close the eyes); *Biur Halacha* 139:4 (some hold it is better to roll the scroll closed and then bless, and some places do so; "each river follows its course").  *Sefer HaMinhagim* (Chabad) has the oleh turn slightly to the right; see the Chabad note under [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
+
+[^al31d]: Custom rather than a ruling of the *Shulchan Aruch*, which says only that he opens the scroll and finds the place (139:4); on not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
+
+[^al31e]: *Kitzur Shulchan Aruch* 23:3, with the footnote citing *Sha'arei Ephraim* 4:3 (touching the place with the tallit and kissing it; others prohibit this lest letters be erased).
+
+<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Feldheim footnote, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy. -->
+
 [^al31a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the older custom of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
 [^al31b]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35.
+
+[^al36e]: *Mishnah Berurah* 139:35 (kissing the scroll after the reading); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not touch a bare scroll).
 
 [^al32]: *Shulchan Aruch*, *Orach Chayyim* 139:6–7.
 
@@ -179,3 +189,5 @@
 [^al70]: *Ba'er Hetev*, *Orach Chayyim* 141:6, citing the *Knesset HaGedolah*: the concern is only when both read from the same scroll.
 
 [^al71]: *Magen Avraham* 282:18 (the husband of a woman who gave birth to a daughter comes before the father of a boy); *Kitzur Shulchan Aruch* 78:11, item 5 (the translators' note limits this to a daughter who is named together with the father's aliyah, tracing it to *Sha'arei Ephraim* ch. 2).
+
+[^al72]: *Shulchan Aruch*, *Orach Chayyim* 139:8 (one who has already said the Torah blessing and is then called says *Asher bachar banu* again) and 139:9 (the converse).
