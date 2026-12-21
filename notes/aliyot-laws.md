@@ -32,7 +32,7 @@
 
 [^al17]: *Shulchan Aruch*, *Yoreh Deah* 334:2.
 
-[^al18]: *Shulchan Aruch*, *Orach Chayyim* 139:3.
+[^al18]: Rema, *Orach Chayyim* 139:3.
 
 [^al19]: Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:10–11. The *Taz* (139:1) and *Chayyei Adam*, cited in *Mishnah Berurah* 139:10, prefer בֶּן אַבְרָהָם even when the maternal grandfather is known.
 
