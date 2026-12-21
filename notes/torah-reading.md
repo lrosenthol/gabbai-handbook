@@ -78,6 +78,10 @@
 
 [^tr0o2]: *Kaf HaChaim*, *Orach Chayyim* 282:11 ("as is the custom in the lands of Egypt").
 
+[^tr0o3]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:2; *Kaf HaChaim*, *Orach Chayyim* 282:19 (citing the *Birkei Yosef*: the *Shulchan Aruch* follows the Rivash, whom the Rashbatz and some later authorities dispute).
+
+<!-- Editors: *Yalkut Yosef* (Kriat HaTorah, siman 282) should be cited for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it is not on Sefaria and has not been checked (issue #96). -->
+
 [^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or *brit*, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
 
 [^tr0q]: *Mishnah Berurah* 282:5.
@@ -158,7 +162,7 @@
 
 [^tr23a]: *Beit Yosef*, *Orach Chayyim* 575 (following the Rambam and the Abudarham: "the custom of the Sephardim is not to read a haftarah on any fast, neither at Shacharit nor at Mincha, except Tisha B'Av, when they read it at Shacharit and Mincha"); *Kaf HaChaim*, *Orach Chayyim* 566:10; Rambam, *Hilchot Tefillah* 13:18 (mentions a haftarah only on Tisha B'Av morning).  The *Beit Yosef* also cites authorities who record both customs and leave it to local practice.
 
-[^tr24]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20.
+[^tr24]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 282:20; *Kaf HaChaim*, *Orach Chayyim* 282:33 (Kaddish is not said in the middle of the reading, only once the day's reading is complete).
 
 [^tr24a]: *Sha'arei Ephraim* 10:9 (the custom is that if the oleh who completes the reading has a yahrzeit that day, he says this Kaddish, and some do the same when he is a mourner within twelve months for a parent).
 

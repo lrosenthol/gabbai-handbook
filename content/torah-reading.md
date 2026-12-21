@@ -84,6 +84,8 @@ The mishnah that sets the numbers in the table also says whether the gabbai may 
 
 ::: note-sephardic
 Communities that follow the *Shulchan Aruch* may add on Yom Tov and Yom Kippur as on Shabbat.[^tr0o]  The common practice is to add when there is a bridegroom, the father of a newborn boy, or a *sandak* in the congregation, and otherwise to keep to the set number; the reader sometimes repeats for an added oleh what was already read, as also on Simchat Torah.[^tr0o1]  In Egypt the custom was for the added olim to repeat what the fifth had read, with two final olim (*samuch* and *mashlim*) reading new verses to complete the seven.[^tr0o2]
+
+The *Shulchan Aruch* allows calling many olim even when one rereads what another has already read.  The Rema records that some forbid this, and Ashkenazim follow them except on Simchat Torah.  *Kaf HaChaim* says that communities that follow the *Shulchan Aruch* here should not be stopped.  Even so, a careful person should not go up unless new verses are read for him, and a rabbi whose word is followed should have every added oleh read some new verses.[^tr0o3]
 :::
 
 #### How Many to Add
@@ -95,7 +97,7 @@ Adding is permitted, not required, and each added aliyah means another pair of b
 The *hosafot* come out of the same day's reading.  The total does not grow; the reading is split into more parts.
 
 - Each oleh reads at least three verses.[^tr0r]  With the reader, plan the divisions before Shabbat so that every aliyah has enough verses and none starts or ends on a troubling passage.
-- Ashkenazim do not repeat verses for an added oleh (except on Simchat Torah).[^tr0s]  An oleh who reads only what was already read does not count toward the seven.[^tr0t]
+- Ashkenazim do not repeat verses for an added oleh (except on Simchat Torah).[^tr0s]  For the Sephardic custom, see the box above.  An oleh who reads only what was already read does not count toward the seven.[^tr0t]
 - When two portions are joined, divide the first seven between them: the fourth oleh reads the end of the first portion and the start of the second, at least three verses from each.  Added aliyot don't change that division, even though the second portion then has more olim.[^tr0u]
 
 #### The *Acharon* (אַחֲרוֹן) {#acharon}
@@ -363,10 +365,10 @@ A separate maftir is called on Shabbat morning, Yom Tov, Rosh Hashanah, and Yom 
 The haftarah at fast-day *Mincha* comes from the Rema's gloss.  The *Shulchan Aruch* itself mentions only the Torah reading.  The Sephardic custom (*Beit Yosef*) is therefore not to read a haftarah on ordinary fasts, at Shacharit or Mincha.  On Tisha B'Av the Sephardic custom is to read a haftarah at Mincha as well as in the morning.  At such a reading the third oleh is not a maftir.  Follow the established custom of the congregation.[^tr23a]
 :::
 
-### Before Calling the Maftir
+### Before Calling the Maftir {#before-calling-maftir}
 
 1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot, and other special Shabbatot) and that he is prepared to read it and say its blessings.
-2. **Half-Kaddish (*chatzi kaddish*).**  After the last required aliyah ends, the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
+2. **Half-Kaddish (*chatzi kaddish*).**  After the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
 NOTE: Some congregations will have a mourner recite it instead, to give them an additional kaddish.[^tr24a]
 3. **When a second scroll is used.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, and the order of kaddish, hagbah and gelilah with each, see [When More Than One Torah Is Read](#multiple-scrolls) below.
 4. **Call the maftir.**  For the wording, see [Maftir](#calling-maftir) and [A Bar Mitzvah](#calling-bar-mitzvah) under Calling an Oleh.
