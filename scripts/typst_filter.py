@@ -111,6 +111,12 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#align(left)[\n",
         "\n]\n",
     ),
+    # Bibliography entries: a hanging indent sets each entry's first line
+    # (the title) off from the lines that follow.
+    "bibliography": (
+        "#block[\n#set par(hanging-indent: 1.5em)\n",
+        "\n]\n",
+    ),
     "typst-page": (
         "#page()[\n",
         "\n]\n",

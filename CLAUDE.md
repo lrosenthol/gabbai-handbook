@@ -124,6 +124,10 @@ Same as prayer, coloured green.
 Same as prayer, coloured blue.
 :::
 
+::: bibliography
+Entries of content/bibliography.md, one paragraph each, with a hanging indent.
+:::
+
 ::: note
 Boxed admonition with a "NOTE" label (ISO / AsciiDoc style).
 Also: tip, important, warning, caution.
