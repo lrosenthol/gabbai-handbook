@@ -18,6 +18,10 @@ If, after the blessing, the scroll has to be rolled to a different place, the au
 
 NOTE: See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) for more details.
 
+::: note-sephardic
+Before *Barchu*, the oleh greets the congregation with ה׳ עִמָּכֶם (*Hashem imachem*, "the Lord be with you"), and the chazzan answers יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*, "the Lord bless you").  These are the words Boaz and his reapers exchanged (Ruth 2:4), on which the Mishnah bases greeting one another with the divine name.[^tgb18]  The *Kaf HaChaim* recommends (it is not an obligation) saying the greeting quietly, and saying *Hashem* rather than pronouncing the divine name, since the name should not be the first word spoken, following the *Zohar*.[^tgb19]  Follow the congregation's custom.
+:::
+
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
 
 ::: prayer
@@ -55,6 +59,12 @@ After the ba'al korei has completed reading the assigned passage, the oleh again
 :::
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
+
+In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* when he finishes, and is commonly answered בָּרוּךְ תִּהְיֶה (*baruch tihyeh*, "may you be blessed").[^tgb22]  The Rema records the custom of saying *chazak* to one who finishes reading the Torah, based on Joshua 1:7–8 (חֲזַק וֶאֱמַץ, *chazak ve-ematz*); the custom was extended to the oleh.[^tgb20]
+
+::: note-sephardic
+After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to the one called to the Torah, in his honor, to a chazzan who has led the prayers and to one who has said *Kaddish* after a lesson.[^tgb21]  The wording varies between communities; follow the congregation's custom.
+:::
 
 The oleh remains at the bimah until the next oleh has completed his aliyah, so as not to miss any of the reading; some wait only until the next oleh begins his opening blessing (see [Remaining at the Bimah](#remaining-at-the-bimah)).  He should not walk away merely because his portion was read.
 
