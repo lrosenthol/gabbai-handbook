@@ -1,6 +1,6 @@
 [^gb3]: *Responsa Tzitz Eliezer* 8:12; cf. *Igrot Moshe*, *Orach Chayyim* 2:27.
 
-[^gb4]: *Shulchan Aruch*, *Orach Chayyim* 139:3.
+[^gb4]: Rema, *Orach Chayyim* 139:3.
 
 [^gb6]: *Shulchan Aruch*, *Orach Chayyim* 135:1; 282:1.
 
