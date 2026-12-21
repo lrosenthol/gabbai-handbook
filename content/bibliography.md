@@ -1,6 +1,6 @@
 # Bibliography / מְקוֹרוֹת {#bibliography}
 
-This bibliography lists every book cited in the notes of this handbook, with a short account of each.  Each entry gives the title, the author where known and the date of writing or first publication where known.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
+This bibliography lists every book cited in the notes of this handbook, with a short account of each (the *Mishnah* and *Pirkei Avot* are included as the works they are, and the Rivash and the Rashbatz under their responsa).  Each entry gives the title, the author where known and the date of writing or first publication where known.  The phrase *Magen David*, which the notes quote from the third blessing after the haftarah, is liturgy and not a book.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
 
 The entries are grouped by kind of work and are in alphabetical order within each group.  Where a note cites a book only by its author's name (the Rema, Rashi, the Rambam), it is listed under the book.
 
@@ -21,6 +21,10 @@ Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century,
 
 *Sefer Maharil*.  The customs of Rabbi Yaakov Moelin (the Maharil, c. 1365–1427), recorded by his student Rabbi Zalman of St. Goar; 15th century.  It is the main source of the Ashkenazic customs of the Rhineland, many of which the Rema adopted.  The handbook cites it, through the *Shulchan Aruch*, on calling two brothers one after the other.
 
+*Mishnah*.  Rabbi Yehudah HaNasi; edited about 200 CE.  The first written collection of the Oral Law, in six orders; the Gemara is its discussion.  The handbook cites it for the early rules of the Torah reading in *Megillah*.
+
+*Pirkei Avot*.  Tractate of the *Mishnah*; compiled about 200 CE.  Sayings of the sages on conduct and character.  It is said or studied in the synagogue on Shabbat afternoons in summer, and the notes cite it on praying for the welfare of the government and on the Kaddish said after it.
+
 Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma* and *Bava Metzia*.
 
 Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; completed about 400 CE.  The Gemara of the academies of the Land of Israel, shorter and less studied than the Babylonian Talmud.  The handbook cites its tractate *Bikkurim* on the wording a convert uses.
@@ -39,7 +43,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Beit Yosef*.  Rabbi Yosef Karo; 16th century.  An extensive commentary on the *Tur* that collects the opinions of the earlier authorities on each law and decides between them.  The *Shulchan Aruch* is its summary.  The handbook cites it on the Sephardic custom for the fast-day haftarah.
 
-*Bikkurei Yaakov*.  Rabbi Yaakov Ettlinger; 19th century.  A commentary on the laws of Sukkot in the *Shulchan Aruch*, by the author of *Aruch LaNer*.  It is cited, through the *Kaf HaChaim*, on a maftir who leaves the festival out of the haftarah blessing.
+*Bikkurei Yaakov*.  Rabbi Yaakov Ettlinger; first printed 1836.  A commentary on the laws of the Sukkah and the Lulav in the *Shulchan Aruch* (*Orach Chayyim* 625–669), by the author of *Aruch LaNer*.  It is cited, through the *Kaf HaChaim*, on a maftir who leaves the festival out of the haftarah blessing.
 
 *Birkei Yosef*.  Rabbi Chaim Yosef David Azulai (the Chida); 18th century.  Notes on the *Shulchan Aruch* that collect the opinions of later authorities, much followed in Sephardic practice.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
@@ -59,25 +63,25 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* and on dividing the reading among added olim.
 
-*Ma'amar Mordechai*.  Rabbi Mordechai Karmi; 18th century.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
+*Ma'amar Mordechai*.  Rabbi Mordechai Karmi (1749–1825) of Provence; Leghorn, 1784.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
 *Magen Avraham*.  Rabbi Avraham Gombiner; first printed 1692.  The leading early commentary on *Orach Chayyim* among Ashkenazim, which shaped the rulings of most later authorities.  The handbook cites it on the haftarah blessings and on calling olim.
 
 *Mishnah Berurah*.  Rabbi Yisrael Meir Kagan (the Chafetz Chaim); 1884–1907.  A commentary on *Orach Chayyim* in six volumes that decides each law on the basis of the later authorities.  It is the standard guide to Ashkenazic practice and is the handbook's main source for the laws of the reading.  It includes the *Biur Halacha*, longer discussions of difficult points, and the *Sha'ar HaTziyun*, its source notes.
 
-*Perach Shushan*.  A work cited by the *Mishnah Berurah* on whether a minor may read the Four Parshiyot.
-
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
 
 *Pri Megadim*.  Rabbi Yosef Teomim; 18th century.  A supercommentary on the *Magen Avraham* and the *Taz*, explaining their reasoning.  It is cited, through the *Mishnah Berurah*, on the closing portion of the reading.
 
-*Sha'arei Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody; 19th century.  A book devoted entirely to the laws of the Torah reading: who is called, in what order, and how errors are corrected.  It has long been a standard guide for the gabbai, and the handbook cites it often in its annexes.
+*Sha'ar HaTziyun*.  See *Mishnah Berurah*.
 
-*Shemen HaMishchah*.  A work cited by the *Kaf HaChaim* for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed.
+*Sha'arei Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody; 19th century.  A book devoted entirely to the laws of the Torah reading: who is called, in what order, and how errors are corrected.  It has long been a standard guide for the gabbai, and the handbook cites it often in its annexes.
 
 *Shulchan Aruch*.  Rabbi Yosef Karo; first printed 1565, with the glosses of the Rema (Rabbi Moshe Isserles) added shortly after.  The standard code of Jewish law, in four sections: *Orach Chayyim* (daily life, prayer, Shabbat and festivals), *Yoreh De'ah* (including mourning), *Even HaEzer* (marriage) and *Choshen Mishpat* (civil law).  Rabbi Karo's rulings generally follow Sephardic practice, and the Rema's glosses give Ashkenazic practice where it differs.  The laws of the Torah reading are in *Orach Chayyim* 135–149 and 282–284.
 
 *Shulchan Aruch HaRav*.  Rabbi Shneur Zalman of Liadi (the Alter Rebbe), founder of Chabad; written in the late 18th century, first printed 1814–1816.  A restatement of the laws of the *Shulchan Aruch* with their reasons, and the primary source for Chabad rulings.  Much of the work was lost in a fire, and in *Orach Chayyim* no text survives for simanim 132–154, which include most of the laws of the Torah reading.
+
+*Works known only through another book*: *Perach Shushan*, *Shemen HaMishchah* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
@@ -89,7 +93,9 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 ## Responsa
 
 ::: bibliography
-*Dat Esh*.  A book of responsa cited by the *Pitchei Teshuva* on calling a mourner to the Torah on a yahrzeit or after his wife has given birth.
+*Dat Esh*.  See *Works known only through another book*, under Codes and Commentaries.
+
+*Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read; the Rashbatz and some later authorities dispute it.
 
 *Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, and on whether a gabbai must keep Shabbat.
 
@@ -121,7 +127,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Sefer HaMinhagim*.  Compiled by Rabbi Menachem Zeev Greenglass and Rabbi Yehudah Leib Groner; Kehot, 1966; English translation by Uri Kaploun, 1991.  The standard compilation of Chabad customs, arranged by the order of the day and the year, approved by the Rebbe.  It is the handbook's first reference for any Chabad custom; page numbers in the notes refer to the English edition unless stated otherwise.
 
-*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut (1818–1890).  An explanation of the sources and reasons for the wording of the Alter Rebbe's siddur and of Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals.
+*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut, rabbi of Nikolayev and a disciple of the Tzemach Tzedek; 19th century.  A supplement to his edition of the Alter Rebbe's siddur, giving the sources and reasons for the siddur's wording and for Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals.
 
 *Shaar HaKavanot*.  Rabbi Chaim Vital; 16th century.  The teachings of his master, the Arizal, on the inner meaning of the prayers and their customs.  It is cited, through the *Kaf HaChaim*, on covering the scroll before the oleh's first blessing.
 
