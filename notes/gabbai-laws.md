@@ -8,6 +8,8 @@
 
 [^gb9]: *Mishnah Berurah* 147:7 (hagbah is not given to someone who cannot hold the scroll up).
 
+[^gb9a]: *Mishnah Berurah* 139:21–22.
+
 [^gb12]: Talmud Bavli, *Gittin* 59b–60a (principle of *darkei shalom*); *Shulchan Aruch*, *Orach Chayyim* 135:3.
 
 [^gb13]: *Mishnah Berurah* 136:4.
