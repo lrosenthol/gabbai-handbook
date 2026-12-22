@@ -14,5 +14,7 @@
 <link rel="icon" type="image/png" href="{{ (.Fill "64x64 png Top").RelPermalink }}">
 {{- end }}
 {{ partial "fonts.html" . }}
-{{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+{{- $bootstrap := resources.Get "css/bootstrap.min.css" }}
+{{- $main := resources.Get "scss/main.scss" | css.Sass }}
+{{- $css := slice $bootstrap $main | resources.Concat "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

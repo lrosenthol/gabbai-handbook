@@ -1,15 +1,20 @@
 {{- $pub := site.Data.project.publication -}}
+{{- $home := site.Data.homepage -}}
 <header class="site-header">
-  <a class="site-title" href="{{ "/" | relURL }}">
-    <span class="title-en">{{ $pub.title }}</span>
-    <span class="title-he" lang="he" dir="rtl">{{ $pub.title_he }}</span>
-  </a>
-  <nav aria-label="Main">
-    <ul>
-      {{- $current := . }}
-      {{- range site.Menus.main }}
-      <li><a href="{{ .URL }}"{{ if $current.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+  <div class="container">
+    <a class="site-title" href="{{ "/" | relURL }}">{{ $pub.title | markdownify }}</a>
+    <nav aria-label="Main">
+      {{- range slice "preview" "chapters" "author" "contact" }}
+      {{- $id := . }}
+      {{- with index $home $id }}
+      {{- if and .enable .menu }}
+      <a href="{{ "/" | relURL }}#{{ $id }}">{{ .menu }}</a>
       {{- end }}
-    </ul>
-  </nav>
+      {{- end }}
+      {{- end }}
+      {{- with $home.banner.button }}{{ if .link }}
+      <a class="btn btn-border-tp btn-small" href="{{ .link }}">{{ .label }}</a>
+      {{- end }}{{ end }}
+    </nav>
+  </div>
 </header>

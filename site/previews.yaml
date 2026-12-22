@@ -10,3 +10,12 @@ ppi: 150
 pages:
   - name: cover
     page: 1
+  # Check these when chapters grow or move: the page numbers do not follow.
+  - name: torah-reading
+    page: 6
+  - name: mi-shebeirach
+    page: 47
+  - name: kaddish
+    page: 63
+  - name: aliyot-laws
+    page: 74

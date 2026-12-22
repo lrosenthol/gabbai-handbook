@@ -40,9 +40,18 @@ the book's text (prayers, laws, notes) into `site/`.
   `build/document.typ` with `typst compile --format png --pages N`. Templates
   get one with `resources.Get "images/pages/<name>.png"` and must cope with it
   missing (see `layouts/partials/cover.html`).
-- Page text is Markdown in `site/content/`. Text not yet written goes in a
-  `{{< placeholder >}}` box (`layouts/shortcodes/placeholder.html`).
-- Navigation is the `menus.main` list in `site/hugo.toml`.
+- `site/previews.yaml` page numbers do not follow the text: when chapters grow
+  or move, check that each still shows the page its caption (in
+  `site/data/homepage.yaml`) names.
+- The site is one page. Its text is in `site/data/homepage.yaml`, one block per
+  section; `enable: false` hides a section and `menu` names it in the
+  navigation bar. Never publish placeholder text: keep an unwritten section
+  disabled. When chapters are added, removed or renamed, update the
+  `chapters` block.
+- The design is the Influencer theme (MIT). `site/themes/influencer/` holds a
+  trimmed copy of its styles; do not edit it. The site's colours, fonts and
+  changes are in `site/assets/scss/`, its templates in `site/layouts/`. The site
+  uses no JavaScript, web fonts or other files from third parties.
 
 ## Pipeline architecture
 
