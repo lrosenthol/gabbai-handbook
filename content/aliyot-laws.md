@@ -69,13 +69,13 @@ Besides the claims above, it is customary to call:
 
 - A person who must say *Birkat HaGomel*, for example after recovering from a serious illness or surviving a dangerous journey.  He is called ahead of others, because the custom is to say the blessing at the Torah reading, but he does not displace a claim.  If he cannot be given an aliyah, he says *HaGomel* before the congregation without one, since the blessing needs only a minyan, not an aliyah (see [Birkat HaGomel](#birkat-hagomel)).[^al13]
 - The father of a newborn daughter, on the day she is named (the husband of a woman who has given birth already has a claim; see above).[^al71]
-- A person about to leave on a journey that will keep him away from the synagogue for more than a week, or one who has just returned from such a journey.  A journey to the Land of Israel is a particularly fitting occasion.
+- A person about to leave on a journey that will keep him away from the synagogue for more than a week, or one who has just returned from such a journey.  In some places a journey to the Land of Israel is considered a particularly fitting occasion; this is local custom, so follow the congregation and its rabbi.
 - A mourner who has finished *shiva*.  Many have the custom of calling him once shiva is over, but some congregations wait until the end of *shloshim* or longer; follow the congregation's custom (see [Mourners](#mourners)).[^al73]
 - A distinguished guest.
 
 None of these displaces a claim.[^al64]
 
-<!-- Editors: no source found for the aliyah at the naming of a daughter; it is not in Biur Halacha 136 or Kitzur 78:11, and the other handbook gives none.  It is common practice.  "More than a week" for the traveller is from the other handbook; Biur Halacha 136 and Kitzur 78:11 say only "one who is about to leave on a journey".  They do not single out the Land of Israel, and no source was found that does; that sentence is editorial.  The lists of claims do not mention a mourner who has finished shiva; the custom of calling him is from the source in the note, a Sephardic author who states it without limiting it to one community. -->
+<!-- Editors: no source found for the aliyah at the naming of a daughter; it is not in Biur Halacha 136 or Kitzur 78:11, and the other handbook gives none.  It is common practice.  "More than a week" for the traveller is from the other handbook; Biur Halacha 136 and Kitzur 78:11 say only "one who is about to leave on a journey".  They do not single out the Land of Israel, and no written source was found that does, so the text presents it as local custom.  The lists of claims do not mention a mourner who has finished shiva; the custom of calling him is from the source in the note, a Sephardic author who states it without limiting it to one community. -->
 
 ## Disqualified Individuals
 
