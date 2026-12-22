@@ -1,6 +1,6 @@
 # Bibliography / מְקוֹרוֹת {#bibliography}
 
-This bibliography lists every book cited in the notes of this handbook, with a short account of each (the *Mishnah* and *Pirkei Avot* are included as the works they are, and the Rivash and the Rashbatz under their responsa).  Each entry gives the title, the author where known and the date of writing or first publication where known.  The phrase *Magen David*, which the notes quote from the third blessing after the haftarah, is liturgy and not a book.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
+This bibliography lists every book cited in the notes of this handbook, with a short account of each (the *Mishnah* and *Pirkei Avot* are included as the works they are, and the Rivash and the Rashbatz under their responsa).  Each entry gives the title, the author where known and the date of writing or first publication where known.  The phrase *Magen David* (מָגֵן דָּוִד), which the notes quote from the third blessing after the haftarah, is liturgy and not a book.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
 
 The entries are grouped by kind of work and are in alphabetical order within each group.  Where a note cites a book only by its author's name (the Rema, Rashi, the Rambam), it is listed under the book.
 

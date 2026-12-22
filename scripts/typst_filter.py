@@ -356,11 +356,20 @@ DIV_HANDLERS = {
 # reflect how the markdown happens to be padded, not the content (e.g. a
 # "Number of Scrolls" column squeezed to 9% of the width).  Drop them so the
 # template's table rules let Typst size each column to its content.
+#
+# Auto sizing gives columns of wrapping text about equal widths.  A table inside
+# `::: keep-widths` keeps the widths from its separator line instead.
 
 def _auto_table_widths(value):
     attr, caption, colspecs, head, bodies, foot = value
     colspecs = [[align, {"t": "ColWidthDefault"}] for align, _ in colspecs]
     return {"t": "Table", "c": [attr, caption, colspecs, head, bodies, foot]}
+
+
+def _keep_widths(blocks, meta):
+    """The blocks of a .keep-widths div: spans are styled, but tables keep
+    their column widths."""
+    return [walk(block, _span, "typst", meta) for block in blocks]
 
 
 # ── Recursive block processor ─────────────────────────────────────────────────
@@ -376,6 +385,9 @@ def _process_blocks(blocks, meta):
         if block.get('t') == 'Div':
             attrs, inner_blocks = block['c']
             ident, classes, kvs = attrs
+            if "keep-widths" in classes:
+                result.extend(_keep_widths(inner_blocks, meta))
+                continue
             matched = False
             for cls in classes:
                 if cls in DIV_HANDLERS:
@@ -616,6 +628,9 @@ def _transform(key, value, fmt, meta):
     if key == "Div":
         attrs, blocks = value
         ident, classes, kvs = attrs
+
+        if "keep-widths" in classes:
+            return _keep_widths(blocks, meta)
 
         # Complex handler takes precedence
         for cls in classes:

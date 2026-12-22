@@ -184,6 +184,12 @@ or footer.  The running header has the page number on the outer side and the
 current chapter's title (its level-1 heading) on the inner side, over a rule;
 the footer has a rule over the book's title (centred; on the left in a draft).
 
+A pipe table's columns are sized to their content, and the dashes in its
+separator line are ignored.  Where that gives poor widths (several columns of
+wrapping text come out about equal), put the table in `::: keep-widths`: the
+columns then follow the relative numbers of dashes.  Use at least 72 dashes in
+all, or the table is narrower than the page.
+
 **Inline spans** — add a class to bracketed text:
 
 ```markdown
@@ -239,7 +245,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
   - Practical chapters (`content/torah-reading.md`, `content/torah-blessings.md`, `content/haftarah-blessings.md`, etc.) hold what is said and done at the bimah: prayer/blessing Hebrew text, transliterations, *nusach* notes that comment on that wording, and brief stage cues.
   - The law annexes (`content/aliyot-laws.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it.
   - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
-- `content/glossary.md` (Annex C) lists the transliterated terms (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
+- `content/glossary.md` (Annex C) lists the transliterated terms, including everyday ones printed in roman type (not book titles, names of individual festivals or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
 - Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
