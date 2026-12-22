@@ -283,7 +283,7 @@ misspellings; when a spelling here changes, change its rule there too.
   first use of each italic term in a chapter's text: `*bimkom Kohen* (בִּמְקוֹם כֹּהֵן)`;
   before a gloss, `*tikkun* (תִּקּוּן, a printed book …)`; for a term that is itself in
   parentheses, `(*mechilah*, מְחִילָה)`, or square brackets when it is one of several
-  words there, `(belt or *gartel* [גַּרְטְל], mantle)`. If the first use is only in
+  words there, `(belt or *gartel* [גאַרטל], mantle)`. If the first use is only in
   passing, put it where the term is explained. A folder counts as one chapter.
   Skip headings, book titles, full transliterations of a prayer, and terms whose
   Hebrew is already beside them (a prayer block or the chapter title). Check the

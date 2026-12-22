@@ -50,7 +50,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
-| *gartel* | גַּרְטְל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
+| *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
 | *ger* | גֵּר | A convert. |
 | *get* | גֵּט | A bill of divorce. |

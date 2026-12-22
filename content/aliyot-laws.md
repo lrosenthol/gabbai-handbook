@@ -123,7 +123,7 @@ A minor may be called for maftir; indeed, where several scrolls are read, a mino
 
 ### Approaching the Torah
 
-The oleh should approach the bimah promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29]  If the two paths are the same length, he goes up by the one on his right and comes down by the other.[^al65] Some authorities require him to use a *gartel* (גַּרְטְל, sash) if he is not already wearing one.
+The oleh should approach the bimah promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29]  If the two paths are the same length, he goes up by the one on his right and comes down by the other.[^al65] Some authorities require him to use a *gartel* (גאַרטל, sash) if he is not already wearing one.
 
 <!-- Editors: no source for the gartel requirement; Kitzur 23:3, formerly cited, does not mention a gartel. -->
 
