@@ -10,7 +10,7 @@ The transliterations below follow a common Israeli pronunciation.  Pronunciation
 
 ### Before the Reading
 
-The oleh (or *ba'al korei*) opens the scroll and locates the place where the reading will begin.[^tgb2]  For how he marks the place, which way he faces while blessing, and what to do if the scroll must then be rolled to another place, see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) and [Reciting the Blessings](#reciting-the-blessings).
+The oleh (or ba'al korei) opens the scroll and locates the place where the reading will begin.[^tgb2]  For how he marks the place, which way he faces while blessing, and what to do if the scroll must then be rolled to another place, see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) and [Reciting the Blessings](#reciting-the-blessings).
 
 ::: note-sephardic
 Before *Barchu*, the oleh greets the congregation with ה׳ עִמָּכֶם (*Hashem imachem*, "the Lord be with you"), and the chazzan answers יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*, "the Lord bless you").  These are the words Boaz and his reapers exchanged (Ruth 2:4), on which the Mishnah bases greeting one another with the divine name.[^tgb18]  The *Kaf HaChaim* recommends (it is not an obligation) saying the greeting quietly, and saying *Hashem* rather than pronouncing the divine name, since the name should not be the first word spoken, following the *Zohar*.[^tgb19]  Follow the congregation's custom.
@@ -46,7 +46,7 @@ The oleh repeats the congregation's response, then continues:
 
 ### After the Reading
 
-After the *ba'al korei* finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
+After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
 
 ::: prayer
 בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
@@ -57,7 +57,7 @@ After the *ba'al korei* finishes reading the assigned passage, the oleh marks th
 In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* when he finishes, and is commonly answered בָּרוּךְ תִּהְיֶה (*baruch tihyeh*, "may you be blessed").[^tgb22]  The Rema records the custom of saying *chazak* to one who finishes reading the Torah, based on Joshua 1:7–8 (חֲזַק וֶאֱמַץ, *chazak ve-ematz*); the custom was extended to the oleh.[^tgb20]
 
 ::: note-sephardic
-After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to the one called to the Torah, in his honor, to a chazzan who has led the prayers and to one who has said *Kaddish* after a lesson.[^tgb21]  The wording varies between communities; follow the congregation's custom.
+After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to the one called to the Torah, in his honour, to a chazzan who has led the prayers and to one who has said Kaddish after a lesson.[^tgb21]  The wording varies between communities; follow the congregation's custom.
 :::
 
 He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-at-the-bimah).
@@ -68,7 +68,7 @@ He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-
 
 ### When to Say It
 
-Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tgb8]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tgb9]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a *chatan* or *kallah*, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and *Mincha* readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll Between Readings](#covering-the-scroll)).[^tgb10]
+Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tgb8]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tgb9]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a groom or bride, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and Mincha readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll Between Readings](#covering-the-scroll)).[^tgb10]
 
 ### Family and Special Requests
 

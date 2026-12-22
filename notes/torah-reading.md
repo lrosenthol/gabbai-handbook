@@ -1,6 +1,6 @@
 [^tr0]: Mishnah *Megillah*, chapter 4, mishnayot 1–2.
 
-[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); Rema, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day *Mincha*). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (the rule for the priestly blessing at a public fast's *Mincha* extends "even to Ta'anit Esther", and to any fast on which *Aneinu* is a separate blessing).  *Aruch HaShulchan* 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at *Mincha* follows the general rule of Rema 566:1, which says "public fast" without listing days.
+[^tr0a]: *Aruch HaShulchan*, *Orach Chayyim* 686:3 (on 13 Adar everyone who is healthy fasts, and *Vayechal* is read "as on every public fast"); Rema, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at a fast-day Mincha). On Ta'anit Esther as a full public fast, see also *Kaf HaChaim*, *Orach Chayyim* 566:50 (the rule for the priestly blessing at a public fast's Mincha extends "even to Ta'anit Esther", and to any fast on which *Aneinu* is a separate blessing).  *Aruch HaShulchan* 566:7 also calls Ta'anit Esther a day "fixed for all Israel" that carries *Aneinu* and the Torah reading.  No source gives Ta'anit Esther a different haftarah rule; the *Dirshu* haftarah at Mincha follows the general rule of Rema 566:1, which says "public fast" without listing days.
 
 [^tr0b]: *Shulchan Aruch*, *Orach Chayyim* 686:2 (when Purim falls on Sunday the fast is brought forward to Thursday); *Shulchan Aruch*, *Orach Chayyim* 566:1 (*Vayechal* is read on a public fast "whether it falls on Monday or Thursday or on other days"); *Aruch HaShulchan*, *Orach Chayyim* 686:3.
 
@@ -12,7 +12,7 @@
 
 [^tr0e1]: *Shulchan Aruch*, *Orach Chayyim* 684:2 (two scrolls: the weekly portion in the first and Chanukah in the second, with the haftarah *Roni ve-simchi*).
 
-[^trn1]: Mishnah *Megillah* 4:1; *Shulchan Aruch*, *Orach Chayyim* 135:1 (Monday, Thursday and Shabbat *Mincha*: three).
+[^trn1]: Mishnah *Megillah* 4:1; *Shulchan Aruch*, *Orach Chayyim* 135:1 (Monday, Thursday and Shabbat Mincha: three).
 
 [^trn2]: *Shulchan Aruch*, *Orach Chayyim* 282:1 ("they read seven, and if he wants to add, he adds"); 282:4 and the Rema there (seven complete the portion and the maftir repeats the end; on Yom Tov too the maftir is not counted among the olim).
 
@@ -32,7 +32,7 @@
 
 [^trn10]: *Shulchan Aruch*, *Orach Chayyim* 622:2 (three are called "and the third is maftir" with Yonah).
 
-[^trn11]: *Shulchan Aruch*, *Orach Chayyim* 566:1 (*Vayechal* at *Shacharit* and *Mincha*); Rema, *Orach Chayyim* 566:2 (when a decreed fast falls on Monday or Thursday, the weekly portion is not displaced at *Shacharit* and *Vayechal* is read only at *Mincha*; but on the Monday, Thursday and Monday fasts after Pesach and Sukkot, *Vayechal* is read both morning and evening); Rema, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at *Mincha*; no haftarah at *Shacharit* except on Tisha B'Av).
+[^trn11]: *Shulchan Aruch*, *Orach Chayyim* 566:1 (*Vayechal* at Shacharit and Mincha); Rema, *Orach Chayyim* 566:2 (when a decreed fast falls on Monday or Thursday, the weekly portion is not displaced at Shacharit and *Vayechal* is read only at Mincha; but on the Monday, Thursday and Monday fasts after Pesach and Sukkot, *Vayechal* is read both morning and evening); Rema, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at Mincha; no haftarah at Shacharit except on Tisha B'Av).
 
 [^trn12]: Rema, *Orach Chayyim* 559:4 (*Ki Tolid Banim* with the haftarah *Asof Asifem*); Rema, *Orach Chayyim* 566:1; Rema, *Orach Chayyim* 282:4 (on a weekday, where adding olim is forbidden, the third oleh is the maftir).
 
@@ -48,7 +48,7 @@
 
 [^trn17]: *Shulchan Aruch*, *Orach Chayyim* 693:4 (*Vayavo Amalek*).
 
-[^trn18]: *Shulchan Aruch*, *Orach Chayyim* 135:1 (Monday, Thursday and Shabbat *Mincha*: three, no more and no fewer); 423:1 (Rosh Chodesh: four, no more and no fewer).
+[^trn18]: *Shulchan Aruch*, *Orach Chayyim* 135:1 (Monday, Thursday and Shabbat Mincha: three, no more and no fewer); 423:1 (Rosh Chodesh: four, no more and no fewer).
 
 [^trn19]: Rema, *Orach Chayyim* 282:4 (on a weekday, when it is forbidden to add to the number of olim, the third is the maftir).
 
@@ -58,13 +58,13 @@
 
 [^tr0g]: *Mishnah Berurah* 135:2 ("because of the loss of work to the people").
 
-[^tr0h]: Rema, *Orach Chayyim* 282:4 ("on a weekday, when it is forbidden to add to the number of olim, the third is the maftir"); *Aruch HaShulchan*, *Orach Chayyim* 282:13 (Yom Kippur *Mincha*, Tisha B'Av and every public fast at *Mincha*).
+[^tr0h]: Rema, *Orach Chayyim* 282:4 ("on a weekday, when it is forbidden to add to the number of olim, the third is the maftir"); *Aruch HaShulchan*, *Orach Chayyim* 282:13 (Yom Kippur Mincha, Tisha B'Av and every public fast at Mincha).
 
 [^tr0i]: *Shulchan Aruch*, *Orach Chayyim* 135:1, with Rema; *Mishnah Berurah* 135:3.
 
 [^tr0j]: *Shulchan Aruch*, *Orach Chayyim* 282:1.
 
-[^tr0k]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").  The Rema names only Yom Tov.  The Ashkenazi "no" for Yom Kippur is an extension, not his explicit ruling: the opinion of the Ran that he follows excludes both Yom Tov and Yom Kippur (*Kaf HaChaim*, *Orach Chayyim* 282:12), and *Kaf HaChaim* 282:17 reads the Rema's custom as covering both (noting that Prague added on both).  *Mishnah Berurah* 282:6, which discourages adding even when Yom Kippur falls on Shabbat, assumes the same.
+[^tr0k]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").  The Rema names only Yom Tov.  The Ashkenazic "no" for Yom Kippur is an extension, not his explicit ruling: the opinion of the Ran that he follows excludes both Yom Tov and Yom Kippur (*Kaf HaChaim*, *Orach Chayyim* 282:12), and *Kaf HaChaim* 282:17 reads the Rema's custom as covering both (noting that Prague added on both).  *Mishnah Berurah* 282:6, which discourages adding even when Yom Kippur falls on Shabbat, assumes the same.
 
 [^tr0l]: *Mishnah Berurah* 282:6; *Aruch HaShulchan*, *Orach Chayyim* 282:7, which adds that where people insist on being called, the rabbi should not fight over it, "since there is no prohibition."
 
@@ -74,7 +74,7 @@
 
 [^tr0o]: *Kaf HaChaim*, *Orach Chayyim* 282:12.
 
-[^tr0o1]: *Kaf HaChaim*, *Orach Chayyim* 282:6 (Shabbat with a bridegroom or a *brit*, and Simchat Torah) and 282:10 (citing the *Knesset HaGedolah*: add for a wedding, the father of the boy or the *ba'al brit*, but otherwise heed the *Rashbatz*, who discourages adding).
+[^tr0o1]: *Kaf HaChaim*, *Orach Chayyim* 282:6 (Shabbat with a groom or a brit, and Simchat Torah) and 282:10 (citing the *Knesset HaGedolah*: add for a wedding, the father of the boy or the *ba'al brit*, but otherwise heed the *Rashbatz*, who discourages adding).
 
 [^tr0o2]: *Kaf HaChaim*, *Orach Chayyim* 282:11 ("as is the custom in the lands of Egypt").
 
@@ -82,7 +82,7 @@
 
 <!-- Editors: *Yalkut Yosef* (Kriat HaTorah, siman 282) should be cited for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it is not on Sefaria and has not been checked (issue #96). -->
 
-[^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or *brit*, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
+[^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or brit, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
 
 [^tr0q]: *Mishnah Berurah* 282:5.
 
@@ -180,7 +180,7 @@
 
 [^tr30a]: Custom of the Arizal, as recorded in *Sefer HaMinhagim* (Chabad); sources as in the following note.
 
-[^tr30b]: Five-step order: the Lag BaOmer 5707 farbrengen as recorded in a *hanachah* (a student's notes, not an edited text), *Hisvaaduyos 5683–5710*, p. 103.  Lifting open and then closed, "according to every opinion", and not pointing: *Sefer HaMinhagim* (Chabad), p. 15 of the Hebrew edition (*Shulchan Aruch HaRav* cites it at pp. 32–33 of the English edition).  The Rebbe's insistence on returning the scroll to the table: *Igrot Kodesh* vol. 19, letter 7282 (to Rabbi Zevin, Erev Rosh Chodesh Iyar 5720), and a separate letter of 14 Sivan 5720, which notes that the *Aruch HaShulchan* praises this custom.  Tractate *Soferim* ch. 14 is the earliest source for showing the writing to all sides.  Secondary: Chabadpedia, "Hagbahah" ([permalink](https://chabadpedia.com/index.php?title=Hagbahah&oldid=116810)); note that Chabadpedia says 770 does not strictly follow this order.
+[^tr30b]: Five-step order: the Lag BaOmer 5707 farbrengen as recorded in a *hanachah* (a student's notes, not an edited text), *Hisvaaduyos 5683–5710*, p. 103.  Lifting open and then closed, "according to every opinion", and not pointing: *Sefer HaMinhagim* (Chabad), p. 15 of the Hebrew edition (*Shulchan Aruch HaRav* cites it at pp. 32–33 of the English edition).  The Rebbe's insistence on returning the scroll to the table: *Igrot Kodesh* vol. 19, letter 7282 (to Rabbi Zevin, Erev Rosh Chodesh Iyar 5720), and a separate letter of 14 Sivan 5720, which notes that the *Aruch HaShulchan* praises this custom.  Tractate *Soferim* ch. 14 is the earliest source for showing the writing to all sides.  Secondary: Chabadpedia, "Hagbahah" ([permalink](https://chabadpedia.com/index.php?title=Hagbahah&oldid=116810)); note that Chabadpedia says 770 does not strictly follow this order. <!-- style-ok -->
 
 <!-- Editors: volume and number of the 14 Sivan letter not yet identified. -->
 
@@ -224,17 +224,17 @@
 
 [^trcv4]: *Shulchan Aruch*, *Orach Chayyim* 139:5; *Kaf HaChaim* 139:32–33 (most places spread a *mappah* over the open scroll between olim; the cloth is spread before the closing blessing, and on the view of the *Shaar HaKavanot* before the opening blessing too; where wooden cases (*tik*) are used, the case is closed between the last aliyah and maftir). The practice of both rolling closed and covering is reported there, citing the *Taz*, as needless effort.
 
-[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (se'if katan 6, on *Shulchan Aruch* 139:5; cover the scroll during the kaddish before maftir); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as a long *Mi Shebeirach*); *Kaf HaChaim* 139:33 (including singing for a *chatan*), citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
+[^trcv5]: *Taz*, *Orach Chayyim* 139:6 (se'if katan 6, on *Shulchan Aruch* 139:5; cover the scroll during the Kaddish before maftir); *Mishnah Berurah* 139:21 (and wherever there is a long pause, such as a long *Mi Shebeirach*); *Kaf HaChaim* 139:33 (including singing for a groom), citing the *Eliyah Rabbah* (it is no honour to the Torah to stay uncovered for a long time).
 
 [^trcv6]: *Mishnah Berurah* 284:15 (closing portion; the *Pri Megadim* is cited after the sentence on the custom).
 
 [^tr39]: *Daat Siddur Ashkenaz*, Shabbat Shacharit, "Veyazor Veyagen"; the same wording is in *The Metsudah Machzor* for Rosh Hashanah and Yom Kippur.
 
-[^tr40]: *Daat Siddur Ashkenaz*, Shabbat Minchah, "Vetigaleh Veteraeh".  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
+[^tr40]: *Daat Siddur Ashkenaz*, Shabbat Mincha, "Vetigaleh Veteraeh".  *Gadlu* and the congregation's response in that section precede this calling passage and are not the introductory reading for the aliyah.
 
 [^tr41a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and note 101).
 
-[^tr41]: *The Metsudah Machzor* (Ashkenaz) for Rosh Hashanah and Yom Kippur: *ve-ya'azor* at the morning reading, *ve-tigaleh* at Yom Kippur *Mincha*.
+[^tr41]: *The Metsudah Machzor* (Ashkenaz) for Rosh Hashanah and Yom Kippur: *ve-ya'azor* at the morning reading, *ve-tigaleh* at Yom Kippur Mincha.
 
 [^tr42]: *Shulchan Aruch*, *Orach Chayyim* 142:1; *Mishnah Berurah* 142:4.
 

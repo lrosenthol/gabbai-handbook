@@ -3,7 +3,7 @@ publication:
   # document properties.  content/00-cover.md contains no literals.
   title: "The Gabbai's Handbook"
   title_he: "מַדְרִיךְ לְגַּבַּאי"
-  subtitle: "A How-To Manual for Gabbi'im"
+  subtitle: "A How-To Manual for Gabbaim"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
   # Full date shown on the cover under `date`.  Omit it, or set it to "auto",

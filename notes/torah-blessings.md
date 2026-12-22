@@ -27,7 +27,7 @@
 
 [^tgb20]: Rema, *Orach Chayyim* 139:11 (citing the *Beit Yosef* in the name of the *Orchot Chayim*).
 
-[^tgb21]: *Kaf HaChaim*, *Orach Chayyim* 139:56 (*chazak u-varuch*, answered *chizku ve-imtzu*; also said to a chazzan who led the prayers and to one who said *Kaddish* after a lesson; "as is the custom here in Jerusalem"; and the custom is to say it to one called to the Torah, in his honor), citing the *Knesset HaGedolah*, the *Yafeh LaLev* 139:15 and *Chesed LaAlafim* 139:22.
+[^tgb21]: *Kaf HaChaim*, *Orach Chayyim* 139:56 (*chazak u-varuch*, answered *chizku ve-imtzu*; also said to a chazzan who led the prayers and to one who said Kaddish after a lesson; "as is the custom here in Jerusalem"; and the custom is to say it to one called to the Torah, in his honour), citing the *Knesset HaGedolah*, the *Yafeh LaLev* 139:15 and *Chesed LaAlafim* 139:22.
 <!-- Editors: the issue also mentions the answers "chazak ve-ematz" and "baruch tihyeh"; the Kaf HaChaim gives only "chizku ve-imtzu"; the others are not printed until a source is checked (Ben Ish Chai, Yalkut Yosef). -->
 
 [^tgb22]: The greeting comes from *Shabbat* 87a (the wording is not yet confirmed against the text), where Resh Lakish reads "which you broke" (Exodus 34:1) as God's approval of Moses for breaking the tablets: *yishar kochacha she-shibarta*.  No code fixes a reply to it; *baruch tihyeh* is the common answer to a good wish.  The same words are the reply to one who says *asuta* to a person who sneezes (*Mishnah Berurah* 230:7; *Kitzur Shulchan Aruch* 61:5; *Kaf HaChaim*, *Orach Chayyim* 230:20).
