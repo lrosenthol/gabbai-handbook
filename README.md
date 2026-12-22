@@ -47,10 +47,11 @@ Markdown → Pandoc → Typst → PDF pipeline.
   on first run)
 - Python 3 with [PyYAML](https://pyyaml.org/) and
   [pandocfilters](https://pypi.org/project/pandocfilters/)
+- [Hugo](https://gohugo.io/) (extended edition), for the website only
 
 ```bash
 make deps      # pip install -r requirements.txt
-make check     # verify pandoc, typst, python and pyyaml are installed
+make check     # verify pandoc, typst, hugo, python and pyyaml are installed
 ```
 
 ## Building
@@ -69,6 +70,31 @@ Markdown, runs Pandoc with the Typst template and the `typst_filter.py` filter,
 and compiles the result with Typst. The Makefile also rebuilds when the draft
 setting or the build date changes, since the cover shows the issue date.
 
+## Website
+
+`site/` holds a small website about the book and its author, built with
+[Hugo](https://gohugo.io/). It is not the book: it shows images of pages of
+the book (for now just the cover), never its text.
+
+```bash
+make site-serve   # build the book, render the page images, serve the site
+                  # with live reload at http://localhost:1313/gabbai-handbook/
+make site         # the same, built into build/site/
+```
+
+- The title, Hebrew title, subtitle and author come from `project.yaml`, and
+  the fonts from `fonts/`, so the site and the book stay in step.
+- The pages shown are listed in `site/previews.yaml`;
+  `scripts/page_previews.py` renders them from the current build with Typst.
+- The text is in `site/content/` (Markdown). Text still to be written is in
+  `{{< placeholder >}}` boxes, shown dashed on the site.
+- The layout is in `site/layouts/` and the styles in `site/assets/css/site.css`.
+
+The workflow `.github/workflows/site.yml` builds the site for every pull
+request that touches it or the book, and publishes it to GitHub Pages when the
+change is merged into `main`. (One-time setup: in the repository's Settings →
+Pages, set the source to "GitHub Actions".)
+
 ## Project structure
 
 ```
@@ -78,12 +104,15 @@ notes/            Citation text, one file per chapter ([^id]: …)
 images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
+site/             The book's website (Hugo): content/, layouts/, assets/,
+                  previews.yaml (pages of the book shown on the site)
 scripts/
   build.py              build driver
   preprocess.py         image path rewriting
   typst_filter.py       Pandoc filter for layout classes and admonitions
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
+  page_previews.py      page images of the book for the website
 project.yaml      Publication metadata, typography, layout, content order
 ```
 

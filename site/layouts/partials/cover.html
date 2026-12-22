@@ -1,0 +1,15 @@
+{{- /* The cover of the current book, rendered by `make previews`.  Without
+       it (Hugo run on its own), a plain box stands in. */ -}}
+{{- $pub := site.Data.project.publication -}}
+{{- with resources.Get "images/pages/cover.png" }}
+{{- $small := .Resize "360x webp q85" }}
+{{- $large := .Resize "720x webp q85" }}
+<img class="cover" src="{{ $small.RelPermalink }}"
+     srcset="{{ $small.RelPermalink }} 1x, {{ $large.RelPermalink }} 2x"
+     width="{{ $small.Width }}" height="{{ $small.Height }}"
+     alt="The cover of {{ $pub.title }}">
+{{- else }}
+<div class="cover cover-missing" role="img" aria-label="Cover image not built">
+  Cover image not built: run <code>make site-serve</code>
+</div>
+{{- end }}

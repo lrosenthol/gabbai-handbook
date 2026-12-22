@@ -1,0 +1,15 @@
+{{- $pub := site.Data.project.publication -}}
+<header class="site-header">
+  <a class="site-title" href="{{ "/" | relURL }}">
+    <span class="title-en">{{ $pub.title }}</span>
+    <span class="title-he" lang="he" dir="rtl">{{ $pub.title_he }}</span>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      {{- $current := . }}
+      {{- range site.Menus.main }}
+      <li><a href="{{ .URL }}"{{ if $current.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>
