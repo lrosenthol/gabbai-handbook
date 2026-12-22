@@ -81,7 +81,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *neder* | נֶדֶר | A vow; here, a pledge to charity. |
 | *nesi'im* | נְשִׂיאִים | The princes of the tribes, whose offerings are read on Chanukah. |
 | *nitperdah ha-chavilah* | נִתְפָּרְדָה הַחֲבִילָה | "The bundle has come apart": the usual order lapses when there is no Kohen. |
-| *nusach* | נוּסַח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז) or *Nusach Sefard* (נוּסַח סְפָרַד). |
+| *nusach* | נוּסָח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז) or *Nusach Sefard* (נוּסַח סְפָרַד). |
 | *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
 | *pasul* | פָּסוּל | Unfit for use. |
@@ -108,7 +108,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *tik* | תִּיק | The rigid case in which many Sephardic communities keep the scroll. |
 | *tikkun* | תִּקּוּן | A book with the vowelised and unvowelised Torah text side by side. |
 | *tircha de-tzibbura* | טִרְחָא דְּצִבּוּרָא | A burden on the congregation, such as making it wait. |
-| *titkabal* | תִּתְקַבַּל | "May it be accepted": the paragraph that marks the Full Kaddish. |
+| *titkabel* | תִּתְקַבֵּל | "May it be accepted": the paragraph that marks the Full Kaddish.  Some siddurim, including the *Edot HaMizrach* text in this book, read *titkabal* (תִּתְקַבַּל). |
 | *Uva Letziyon* | וּבָא לְצִיּוֹן | Prayer said near the end of Shacharit, and at Mincha on Shabbat and Yom Tov. |
 | *Vayavo Amalek* | וַיָּבֹא עֲמָלֵק | The Torah reading for Purim (Exodus 17:8–16). |
 | *Vayechal* | וַיְחַל | The Torah reading for public fasts (Exodus 32:11–14 and 34:1–10). |
