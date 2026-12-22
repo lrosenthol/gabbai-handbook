@@ -202,7 +202,7 @@ On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat o
 On weekday Chol HaMoed, and at Yom Kippur *Mincha*, use the weekday opening, *ve-tigaleh ve-teraeh* (see [Weekdays](#opening-weekdays)).
 
 ::: note-chabad
-Chabad custom uses *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav*) on weekdays and at Shabbat *Mincha*, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.[^tr41a]
+Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav*) on weekdays and at Shabbat *Mincha*, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.[^tr41a]
 :::
 
 The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
