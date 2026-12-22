@@ -78,7 +78,7 @@ the book (for now just the cover), never its text.
 
 ```bash
 make site-serve   # build the book, render the page images, serve the site
-                  # with live reload at http://localhost:1313/gabbai-handbook/
+                  # with live reload at http://localhost:1313/
 make site         # the same, built into build/site/
 ```
 
@@ -94,6 +94,11 @@ The workflow `.github/workflows/site.yml` builds the site for every pull
 request that touches it or the book, and publishes it to GitHub Pages when the
 change is merged into `main`. (One-time setup: in the repository's Settings →
 Pages, set the source to "GitHub Actions".)
+
+The site's address is <https://gabbai.info/>. The domain is set in the same
+place (Settings → Pages → Custom domain), not by a `CNAME` file, and its DNS
+records are kept at Squarespace. The workflow asks GitHub for the address;
+`baseURL` in `site/hugo.toml` is the default for local builds.
 
 ## Project structure
 
