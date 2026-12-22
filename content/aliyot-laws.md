@@ -23,7 +23,7 @@ The Rebbeim insisted that the order of Kohen, Levi and Yisrael be kept at every 
 The Kohen's precedence applies even to an unlearned Kohen before a great scholar, and at the public Torah reading it cannot be waived: the Sages fixed the order for the sake of peace.  If someone else has a pressing claim to the first aliyah (for example, a *bar mitzvah* boy who is a Yisrael), ask the rabbi.[^al6]
 
 ::: note-chabad
-**Chabad custom (Lubavitch):** The Rebbe (Rabbi Menachem Mendel Schneerson) ruled that it is preferable that the Kohen himself declare his waiver (*mechilah*) aloud before the first aliyah is called, and that asking him to leave the room is not the preferred method. The Kohen remains present but explicitly yields precedence.[^al7]
+The Rebbe (Rabbi Menachem Mendel Schneerson) ruled that it is preferable that the Kohen himself declare his waiver (*mechilah*) aloud before the first aliyah is called, and that asking him to leave the room is not the preferred method. The Kohen remains present but explicitly yields precedence.[^al7]
 :::
 
 <!-- Editors: needs a rabbi's review.  The Chabad box above allows a waiver, against Mishnah Berurah 135:9 and Kitzur 23:9, and its sources have not been checked.  Confirm it or remove it. -->
@@ -52,7 +52,7 @@ Some details of these claims:
 - **Rosh Hashanah and Yom Kippur.**  On Rosh Hashanah the one who blows the shofar has a claim, and in some places the chazzan for *Musaf* on Rosh Hashanah and Yom Kippur, but only if he serves without pay.  In places where the aliyot are sold on these days, claims are often not honoured except for donors, but the groom before his wedding and the bar mitzvah boy are never displaced.[^al62]
 
 ::: note-chabad
-In Chabad practice, where possible, a bar mitzvah boy is called for his first aliyah on the Monday or Thursday morning, or at Shabbat *Mincha*, after his birthday.  A Chabad congregation follows this rather than the general list above for the bar mitzvah boy.[^al58a]
+Where possible, a bar mitzvah boy is called for his first aliyah on the Monday or Thursday morning, or at Shabbat *Mincha*, after his birthday.  A Chabad congregation follows this rather than the general list above for the bar mitzvah boy.[^al58a]
 :::
 
 ::: note-chabad
@@ -206,7 +206,7 @@ The gabbai should not skip aliyot — for example, calling a third and fifth ali
 Authorities disagree when a mourner has a claim (*chiyuv*) on that Shabbat, such as a yahrzeit, or a son's brit milah where the father is customarily called.  Some hold he should be called, since passing him over would itself be public mourning.  Others hold that simply not calling him is not public mourning, and the *Aruch HaShulchan* doubts that Rabbeinu Tam's case applies to an ordinary member of the congregation.[^al48]  The *Sha'arei Ephraim* rules that he is not called even for a son's brit milah, though he must go up if called.  Some are lenient for the town's sage (*chacham*) who is called every Shabbat, but others are strict even for him, "and so is the custom".  A mourner whose relative died on the festival and who is still an *onen* is not called at all.[^al48b]  The gabbai should ask the rabbi.
 
 ::: note-chabad
-**Chabad custom (the Rebbeim):** The Rebbe continued to take his customary aliyah during mourning, following Rabbeinu Tam: a man who is regularly called would be conspicuous by his absence.  The Previous Rebbe (Rabbi Yosef Yitzchak Schneersohn) also took aliyot during mourning that he did not usually receive; the Rebbe wrote that he had found no reason for this and did not do so.[^al48a]  This is the Rebbeim's own practice, not a separate ruling for ordinary mourners, who follow the general law above.
+The Rebbe continued to take his customary aliyah during mourning, following Rabbeinu Tam: a man who is regularly called would be conspicuous by his absence.  The Previous Rebbe (Rabbi Yosef Yitzchak Schneersohn) also took aliyot during mourning that he did not usually receive; the Rebbe wrote that he had found no reason for this and did not do so.[^al48a]  This is the Rebbeim's own practice, not a separate ruling for ordinary mourners, who follow the general law above.
 :::
 
 **Yom Tov and Chol HaMoed.**  Shiva is not observed on a festival.  If the mourner began mourning before the festival, even for an hour, the festival cancels the rest of shiva.  Rosh Hashanah and Yom Kippur do the same.  After the festival he is no longer in shiva and is treated as described under *After shiva* below.[^al49]  If the burial was during the festival, shiva begins only after it, but he keeps the private observances during the festival, which include not studying Torah.  He should therefore not, *lechatchilah*, be counted among the required olim on Yom Tov or Chol HaMoed.[^al50]  On Shemini Atzeret or Simchat Torah, where the custom is to call every man in the congregation, some permit him to go up, since being left out would be noticed.[^al51]
