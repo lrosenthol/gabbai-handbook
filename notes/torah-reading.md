@@ -82,7 +82,7 @@
 
 <!-- Editors: *Yalkut Yosef* (Kriat HaTorah, siman 282) should be cited for the Sephardic ruling on adding on Yom Tov and Yom Kippur and for the names samuch and mashlim; it is not on Sefaria and has not been checked (issue #96). -->
 
-[^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or brit, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (the Prague enactment of no more than ten besides the maftir, even on the High Holidays).
+[^tr0p]: *Mishnah Berurah* 282:4–5; *Aruch HaShulchan*, *Orach Chayyim* 282:6 (the *Magen Avraham*'s practice of adding only for a wedding or brit, and the *Eliyah Rabbah*'s limit of ten olim besides the maftir); *Kaf HaChaim*, *Orach Chayyim* 282:10 (citing the *Eliyah Rabbah*: the Prague enactment of no more than ten besides the maftir, which the *Eliyah Rabbah* extends to the High Holidays).
 
 [^tr0q]: *Mishnah Berurah* 282:5.
 

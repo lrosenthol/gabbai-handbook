@@ -14,7 +14,7 @@
 
 [^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
 
-[^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  Both refer to a groom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
+[^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  All four refer to a groom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
 
 [^al9]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:6 (he displaces the yahrzeit and the father before a brit); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
@@ -166,7 +166,7 @@
 
 <!-- Editors: the other handbook makes the mohel's claim depend on his serving without pay, citing Sha'arei Ephraim 2:15 with "cf."; 2:15 is about the shofar blower and chazzan, so the condition is left out. -->
 
-[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1; *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the Musaf chazzan on Rosh Hashanah and Yom Kippur); *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah).
+[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah); *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the Musaf chazzan on Rosh Hashanah and Yom Kippur).
 
 [^al63]: *Kitzur Shulchan Aruch* 78:11.
 

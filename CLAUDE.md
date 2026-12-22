@@ -261,7 +261,7 @@ misspellings; when a spelling here changes, change its rule there too.
 | Chol HaMoed | Chol Ha-Moed |
 | Ashkenazic, Sephardic (adjectives); Ashkenazim, Sephardim (people) | Ashkenazi, Sephardi |
 | chazzan, ba'al korei, Mincha | chazan, Minchah |
-| groom | bridegroom, or chatan in running text (*Chatan Torah* and *Chatan Bereishit* are titles, and keep it) |
+| groom | bridegroom; chatan, except as a gloss or in the titles *Chatan Torah* and *Chatan Bereishit* |
 | Torah, Kaddish (always capitalised) | torah, kaddish |
 | half-Kaddish in running text; Half Kaddish as a heading or prayer title | half-kaddish |
 
@@ -272,9 +272,9 @@ misspellings; when a spelling here changes, change its rule there too.
 - **Italics for transliterated terms.** Italicize an everyday term (aliyah,
   oleh, maftir, haftarah, hagbah, gelilah, Kohen, Levi, bimah, tallit, minyan,
   yahrzeit, bar mitzvah, brit, ba'al korei, Kaddish, Shacharit, Mincha, Maariv,
-  Musaf) only where it is introduced or explained; elsewhere it is roman. Keep
-  less familiar terms (*acharon*, *posek*, *gartel*, *siyum*), words the gabbai
-  calls out (*ya'amod*, *bimkom Kohen*), and the names of prayers and passages
+  Musaf, chazzan, halacha, shiva) only where it is introduced or explained;
+  elsewhere it is roman. Keep less familiar terms (*acharon*, *posek*,
+  *gartel*, *siyum*), words the gabbai calls out (*ya'amod*, *bimkom Kohen*), and the names of prayers and passages
   (*Amidah*, *Vayechal*, *Mi Shebeirach*) in italics. Book titles are always
   italic and Hebrew script never is (see "Content authoring").
 - **English.** British spelling: honour, colour, honoured. Use an en dash in

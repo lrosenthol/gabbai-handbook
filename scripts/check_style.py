@@ -20,7 +20,7 @@ ALLOW = "<!-- style-ok -->"
 # (spelling to avoid, preferred spelling).  Keep in step with CLAUDE.md.
 RULES = [
     (r"(?i:gabbi['’]?im|gabba['’]im|gabbaei)", "gabbaim"),
-    (r"(?i:mi[ -]?she?ber[ae]ch|mi[ -]?she?bai?rach|mi[ -]?shebeirach)(?<!Mi Shebeirach)",
+    (r"(?i:mi[ -]?sh[ea]?b(?:e|ei|ai)r[ae](?:ch|kh))(?<!Mi Shebeirach)(?i:s)?",
      "Mi Shebeirach"),
     (r"(?i:b['’]makom)", "bimkom"),
     (r"(?i:hagbahah?t?)(?<!hagbah)(?<!Hagbah)", "hagbah"),
@@ -28,7 +28,8 @@ RULES = [
     (r"(?i:yaamod)", "ya'amod"),
     (r"Rama", "Rema"),
     (r"Yoreh Deah", "Yoreh De'ah"),
-    (r"(?:Orach|Orah) (?:Chayim|Chaim|Hayim|Hayyim)", "Orach Chayyim"),
+    (r"(?:Orakh (?:Chayyim|Chayim|Chaim|Hayyim|Hayim)|(?:Orach|Orah) (?:Chayim|Chaim|Hayim|Hayyim))",
+     "Orach Chayyim"),
     (r"(?:Arukh|Shulhan)", "Aruch, Shulchan"),
     (r"(?i:chol ha-moed|chol hamoed)(?<!Chol HaMoed)", "Chol HaMoed"),
     (r"(?i:chazan|hazzan|hazan)", "chazzan"),
@@ -39,8 +40,11 @@ RULES = [
     (r"Sephardi", "Sephardic (people: Sephardim)"),
     (r"(?i:bridegrooms?)", "groom"),
     (r"(?:hacharon|hamaftir)", "ha-acharon, ha-maftir"),
-    (r"(?i:honor(?:s|ed|ing|able)?|color(?:s|ed|ing)?)", "honour, colour"),
+    (r"(?i:(?:honor(?:s|ed|ing|able)?|colou?red|color(?:s|ing)?|favor(?:s|ed|ing|able|ite)?"
+     r"|neighbor(?:s|ing|hood)?))(?<!oured)", "British spelling: honour, colour, favour, neighbour"),
+    (r"(?<!-)(?i:center(?:s|ed|ing)?)", "centre"),
     (r"\d+:\d+-\d+", "an en dash (–) in number ranges"),
+    (r"(?:pp\.|(?i:simanim|siman|chapters?|se['’]ifim)) ?\d+-\d+", "an en dash (–) in number ranges"),
 ]
 # The lookarounds keep file names and ids (torah-reading.md, kaddishim/) out.
 COMPILED = [(re.compile(rf"(?<![\w/.#]){bad}(?![\w/]|-\w+\.)"), good) for bad, good in RULES]
