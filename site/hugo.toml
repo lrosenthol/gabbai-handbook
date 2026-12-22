@@ -1,0 +1,56 @@
+# Hugo configuration for the book's website (not the book itself).
+# Build with `make site`; preview with `make site-serve`.
+
+# Set on GitHub by the workflow (HUGO_BASEURL); this value is the default.
+baseURL = "https://lrosenthol.github.io/gabbai-handbook/"
+languageCode = "en"
+title = "The Gabbai's Handbook"
+publishDir = "../build/site"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+# Navigation, in order.
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "About the Book"
+    pageRef = "/about-book"
+    weight = 20
+  [[menus.main]]
+    name = "About the Author"
+    pageRef = "/about-author"
+    weight = 30
+
+# The site's own folders, plus three things from the book's repository:
+#   project.yaml  → site.Data.project (title, Hebrew title, author, …), so the
+#                   site and the book share one source of truth
+#   fonts/        → assets/fonts (only the fonts the CSS uses are published)
+#   build/previews → assets/images/pages (page images from `make previews`)
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "../project.yaml"
+    target = "data/project.yaml"
+  [[module.mounts]]
+    source = "../fonts"
+    target = "assets/fonts"
+  [[module.mounts]]
+    source = "../build/previews"
+    target = "assets/images/pages"

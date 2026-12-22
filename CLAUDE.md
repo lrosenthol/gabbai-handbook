@@ -12,12 +12,37 @@ make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
 make lint       # check content/ and notes/: maqaf ־ between Hebrew words, divine name written ה׳
+make previews   # build the book, then render the pages in site/previews.yaml as PNG
+make site       # build the website (Hugo) into build/site/
+make site-serve # serve the website with live reload (localhost:1313/gabbai-handbook/)
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
 `--draft` overrides `publication.draft` for that build only. The Makefile
 records the draft setting and build date in `build/.build-state` and rebuilds
 when either changes, even if no source file did.
+
+## Website
+
+`site/` is a Hugo site *about* the book and its author (a marketing site),
+published to GitHub Pages by `.github/workflows/site.yml` when a change is
+merged into `main` (pull requests are built but not published). It is not
+an HTML edition of the book: show images of the book's pages, and never copy
+the book's text (prayers, laws, notes) into `site/`.
+
+- `site/hugo.toml` mounts `../project.yaml` as `site.Data.project` (templates
+  read `site.Data.project.publication.title`, `title_he`, `author`, …),
+  `../fonts` as `assets/fonts` (`layouts/partials/fonts.html` publishes only
+  the files it lists; Shofar is licensed for web use) and `../build/previews`
+  as `assets/images/pages`.
+- `site/previews.yaml` lists the pages shown, by their position in the PDF
+  (1 = the cover). `scripts/page_previews.py` renders them from
+  `build/document.typ` with `typst compile --format png --pages N`. Templates
+  get one with `resources.Get "images/pages/<name>.png"` and must cope with it
+  missing (see `layouts/partials/cover.html`).
+- Page text is Markdown in `site/content/`. Text not yet written goes in a
+  `{{< placeholder >}}` box (`layouts/shortcodes/placeholder.html`).
+- Navigation is the `menus.main` list in `site/hugo.toml`.
 
 ## Pipeline architecture
 

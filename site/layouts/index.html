@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{- $pub := site.Data.project.publication -}}
+<section class="hero">
+  <div class="hero-cover">{{ partial "cover.html" . }}</div>
+  <div class="hero-text">
+    <h1>
+      <span class="title-he" lang="he" dir="rtl">{{ $pub.title_he }}</span>
+      <span class="title-en">{{ $pub.title }}</span>
+    </h1>
+    <p class="subtitle">{{ $pub.subtitle }}</p>
+    <p class="byline">{{ $pub.author }}</p>
+    <p class="actions">
+      <a class="button" href="{{ "about-book/" | relURL }}">About the book</a>
+      <a class="button secondary" href="{{ "about-author/" | relURL }}">About the author</a>
+    </p>
+  </div>
+</section>
+<article class="prose">
+  {{ .Content }}
+</article>
+{{ end }}

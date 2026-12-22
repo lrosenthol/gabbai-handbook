@@ -1,0 +1,12 @@
+# Pages of the book shown on the website, rendered from the current build by
+# scripts/page_previews.py (`make previews`).  Each page is saved as
+# build/previews/<name>.png and is available to the site's templates as
+# resources.Get "images/pages/<name>.png".
+#
+# `page` is the page's position in the PDF (1 = the cover), not the number
+# printed on it.  Show images of pages only; never copy the book's text into
+# the site.
+ppi: 150
+pages:
+  - name: cover
+    page: 1
