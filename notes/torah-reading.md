@@ -64,7 +64,7 @@
 
 [^tr0j]: *Shulchan Aruch*, *Orach Chayyim* 282:1.
 
-[^tr0k]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").  The Rema names only Yom Tov.  The Ashkenazic "no" for Yom Kippur is an extension, not his explicit ruling: the opinion of the Ran that he follows excludes both Yom Tov and Yom Kippur (*Kaf HaChaim*, *Orach Chayyim* 282:12), and *Kaf HaChaim* 282:17 reads the Rema's custom as covering both (noting that Prague added on both).  *Mishnah Berurah* 282:6, which discourages adding even when Yom Kippur falls on Shabbat, assumes the same.
+[^tr0k]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:1; *Aruch HaShulchan*, *Orach Chayyim* 282:4 (Rashi and the Rambam permit adding on Yom Tov; the Ran permits it only on Shabbat, "and so is the custom in these lands").  The Rema names only Yom Tov.  The Ashkenazic "no" for Yom Kippur is an extension, not his explicit ruling: the opinion of the Ran that he follows excludes both Yom Tov and Yom Kippur (*Kaf HaChaim*, *Orach Chayyim* 282:12), and *Kaf HaChaim* 282:17 reads the Rema's custom as covering both (noting that Prague added on both).  *Mishnah Berurah* 282:6 also discourages adding when Yom Kippur falls on Shabbat, but for a different reason: the divisions are arranged to end on words of atonement.
 
 [^tr0l]: *Mishnah Berurah* 282:6; *Aruch HaShulchan*, *Orach Chayyim* 282:7, which adds that where people insist on being called, the rabbi should not fight over it, "since there is no prohibition."
 

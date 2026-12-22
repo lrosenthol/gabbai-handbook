@@ -12,6 +12,6 @@
 
 [^hb8]: *Shulchan Aruch HaRav*, *Orach Chayyim* 490:16 (the closing only); *Sefer HaMinhagim* (Chabad), p. 68; the Rebbe Rashab's glosses on the siddur.
 
-[^hb5]: Rema, *Orach Chayyim* 566:1 (at a fast-day Mincha the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); Rema, *Orach Chayyim* 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki toledu banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
+[^hb5]: Rema, *Orach Chayyim* 566:1 (at a fast-day Mincha the haftarah *Dirshu* is read; in the morning there is no haftarah except on Tisha B'Av); Rema, *Orach Chayyim* 559:4 (Tisha B'Av morning: Deuteronomy 4:25ff, *Ki tolid banim*, with the haftarah *Asof asifem*, Jeremiah 8:13ff).
 
 [^hb9]: Rambam, *Hilchot Tefillah* 12:15 (the fourth blessing closes with the sanctity of the day, as in the *Amidah*); *Shulchan Aruch*, *Orach Chayyim* 487:1 (that closing when the festival falls on Shabbat: *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*).
