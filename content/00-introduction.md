@@ -27,6 +27,6 @@ The sources for the laws and customs are given in numbered notes, listed at the 
 
 ## Customs Followed
 
-Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz* (נֻסַּח אַשְׁכְּנַז).  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the Chabad wording of a prayer differs by only a few words, those words are printed inline in brackets, labelled חב״ד and in the blue of the Chabad boxes.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
+Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז).  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the Chabad wording of a prayer differs by only a few words, those words are printed inline in brackets, labelled חב״ד and in the blue of the Chabad boxes.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
 
 A gabbai who knows the halacha and the custom of his congregation can do his job with confidence.

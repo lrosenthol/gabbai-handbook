@@ -412,7 +412,7 @@ For the full Torah blessings said by each oleh, and for the blessing of *Birkat 
 
 ## Hagbah and Gelilah {#hagbah-gelilah}
 
-After the final aliyah (including maftir), two more people are called to the bimah.  *Hagbah* (הַגְבָּהָה) is lifting the open scroll to show it to the congregation; the person given this honour is the *magbi'ah* (מַגְבִּיהַּ).  *Gelilah* (גְּלִילָה) is rolling the scroll closed, fastening the belt (*gartel*, גַּארְטְל), and putting the mantle and ornaments back on; the person given this honour is the *golel* (גּוֹלֵל).
+After the final aliyah (including maftir), two more people are called to the bimah.  *Hagbah* (הַגְבָּהָה) is lifting the open scroll to show it to the congregation; the person given this honour is the *magbi'ah* (מַגְבִּיהַּ).  *Gelilah* (גְּלִילָה) is rolling the scroll closed, fastening the belt (*gartel*, גַּרְטְל), and putting the mantle and ornaments back on; the person given this honour is the *golel* (גּוֹלֵל).
 
 ### Calling the Magbi'ah and Golel {#calling-hagbah-gelilah}
 

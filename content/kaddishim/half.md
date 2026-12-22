@@ -9,13 +9,13 @@ Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a trans
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
 ::: note-sephardic
-**Nusach Sefard (נֻסַּח סְפָרַד) and Edot HaMizrach (עֲדוֹת הַמִּזְרָח):**
+**Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
 
 ```{.include}
 sephardic-opening.md
 ```
 
-In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְּזִמְרָא).[^kd16]
+In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְזִמְרָה).[^kd16]
 :::
 
 **At the Torah reading**, the order depends on the day:

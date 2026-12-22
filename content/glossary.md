@@ -2,7 +2,7 @@
 
 This glossary lists the Hebrew terms used in this handbook, in the alphabetical order of their transliterations, with a short meaning for each.  It gives no rulings: where a term has its own section, the entry refers to it.  Titles of books are in the [Bibliography](#bibliography).
 
-<!-- Editors: the vocalization of these was not found as a phrase in a vocalized source and needs a check: ba'al korei, chatzi Kaddish, Edot HaMizrach, gartel, hosafot, keriat ha-Torah, mosif acharon, Nusach Ashkenaz, Nusach Sefard, Pesukei de-Zimra, shalom ha-tzibbur, yasher ko'ach (also gabbai beit ha-knesset in Annex B and hanachot in the Bibliography).  Keep the Hebrew here the same as at each term's first use in the chapters. -->
+<!-- Editors: keep the Hebrew here the same as at each term's first use in the chapters. -->
 
 | Term | Hebrew | Meaning |
 | ---- | ------ | ------- |
@@ -47,10 +47,10 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *darkhei shalom* | דַּרְכֵי שָׁלוֹם | "Ways of peace": a rule made to prevent quarrels. |
 | *devarim she-be-tzin'a* | דְּבָרִים שֶׁבְּצִנְעָא | Private matters; the mourning observances kept even on Shabbat. |
 | *dikduk* | דִּקְדּוּק | Grammar; exactness in pronunciation. |
-| *Edot HaMizrach* | עֲדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
+| *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
-| *gartel* | גַּארְטְל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
+| *gartel* | גַּרְטְל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
 | *ger* | גֵּר | A convert. |
 | *get* | גֵּט | A bill of divorce. |
@@ -81,11 +81,11 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *neder* | נֶדֶר | A vow; here, a pledge to charity. |
 | *nesi'im* | נְשִׂיאִים | The princes of the tribes, whose offerings are read on Chanukah. |
 | *nitperdah ha-chavilah* | נִתְפָּרְדָה הַחֲבִילָה | "The bundle has come apart": the usual order lapses when there is no Kohen. |
-| *nusach* | נֻסַּח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נֻסַּח אַשְׁכְּנַז) or *Nusach Sefard* (נֻסַּח סְפָרַד). |
+| *nusach* | נוּסַח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז) or *Nusach Sefard* (נוּסַח סְפָרַד). |
 | *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
 | *pasul* | פָּסוּל | Unfit for use. |
-| *Pesukei de-Zimra* | פְּסוּקֵי דְּזִמְרָא | The psalms and verses of praise that open the morning service. |
+| *Pesukei de-Zimra* | פְּסוּקֵי דְזִמְרָה | The psalms and verses of praise that open the morning service. |
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
 | *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
