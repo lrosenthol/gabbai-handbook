@@ -1,0 +1,120 @@
+# Annex C: Glossary {#annex-c}
+
+This glossary lists the Hebrew terms used in this handbook, in the alphabetical order of their transliterations, with a short meaning for each.  It gives no rulings: where a term has its own section, the entry refers to it.  Titles of books are in the [Bibliography](#bibliography).
+
+<!-- Editors: the vocalization of these was not found as a phrase in a vocalized source and needs a check: ba'al korei, chatzi Kaddish, Edot HaMizrach, gartel, hosafot, keriat ha-Torah, mosif acharon, Nusach Ashkenaz, Nusach Sefard, Pesukei de-Zimra, shalom ha-tzibbur, yasher ko'ach (also gabbai beit ha-knesset in Annex B and hanachot in the Bibliography).  Keep the Hebrew here the same as at each term's first use in the chapters. -->
+
+| Term | Hebrew | Meaning |
+| ---- | ------ | ------- |
+| *acharon* | אַחֲרוֹן | "Last": the last aliyah before maftir when aliyot are added; see [The *Acharon*](#acharon).  In the Bibliography, a later halachic authority. |
+| *aggadah* | אַגָּדָה | The non-legal teachings of the Sages. |
+| *Aleinu* | עָלֵינוּ | Prayer said near the end of each service. |
+| *aliyah* (plural *aliyot*) | עֲלִיָּה (עֲלִיּוֹת) | The honour of being called to the Torah; also the portion read for that person. |
+| *Amen* | אָמֵן | The congregation's answer to a blessing. |
+| *Amidah* | עֲמִידָה | The standing prayer at the centre of each service. |
+| *amud* | עַמּוּד | The stand from which the chazzan leads the prayers. |
+| *Aseret Yemei Teshuvah* | עֲשֶׂרֶת יְמֵי תְשׁוּבָה | The Ten Days of Repentance, from Rosh Hashanah through Yom Kippur; abbreviated בעשי״ת in the prayer texts. |
+| *Ashrei* | אַשְׁרֵי | Psalm 145 with its opening verses. |
+| *asufi* | אֲסוּפִי | A foundling; see [When the Father's Name Is Not Used](#names-in-announcement). |
+| *atzei chayyim* | עֲצֵי חַיִּים | The wooden rollers of the scroll and their handles. |
+| *avel* | אָבֵל | A mourner; see [Mourners](#mourners). |
+| *ayin hara* | עַיִן הָרָע | The evil eye. |
+| *ba'al korei* | בַּעַל קוֹרֵא | The person who reads the Torah aloud for the congregation. |
+| *Bameh Madlikin* | בַּמֶּה מַדְלִיקִין | Chapter of the Mishnah (tractate *Shabbat*) said on Friday night. |
+| *bar mitzvah* | בַּר מִצְוָה | A boy who has reached the age of thirteen years and one day, and the occasion itself. |
+| *Barchu* | בָּרְכוּ | The oleh's call to the congregation to bless, said before the first blessing. |
+| *be-chavod* | בְּכָבוֹד | "With honour": a greeting to one going up to the Torah. |
+| *bein ha-perakim* | בֵּין הַפְּרָקִים | Between the paragraphs of *Keriat Shema* and its blessings. |
+| *ben* | בֶּן | "Son of", joining a man's name to his father's. |
+| *bimkom Kohen* | בִּמְקוֹם כֹּהֵן | "In place of a Kohen"; see [No Kohen Present](#no-kohen-present). |
+| *bimkom Levi* | בִּמְקוֹם לֵוִי | "In place of a Levi"; see [No Levi Present](#no-levi-present). |
+| *Birkat HaGomel* | בִּרְכַּת הַגּוֹמֵל | The blessing of thanks after danger; see [Birkat HaGomel](#birkat-hagomel). |
+| *brachah achronah* | בְּרָכָה אַחֲרוֹנָה | Here, the blessing the oleh says after the reading. |
+| *brachah rishonah* | בְּרָכָה רִאשׁוֹנָה | Here, the blessing the oleh says before the reading. |
+| *chacham* | חָכָם | A sage; the rabbi of a town. |
+| *chalal* | חָלָל | The son of a Kohen from a marriage forbidden to a Kohen, who does not have a Kohen's status. |
+| *chatan* | חָתָן | A groom. |
+| *Chatan Bereishit* | חֲתַן בְּרֵאשִׁית | On Simchat Torah, the oleh called for the opening of the Torah, begun again. |
+| *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
+| *chatima* | חֲתִימָה | The closing words of a long blessing. |
+| *chatzi Kaddish* | חֲצִי קַדִּישׁ | Half Kaddish; see [Half Kaddish](#half-kaddish). |
+| *chazak* | חֲזַק | "Be strong": said to one who has finished reading. |
+| *cherem* | חֵרֶם | A communal ban. |
+| *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |
+| *chinuch* | חִנּוּךְ | Training children in mitzvot. |
+| *chiyuv* | חִיּוּב | An obligation; here, a claim to an aliyah.  See [Precedence Among Yisraelim](#precedence). |
+| *Chumash* | חֻמָּשׁ | A printed text of the Five Books of the Torah. |
+| *darkhei shalom* | דַּרְכֵי שָׁלוֹם | "Ways of peace": a rule made to prevent quarrels. |
+| *devarim she-be-tzin'a* | דְּבָרִים שֶׁבְּצִנְעָא | Private matters; the mourning observances kept even on Shabbat. |
+| *dikduk* | דִּקְדּוּק | Grammar; exactness in pronunciation. |
+| *Edot HaMizrach* | עֲדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
+| *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
+| *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
+| *gartel* | גַּארְטְל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
+| *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
+| *ger* | גֵּר | A convert. |
+| *get* | גֵּט | A bill of divorce. |
+| *golel* | גּוֹלֵל | The person who does gelilah. |
+| *haftarah* | הַפְטָרָה | The passage from the Prophets read after the Torah reading. |
+| *hagbah* | הַגְבָּהָה | Lifting the open scroll to show it to the congregation; see [Hagbah and Gelilah](#hagbah-gelilah). |
+| *Hallel* | הַלֵּל | Psalms 113–118, said on festivals and Rosh Chodesh. |
+| *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
+| *keriat ha-Torah* | קְרִיאַת הַתּוֹרָה | The public reading of the Torah. |
+| *Keriat Shema* | קְרִיאַת שְׁמַע | The recitation of the Shema. |
+| *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
+| *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
+| *Korbanot* | קָרְבָּנוֹת | The passages about the offerings, said early in the morning service. |
+| *lechatchilah* | לְכַתְּחִלָּה | From the outset; what should be done where there is a choice. |
+| *Levi* (plural *Leviim*) | לֵוִי (לְוִיִּם) | A man of the tribe of Levi who is not a Kohen, called for the second aliyah. |
+| *machzor* (plural *machzorim*) | מַחֲזוֹר (מַחֲזוֹרִים) | A festival or High Holiday prayer book. |
+| *maftir* | מַפְטִיר | The last aliyah when there is a haftarah, and the person called for it; see [Calling the Maftir](#maftir). |
+| *magbi'ah* | מַגְבִּיהַּ | The person who does hagbah. |
+| *mappah* | מַפָּה | A cloth that covers the scroll. |
+| *mashlim* | מַשְׁלִים | "Completer": in some Sephardic customs, the oleh called last, who completes the portion. |
+| *mechalel Shabbat befarhesya* | מְחַלֵּל שַׁבָּת בְּפַרְהֶסְיָא | One who publicly desecrates the Shabbat. |
+| *mechilah* | מְחִילָה | Waiving a right or an honour. |
+| *meshumad* | מְשֻׁמָּד | An apostate. |
+| *Mi Shebeirach* | מִי שֶׁבֵּרַךְ | "He who blessed": a prayer of blessing for a person or group; see [Mi Shebeirach](#mi-shebeirach). |
+| *minhag* | מִנְהָג | A custom. |
+| *mohel* | מוֹהֵל | The person who performs a circumcision. |
+| *mosif acharon* | מוֹסִיף אַחֲרוֹן | A name some congregations use for the *acharon*. |
+| *neder* | נֶדֶר | A vow; here, a pledge to charity. |
+| *nesi'im* | נְשִׂיאִים | The princes of the tribes, whose offerings are read on Chanukah. |
+| *nitperdah ha-chavilah* | נִתְפָּרְדָה הַחֲבִילָה | "The bundle has come apart": the usual order lapses when there is no Kohen. |
+| *nusach* | נֻסַּח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נֻסַּח אַשְׁכְּנַז) or *Nusach Sefard* (נֻסַּח סְפָרַד). |
+| *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
+| *onen* | אוֹנֵן | A mourner between the death and the burial. |
+| *pasul* | פָּסוּל | Unfit for use. |
+| *Pesukei de-Zimra* | פְּסוּקֵי דְּזִמְרָא | The psalms and verses of praise that open the morning service. |
+| *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
+| *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
+| *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
+| *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
+| *shaliach tzibbur* | שְׁלִיחַ צִבּוּר | The person who leads the prayers; the chazzan. |
+| *shalom ha-tzibbur* | שְׁלוֹם הַצִּבּוּר | The peace of the community. |
+| *shelishi* | שְׁלִישִׁי | The third aliyah. |
+| *sheni* | שֵׁנִי | The second aliyah. |
+| *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |
+| *shevi'i* | שְׁבִיעִי | The seventh aliyah. |
+| *shishi* | שִׁשִּׁי | The sixth aliyah. |
+| *shiur* | שִׁעוּר | A Torah lesson. |
+| *shiva* | שִׁבְעָה | The seven days of mourning after a burial. |
+| *shloshim* | שְׁלֹשִׁים | The thirty days of mourning after a burial. |
+| *shoteh* | שׁוֹטֶה | A person who lacks mental capacity. |
+| *siyum* | סִיּוּם | A celebration on completing the study of a tractate or other work. |
+| *Tachanun* | תַּחֲנוּן | Prayers of supplication said on ordinary weekdays. |
+| *talmid chacham* | תַּלְמִיד חָכָם | A Torah scholar. |
+| *ta'ut me'akevet* | טָעוּת מְעַכֶּבֶת | A reading error that must be corrected; see [Correcting Errors](#correcting-errors). |
+| *tik* | תִּיק | The rigid case in which many Sephardic communities keep the scroll. |
+| *tikkun* | תִּקּוּן | A book with the vowelised and unvowelised Torah text side by side. |
+| *tircha de-tzibbura* | טִרְחָא דְּצִבּוּרָא | A burden on the congregation, such as making it wait. |
+| *titkabal* | תִּתְקַבַּל | "May it be accepted": the paragraph that marks the Full Kaddish. |
+| *Uva Letziyon* | וּבָא לְצִיּוֹן | Prayer said near the end of Shacharit, and at Mincha on Shabbat and Yom Tov. |
+| *Vayavo Amalek* | וַיָּבֹא עֲמָלֵק | The Torah reading for Purim (Exodus 17:8–16). |
+| *Vayechal* | וַיְחַל | The Torah reading for public fasts (Exodus 32:11–14 and 34:1–10). |
+| *ya'amod* | יַעֲמֹד | "Let him stand": the word that opens the call to the Torah; see [Calling an Oleh](#calling-an-oleh). |
+| *yad* | יָד | The pointer used when reading from the scroll. |
+| *yasher ko'ach* | יִישַׁר כֹּחַ | "May your strength be firm": the greeting to one who has had an honour. |
+| *Yehallelu* | יְהַלְלוּ | What the chazzan says as the scrolls are taken back to the ark. |
+| *Yisrael* (plural *Yisraelim*) | יִשְׂרָאֵל (יִשְׂרְאֵלִים) | A Jew who is neither a Kohen nor a Levi. |
+| *zeh ha-klal* | זֶה הַכְּלָל | "This is the rule": the Mishnah's words introducing a general rule. |
