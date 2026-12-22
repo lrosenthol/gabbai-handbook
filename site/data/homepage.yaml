@@ -7,7 +7,7 @@
 
 banner:
   content: >-
-    A practical guide for the person who runs the Torah reading: whom to call
+    A practical guide for the person who runs the Torah service: whom to call
     and in what order, what to say, and what to do when something goes wrong.
   # Where to get the book.  While `link` is empty the label is shown as a
   # plain notice; with a link it becomes a button, here and in the
@@ -22,10 +22,11 @@ preview:
   title: "Look inside the book"
   content: >-
     What is said and done at the bimah comes first, in roughly the order it is
-    needed. The laws behind it are in two annexes at the back.
+    needed. The laws behind it are in two annexes at the back. Everything is sourced,
+    should you need to look up the specific halachic ruling.
   points:
-    - "Prayer texts in large, vowelled Hebrew"
-    - "Additions for Shabbat, festivals and High Holidays marked in colour"
+    - "Prayer texts in large, vocalized Hebrew"
+    - "Additions for Shabbat, Festivals and High Holidays marked in colour"
     - "Chabad and Sephardic customs noted where they differ"
     - "Sources given in numbered notes"
   # Names from site/previews.yaml.  The first is shown large.
@@ -47,15 +48,15 @@ chapters:
     - title: "Torah Reading"
       content: "How many aliyot there are, calling each oleh, reading from more than one scroll, and correcting mistakes."
     - title: "Torah and Haftarah Blessings"
-      content: "The blessings before and after each reading, and *Birkat HaGomel*."
+      content: "The blessings before and after each reading including *Birkat HaGomel*."
     - title: "Mi Shebeirach"
       content: "For the olim, the sick, a birth, a bar or bat mitzvah, a groom, a soldier and more."
     - title: "Communal Prayers"
       content: "For the government, the State of Israel, the soldiers of the IDF, and captives."
     - title: "Kaddish and El Malei Rachamim"
       content: "Each form of Kaddish and when it is said, and the memorial prayer."
-    - title: "The Laws"
-      content: "Who may be called and who comes first, and the duties and conduct of the gabbai."
+    - title: "The Laws (Halachot)"
+      content: "For aliyot as well as the duties and conduct of the gabbai."
 
 # A quotation from a reader or an endorsement.
 quote:
@@ -76,4 +77,4 @@ contact:
   enable: false
   menu: "Contact"
   title: "Contact"
-  content: ""
+  content: "[info@gabbi.info](mailto:info@gabbai.info)"
