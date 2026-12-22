@@ -26,6 +26,6 @@
 
 [^gb20]: *Sefer HaMinhagim* (Chabad).
 
-[^gb22]: *Shulchan Aruch*, *Yoreh Deah* 242:1 (honour of one's teacher and rabbi).
+[^gb22]: *Shulchan Aruch*, *Yoreh De'ah* 242:1 (honour of one's teacher and rabbi).
 
 [^gb23]: *Shulchan Aruch*, *Orach Chayyim* 146:1; *Mishnah Berurah* 146:1 (even if ten others are listening and he has already heard the reading with a minyan) and 146:2 (between aliyot only when ten remain).

@@ -1,6 +1,6 @@
 # Gabbai Handbook / מַדְרִיךְ לְגַּבַּאי
 
-*The Gabbai's Handbook: A How-To Manual for Gabbi'im* — a bilingual
+*The Gabbai's Handbook: A How-To Manual for Gabbaim* — a bilingual
 Hebrew–English handbook for synagogue officers (gabbaim), built with a
 Markdown → Pandoc → Typst → PDF pipeline.
 
@@ -13,7 +13,7 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Haftarah Blessings**
 - **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
   or many; male, female or mixed), births (a boy, a girl, or several children,
-  grandparents), bar mitzvah, chatan, new members, soldiers and the va'ad
+  grandparents), bar mitzvah, groom, new members, soldiers and the va'ad
 - **Communal Prayers** — for the government (US, UK, other countries), the
   State of Israel, the IDF and captives
 - **Kaddishim** — Mourner's, Full, Rabbis' and Half Kaddish
@@ -37,7 +37,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - Citations kept apart from the text in `notes/`, set as footnotes or as
   endnotes (per chapter or at the end of the book) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
-- Content lints for the maqaf (־) and the divine name (ה׳)
+- Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
+  spellings
 - Print-ready, two-sided A4 PDF with RTL binding
 
 ## Prerequisites
@@ -59,7 +60,7 @@ make check     # verify pandoc, typst, hugo, python and pyyaml are installed
 ```bash
 make all       # lint, then full build → "Gabbai's Handbook.pdf"
 make draft     # build marked as a draft (same as `make DRAFT=1`)
-make lint      # check maqaf and divine-name spelling in content/ and notes/
+make lint      # check maqaf, divine name and style-sheet spellings
 make clean     # remove build/ and the output PDF
 make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
@@ -121,6 +122,7 @@ scripts/
   typst_filter.py       Pandoc filter for layout classes and admonitions
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
+  check_style.py        lint: spellings from the style sheet in CLAUDE.md
   page_previews.py      page images of the book for the website
 project.yaml      Publication metadata, typography, layout, content order
 ```

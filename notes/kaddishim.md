@@ -12,7 +12,7 @@
 
 [^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
 
-<!-- Editors: Shulchan Aruch HaRav 132:1 has not been checked.  582:1-2, formerly cited with it, is about ha-Melekh ha-Kadosh in the Amidah. -->
+<!-- Editors: Shulchan Aruch HaRav 132:1 has not been checked.  582:1–2, formerly cited with it, is about ha-Melekh ha-Kadosh in the Amidah. -->
 
 [^kd13]: *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).
 
@@ -24,14 +24,14 @@
 
 [^kd8]: *Mishnah Berurah* 147:27 (the second scroll is placed on the bimah before the Kaddish so that it is said over both; then hagbah and gelilah of the first).  Hagbah after the reading is the Ashkenazic custom: *Shulchan Aruch*, *Orach Chayyim* 134:2, Rema.
 
-[^kd9]: *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday *Shacharit* (half-Kaddish before *hagbah*).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
+[^kd9]: *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday Shacharit (half-Kaddish before hagbah).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
 
 [^kd15]: *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
 
 [^kd10]: *Mishnah Berurah* 292:4.
 
-[^kd16]: *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday *Shacharit*: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+[^kd16]: *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
 
-[^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday *Shacharit*: *Uva Letziyon* (full Kaddish, including the *Titkabal* line), *Kaveh* (Rabbis' Kaddish) and *Aleinu* (Mourner's Kaddish).  Sefaria labels this siddur *Siddur Sefard*.  Hebrew text via Sefaria, CC-BY.
+[^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit: *Uva Letziyon* (full Kaddish, including the *Titkabal* line), *Kaveh* (Rabbis' Kaddish) and *Aleinu* (Mourner's Kaddish).  Sefaria labels this siddur *Siddur Sefard*.  Hebrew text via Sefaria, CC-BY.
 
 [^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim, all of whom wish to say Kaddish, may do so even if fewer than ten; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.

@@ -4,13 +4,13 @@ This annex covers who may serve as gabbai and how he conducts himself.  The prac
 
 ## Who May Serve as Gabbai
 
-The synagogue gabbai (*gabbai beit ha-knesset*) is a communal officer responsible for maintaining order and dignity during synagogue services. While the role is not strictly a halachic office in the same sense as a *chazan* or *posek*, those who assume it take on real obligations.
+The synagogue gabbai (*gabbai beit ha-knesset*) is a communal officer responsible for maintaining order and dignity during synagogue services. While the role is not strictly a halachic office in the same sense as a chazzan or *posek*, those who assume it take on real obligations.
 
 ### Minimum Qualifications
 
 A gabbai must be:
 
-- A Jewish adult male (*bar mitzvah* and above)
+- A Jewish adult male (bar mitzvah and above)
 - Of sound mind and able to conduct his duties reliably
 - Familiar with the order of the service and the laws of Torah reading
 
@@ -33,7 +33,7 @@ The gabbai is responsible for knowing the Hebrew names (including father's name)
 The gabbai must ensure that aliyot are distributed with proper dignity. He must be aware of:
 
 - Who is a Kohen, Levi, or Yisrael (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A, and [When a Kohen or Levi Isn't Present](#no-kohen-or-levi))
-- Who has precedence: mourners, bar mitzvah, chatan, yahrzeit, etc. (see [Precedence Among Yisraelim](#precedence) in Annex A)
+- Who has precedence: mourners, bar mitzvah, groom, yahrzeit, etc. (see [Precedence Among Yisraelim](#precedence) in Annex A)
 - The correct number of aliyot for that day (see [The Number of Aliyot](#number-of-aliyot))[^gb6]
 
 ### Correcting the Ba'al Korei
@@ -61,9 +61,9 @@ The gabbai is responsible for the honour and safety of the Torah scroll during t
 
 ### The Obligation to Distribute Fairly
 
-The gabbai has an obligation to distribute synagogue honours fairly and without playing personal favourites beyond established halachic priorities. Withholding an aliyah from someone who has a legitimate claim — such as a mourner or a *bar mitzvah* — without good reason is considered a slight both to the individual and to the dignity of the Torah.
+The gabbai has an obligation to distribute synagogue honours fairly and without playing personal favourites beyond established halachic priorities. Withholding an aliyah from someone who has a legitimate claim — such as a mourner or a bar mitzvah — without good reason is considered a slight both to the individual and to the dignity of the Torah.
 
-<!-- Editors: needs a source on withholding an aliyah being a slight; SA 282:3 and MB 282:20-21 do not say it. -->
+<!-- Editors: needs a source on withholding an aliyah being a slight; SA 282:3 and MB 282:20–21 do not say it. -->
 
 <!-- Editors: needs a source on distributing honours fairly; Aruch HaShulchan 282:8 is about repeating verses for added olim. -->
 

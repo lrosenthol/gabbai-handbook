@@ -11,7 +11,7 @@ make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
-make lint       # check content/ and notes/: maqaf ־ between Hebrew words, divine name written ה׳
+make lint       # check maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
 make previews   # build the book, then render the pages in site/previews.yaml as PNG
 make site       # build the website (Hugo) into build/site/
 make site-serve # serve the website with live reload (localhost:1313/)
@@ -75,7 +75,7 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`** and **`scripts/check_divine_name.py`** are content lints (over `content/` and `notes/`) (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳.
+**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints over `content/` and `notes/` (the last also reads `project.yaml`, `README.md` and `site/data/`) (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
 
 **`notes/`** holds the text of every citation, one file per chapter
 (`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
@@ -242,6 +242,51 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 - Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
+## Style sheet
+
+One spelling per term, in `content/`, `notes/`, `project.yaml`, `README.md` and
+the website's text. `make lint` (`scripts/check_style.py`) flags the clear-cut
+misspellings; when a spelling here changes, change its rule there too.
+
+| Write | Not |
+|-------|-----|
+| gabbai, gabbaim | Gabbi'im, gabbaei |
+| Mi Shebeirach / מִי שֶׁבֵּרַךְ | Mi Sheberach, Mishebairach (only the folder name `mishebairachs/` keeps it) |
+| *bimkom Kohen*, *bimkom Levi* | b'makom |
+| Kohen, Kohanim, Levi, Leviim, Yisrael, Yisraelim | Cohen |
+| *ya'amod* / יַעֲמֹד | Yaamod |
+| *ha-Kohen*, *ha-Levi*, *ha-acharon*, *ha-maftir* (prefix *ha-* with a hyphen) | hacharon, hamaftir |
+| Rema | Rama |
+| *Orach Chayyim*, *Yoreh De'ah* | Orach Chaim, Yoreh Deah |
+| Chol HaMoed | Chol Ha-Moed |
+| Ashkenazic, Sephardic (adjectives); Ashkenazim, Sephardim (people) | Ashkenazi, Sephardi |
+| chazzan, ba'al korei, Mincha | chazan, Minchah |
+| groom | bridegroom; chatan, except as a gloss or in the titles *Chatan Torah* and *Chatan Bereishit* |
+| Torah, Kaddish (always capitalised) | torah, kaddish |
+| half-Kaddish in running text; Half Kaddish as a heading or prayer title | half-kaddish |
+
+- **Honour and person.** *Hagbah* and *gelilah* are the honours; the *magbi'ah*
+  and the *golel* are the people who do them. An *aliyah* is the honour, the
+  *oleh* (plural *olim*) the person. The *maftir* is both the last aliyah and
+  the person called for it; the *haftarah* is what he reads.
+- **Italics for transliterated terms.** Italicize an everyday term (aliyah,
+  oleh, maftir, haftarah, hagbah, gelilah, Kohen, Levi, bimah, tallit, minyan,
+  yahrzeit, bar mitzvah, brit, ba'al korei, Kaddish, Shacharit, Mincha, Maariv,
+  Musaf, chazzan, halacha, shiva) only where it is introduced or explained;
+  elsewhere it is roman. Keep less familiar terms (*acharon*, *posek*,
+  *gartel*, *siyum*), words the gabbai calls out (*ya'amod*, *bimkom Kohen*), and the names of prayers and passages
+  (*Amidah*, *Vayechal*, *Mi Shebeirach*) in italics. Book titles are always
+  italic and Hebrew script never is (see "Content authoring").
+- **English.** British spelling: honour, colour, honoured. Use an en dash in
+  number ranges (282:20–21), never a hyphen.
+- **Note ids** are never printed (the build numbers the notes in order), so gaps
+  and letter suffixes (`al5a`) are fine. Don't renumber them; give a new note
+  any unused id with the chapter's prefix.
+- **Exceptions.** Keep the original spelling in quoted titles, people's names,
+  URLs, API references and file names. Put `<!-- style-ok -->` on a line the
+  lint should skip. Full transliterations of a prayer follow the pronunciation
+  described in `content/torah-blessings.md`.
+
 ## Researching and sourcing content
 
 When adding or checking halachic content, prayer texts or citations, use these
@@ -251,7 +296,7 @@ must be copied from a reliable source, never reconstructed.
 - **[Sefaria](https://www.sefaria.org/)**: the main source for primary texts:
   Tanakh, Talmud, *Mishnah Berurah*, *Shulchan Aruch*, *Kitzur Shulchan Aruch*,
   siddurim and commentaries, in Hebrew with English translations. Use it to
-  check citations (e.g. `Shulchan Aruch, Orach Chayim 135–149` for Torah reading
+  check citations (e.g. `Shulchan Aruch, Orach Chayyim 135–149` for Torah reading
   laws) and to get exact Hebrew wording. Its public API returns text as JSON,
   e.g. `https://www.sefaria.org/api/v3/texts/Shulchan_Arukh,_Orach_Chayim.135`.
 - **[Shulchan Aruch HaRav on Sefaria](https://www.sefaria.org/Shulchan_Arukh_HaRav?tab=contents)**:

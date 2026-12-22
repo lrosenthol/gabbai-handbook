@@ -14,7 +14,7 @@
 
 [^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
 
-[^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  Both refer to a bridegroom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
+[^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  All four refer to a groom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
 
 [^al9]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:6 (he displaces the yahrzeit and the father before a brit); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
@@ -28,9 +28,9 @@
 
 [^al14]: *Igrot Moshe*, *Orach Chayyim* 1:23; *Tzitz Eliezer* 12:12; see *Mishnah Berurah* 55:46 regarding communal prayer.
 
-[^al15]: *Shulchan Aruch*, *Yoreh Deah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
+[^al15]: *Shulchan Aruch*, *Yoreh De'ah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
 
-[^al17]: *Shulchan Aruch*, *Yoreh Deah* 334:2.
+[^al17]: *Shulchan Aruch*, *Yoreh De'ah* 334:2.
 
 [^al18]: Rema, *Orach Chayyim* 139:3.
 
@@ -48,7 +48,7 @@
 
 [^al25]: Rema, *Yoreh De'ah* 376:4 (the custom of saying Kaddish for a parent and of taking the haftarah, *lehaftir ba-navi*); *Kitzur Shulchan Aruch* 26:1.
 
-[^al25a]: The yahrzeit is itself a claim (*chiyuv*) to an aliyah: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  The custom of a son taking maftir for a parent (*Kitzur Shulchan Aruch* 26:1, with Kaddish and leading the service) is not limited there to the year of mourning.  Giving maftir to a *yahrzeit* as such is common practice.
+[^al25a]: The yahrzeit is itself a claim (*chiyuv*) to an aliyah: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  The custom of a son taking maftir for a parent (*Kitzur Shulchan Aruch* 26:1, with Kaddish and leading the service) is not limited there to the year of mourning.  Giving maftir to a yahrzeit as such is common practice.
 
 <!-- Editors: no source found that gives maftir to the yahrzeit as such. -->
 
@@ -94,7 +94,7 @@
 
 [^al36c]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  Reading so quietly that he cannot hear himself is the primary ruling of *Shulchan Aruch*, *Orach Chayyim* 141:2; the Rema's leniency is noted in the note on the general law.
 
-<!-- Editors: Shulchan Aruch HaRav does not cover simanim 132-154, so it cannot be cited for this law. -->
+<!-- Editors: Shulchan Aruch HaRav does not cover simanim 132–154, so it cannot be cited for this law. -->
 
 [^al36d]: *Mishnah Berurah* 141:7.
 
@@ -166,7 +166,7 @@
 
 <!-- Editors: the other handbook makes the mohel's claim depend on his serving without pay, citing Sha'arei Ephraim 2:15 with "cf."; 2:15 is about the shofar blower and chazzan, so the condition is left out. -->
 
-[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1; *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the *Musaf* chazzan on Rosh Hashanah and Yom Kippur); *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah).
+[^al62]: *Sha'arei Ephraim* 2:15; *Biur Halacha* 136:1 (the shofar blower is called on Rosh Hashanah); *Magen Avraham* 282:18 (in Posen; in some places this is not the custom; he mentions the shofar blower and the Musaf chazzan on Rosh Hashanah and Yom Kippur).
 
 [^al63]: *Kitzur Shulchan Aruch* 78:11.
 
