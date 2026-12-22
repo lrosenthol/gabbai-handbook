@@ -4,7 +4,7 @@ NOTE: For the detailed halachot of taking an aliyah (approaching, locating and h
 
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
 
-Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen*; after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
+Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen* (אָמֵן); after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
 The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
@@ -13,7 +13,7 @@ The transliterations below follow a common Israeli pronunciation.  Pronunciation
 The oleh (or ba'al korei) opens the scroll and locates the place where the reading will begin.[^tgb2]  For how he marks the place, which way he faces while blessing, and what to do if the scroll must then be rolled to another place, see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) and [Reciting the Blessings](#reciting-the-blessings).
 
 ::: note-sephardic
-Before *Barchu*, the oleh greets the congregation with ה׳ עִמָּכֶם (*Hashem imachem*, "the Lord be with you"), and the chazzan answers יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*, "the Lord bless you").  These are the words Boaz and his reapers exchanged (Ruth 2:4), on which the Mishnah bases greeting one another with the divine name.[^tgb18]  The *Kaf HaChaim* recommends (it is not an obligation) saying the greeting quietly, and saying *Hashem* rather than pronouncing the divine name, since the name should not be the first word spoken, following the *Zohar*.[^tgb19]  Follow the congregation's custom.
+Before *Barchu* (בָּרְכוּ), the oleh greets the congregation with ה׳ עִמָּכֶם (*Hashem imachem*, "the Lord be with you"), and the chazzan answers יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*, "the Lord bless you").  These are the words Boaz and his reapers exchanged (Ruth 2:4), on which the Mishnah bases greeting one another with the divine name.[^tgb18]  The *Kaf HaChaim* recommends (it is not an obligation) saying the greeting quietly, and saying *Hashem* rather than pronouncing the divine name, since the name should not be the first word spoken, following the *Zohar*.[^tgb19]  Follow the congregation's custom.
 :::
 
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
@@ -54,17 +54,17 @@ After the ba'al korei finishes reading the assigned passage, the oleh marks the 
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
-In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* when he finishes, and is commonly answered בָּרוּךְ תִּהְיֶה (*baruch tihyeh*, "may you be blessed").[^tgb22]  The Rema records the custom of saying *chazak* to one who finishes reading the Torah, based on Joshua 1:7–8 (חֲזַק וֶאֱמַץ, *chazak ve-ematz*); the custom was extended to the oleh.[^tgb20]
+In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* (יִישַׁר כֹּחַ) when he finishes, and is commonly answered בָּרוּךְ תִּהְיֶה (*baruch tihyeh*, "may you be blessed").[^tgb22]  The Rema records the custom of saying *chazak* (חֲזַק) to one who finishes reading the Torah, based on Joshua 1:7–8 (חֲזַק וֶאֱמַץ, *chazak ve-ematz*); the custom was extended to the oleh.[^tgb20]
 
 ::: note-sephardic
-After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to a chazzan who has led the prayers and to one who has said Kaddish after a lesson.  He also records the custom of saying *be-chavod* ("with honour") to the one going up to the Torah.[^tgb21]  The wording varies between communities; follow the congregation's custom.
+After the aliyah, the congregation greets the oleh with חֲזַק וּבָרוּךְ (*chazak u-varuch*, "be strong and blessed") instead of *yasher ko'ach*, and the oleh answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*, "be strong and of good courage", addressed to all who greeted him).  This is the custom the *Kaf HaChaim* records for Jerusalem, where the greeting is also said to a chazzan who has led the prayers and to one who has said Kaddish after a lesson.  He also records the custom of saying *be-chavod* (בְּכָבוֹד, "with honour") to the one going up to the Torah.[^tgb21]  The wording varies between communities; follow the congregation's custom.
 :::
 
 He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-at-the-bimah).
 
 ## Mi Shebeirach {#mi-shebeirach-at-the-reading}
 
-*Mi Shebeirach* is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
+*Mi Shebeirach* (מִי שֶׁבֵּרַךְ) is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
 
 ### When to Say It
 
@@ -97,7 +97,7 @@ The congregation answers:
 
 *Mi she-gemalcha tov, hu yigmalcha kol tov sela.*
 
-The wording above is that of the *Kitzur Shulchan Aruch*; the *Shulchan Aruch* has *kol tov* in both places, and the *Tur* begins *asher gemalcha*. Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
+The wording above is that of the *Kitzur Shulchan Aruch*; the *Shulchan Aruch* has *kol tov* (כָּל טוֹב) in both places, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
 
 ::: note-sephardic
 Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]

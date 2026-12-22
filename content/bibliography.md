@@ -61,7 +61,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
 
-*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* and on dividing the reading among added olim.
+*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
 *Ma'amar Mordechai*.  Rabbi Mordechai Karmi (1749–1825) of Provence; Leghorn, 1784.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
@@ -87,7 +87,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
-*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
+*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 :::
@@ -115,7 +115,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Chabad Sources
 
 ::: bibliography
-*Hisvaaduyos 5683–5710*.  Notes (*hanachot*) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer farbrengen in 1947.
+*Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer farbrengen in 1947.
 
 *Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyah.
 

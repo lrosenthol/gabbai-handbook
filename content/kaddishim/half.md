@@ -1,6 +1,6 @@
 # Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
 
-Said by the *shaliach tzibbur* to mark a transition within the service: before *Barchu*, before the *Amidah* at Mincha and Maariv, and at Shacharit after *Tachanun* or *Hallel*, before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
+Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, and at Shacharit after *Tachanun* (תַּחֲנוּן) or *Hallel* (הַלֵּל), before the Torah reading.[^kd6]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
@@ -9,13 +9,13 @@ Said by the *shaliach tzibbur* to mark a transition within the service: before *
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
 ::: note-sephardic
-**Nusach Sefard and Edot HaMizrach:**
+**Nusach Sefard (נֻסַּח סְפָרַד) and Edot HaMizrach (עֲדוֹת הַמִּזְרָח):**
 
 ```{.include}
 sephardic-opening.md
 ```
 
-In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra*.[^kd16]
+In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְּזִמְרָא).[^kd16]
 :::
 
 **At the Torah reading**, the order depends on the day:
@@ -23,7 +23,7 @@ In *Edot HaMizrach* the half-Kaddish is also said at other points than in the As
 - **Shabbat and Yom Tov morning:** half-Kaddish is said after the last required aliyah and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^kd7]  With one scroll, the maftir is read from the same scroll and hagbah and gelilah follow the maftir.  With a second scroll, half-Kaddish is said with both scrolls on the bimah, then hagbah and gelilah of the first scroll, then the maftir.[^kd8]
 - **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): half-Kaddish follows the last aliyah directly.  In the Ashkenaz siddur it comes before hagbah.[^kd9]
 - **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^kd15]
-- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud*, just before the *Amidah*.[^kd10]
+- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^kd10]
 
 Customs differ on the exact order, so follow the practice of your congregation.  See [Calling the Maftir](#maftir) (the Kaddish step) and [When More Than One Torah Is Read](#multiple-scrolls) in the *Torah Reading* chapter.
 

@@ -4,11 +4,11 @@
 
 The maftir says one blessing before the haftarah and a set of blessings after it.[^hb1]  The blessing before the haftarah is the same every time.  The blessings after it change with the day:
 
-- **The first three blessings after the haftarah** (*Tzur kol ha-olamim*, *Rachem al Tziyon* and *Samchenu*) are the same every time.
-- **The fourth blessing** (*Al ha-Torah*) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah and one for Yom Kippur, and each of these has a Shabbat form.
-- **At fast-day Mincha, Tisha B'Av (morning and Mincha) and Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David*.[^hb2]
+- **The first three blessings after the haftarah** (*Tzur kol ha-olamim* [צוּר כָּל הָעוֹלָמִים], *Rachem al Tziyon* [רַחֵם עַל צִיּוֹן] and *Samchenu* [שַׂמְּחֵנוּ]) are the same every time.
+- **The fourth blessing** (*Al ha-Torah*, עַל הַתּוֹרָה) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah and one for Yom Kippur, and each of these has a Shabbat form.
+- **At fast-day Mincha, Tisha B'Av (morning and Mincha) and Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
 
-The congregation answers *Amen* after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
+The congregation answers *Amen* (אָמֵן) after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
 The colours used below are:
 
@@ -22,7 +22,7 @@ The colours used below are:
 
 ## Which Form to Use
 
-| Day                                                      | After the haftarah                  | Closes with (*chatima*)             |
+| Day                                                      | After the haftarah                  | Closes with (*chatima*, חֲתִימָה)             |
 | -------------------------------------------------------- | ----------------------------------- | ----------------------------------- |
 | Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah, the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Shabbat Chol HaMoed Pesach                               | Three blessings + Shabbat (Pesach not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
@@ -147,7 +147,7 @@ haftarah-blessings/yom-kippur-shabbat.md
 
 ## Variations in Wording
 
-The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* differ in small details.  For example, some omit *ve-rachaman* (וְרַחֲמָן) in the first blessing after the haftarah, and some add *malkenu* (מַלְכֵּנוּ) in *u-devarcha emet* on Rosh Hashanah and Yom Kippur.  None of these changes the form required for the day.  If the congregation uses a particular siddur, the maftir should follow its wording.
+The texts above follow the common Ashkenazic wording.  Siddurim and *machzorim* (מַחֲזוֹרִים) differ in small details.  For example, some omit *ve-rachaman* (וְרַחֲמָן) in the first blessing after the haftarah, and some add *malkenu* (מַלְכֵּנוּ) in *u-devarcha emet* (וּדְבָרְךָ אֱמֶת) on Rosh Hashanah and Yom Kippur.  None of these changes the form required for the day.  If the congregation uses a particular siddur, the maftir should follow its wording.
 
 ::: note-sephardic
 Sephardic siddurim have the same structure (one blessing before, three after, and a fourth that mentions the day), with small differences in wording.  Use the congregation's siddur.
