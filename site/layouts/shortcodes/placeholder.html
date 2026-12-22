@@ -1,7 +1,0 @@
-{{- /* Marks text still to be written: {{< placeholder >}}…{{< /placeholder >}}.
-       Shown as a dashed box labelled "Placeholder"; grep for "placeholder"
-       in site/content to find what is left to fill in. */ -}}
-<div class="placeholder">
-  <span class="placeholder-label">Placeholder</span>
-  {{ .Inner | .Page.RenderString (dict "display" "block") }}
-</div>

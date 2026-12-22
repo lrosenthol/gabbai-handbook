@@ -1,0 +1,12 @@
+// Replaces the theme's _variables.scss.  Source Sans and Source Serif have no
+// Hebrew letters, so the browser takes those from Shofar.
+$light: #fff;
+$primary-color: #b32a26;
+$secondary-color: #263b5e;
+$black: #222;
+$black-light: #263b5e;
+$black-lighter: #666;
+$border-color: #e3e8f0;
+$primary-font: 'Source Serif 4', 'Shofar', Georgia, serif;
+$secondary-font: 'Source Sans 3', 'Shofar', system-ui, sans-serif;
+$gray: #f4f7fc;

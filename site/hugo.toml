@@ -5,27 +5,13 @@
 baseURL = "https://lrosenthol.github.io/gabbai-handbook/"
 languageCode = "en"
 title = "The Gabbai's Handbook"
+theme = "influencer"   # site/themes/influencer (styles only)
 publishDir = "../build/site"
 disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 
 [markup.goldmark.renderer]
   unsafe = false
-
-# Navigation, in order.
-[menus]
-  [[menus.main]]
-    name = "Home"
-    pageRef = "/"
-    weight = 10
-  [[menus.main]]
-    name = "About the Book"
-    pageRef = "/about-book"
-    weight = 20
-  [[menus.main]]
-    name = "About the Author"
-    pageRef = "/about-author"
-    weight = 30
 
 # The site's own folders, plus three things from the book's repository:
 #   project.yaml  → site.Data.project (title, Hebrew title, author, …), so the
@@ -45,6 +31,9 @@ enableRobotsTXT = true
   [[module.mounts]]
     source = "static"
     target = "static"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
   [[module.mounts]]
     source = "../project.yaml"
     target = "data/project.yaml"

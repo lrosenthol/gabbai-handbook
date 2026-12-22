@@ -74,7 +74,7 @@ setting or the build date changes, since the cover shows the issue date.
 
 `site/` holds a small website about the book and its author, built with
 [Hugo](https://gohugo.io/). It is not the book: it shows images of pages of
-the book (for now just the cover), never its text.
+the book, never its text.
 
 ```bash
 make site-serve   # build the book, render the page images, serve the site
@@ -86,9 +86,13 @@ make site         # the same, built into build/site/
   the fonts from `fonts/`, so the site and the book stay in step.
 - The pages shown are listed in `site/previews.yaml`;
   `scripts/page_previews.py` renders them from the current build with Typst.
-- The text is in `site/content/` (Markdown). Text still to be written is in
-  `{{< placeholder >}}` boxes, shown dashed on the site.
-- The layout is in `site/layouts/` and the styles in `site/assets/css/site.css`.
+- The text is in `site/data/homepage.yaml`, one block per section. Sections
+  still to be written (author, contact, a quotation) are there with
+  `enable: false`, which hides them. To sell or offer the book, set the
+  banner's `button` label and link.
+- The design is the [Influencer](https://github.com/gethugothemes/influencer-hugo)
+  theme (MIT). The parts used are in `site/themes/influencer/`; the site's own
+  templates are in `site/layouts/` and its styles in `site/assets/scss/`.
 
 The workflow `.github/workflows/site.yml` builds the site for every pull
 request that touches it or the book, and publishes it to GitHub Pages when the
