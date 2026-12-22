@@ -2,7 +2,7 @@
 # Build with `make site`; preview with `make site-serve`.
 
 # Set on GitHub by the workflow (HUGO_BASEURL); this value is the default.
-baseURL = "https://lrosenthol.github.io/gabbai-handbook/"
+baseURL = "https://gabbai.info/"
 languageCode = "en"
 title = "The Gabbai's Handbook"
 theme = "influencer"   # site/themes/influencer (styles only)

@@ -14,7 +14,7 @@ make deps       # pip install -r requirements.txt
 make lint       # check content/ and notes/: maqaf ־ between Hebrew words, divine name written ה׳
 make previews   # build the book, then render the pages in site/previews.yaml as PNG
 make site       # build the website (Hugo) into build/site/
-make site-serve # serve the website with live reload (localhost:1313/gabbai-handbook/)
+make site-serve # serve the website with live reload (localhost:1313/)
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
