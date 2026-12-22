@@ -65,6 +65,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Ma'amar Mordechai*.  Rabbi Mordechai Karmi (1749–1825) of Provence; Leghorn, 1784.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
+*Ma'amar Mordechai* (*Hilchot Shabbat*).  Rabbi Mordechai Eliyahu (1929–2010), Sephardic Chief Rabbi of Israel.  A code of the laws of Shabbat that gives both Sephardic and Ashkenazic practice; a different work from the one above.  It is cited on calling a mourner after shiva.
+
 *Magen Avraham*.  Rabbi Avraham Gombiner; first printed 1692.  The leading early commentary on *Orach Chayyim* among Ashkenazim, which shaped the rulings of most later authorities.  The handbook cites it on the haftarah blessings and on calling olim.
 
 *Mishnah Berurah*.  Rabbi Yisrael Meir Kagan (the Chafetz Chaim); 1884–1907.  A commentary on *Orach Chayyim* in six volumes that decides each law on the basis of the later authorities.  It is the standard guide to Ashkenazic practice and is the handbook's main source for the laws of the reading.  It includes the *Biur Halacha*, longer discussions of difficult points, and the *Sha'ar HaTziyun*, its source notes.

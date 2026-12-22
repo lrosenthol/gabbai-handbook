@@ -191,3 +191,5 @@
 [^al71]: *Magen Avraham* 282:18 (the husband of a woman who gave birth to a daughter comes before the father of a boy); *Kitzur Shulchan Aruch* 78:11, item 5 (the translators' note limits this to a daughter who is named together with the father's aliyah, tracing it to *Sha'arei Ephraim* ch. 2).
 
 [^al72]: *Shulchan Aruch*, *Orach Chayyim* 139:8 (one who has already said the Torah blessing and is then called says *Asher bachar banu* again) and 139:9 (the converse).
+
+[^al73]: Rabbi Mordechai Eliyahu, *Ma'amar Mordechai*, *Hilchot Shabbat*, vol. 2, 39:45 ("the custom is that a mourner goes up to the Torah after the end of shiva").
