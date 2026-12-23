@@ -14,6 +14,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Amen* | אָמֵן | The congregation's answer to a blessing. |
 | *Amidah* | עֲמִידָה | The standing prayer at the centre of each service. |
 | *amud* | עַמּוּד | The stand from which the chazzan leads the prayers. |
+| *Asarah b'Tevet* | עֲשָׂרָה בְּטֵבֵת | The Tenth of Tevet, a fast marking the beginning of the siege of Jerusalem. |
 | *Aseret Yemei Teshuvah* | עֲשֶׂרֶת יְמֵי תְשׁוּבָה | The Ten Days of Repentance, from Rosh Hashanah through Yom Kippur; abbreviated בעשי״ת in the prayer texts. |
 | *Ashrei* | אַשְׁרֵי | Psalm 145 with its opening verses. |
 | *asufi* | אֲסוּפִי | A foundling; see [When the Father's Name Is Not Used](#names-in-announcement). |
@@ -55,6 +56,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *dikduk* | דִּקְדּוּק | Grammar; exactness in pronunciation. |
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
+| Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
 | *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
@@ -72,6 +74,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
 | *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
 | *Korbanot* | קָרְבָּנוֹת | The passages about the offerings, said early in the morning service. |
+| *Lag BaOmer* | ל״ג בָּעֹמֶר | The thirty-third day of the Omer, between Pesach and Shavuot. |
 | *lechatchilah* | לְכַתְּחִלָּה | From the outset; what should be done where there is a choice. |
 | *Levi* (plural *Leviim*) | לֵוִי (לְוִיִּם) | A man of the tribe of Levi who is not a Kohen, called for the second aliyah. |
 | *Maariv* | מַעֲרִיב | The evening service. |
@@ -108,6 +111,11 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
 | *Shabbat* | שַׁבָּת | The Sabbath. |
+| *Shabbat HaChodesh* | שַׁבַּת הַחֹדֶשׁ | The Shabbat on or before Rosh Chodesh Nissan, when Exodus 12:1–20 is read for maftir. |
+| *Shabbat Parah* | שַׁבַּת פָּרָה | The Shabbat before Shabbat HaChodesh, when the passage of the red heifer (Numbers 19:1–22) is read for maftir. |
+| *Shabbat Shekalim* | שַׁבַּת שְׁקָלִים | The Shabbat on or before Rosh Chodesh Adar (the second Adar in a leap year), when the passage of the half-shekel (Exodus 30:11–16) is read for maftir. |
+| *Shabbat Shuvah* | שַׁבַּת שׁוּבָה | The Shabbat between Rosh Hashanah and Yom Kippur, named for the opening word of its haftarah. |
+| *Shabbat Zachor* | שַׁבַּת זָכוֹר | The Shabbat before Purim, when the command to remember Amalek (Deuteronomy 25:17–19) is read for maftir. |
 | *Shacharit* | שַׁחֲרִית | The morning service. |
 | *shaliach tzibbur* | שְׁלִיחַ צִבּוּר | The person who leads the prayers; the chazzan. |
 | *shalom ha-tzibbur* | שְׁלוֹם הַצִּבּוּר | The peace of the community. |
@@ -120,12 +128,14 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *shishi* | שִׁשִּׁי | The sixth aliyah. |
 | *shiur* | שִׁעוּר | A Torah lesson. |
 | *shiva* | שִׁבְעָה | The seven days of mourning after a burial. |
+| *Shiv'ah Asar b'Tammuz* | שִׁבְעָה עָשָׂר בְּתַמּוּז | The Seventeenth of Tammuz, a fast marking the breaching of the walls of Jerusalem. |
 | *shloshim* | שְׁלֹשִׁים | The thirty days of mourning after a burial. |
 | *shoteh* | שׁוֹטֶה | A person who lacks mental capacity. |
 | *siddur* | סִדּוּר | The prayer book. |
 | *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
 | *siyum* | סִיּוּם | A celebration on completing the study of a tractate or other work. |
 | *Sukkot* | סֻכּוֹת | The Feast of Booths. |
+| *Ta'anit Esther* | תַּעֲנִית אֶסְתֵּר | The Fast of Esther, kept on the day before Purim, or on the Thursday before when Purim falls on Sunday. |
 | *Tachanun* | תַּחֲנוּן | Prayers of supplication said on ordinary weekdays. |
 | *tallit* | טַלִּית | The prayer shawl. |
 | *talmid chacham* | תַּלְמִיד חָכָם | A Torah scholar. |
@@ -136,6 +146,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Tisha B'Av* | תִּשְׁעָה בְּאָב | The Ninth of Av, a fast mourning the destruction of the Temple. |
 | *titkabel* | תִּתְקַבֵּל | "May it be accepted": the paragraph that marks the Full Kaddish.  Some siddurim, including the *Edot HaMizrach* text in this book, read *titkabal* (תִּתְקַבַּל). |
 | *Torah* | תּוֹרָה | The Five Books of Moses; also Jewish teaching as a whole. |
+| *Tzom Gedaliah* | צוֹם גְּדַלְיָה | The Fast of Gedaliah, after Rosh Hashanah, mourning the murder of Gedaliah, governor of Judah. |
 | *Uva Letziyon* | וּבָא לְצִיּוֹן | Prayer said near the end of Shacharit, and at Mincha on Shabbat and Yom Tov. |
 | *Vayavo Amalek* | וַיָּבֹא עֲמָלֵק | The Torah reading for Purim (Exodus 17:8–16). |
 | *Vayechal* | וַיְחַל | The Torah reading for public fasts (Exodus 32:11–14 and 34:1–10). |
