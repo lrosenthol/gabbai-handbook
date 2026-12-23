@@ -5,8 +5,8 @@
 The maftir says one blessing before the haftarah and a set of blessings after it.[^hb1]  The blessing before the haftarah is the same every time.  The blessings after it change with the day:
 
 - **The first three blessings after the haftarah** (*Tzur kol ha-olamim* [צוּר כָּל הָעוֹלָמִים], *Rachem al Tziyon* [רַחֵם עַל צִיּוֹן] and *Samchenu* [שַׂמְּחֵנוּ]) are the same every time.
-- **The fourth blessing** (*Al ha-Torah*, עַל הַתּוֹרָה) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah and one for Yom Kippur, and each of these has a Shabbat form.
-- **At fast-day Mincha, Tisha B'Av (morning and Mincha) and Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
+- **The fourth blessing** (*Al ha-Torah*, עַל הַתּוֹרָה) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and one for Yom Kippur (יוֹם כִּפּוּר), and each of these has a Shabbat form.
+- **At fast-day Mincha, Tisha B'Av (תִּשְׁעָה בְּאָב; morning and Mincha) and Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
 
 The congregation answers *Amen* (אָמֵן) after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
@@ -16,7 +16,7 @@ The colours used below are:
 | ------ | ---------------------------------------- |
 | Black  | Every day / weekdays                     |
 | Red    | Shabbat                                  |
-| Green  | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret) |
+| Green  | Yom Tov (Pesach [פֶּסַח], Shavuot [שָׁבוּעוֹת], Sukkot [סֻכּוֹת], Shemini Atzeret [שְׁמִינִי עֲצֶרֶת]) |
 | Purple | Yom Tov on Shabbat; Shabbat Chol HaMoed Sukkot  |
 | Blue   | Rosh Hashanah and Yom Kippur             |
 
@@ -24,10 +24,10 @@ The colours used below are:
 
 | Day                                                      | After the haftarah                  | Closes with (*chatima*, חֲתִימָה)             |
 | -------------------------------------------------------- | ----------------------------------- | ----------------------------------- |
-| Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah, the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
+| Shabbat (including Shabbat Rosh Chodesh, Shabbat Chanukah [חֲנֻכָּה], the Four Parshiyot, Shabbat Shuvah) | Three blessings + Shabbat | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Shabbat Chol HaMoed Pesach                               | Three blessings + Shabbat (Pesach not mentioned)[^hb3] | מְקַדֵּשׁ הַשַּׁבָּת (*mekadesh ha-Shabbat*) |
 | Shabbat Chol HaMoed Sukkot                               | Three blessings + Yom Tov on Shabbat (Sukkot mentioned; Chabad: closing only)[^hb6] | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
-| Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
+| Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret / Simchat Torah [שִׂמְחַת תּוֹרָה]) | Three blessings + Yom Tov | מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh Yisrael ve-ha-zemanim*) |
 | Yom Tov on Shabbat                                       | Three blessings + Yom Tov on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים (*mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*) |
 | Rosh Hashanah                                            | Three blessings + Rosh Hashanah     | מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh Yisrael ve-yom ha-zikaron*) |
 | Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן (*mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron*) |

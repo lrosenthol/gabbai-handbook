@@ -17,7 +17,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century, France.  The basic running commentary on the Babylonian Talmud, printed beside the text in every edition.  The handbook cites it on *Gittin* 59b (the order of Kohen, Levi and Yisrael) and on *Megillah* 23a.
 
-*Sefer Abudarham*.  Rabbi David Abudarham; Seville, 1340.  A commentary on the prayers and the order of the service through the year, with their sources and the customs of Spain.  It is cited, through the *Beit Yosef*, for the Sephardic custom of reading no haftarah on fast days other than Tisha B'Av.
+*Sefer Abudarham*.  Rabbi David Abudarham; Seville, 1340.  A commentary on the prayers and the order of the service through the year, with their sources and the customs of Spain.  It is cited, through the *Beit Yosef*, for the Sephardic custom of reading no haftarah on fast days other than Tisha B'Av (תִּשְׁעָה בְּאָב).
 
 *Sefer Maharil*.  The customs of Rabbi Yaakov Moelin (the Maharil, c. 1365–1427), recorded by his student Rabbi Zalman of St. Goar; 15th century.  It is the main source of the Ashkenazic customs of the Rhineland, many of which the Rema adopted.  The handbook cites it, through the *Shulchan Aruch*, on calling two brothers one after the other.
 
@@ -145,7 +145,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording and placement of the Kaddishim.
 
-*The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah and Yom Kippur, *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
+*The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 
 *The Metsudah Siddur*.  Rabbi Avrohom Davis; Metsudah Publications, 1981.  A siddur with a linear English translation, published in *Nusach Ashkenaz* and *Nusach Sefard* editions; the *Nusach Sefard* edition is on Sefaria as *Siddur Sefard*.  The handbook cites it for the weekday calling of olim and for the order of the Kaddishim.
 :::

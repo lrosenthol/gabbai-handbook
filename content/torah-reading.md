@@ -24,12 +24,12 @@ The Maftir column marks the days when a *maftir* (מַפְטִיר) is called.  
 | Shabbat Chol HaMoed[^trn4]                       | 7                  | YES    |
 | Yom Tov (three Pilgrimage Festivals)[^trn5]      | 5                  | YES    |
 | Yom Tov on Shabbat[^trn5a]                       | 7                  | YES    |
-| Shemini Atzeret[^trn6]                           | 5                  | YES    |
+| Shemini Atzeret (שְׁמִינִי עֲצֶרֶת)[^trn6]       | 5                  | YES    |
 | Shemini Atzeret on Shabbat                       | 7                  | YES    |
-| Simchat Torah[^trn7]                             | 5 or more          | YES    |
-| Rosh Hashanah[^trn8]                             | 5                  | YES    |
+| Simchat Torah (שִׂמְחַת תּוֹרָה)[^trn7]          | 5 or more          | YES    |
+| Rosh Hashanah (רֹאשׁ הַשָּׁנָה)[^trn8]           | 5                  | YES    |
 | Rosh Hashanah on Shabbat                         | 7                  | YES    |
-| Yom Kippur (Morning)[^trn9]                      | 6                  | YES    |
+| Yom Kippur (יוֹם כִּפּוּר, Morning)[^trn9]                      | 6                  | YES    |
 | Yom Kippur (Morning) on Shabbat                  | 7                  | YES    |
 | Yom Kippur (Afternoon)[^trn10]                   | 2                  | YES    |
 | Chanukah (weekday)[^trn14]                       | 3                  |        |
@@ -51,11 +51,11 @@ Shemini Atzeret and Simchat Torah are listed separately because outside Israel t
 
 Rosh Chodesh and Chol HaMoed are grouped together because the mishnah's rule (*zeh ha-klal*, זֶה הַכְּלָל) is that a day with a Musaf offering that isn't Yom Tov gets four.
 
-Chanukah and Purim are read like an ordinary weekday: three olim (Kohen, Levi, Yisrael), no maftir and no haftarah.  The mishnah gives only the passages read (the offerings of the *nesi'im* [נְשִׂיאִים] on Chanukah, *Vayavo Amalek* on Purim), not the number of olim.[^tr0c]  The Gemara in *Megillah* 21a–23a doesn't discuss either day.  The number comes from the codes.  
+Chanukah (חֲנֻכָּה) and Purim (פּוּרִים) are read like an ordinary weekday: three olim (Kohen, Levi, Yisrael), no maftir and no haftarah.  The mishnah gives only the passages read (the offerings of the *nesi'im* [נְשִׂיאִים] on Chanukah, *Vayavo Amalek* on Purim), not the number of olim.[^tr0c]  The Gemara in *Megillah* 21a–23a doesn't discuss either day.  The number comes from the codes.  
 - On Purim, *Vayavo Amalek* (וַיָּבֹא עֲמָלֵק) has only nine verses; the *Shulchan Aruch* notes that the last verse could be repeated to reach the usual minimum of ten, but records that the custom is not to.[^tr0d]  
 - On Chanukah, the *Shulchan Aruch* divides each day's reading among Kohen, Levi and Yisrael, so the number three is inferred rather than stated.  When Rosh Chodesh Tevet falls on a weekday, there are four olim: three read Rosh Chodesh from the first scroll and the fourth reads Chanukah from the second.[^tr0e]  Shabbat Chanukah follows the Shabbat row: the weekly portion is read from the first scroll and the maftir reads the Chanukah passage from the second.[^tr0e1]
 
-Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av.  
+Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av (תִּשְׁעָה בְּאָב).  
 
 Ta'anit Esther is read like the others: *Vayechal* (וַיְחַל) at Shacharit and Mincha, with the haftarah at Mincha.[^tr0a]  When Purim falls on Sunday, Ta'anit Esther is brought forward to the Thursday before.  *Vayechal* is then read that Thursday morning in place of the weekly portion.[^tr0b]
 
@@ -187,7 +187,7 @@ The gabbai then calls the Kohen according to the formulas [below](#calling-numbe
 
 #### Festivals
 
-On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat opening, *ve-ya'azor ve-yagen*.[^tr41]  For Pesach, Shavuot and Sukkot, follow the congregation's machzor.
+On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat opening, *ve-ya'azor ve-yagen*.[^tr41]  For Pesach (פֶּסַח), Shavuot (שָׁבוּעוֹת) and Sukkot (סֻכּוֹת), follow the congregation's machzor.
 
 <!-- Editors: needs a rabbi's review.  The festival openings for Pesach, Shavuot and Sukkot (probably ve-ya'azor, as on Rosh Hashanah) and for weekday Chol HaMoed (probably the weekday ve-tigaleh) have not been checked against a printed machzor. -->
 

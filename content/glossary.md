@@ -1,6 +1,6 @@
 # Annex C: Glossary {#annex-c}
 
-This glossary lists the Hebrew terms used in this handbook, in the alphabetical order of their transliterations, with a short meaning for each.  It gives no rulings: where a term has its own section, the entry refers to it.  Names of individual festivals are not listed, and titles of books are in the [Bibliography](#bibliography).
+This glossary lists the Hebrew terms used in this handbook, in the alphabetical order of their transliterations, with a short meaning for each.  It gives no rulings: where a term has its own section, the entry refers to it.  Titles of books are in the [Bibliography](#bibliography).
 
 <!-- Editors: keep the Hebrew here the same as at each term's first use in the chapters. -->
 
@@ -36,6 +36,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *brit milah* | בְּרִית מִילָה | Circumcision, often called a *brit*. |
 | *chacham* | חָכָם | A sage; the rabbi of a town. |
 | *chalal* | חָלָל | The son of a Kohen from a marriage forbidden to a Kohen, who does not have a Kohen's status. |
+| *Chanukah* | חֲנֻכָּה | The eight days marking the rededication of the Temple. |
 | *chatan* | חָתָן | A groom. |
 | *Chatan Bereishit* | חֲתַן בְּרֵאשִׁית | On Simchat Torah, the oleh called for the opening of the Torah, begun again. |
 | *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
@@ -97,9 +98,12 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
 | *pasul* | פָּסוּל | Unfit for use. |
+| *Pesach* | פֶּסַח | Passover, the festival of the Exodus from Egypt. |
 | *Pesukei de-Zimra* | פְּסוּקֵי דְזִמְרָה | The psalms and verses of praise that open the morning service. |
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
+| *Purim* | פּוּרִים | The day marking the deliverance told in the Book of Esther. |
 | *Rosh Chodesh* | רֹאשׁ חֹדֶשׁ | The beginning of a Hebrew month. |
+| *Rosh Hashanah* | רֹאשׁ הַשָּׁנָה | The New Year. |
 | *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
@@ -107,7 +111,9 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Shacharit* | שַׁחֲרִית | The morning service. |
 | *shaliach tzibbur* | שְׁלִיחַ צִבּוּר | The person who leads the prayers; the chazzan. |
 | *shalom ha-tzibbur* | שְׁלוֹם הַצִּבּוּר | The peace of the community. |
+| *Shavuot* | שָׁבוּעוֹת | The Feast of Weeks, marking the giving of the Torah. |
 | *shelishi* | שְׁלִישִׁי | The third aliyah. |
+| *Shemini Atzeret* | שְׁמִינִי עֲצֶרֶת | The festival that follows the seven days of Sukkot. |
 | *sheni* | שֵׁנִי | The second aliyah. |
 | *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |
 | *shevi'i* | שְׁבִיעִי | The seventh aliyah. |
@@ -117,7 +123,9 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *shloshim* | שְׁלֹשִׁים | The thirty days of mourning after a burial. |
 | *shoteh* | שׁוֹטֶה | A person who lacks mental capacity. |
 | *siddur* | סִדּוּר | The prayer book. |
+| *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
 | *siyum* | סִיּוּם | A celebration on completing the study of a tractate or other work. |
+| *Sukkot* | סֻכּוֹת | The Feast of Booths. |
 | *Tachanun* | תַּחֲנוּן | Prayers of supplication said on ordinary weekdays. |
 | *tallit* | טַלִּית | The prayer shawl. |
 | *talmid chacham* | תַּלְמִיד חָכָם | A Torah scholar. |
@@ -125,6 +133,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *tik* | תִּיק | The rigid case in which many Sephardic communities keep the scroll. |
 | *tikkun* | תִּקּוּן | A book with the vowelised and unvowelised Torah text side by side. |
 | *tircha de-tzibbura* | טִרְחָא דְּצִבּוּרָא | A burden on the congregation, such as making it wait. |
+| *Tisha B'Av* | תִּשְׁעָה בְּאָב | The Ninth of Av, a fast mourning the destruction of the Temple. |
 | *titkabel* | תִּתְקַבֵּל | "May it be accepted": the paragraph that marks the Full Kaddish.  Some siddurim, including the *Edot HaMizrach* text in this book, read *titkabal* (תִּתְקַבַּל). |
 | *Torah* | תּוֹרָה | The Five Books of Moses; also Jewish teaching as a whole. |
 | *Uva Letziyon* | וּבָא לְצִיּוֹן | Prayer said near the end of Shacharit, and at Mincha on Shabbat and Yom Tov. |
@@ -136,6 +145,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *yasher ko'ach* | יִישַׁר כֹּחַ | "May your strength be firm": the greeting to one who has had an honour. |
 | *Yehallelu* | יְהַלְלוּ | What the chazzan says as the scrolls are taken back to the ark. |
 | *Yisrael* (plural *Yisraelim*) | יִשְׂרָאֵל (יִשְׂרְאֵלִים) | A Jew who is neither a Kohen nor a Levi. |
+| *Yom Kippur* | יוֹם כִּפּוּר | The Day of Atonement. |
 | *Yom Tov* | יוֹם טוֹב | A festival day on which work is restricted. |
 | *zeh ha-klal* | זֶה הַכְּלָל | "This is the rule": the Mishnah's words introducing a general rule. |
 :::
