@@ -103,6 +103,15 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#align(center)[\n",
         "\n]\n",
     ),
+    # A centred title over a prayer on a page of its own: it looks like the
+    # prayer's level-2 heading but adds no contents entry.
+    "prayer-title": (
+        "#context block(width: 100%, inset: (bottom: heading-size(2) * 0.3))[\n"
+        "#set align(center)\n"
+        "#set par(leading: 0.35em, justify: false)\n"
+        "#set text(size: heading-size(2), hyphenate: false, ..heading-text)\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",
@@ -229,7 +238,7 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    link(it.element.location())[\n"
         "      #grid(\n"
         "        columns: (auto, 1fr, auto),\n"
-        "        h((it.level - 1) * 1em) + it.element.body,\n"
+        "        h((it.level - 1) * 1em) + keep-hebrew(it.element.body),\n"
         "        box(width: 1fr, align(bottom, repeat[.])),\n"
         "        context counter(page).at(it.element.location()).first(),\n"
         "      )\n"

@@ -1,6 +1,6 @@
 # Groom /  חָתָן {#mi-shebeirach-chatan}
 
-## לַחָתָן לִפְנֵי חֲתוּנָּתוֹ (for a groom before his wedding)
+## Groom Before His Wedding / לַחָתָן לִפְנֵי חֲתוּנָּתוֹ
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב מֹשֶׁה וְאַהֲרֹן דָּוִד וּשְׁלֹמֹה,

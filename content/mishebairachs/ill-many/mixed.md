@@ -1,4 +1,4 @@
-# לִזְכָרִים וְלִנְקֵבוֹת (for male and female patients together)
+# Male and Female Patients Together / לִזְכָרִים וְלִנְקֵבוֹת
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב מֹשֶׁה וְאַהֲרֹן דָּוִד וּשְׁלֹמֹה,
