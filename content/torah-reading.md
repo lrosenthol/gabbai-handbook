@@ -56,7 +56,7 @@ Chanukah (חֲנֻכָּה) and Purim (פּוּרִים) are read like an ordina
 - On Purim, *Vayavo Amalek* (וַיָּבֹא עֲמָלֵק) has only nine verses; the *Shulchan Aruch* notes that the last verse could be repeated to reach the usual minimum of ten, but records that the custom is not to.[^tr0d]  
 - On Chanukah, the *Shulchan Aruch* divides each day's reading among Kohen, Levi and Yisrael, so the number three is inferred rather than stated.  When Rosh Chodesh Tevet falls on a weekday, there are four olim: three read Rosh Chodesh from the first scroll and the fourth reads Chanukah from the second.[^tr0e]  Shabbat Chanukah follows the Shabbat row: the weekly portion is read from the first scroll and the maftir reads the Chanukah passage from the second.[^tr0e1]
 
-Fast Days refer to the public fasts: Tzom Gedaliah, Asarah b'Tevet, Ta'anit Esther, Shiv'ah Asar b'Tammuz and Tisha B'Av (תִּשְׁעָה בְּאָב).  
+Fast Days refer to the public fasts: Tzom Gedaliah (צוֹם גְּדַלְיָה), Asarah b'Tevet (עֲשָׂרָה בְּטֵבֵת), Ta'anit Esther (תַּעֲנִית אֶסְתֵּר), Shiv'ah Asar b'Tammuz (שִׁבְעָה עָשָׂר בְּתַמּוּז) and Tisha B'Av (תִּשְׁעָה בְּאָב).  
 
 Ta'anit Esther is read like the others: *Vayechal* (וַיְחַל) at Shacharit and Mincha, with the haftarah at Mincha.[^tr0a]  When Purim falls on Sunday, Ta'anit Esther is brought forward to the Thursday before.  *Vayechal* is then read that Thursday morning in place of the weekly portion.[^tr0b]
 
@@ -116,7 +116,7 @@ The first two aliyot always go to a Kohen and a Levi.  The question is whether a
 - **Ashkenazic custom.** A Kohen or Levi is not called within the required number (seven on Shabbat, five on Yom Tov).  Once that number is complete, he may be called.[^tr0w]  In practice this means only the *acharon* or the maftir.  The *acharon* is not taken as a sign of doubt about his lineage, and the half-Kaddish separates it from the maftir.  For the same reason, one Kohen may be *acharon* and another maftir.[^tr0x]
 - ***Shulchan Aruch*.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal* [חָלָל]).[^tr0y]  The Rema allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.[^tr0z]
 - **If a Kohen or Levi is called by mistake** for one of the required aliyot, he waits at the bimah while a Yisrael is called in his place, and he takes the *acharon* or the maftir.  If he has already gone up, he does not come down; he says the blessings.[^tr0aa]
-- **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah* (חֲתַן תּוֹרָה), one as *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית) and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim or HaChodesh that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^tr0bb]
+- **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah* (חֲתַן תּוֹרָה), one as *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית) and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim (שַׁבַּת שְׁקָלִים) or Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ) that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^tr0bb]
 
 ## Calling an Oleh {#calling-an-oleh}
 
@@ -397,7 +397,7 @@ The haftarah at fast-day Mincha comes from the Rema's gloss.  The *Shulchan Aruc
 
 ### Before Calling the Maftir {#before-calling-maftir}
 
-1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot, and other special Shabbatot) and that he is prepared to read it and say its blessings.
+1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot [אַרְבַּע פָּרָשִׁיּוֹת], and other special Shabbatot) and that he is prepared to read it and say its blessings.
 2. **Half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ).**  After the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
 NOTE: Some congregations will have a mourner recite it instead, to give them an additional Kaddish.[^tr24a]
 3. **When a second scroll is used.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, and the order of Kaddish, hagbah and gelilah with each, see [When More Than One Torah Is Read](#multiple-scrolls) below.
@@ -507,8 +507,8 @@ On some days the reading comes from two or three different places in the Torah. 
 
 | Number of Scrolls | Days                                                                                                                                                                                 |
 | :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 2                 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret); Rosh Hashanah; Yom Kippur morning; Shabbat Chol HaMoed; Chol HaMoed Pesach (weekdays); Shabbat Rosh Chodesh; Shabbat Chanukah; Rosh Chodesh Tevet (weekday, during Chanukah); Shabbat Zachor and Shabbat Parah; Shabbat Shekalim and Shabbat Ha-Chodesh (when not on Rosh Chodesh)   |
-| 3                 | Simchat Torah; Shabbat Rosh Chodesh Tevet (Chanukah); Shekalim on Shabbat Rosh Chodesh Adar; Ha-Chodesh on Shabbat Rosh Chodesh Nissan                                                |
+| 2                 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret); Rosh Hashanah; Yom Kippur morning; Shabbat Chol HaMoed; Chol HaMoed Pesach (weekdays); Shabbat Rosh Chodesh; Shabbat Chanukah; Rosh Chodesh Tevet (weekday, during Chanukah); Shabbat Zachor (שַׁבַּת זָכוֹר) and Shabbat Parah (שַׁבַּת פָּרָה); Shabbat Shekalim (שַׁבַּת שְׁקָלִים) and Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ), when not on Rosh Chodesh   |
+| 3                 | Simchat Torah; Shabbat Rosh Chodesh Tevet (Chanukah); Shekalim on Shabbat Rosh Chodesh Adar; HaChodesh on Shabbat Rosh Chodesh Nissan                                                |
 
 NOTE: Weekday Chol HaMoed **Sukkot** uses only one scroll, unlike Chol HaMoed Pesach.
 
