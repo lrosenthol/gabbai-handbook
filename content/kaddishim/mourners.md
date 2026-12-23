@@ -31,8 +31,8 @@ The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 ::: pagebreak
 :::
 
-::: typst-centered
-**Mourner's Kaddish / קַדִּישׁ יָתוֹם**
+::: prayer-title
+Mourner's Kaddish / קַדִּישׁ יָתוֹם
 :::
 
 ::: prayer

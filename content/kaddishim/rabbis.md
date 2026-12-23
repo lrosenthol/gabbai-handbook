@@ -40,8 +40,8 @@ It closes with:
 ::: pagebreak
 :::
 
-::: typst-centered
-**Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן**
+::: prayer-title
+Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן
 :::
 
 ::: prayer
