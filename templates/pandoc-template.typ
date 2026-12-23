@@ -55,6 +55,31 @@ $else$
 #let draft-mark = []
 $endif$
 
+// ── Hebrew in titles ─────────────────────────────────────────────────────────
+
+// Keep each Hebrew phrase of a title on one line: a line break inside it reads
+// badly, above all in an English title, where the second line starts at the
+// left.  An unbreakable box moves the whole phrase to the next line when it
+// does not fit after the English; only a phrase wider than the page wraps.
+// A phrase runs across spaces and punctuation up to Latin letters or digits:
+// two boxes in an English title would be laid out left to right, putting the
+// Hebrew in the wrong order.  A bracket belongs to the phrase only with its
+// partner, so in "Hagbah (X)" both stay outside the box.  The box is set
+// right to left so that brackets and punctuation at its ends fall correctly.
+// Also used for the running header and the table of contents (see the filter).
+#let hebrew-gap = "[^\\p{Latin}\\p{Nd}()\\[\\]]"
+#let hebrew-words = "\\p{Hebrew}+(?:" + hebrew-gap + "+\\p{Hebrew}+)*"
+#let hebrew-item = (
+  "(?:\\(" + hebrew-words + "[.,:;!?]?\\)"
+    + "|\\[" + hebrew-words + "[.,:;!?]?\\]"
+    + "|" + hebrew-words + ")"
+)
+#let hebrew-phrase = regex(hebrew-item + "(?:" + hebrew-gap + "*" + hebrew-item + ")*")
+#let keep-hebrew(body) = {
+  show hebrew-phrase: it => box(text(dir: rtl, it))
+  body
+}
+
 // ── Running header / footer helpers ──────────────────────────────────────────
 
 // The footer row.  Final build: the book's title, centred.  Draft: the title
@@ -79,7 +104,7 @@ $endif$
   let chapter = if starting.len() > 0 { starting.first() } else {
     chapters.filter(h => h.location().page() < page).at(-1, default: none)
   }
-  if chapter != none { chapter.body }
+  if chapter != none { keep-hebrew(chapter.body) }
 }
 
 // ── Page layout ──────────────────────────────────────────────────────────────
@@ -195,18 +220,6 @@ $endif$
 
 #let heading-above(level) = heading-size(level) * 1.1
 #let heading-below(level) = heading-size(level) * 0.6
-
-// Keep each Hebrew phrase of a title on one line: a line break inside it reads
-// badly, above all in an English title, where the second line starts at the
-// left.  An unbreakable box moves the whole phrase to the next line when it
-// does not fit after the English; only a phrase wider than the page wraps.
-// The separators are matched too, so that "X: Y" or "X / Y" in Hebrew stays
-// one right-to-left run.  Also used for the table of contents (see the filter).
-#let hebrew-phrase = regex("\\p{Hebrew}+(?:[\\s:/\u{2013}\u{2014}-]+\\p{Hebrew}+)*")
-#let keep-hebrew(body) = {
-  show hebrew-phrase: it => box(it)
-  body
-}
 
 #show heading.where(level: 1): it => context block(above: heading-above(1), below: heading-below(1))[
   #set text(size: heading-size(1), ..heading-text)
