@@ -229,7 +229,7 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    link(it.element.location())[\n"
         "      #grid(\n"
         "        columns: (auto, 1fr, auto),\n"
-        "        h((it.level - 1) * 1em) + it.element.body,\n"
+        "        h((it.level - 1) * 1em) + keep-hebrew(it.element.body),\n"
         "        box(width: 1fr, align(bottom, repeat[.])),\n"
         "        context counter(page).at(it.element.location()).first(),\n"
         "      )\n"
