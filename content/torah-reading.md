@@ -52,6 +52,7 @@ Shemini Atzeret and Simchat Torah are listed separately because outside Israel t
 Rosh Chodesh and Chol HaMoed are grouped together because the mishnah's rule (*zeh ha-klal*, זֶה הַכְּלָל) is that a day with a Musaf offering that isn't Yom Tov gets four.
 
 Chanukah (חֲנֻכָּה) and Purim (פּוּרִים) are read like an ordinary weekday: three olim (Kohen, Levi, Yisrael), no maftir and no haftarah.  The mishnah gives only the passages read (the offerings of the *nesi'im* [נְשִׂיאִים] on Chanukah, *Vayavo Amalek* on Purim), not the number of olim.[^tr0c]  The Gemara in *Megillah* 21a–23a doesn't discuss either day.  The number comes from the codes.  
+
 - On Purim, *Vayavo Amalek* (וַיָּבֹא עֲמָלֵק) has only nine verses; the *Shulchan Aruch* notes that the last verse could be repeated to reach the usual minimum of ten, but records that the custom is not to.[^tr0d]  
 - On Chanukah, the *Shulchan Aruch* divides each day's reading among Kohen, Levi and Yisrael, so the number three is inferred rather than stated.  When Rosh Chodesh Tevet falls on a weekday, there are four olim: three read Rosh Chodesh from the first scroll and the fourth reads Chanukah from the second.[^tr0e]  Shabbat Chanukah follows the Shabbat row: the weekly portion is read from the first scroll and the maftir reads the Chanukah passage from the second.[^tr0e1]
 
