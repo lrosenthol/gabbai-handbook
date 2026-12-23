@@ -49,7 +49,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |
 | *chinuch* | חִנּוּךְ | Training children in mitzvot. |
 | *chiyuv* | חִיּוּב | An obligation; here, a claim to an aliyah.  See [Precedence Among Yisraelim](#precedence). |
-| *Chol HaMoed* | חוֹל הַמּוֹעֵד | The intermediate days of Pesach and Sukkot. |
+| *Chol HaMoed* | חוֹל הַמּוֹעֵד | The intermediate days of Pesach and Sukkot; abbreviated חוה״מ in the prayer texts. |
 | *Chumash* | חֻמָּשׁ | A printed text of the Five Books of the Torah. |
 | *darkhei shalom* | דַּרְכֵי שָׁלוֹם | "Ways of peace": a rule made to prevent quarrels. |
 | *devarim she-be-tzin'a* | דְּבָרִים שֶׁבְּצִנְעָא | Private matters; the mourning observances kept even on Shabbat. |
@@ -107,7 +107,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
 | *Purim* | פּוּרִים | The day marking the deliverance told in the Book of Esther. |
 | *Rosh Chodesh* | רֹאשׁ חֹדֶשׁ | The beginning of a Hebrew month. |
-| *Rosh Hashanah* | רֹאשׁ הַשָּׁנָה | The New Year. |
+| *Rosh Hashanah* | רֹאשׁ הַשָּׁנָה | The New Year; abbreviated ר״ה in the prayer texts. |
 | *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
@@ -158,7 +158,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Yehallelu* | יְהַלְלוּ | What the chazzan says as the scrolls are taken back to the ark. |
 | *Yisrael* (plural *Yisraelim*) | יִשְׂרָאֵל (יִשְׂרְאֵלִים) | A Jew who is neither a Kohen nor a Levi. |
 | *Yizkor* | יִזְכּוֹר | "May He remember": the memorial prayers for the departed, said on certain festivals. |
-| *Yom Kippur* | יוֹם כִּפּוּר | The Day of Atonement. |
-| *Yom Tov* | יוֹם טוֹב | A festival day on which work is restricted. |
+| *Yom Kippur* | יוֹם כִּפּוּר | The Day of Atonement; abbreviated יו״כ in the prayer texts. |
+| *Yom Tov* | יוֹם טוֹב | A festival day on which work is restricted; abbreviated יו״ט in the prayer texts. |
 | *zeh ha-klal* | זֶה הַכְּלָל | "This is the rule": the Mishnah's words introducing a general rule. |
 :::

@@ -17,6 +17,12 @@ from pathlib import Path
 DEFAULT_PATHS = ["content", "notes", "project.yaml", "README.md", "site/data"]
 ALLOW = "<!-- style-ok -->"
 
+# Hebrew for the abbreviation rules: vowel points and accents (not the maqaf),
+# a pointed letter, and the marks typed in place of the gershayim.
+POINTS = r"[\u0591-\u05bd\u05bf-\u05c7]*"
+LETTER = rf"(?:[א-ת]{POINTS})"
+FAKE_GERSHAYIM = r"(?:[\"“”]|''|’’|׳׳)"
+
 # (spelling to avoid, preferred spelling).  Keep in step with CLAUDE.md.
 RULES = [
     (r"(?i:gabbi['’]?im|gabba['’]im|gabbaei)", "gabbaim"),
@@ -45,6 +51,10 @@ RULES = [
     (r"(?i:(?:honor(?:s|ed|ing|able)?|colou?red|color(?:s|ing)?|favor(?:s|ed|ing|able|ite)?"
      r"|neighbor(?:s|ing|hood)?))(?<!oured)", "British spelling: honour, colour, favour, neighbour"),
     (r"(?<!-)(?i:center(?:s|ed|ing)?)", "centre"),
+    # Hebrew abbreviations: gershayim, and one form for Yom Kippur.
+    (rf"{LETTER}+{FAKE_GERSHAYIM}{LETTER}+", "gershayim ״ (U+05F4) in Hebrew abbreviations"),
+    (rf"{LETTER}*י{POINTS}ו{POINTS}ה{POINTS}"
+     rf"(?:(?:{FAKE_GERSHAYIM}|״)כ|כ{POINTS}(?:{FAKE_GERSHAYIM}|״)פ)", "יו״כ"),
     (r"\d+:\d+-\d+", "an en dash (–) in number ranges"),
     (r"(?:pp\.|(?i:simanim|siman|chapters?|se['’]ifim)) ?\d+-\d+", "an en dash (–) in number ranges"),
 ]
