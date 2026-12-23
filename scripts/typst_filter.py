@@ -131,7 +131,7 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
     # Community-specific note boxes
     "note-chabad": (
         '#block(stroke: (left: 2pt + blue), inset: (left: 8pt), width: 100%)[\n'
-        '  #text(size: 9pt, fill: blue)[*Chabad / חב"ד*]\\\n',
+        '  #text(size: 9pt, fill: blue)[*Chabad / חב״ד*]\\\n',
         "\n]\n",
     ),
     "note-sephardic": (

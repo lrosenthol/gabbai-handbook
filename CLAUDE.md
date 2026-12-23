@@ -273,6 +273,12 @@ misspellings; when a spelling here changes, change its rule there too.
 | Torah, Kaddish (always capitalised) | torah, kaddish |
 | half-Kaddish in running text; Half Kaddish as a heading or prayer title | half-kaddish |
 
+- **Hebrew day labels.** In prayer texts, label the words for particular days
+  בְּשַׁבָּת (written out), ביו״ט, ביו״ט וחוה״מ, בר״ה, ביו״כ, בר״ה ויו״כ and
+  בעשי״ת, without nikkud in the abbreviations. Write Yom Kippur יו״כ, not
+  יוה״כ or יוהכ״פ, and use the gershayim ״ (U+05F4), never an ASCII or curly
+  quote. `make lint` checks both. The introduction and the glossary explain
+  the abbreviations; add any new one there.
 - **Honour and person.** *Hagbah* and *gelilah* are the honours; the *magbi'ah*
   and the *golel* are the people who do them. An *aliyah* is the honour, the
   *oleh* (plural *olim*) the person. The *maftir* is both the last aliyah and

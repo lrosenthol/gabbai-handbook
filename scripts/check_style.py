@@ -44,6 +44,9 @@ RULES = [
     (r"(?i:(?:honor(?:s|ed|ing|able)?|colou?red|color(?:s|ing)?|favor(?:s|ed|ing|able|ite)?"
      r"|neighbor(?:s|ing|hood)?))(?<!oured)", "British spelling: honour, colour, favour, neighbour"),
     (r"(?<!-)(?i:center(?:s|ed|ing)?)", "centre"),
+    # Hebrew abbreviations: gershayim, and one form for Yom Kippur.
+    (r"[א-ת]+[\"“”][א-ת]+", "gershayim ״ (U+05F4) in Hebrew abbreviations"),
+    (r"[א-ת]*יוה(?:[\"“”״]כ|כ[\"“”״]פ)", "יו״כ"),
     (r"\d+:\d+-\d+", "an en dash (–) in number ranges"),
     (r"(?:pp\.|(?i:simanim|siman|chapters?|se['’]ifim)) ?\d+-\d+", "an en dash (–) in number ranges"),
 ]
