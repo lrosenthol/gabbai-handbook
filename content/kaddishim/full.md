@@ -32,6 +32,10 @@ The closing paragraphs are:
 ::: pagebreak
 :::
 
+::: typst-centered
+**Full Kaddish / קַדִּישׁ שָׁלֵם**
+:::
+
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 

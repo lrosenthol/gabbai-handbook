@@ -40,6 +40,10 @@ It closes with:
 ::: pagebreak
 :::
 
+::: typst-centered
+**Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן**
+:::
+
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
