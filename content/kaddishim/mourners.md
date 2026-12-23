@@ -28,6 +28,9 @@ The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 
 :::
 
+::: pagebreak
+:::
+
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
