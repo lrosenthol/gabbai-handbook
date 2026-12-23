@@ -138,6 +138,11 @@ footer).  The running header is never marked, so long chapter titles fit.
 Any markdown here is centred.
 :::
 
+::: prayer-title
+A centred title at level-2 heading size, with no contents entry.  Use it to
+name a prayer whose text starts a new page, away from its heading.
+:::
+
 ::: typst-page-unnumbered
 Content on a page with no page number.
 :::

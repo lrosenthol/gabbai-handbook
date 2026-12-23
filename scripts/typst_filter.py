@@ -103,6 +103,15 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#align(center)[\n",
         "\n]\n",
     ),
+    # A centred title over a prayer on a page of its own: it looks like the
+    # prayer's level-2 heading but adds no contents entry.
+    "prayer-title": (
+        "#context block(width: 100%, inset: (bottom: heading-size(2) * 0.3))[\n"
+        "#set align(center)\n"
+        "#set par(leading: 0.35em, justify: false)\n"
+        "#set text(size: heading-size(2), hyphenate: false, ..heading-text)\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",
