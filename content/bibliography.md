@@ -115,7 +115,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Chabad Sources
 
 ::: bibliography
-*Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer farbrengen in 1947.
+*Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
 *Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyah.
 

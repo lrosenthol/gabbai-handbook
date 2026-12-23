@@ -54,6 +54,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *darkhei shalom* | דַּרְכֵי שָׁלוֹם | "Ways of peace": a rule made to prevent quarrels. |
 | *devarim she-be-tzin'a* | דְּבָרִים שֶׁבְּצִנְעָא | Private matters; the mourning observances kept even on Shabbat. |
 | *dikduk* | דִּקְדּוּק | Grammar; exactness in pronunciation. |
+| *Dirshu* | דִּרְשׁוּ | "Seek": the haftarah read at Mincha on a public fast day (Isaiah 55:6–56:8), named for its opening word; see [Haftarah Blessings](#haftarah-blessings). |
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
@@ -156,6 +157,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *yasher ko'ach* | יִישַׁר כֹּחַ | "May your strength be firm": the greeting to one who has had an honour. |
 | *Yehallelu* | יְהַלְלוּ | What the chazzan says as the scrolls are taken back to the ark. |
 | *Yisrael* (plural *Yisraelim*) | יִשְׂרָאֵל (יִשְׂרְאֵלִים) | A Jew who is neither a Kohen nor a Levi. |
+| *Yizkor* | יִזְכּוֹר | "May He remember": the memorial prayers for the departed, said on certain festivals. |
 | *Yom Kippur* | יוֹם כִּפּוּר | The Day of Atonement. |
 | *Yom Tov* | יוֹם טוֹב | A festival day on which work is restricted. |
 | *zeh ha-klal* | זֶה הַכְּלָל | "This is the rule": the Mishnah's words introducing a general rule. |

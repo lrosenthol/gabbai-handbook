@@ -117,7 +117,7 @@ Maftir is customarily given to a bar mitzvah boy on the Shabbat of his bar mitzv
 
 Because the maftir also reads the haftarah, the gabbai must not, *lechatchilah* (לְכַתְּחִלָּה), call someone who cannot say it.  If such a person was called, another may say the haftarah in his place.[^al26]
 
-A minor may be called for maftir; indeed, where several scrolls are read, a minor reading the additional maftir is the normal custom.[^al2]  Ashkenazic custom nevertheless limits this.  Some are strict not to call a minor for Parashat Zachor and Parashat Parah, since some hold that hearing them is a Torah obligation.  The custom is also not to call a minor for maftir, *lechatchilah*, on the first day of Shavuot (שָׁבוּעוֹת), on the seventh day of Pesach (פֶּסַח), and on Shabbat Shuvah (שַׁבַּת שׁוּבָה).  Even on other days, a minor should be old enough for *chinuch* (חִנּוּךְ) and able to read the words accurately.[^al27]
+A minor may be called for maftir; indeed, where several scrolls are read, a minor reading the additional maftir is the normal custom.[^al2]  Ashkenazic custom nevertheless limits this.  Some are strict not to call a minor for Parashat Zachor (פָּרָשַׁת זָכוֹר) and Parashat Parah (פָּרָשַׁת פָּרָה), since some hold that hearing them is a Torah obligation.  The custom is also not to call a minor for maftir, *lechatchilah*, on the first day of Shavuot (שָׁבוּעוֹת), on the seventh day of Pesach (פֶּסַח), and on Shabbat Shuvah (שַׁבַּת שׁוּבָה).  Even on other days, a minor should be old enough for *chinuch* (חִנּוּךְ) and able to read the words accurately.[^al27]
 
 ## The Aliyah Itself {#oleh-conduct}
 

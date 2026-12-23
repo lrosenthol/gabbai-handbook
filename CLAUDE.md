@@ -266,6 +266,7 @@ misspellings; when a spelling here changes, change its rule there too.
 | Rema | Rama |
 | *Orach Chayyim*, *Yoreh De'ah* | Orach Chaim, Yoreh Deah |
 | Chol HaMoed | Chol Ha-Moed |
+| HaChodesh (the Shabbat and its reading) | Ha-Chodesh |
 | Ashkenazic, Sephardic (adjectives); Ashkenazim, Sephardim (people) | Ashkenazi, Sephardi |
 | chazzan, ba'al korei, Mincha | chazan, Minchah |
 | groom | bridegroom; chatan, except as a gloss or in the titles *Chatan Torah* and *Chatan Bereishit* |

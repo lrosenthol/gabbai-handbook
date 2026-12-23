@@ -33,6 +33,7 @@ RULES = [
      "Orach Chayyim"),
     (r"(?:Arukh|Shulhan)", "Aruch, Shulchan"),
     (r"(?i:chol ha-moed|chol hamoed)(?<!Chol HaMoed)", "Chol HaMoed"),
+    (r"Ha-[Cc]hodesh", "HaChodesh"),
     (r"(?i:chazan|hazzan|hazan)", "chazzan"),
     (r"(?i:minchah)", "Mincha"),
     (r"kaddish", "Kaddish"),

@@ -397,7 +397,7 @@ The haftarah at fast-day Mincha comes from the Rema's gloss.  The *Shulchan Aruc
 
 ### Before Calling the Maftir {#before-calling-maftir}
 
-1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot, and other special Shabbatot) and that he is prepared to read it and say its blessings.
+1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot [אַרְבַּע פָּרָשִׁיּוֹת], and other special Shabbatot) and that he is prepared to read it and say its blessings.
 2. **Half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ).**  After the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
 NOTE: Some congregations will have a mourner recite it instead, to give them an additional Kaddish.[^tr24a]
 3. **When a second scroll is used.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, and the order of Kaddish, hagbah and gelilah with each, see [When More Than One Torah Is Read](#multiple-scrolls) below.
