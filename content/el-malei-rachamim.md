@@ -8,7 +8,7 @@ Many congregations say it after the Torah reading, for example near a yahrzeit. 
 El Malei Rachamim is not said on Shabbat or Yom Tov.[^em2]  At Yizkor on Yom Tov, only the Yizkor paragraph is said, without El Malei Rachamim.  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  In Chabad, the person observing the yahrzeit is instead called up for maftir on that Shabbat.[^em3]
 :::
 
-## לְזָכָר (for a male)
+## Male / לְזָכָר
 
 ::: prayer
 אֵל מָלֵא רַחֲמִים שׁוֹכֵן בַּמְּרוֹמִים,
@@ -32,7 +32,7 @@ The Lord is his portion; may he rest in peace upon his resting place. And let us
 
 ---
 
-## לִנְקֵבָה (for a female)
+## Female / לִנְקֵבָה
 
 ::: prayer
 אֵל מָלֵא רַחֲמִים שׁוֹכֵן בַּמְּרוֹמִים,

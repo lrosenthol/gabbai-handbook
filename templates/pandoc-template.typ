@@ -196,41 +196,53 @@ $endif$
 #let heading-above(level) = heading-size(level) * 1.1
 #let heading-below(level) = heading-size(level) * 0.6
 
+// Keep each Hebrew phrase of a title on one line: a line break inside it reads
+// badly, above all in an English title, where the second line starts at the
+// left.  An unbreakable box moves the whole phrase to the next line when it
+// does not fit after the English; only a phrase wider than the page wraps.
+// The separators are matched too, so that "X: Y" or "X / Y" in Hebrew stays
+// one right-to-left run.  Also used for the table of contents (see the filter).
+#let hebrew-phrase = regex("\\p{Hebrew}+(?:[\\s:/\u{2013}\u{2014}-]+\\p{Hebrew}+)*")
+#let keep-hebrew(body) = {
+  show hebrew-phrase: it => box(it)
+  body
+}
+
 #show heading.where(level: 1): it => context block(above: heading-above(1), below: heading-below(1))[
   #set text(size: heading-size(1), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 2): it => context block(above: heading-above(2), below: heading-below(2))[
   #set text(size: heading-size(2), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 3): it => context block(above: heading-above(3), below: heading-below(3))[
   #set text(size: heading-size(3), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 4): it => context block(above: heading-above(4), below: heading-below(4))[
   #set text(size: heading-size(4), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 5): it => block(above: heading-above(5), below: heading-below(5))[
   #set text(size: heading-size(5), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 6): it => block(above: heading-above(6), below: heading-below(6))[
   #set text(size: heading-size(6), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 
 // ── Lists ─────────────────────────────────────────────────────────────────────
