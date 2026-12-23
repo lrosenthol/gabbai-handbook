@@ -39,6 +39,8 @@ preview:
       caption: "Kaddishim"
     - name: aliyot-laws
       caption: "Laws of Aliyot"
+    - name: glossary
+      caption: "Glossary"
 
 chapters:
   enable: true
