@@ -22,7 +22,7 @@ preview:
   title: "Look inside the book"
   content: >-
     What is said and done at the bimah comes first, in roughly the order it is
-    needed. The laws behind it are in two annexes at the back. Everything is sourced,
+    needed. The laws behind it are in two annexes at the back, followed by a glossary. Everything is sourced,
     should you need to look up the specific halachic ruling.
   points:
     - "Prayer texts in large, vocalized Hebrew"
@@ -39,6 +39,8 @@ preview:
       caption: "Kaddishim"
     - name: aliyot-laws
       caption: "Laws of Aliyot"
+    - name: glossary
+      caption: "Glossary"
 
 chapters:
   enable: true
@@ -57,6 +59,8 @@ chapters:
       content: "Each form of Kaddish and when it is said, and the memorial prayer."
     - title: "The Laws (Halachot)"
       content: "For aliyot as well as the duties and conduct of the gabbai."
+    - title: "Glossary"
+      content: "The Hebrew terms a gabbai meets, with vocalized Hebrew and a short meaning."
 
 # A quotation from a reader or an endorsement.
 quote:

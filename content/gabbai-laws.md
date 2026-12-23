@@ -4,7 +4,7 @@ This annex covers who may serve as gabbai and how he conducts himself.  The prac
 
 ## Who May Serve as Gabbai
 
-The synagogue gabbai (*gabbai beit ha-knesset*) is a communal officer responsible for maintaining order and dignity during synagogue services. While the role is not strictly a halachic office in the same sense as a chazzan or *posek*, those who assume it take on real obligations.
+The synagogue gabbai (*gabbai beit ha-knesset*, גַּבַּאי בֵּית הַכְּנֶסֶת) is a communal officer responsible for maintaining order and dignity during synagogue services. While the role is not strictly a halachic office in the same sense as a chazzan or *posek* (פּוֹסֵק), those who assume it take on real obligations.
 
 ### Minimum Qualifications
 
@@ -38,17 +38,17 @@ The gabbai must ensure that aliyot are distributed with proper dignity. He must 
 
 ### Correcting the Ba'al Korei
 
-The gabbai follows the reading and corrects the reader (*ba'al korei*) when a significant error occurs; see [Correcting Errors](#correcting-errors).
+The gabbai follows the reading and corrects the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error occurs; see [Correcting Errors](#correcting-errors).
 
 ::: note-chabad
-The Rebbeim were particular about who reads the Torah in public, especially that the reader pronounce every word precisely and render the cantillation faithfully.  Members of the congregation should follow the reading in a *Chumash*.[^gb6a]
+The Rebbeim were particular about who reads the Torah in public, especially that the reader pronounce every word precisely and render the cantillation faithfully.  Members of the congregation should follow the reading in a *Chumash* (חֻמָּשׁ).[^gb6a]
 :::
 
 ### Responsibility for the Torah Scroll
 
 The gabbai is responsible for the honour and safety of the Torah scroll during the service. He should ensure:
 
-- The scroll is dressed (belt or *gartel*, mantle, breastplate, crown) properly before and after reading
+- The scroll is dressed (belt or *gartel* [גאַרטל], mantle, breastplate, crown) properly before and after reading
 - The scroll is not left unattended while open
 - The scroll is not left lying open, or uncovered, during a pause in the reading (see [Covering the Scroll Between Readings](#covering-the-scroll))[^gb9a]
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
@@ -67,14 +67,14 @@ The gabbai has an obligation to distribute synagogue honours fairly and without 
 
 <!-- Editors: needs a source on distributing honours fairly; Aruch HaShulchan 282:8 is about repeating verses for added olim. -->
 
-At the same time, the gabbai has discretion to maintain communal peace (*shalom ha-tzibbur*). If calling a particular person would cause a dispute or embarrassment, he may redirect the honour to another.[^gb12]
+At the same time, the gabbai has discretion to maintain communal peace (*shalom ha-tzibbur*, שְׁלוֹם הַצִּבּוּר). If calling a particular person would cause a dispute or embarrassment, he may redirect the honour to another.[^gb12]
 
 ### Selling Aliyot
 
 In many communities aliyot are sold or auctioned, particularly on Yom Tov. The gabbai oversees this process. Funds raised typically go to the synagogue or to charity. The gabbai must ensure that the sale does not disturb the dignity of the service.[^gb13]
 
 ::: note-chabad
-The practice of selling aliyot through public auction on Yom Tov is not the Chabad custom. Aliyot are distributed by the gabbai according to communal need and priority, without a public sale. Pledges (*neder*) made at the Torah are still recorded and donated.[^gb14]
+The practice of selling aliyot through public auction on Yom Tov is not the Chabad custom. Aliyot are distributed by the gabbai according to communal need and priority, without a public sale. Pledges (*neder*, נֶדֶר) made at the Torah are still recorded and donated.[^gb14]
 :::
 
 ::: note-sephardic
@@ -85,7 +85,7 @@ Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *
 
 ### Cannot Refuse an Oleh
 
-Once an individual has been publicly called to the Torah (*ya'amod*), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.
+Once an individual has been publicly called to the Torah (*ya'amod*, יַעֲמֹד), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.
 
 <!-- Editors: needs a source for the oleh called by mistake still going up; Aruch HaShulchan 139:4 does not address it. -->
 

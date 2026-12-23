@@ -1,6 +1,6 @@
 # Mi Shebeirach for the Soldiers of the IDF / מִי שֶׁבֵּרַךְ לְחַיָּלֵי צְבָא הֲגַנָּה לְיִשְׂרָאֵל {#mi-shebeirach-idf}
 
-This prayer was composed by Rabbi Shlomo Goren, then Chief Military Rabbi.  It is usually said after the Torah reading, next to the Prayer for the State.  The congregation stands.  For a *Mi Shebeirach* for one soldier, see [Soldier](#mi-shebeirach-soldier).
+This prayer was composed by Rabbi Shlomo Goren, then Chief Military Rabbi.  It is usually said after the Torah reading, next to the Prayer for the State.  The congregation stands.  For a *Mi Shebeirach* (מִי שֶׁבֵּרַךְ) for one soldier, see [Soldier](#mi-shebeirach-soldier).
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב,

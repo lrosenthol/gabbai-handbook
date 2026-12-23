@@ -19,7 +19,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Kaddishim** — Mourner's, Full, Rabbis' and Half Kaddish
 - **El Malei Rachamim**
 - **Simchat Torah**
-- **Annex A: Laws of Aliyot** and **Annex B: Laws of the Gabbai**
+- **Annex A: Laws of Aliyot**, **Annex B: Laws of the Gabbai** and
+  **Annex C: Glossary** (transliteration, Hebrew and meaning)
 
 ## Features
 

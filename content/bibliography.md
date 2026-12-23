@@ -1,6 +1,6 @@
 # Bibliography / מְקוֹרוֹת {#bibliography}
 
-This bibliography lists every book cited in the notes of this handbook, with a short account of each (the *Mishnah* and *Pirkei Avot* are included as the works they are, and the Rivash and the Rashbatz under their responsa).  Each entry gives the title, the author where known and the date of writing or first publication where known.  The phrase *Magen David*, which the notes quote from the third blessing after the haftarah, is liturgy and not a book.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
+This bibliography lists every book cited in the notes of this handbook, with a short account of each (the *Mishnah* and *Pirkei Avot* are included as the works they are, and the Rivash and the Rashbatz under their responsa).  Each entry gives the title, the author where known and the date of writing or first publication where known.  The phrase *Magen David* (מָגֵן דָּוִד), which the notes quote from the third blessing after the haftarah, is liturgy and not a book.  Works that the notes cite only as quoted by another book are included, so that the reader can tell who is speaking; where the author or date of such a work could not be confirmed, it is left out.
 
 The entries are grouped by kind of work and are in alphabetical order within each group.  Where a note cites a book only by its author's name (the Rema, Rashi, the Rambam), it is listed under the book.
 
@@ -17,7 +17,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century, France.  The basic running commentary on the Babylonian Talmud, printed beside the text in every edition.  The handbook cites it on *Gittin* 59b (the order of Kohen, Levi and Yisrael) and on *Megillah* 23a.
 
-*Sefer Abudarham*.  Rabbi David Abudarham; Seville, 1340.  A commentary on the prayers and the order of the service through the year, with their sources and the customs of Spain.  It is cited, through the *Beit Yosef*, for the Sephardic custom of reading no haftarah on fast days other than Tisha B'Av.
+*Sefer Abudarham*.  Rabbi David Abudarham; Seville, 1340.  A commentary on the prayers and the order of the service through the year, with their sources and the customs of Spain.  It is cited, through the *Beit Yosef*, for the Sephardic custom of reading no haftarah on fast days other than Tisha B'Av (תִּשְׁעָה בְּאָב).
 
 *Sefer Maharil*.  The customs of Rabbi Yaakov Moelin (the Maharil, c. 1365–1427), recorded by his student Rabbi Zalman of St. Goar; 15th century.  It is the main source of the Ashkenazic customs of the Rhineland, many of which the Rema adopted.  The handbook cites it, through the *Shulchan Aruch*, on calling two brothers one after the other.
 
@@ -61,7 +61,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
 
-*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* and on dividing the reading among added olim.
+*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
 *Ma'amar Mordechai*.  Rabbi Mordechai Karmi (1749–1825) of Provence; Leghorn, 1784.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
@@ -87,7 +87,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
-*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
+*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 :::
@@ -115,7 +115,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Chabad Sources
 
 ::: bibliography
-*Hisvaaduyos 5683–5710*.  Notes (*hanachot*) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer farbrengen in 1947.
+*Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer farbrengen in 1947.
 
 *Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyah.
 
@@ -145,7 +145,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording and placement of the Kaddishim.
 
-*The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah and Yom Kippur, *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
+*The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 
 *The Metsudah Siddur*.  Rabbi Avrohom Davis; Metsudah Publications, 1981.  A siddur with a linear English translation, published in *Nusach Ashkenaz* and *Nusach Sefard* editions; the *Nusach Sefard* edition is on Sefaria as *Siddur Sefard*.  The handbook cites it for the weekday calling of olim and for the order of the Kaddishim.
 :::

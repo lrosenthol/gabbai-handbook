@@ -26,6 +26,7 @@ RULES = [
     (r"(?i:hagbahah?t?)(?<!hagbah)(?<!Hagbah)", "hagbah"),
     (r"(?:Cohen|Cohanim)", "Kohen, Kohanim"),
     (r"(?i:yaamod)", "ya'amod"),
+    (r"(?i:taut me['’]akev(?:et)?|ta['’]ut me['’]akev)", "ta'ut me'akevet"),
     (r"Rama", "Rema"),
     (r"Yoreh Deah", "Yoreh De'ah"),
     (r"(?:Orakh (?:Chayyim|Chayim|Chaim|Hayyim|Hayim)|(?:Orach|Orah) (?:Chayim|Chaim|Hayim|Hayyim))",
