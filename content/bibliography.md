@@ -51,7 +51,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Chayyei Adam*.  Rabbi Avraham Danzig; 1810.  A popular summary of the laws of *Orach Chayyim* for daily life, written for those without time to study the full codes.  It is cited on errors in the reading and, through the *Mishnah Berurah*, on how a convert is named when called to the Torah.
 
-*Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah.
+*Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah, and, through the *Tzitz Eliezer*, on an error in a verse where the divine name occurs again.
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
 
@@ -93,7 +93,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
 
-"What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*, Summer 2001.  An article on a common misconception about correcting the reader, printed as part of a column titled "A Purim Afterthought"; the title given here is that of the magazine's website.  It is cited on an error in a verse where the divine name has been said.
+"What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*, Summer 2001.  An article on a common misconception about correcting the reader, printed as the second part of the column "Legal-ease", under the title "A Purim Afterthought"; the title given here is that of the magazine's website.  It is cited on an error in a verse where the divine name has been said.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 :::
