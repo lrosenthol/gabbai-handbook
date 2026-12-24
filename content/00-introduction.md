@@ -43,7 +43,7 @@ Above all, my thanks to my *b'sheret* (באַשערט), Marla Rosenthol, for her
 
 ### Books
 
-The [Bibliography](#bibliography) describes every book, article and the others source material that was used in the research for this book. In addition, the a number of websites that make the texts and customs of our tradition available were invaluable:
+The [Bibliography](#bibliography) describes every book, article and other source material used in the research for this book. In addition, a number of websites that make the texts and customs of our tradition available were invaluable:
 
 - [Sefaria](https://www.sefaria.org/), for the Talmud, the codes and their commentaries, and for the siddurim from which many of the prayer texts and translations are taken.
 - [Chabad.org](https://www.chabad.org/), for its Knowledge Base on Jewish practice and for the English text of *Sefer HaMinhagim*.
