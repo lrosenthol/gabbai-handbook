@@ -241,3 +241,15 @@
 [^tr43]: Rema, *Orach Chayyim* 142:1 (the reader is sent back only for a change that alters the meaning; for an error in cantillation or vowels he is not sent back, but is rebuked); *Mishnah Berurah* 142:4 (a vowel or cantillation error that does change the meaning is corrected).
 
 [^tr44]: *Shulchan Aruch*, *Orach Chayyim* 142:1.
+
+[^tr45]: Rema, *Orach Chayyim* 143:2 (no blessing is said over a printed *Chumash*, even one with all five books); *Mishnah Berurah* 143:9 (where there is no scroll it is right to read from a *Chumash* without a blessing, and how it is done).
+
+[^tr46]: Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3 (such as where they had no scroll to read from; if they read from a scroll that was afterwards found to be *pasul*, the haftarah is read with its blessings).
+
+[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said, even in villages that have no kosher scroll); Rema, *Orach Chayyim* 143:4 (some permit reading from it with the blessings in a pressing situation, where there is no other scroll and no one who can correct it, and some forbid it).
+
+[^tr48]: *Mishnah Berurah* 143:10.  The Rema, *Orach Chayyim* 143:2, records an earlier form of the custom, in which the chazzan reads from a vowelised *Chumash* and the oleh repeats after him from the kosher scroll.
+
+[^tr49]: *Shulchan Aruch*, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:5 (it is forbidden to read even one letter other than from the written text).
+
+[^tr50]: *Shulchan Aruch*, *Orach Chayyim* 143:5 and 139:2; *Mishnah Berurah* 143:33 (the ruling of 143:5 follows the view of 139:2; on the custom recorded by the Rema, 139:3, seven are always called [on Shabbat] and say the blessings, and the reader reads for them).

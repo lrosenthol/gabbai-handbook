@@ -568,3 +568,25 @@ An error is significant (*me'akevet*) if it changes the meaning of the text.  Th
 ::: note-sephardic
 The *Shulchan Aruch* itself sends the reader back even for an error in a single letter's *dikduk* (דִּקְדּוּק, grammatical detail); the leniency above is the Rema's.  Follow the established custom of the congregation.[^tr44]
 :::
+
+## When There Is No Scroll or No Reader {#no-scroll-or-reader}
+
+A small or travelling minyan may find itself without a Torah scroll, or with a scroll but no one prepared to read from it.  The Torah blessings are said only over a reading from a scroll, so the gabbai should first settle which of the cases below applies.
+
+### No Torah Scroll {#no-torah-scroll}
+
+Where there is no scroll, the portion is still read, so that the practice of the Torah reading is not forgotten, but from a printed *Chumash* (חֻמָּשׁ) and **without the Torah blessings**.  The olim are not called by name.  The chazzan reads the whole portion aloud to the congregation.[^tr45]
+
+The haftarah may also be read, but without the blessings before and after it, since those are said only when the Torah has first been read from a scroll.[^tr46]
+
+If there is a scroll but it is known to be *pasul*, authorities differ on whether it may be read with the blessings when there is no other.[^tr47]  The gabbai should ask the rabbi.
+
+### No One Who Can Read Unaided {#no-prepared-reader}
+
+If there is a kosher scroll but no one who knows the vowels and cantillation by heart, the congregation does not need to give up the reading from the scroll.  Someone stands beside the reader and prompts him quietly from a *Chumash*, and the reader repeats the words aloud **from the scroll**.[^tr48]  The reader must take every word from the scroll and not from the *Chumash*.[^tr49]  Because the reading is from a kosher scroll, the olim are called and say the blessings as usual.
+
+### Only One Person Who Can Read {#only-one-reader}
+
+In Ashkenazic practice, the day's full number of olim is called even if only one person present can read.  Each oleh says the blessings, and the reader reads for him (see [A Person Who Cannot Read Hebrew](#cannot-read-hebrew) in Annex A).
+
+The *Shulchan Aruch* rules differently, since in its view a person who cannot read the words from the scroll, even repeating them after the reader, is not called.  The one who can read takes all the day's aliyot himself: he says the first blessing, reads some verses and says the closing blessing, and then begins again with the first blessing, until the number is complete.[^tr50]
