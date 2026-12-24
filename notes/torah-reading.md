@@ -242,14 +242,24 @@
 
 [^tr44]: *Shulchan Aruch*, *Orach Chayyim* 142:1.
 
-[^tr45]: Rema, *Orach Chayyim* 143:2 (no blessing is said over a printed *Chumash*, even one with all five books); *Mishnah Berurah* 143:9 (where there is no scroll it is right to read from a *Chumash* without a blessing, and how it is done).
+[^tr45]: Rema, *Orach Chayyim* 143:2 (no blessing is said over a printed *Chumash*, even one with all five books); *Mishnah Berurah* 143:9 (where there is no scroll it is right to read from a *Chumash* without a blessing, and how it is done); *Kaf HaChaim*, *Orach Chayyim* 143:10–11 (some permit the blessings, but the Sephardic ruling is that none are said, even under pressure; the chazzan alone reads the portion).
 
-[^tr46]: Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3 (such as where they had no scroll to read from; if they read from a scroll that was afterwards found to be *pasul*, the haftarah is read with its blessings).
+[^tr46]: Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3 (such as where they had no scroll to read from; if they read from a scroll that was afterwards found to be *pasul*, the haftarah is read with its blessings); *Kaf HaChaim*, *Orach Chayyim* 143:11 (the haftarah is read without its blessing).
 
-[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said, even in villages that have no kosher scroll); Rema, *Orach Chayyim* 143:4 (some permit reading from it with the blessings in a pressing situation, where there is no other scroll and no one who can correct it, and some forbid it).
+[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said, even in villages that have no kosher scroll); *Mishnah Berurah* 143:29 (the later authorities ruled that such a scroll is not taken out in the first place, even for the day's required reading).  The Rema, *Orach Chayyim* 143:4, records a view permitting the blessings in a pressing situation, where there is no other scroll and no one who can correct it, and a view forbidding them; he is also lenient where the book of the *Chumash* being read is free of errors, though others are not.  The *Biur Halacha* there reports that this last leniency is not the custom, though those who follow it need not be stopped.  Sephardim follow the *Shulchan Aruch* (*Kaf HaChaim*, *Orach Chayyim* 143:43–44).
 
-[^tr48]: *Mishnah Berurah* 143:10.  The Rema, *Orach Chayyim* 143:2, records an earlier form of the custom, in which the chazzan reads from a vowelised *Chumash* and the oleh repeats after him from the kosher scroll.
+[^tr48]: *Mishnah Berurah* 143:10 and 142:8 (the one reading from the *Chumash* does so quietly, only loud enough for the reader to hear).  The Rema, *Orach Chayyim* 143:2, records an earlier form of the custom, in which the chazzan reads from a vowelised *Chumash* and the oleh repeats after him from the kosher scroll.
 
 [^tr49]: *Shulchan Aruch*, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:5 (it is forbidden to read even one letter other than from the written text).
 
-[^tr50]: *Shulchan Aruch*, *Orach Chayyim* 143:5 and 139:2; *Mishnah Berurah* 143:33 (the ruling of 143:5 follows the view of 139:2; on the custom recorded by the Rema, 139:3, seven are always called [on Shabbat] and say the blessings, and the reader reads for them).
+[^tr50]: *Mishnah Berurah* 143:33 (on the custom recorded by the Rema, *Orach Chayyim* 139:3, seven are always called [on Shabbat] and say the blessings, and the reader reads for them).
+
+[^tr51]: *Shulchan Aruch*, *Orach Chayyim* 142:2 (even where no one can read correctly, with the vowels and cantillation, they read from the Torah with its blessings).
+
+[^tr52]: *Shulchan Aruch*, *Orach Chayyim* 142:2; *Mishnah Berurah* 142:7 (they read without the cantillation; several later authorities permit the blessings even if mistakes that change the meaning are certain, while others say to read without a blessing).
+
+[^tr53]: *Kaf HaChaim*, *Orach Chayyim* 142:15.
+
+[^tr54]: *Shulchan Aruch*, *Orach Chayyim* 143:5 and 139:2.
+
+[^tr55]: *Kaf HaChaim*, *Orach Chayyim* 143:46.

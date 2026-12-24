@@ -579,14 +579,22 @@ Where there is no scroll, the portion is still read, so that the practice of the
 
 The haftarah may also be read, but without the blessings before and after it, since those are said only when the Torah has first been read from a scroll.[^tr46]
 
-If there is a scroll but it is known to be *pasul*, authorities differ on whether it may be read with the blessings when there is no other.[^tr47]  The gabbai should ask the rabbi.
+If the only scroll is known beforehand to be *pasul*, it is not read with the blessings, even for the day's required reading.[^tr47]  If the fault is found during the reading and there is no other scroll, ask the rabbi.
 
 ### No One Who Can Read Unaided {#no-prepared-reader}
 
-If there is a kosher scroll but no one who knows the vowels and cantillation by heart, the congregation does not need to give up the reading from the scroll.  Someone stands beside the reader and prompts him quietly from a *Chumash*, and the reader repeats the words aloud **from the scroll**.[^tr48]  The reader must take every word from the scroll and not from the *Chumash*.[^tr49]  Because the reading is from a kosher scroll, the olim are called and say the blessings as usual.
+If there is a kosher scroll but no one who knows the vowels and cantillation by heart, the congregation does not need to give up the reading from the scroll.  Someone stands beside the reader and prompts him quietly from a *Chumash*, and the reader repeats the words aloud **from the scroll**.[^tr48]  The reader must take every word from the scroll and not from the *Chumash*.[^tr49]  Because the reading is from a kosher scroll, the olim are called and say the blessings as usual.[^tr51]
+
+If no one can read correctly, with the vowels and cantillation, even with a prompter, the portion is still read from the scroll with its blessings, without the cantillation if need be.[^tr52]  If a mistake that changes the meaning might go uncorrected, ask the rabbi, since some authorities then omit the blessings.
+
+::: note-sephardic
+The *Kaf HaChaim* rules that where the reader makes mistakes that change the meaning and no one present can correct them, no blessing is said over the Torah or the haftarah.[^tr53]
+:::
 
 ### Only One Person Who Can Read {#only-one-reader}
 
-In Ashkenazic practice, the day's full number of olim is called even if only one person present can read.  Each oleh says the blessings, and the reader reads for him (see [A Person Who Cannot Read Hebrew](#cannot-read-hebrew) in Annex A).
+The accepted practice is to call the day's full number of olim even if only one person present can read.  Each oleh says the blessings, and the reader reads for him (see [A Person Who Cannot Read Hebrew](#cannot-read-hebrew) in Annex A).[^tr50]
 
-The *Shulchan Aruch* rules differently, since in its view a person who cannot read the words from the scroll, even repeating them after the reader, is not called.  The one who can read takes all the day's aliyot himself: he says the first blessing, reads some verses and says the closing blessing, and then begins again with the first blessing, until the number is complete.[^tr50]
+::: note-sephardic
+The *Shulchan Aruch* itself has the one who can read take all the day's aliyot: he says the first blessing, reads some verses and says the closing blessing, and then begins again with the first blessing, until the number is complete.[^tr54]  The *Kaf HaChaim* explains that this was written for places where each oleh still reads for himself, as among the Yemenites, or where no one present can even repeat the words after the reader.  Even there it advises that the one who can read serve as reader and the full number of olim be called.[^tr55]  Follow the established custom of the congregation.
+:::
