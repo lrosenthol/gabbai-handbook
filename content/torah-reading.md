@@ -473,16 +473,23 @@ The magbi'ah opens the scroll about three columns wide (more if he can lift it s
 וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
-Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
+Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.  With a large, heavy scroll, or if he is not strong, the magbi'ah may rest the heavy side against his shoulder; this is no disrespect to the mitzvah.  The scroll should not be rolled toward the middle just to balance it, which keeps the congregation waiting, unless it is hard to lift any other way.[^tr30c]
 
-The magbi'ah then sits down holding the scroll, and the golel rolls it closed.
+Before the lifting, the gabbai should go over the technique with the magbi'ah, especially if he is new to it.  The way of getting the scroll off the table given here (steps 2–4) is practical advice, not halacha.  In the usual Ashkenazic order, the magbi'ah:
+
+1. While the scroll is still on the table, opens it about three columns wide (more if he can lift it safely), rolling it to a nearby seam between two sheets of parchment if need be.  There should be a seam at each edge of the opening if possible, or else one showing near the centre, so that any strain falls on the stitching.[^tr29a]
+2. Takes one lower handle in each hand, without touching the parchment with his bare hands,[^tr29b] and slides the scroll toward himself until about half of it is off the table.
+3. Bends his knees and presses down on the lower handles, using the edge of the table as a lever, until the scroll stands upright.
+4. Straightens his legs and lifts, keeping the parchment taut but not pulled hard.
+5. Keeping the writing toward himself, turns slowly so that everyone can see it, as described above.[^tr29c]
+6. Sits down with the scroll upright, holding it by the handles and not resting it on his knees,[^tr29d] and the golel rolls it closed.
 
 NOTE: The gabbai should have the chair ready behind the magbi'ah while he is lifting.  
 
 ::: note-chabad
 Hagbah is done after the reading, as in Ashkenazic communities, but the scroll is lifted twice: first open and then closed, so that the honour is done according to every opinion.  The magbi'ah:
 
-1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it.
+1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it (not half, as in the general steps above).
 2. Presses down and lifts, opening it a little more in the air so that three columns show.
 3. Without moving his feet, turns the scroll to the right, to the left, and to the right again.
 4. Puts the scroll back down on the bimah and closes it.  He does **not** sit down while the scroll is still open.
@@ -493,9 +500,13 @@ The congregation does not point at the scroll with a finger.  Following the Ariz
 The Rebbe insisted on putting the scroll back on the bimah between hagbah and gelilah.[^tr30b]  Because this order leaves the scroll open at the edge of the bimah, give it only to someone strong and experienced (see above).  The usual Ashkenazic order, sitting with the open scroll, remains correct for other communities; this box does not replace it.
 :::
 
-### Gelilah (גְּלִילָה)
+### Gelilah (גְּלִילָה) {#gelilah}
 
 The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*, יָד) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
+
+- **Where the gartel goes.**  Fasten it around the upper half of the scroll, as it stands upright in the magbi'ah's hands.
+- **How to fasten it.**  The writing faces the magbi'ah.  The golel starts on his own side, behind the writing, passes the gartel around the scroll, and finishes between the scroll and the magbi'ah.[^tr31a]  It is safest to pull towards the magbi'ah, not towards himself, so that the scroll does not slip out of the magbi'ah's hands.  Many are not particular about where to start, since today one person holds the scroll while another wraps it, and it is less likely to fall.[^tr31b]  It is better to wind the gartel around the scroll than to turn the scroll to wind it on.[^tr31d]
+- **On Shabbat and Yom Tov.**  Do not tie a knot with a bow over it (as on a shoelace) unless it will be undone the same day.  A bow with no knot under it is permitted.[^tr31c]  If the scroll will not be opened again that day, as after Mincha on Shabbat, the simplest way is to wind the gartel around several times and tuck in the end on the writing side, facing the magbi'ah, with no knot at all.
 
 NOTE: Today one person lifts and another rolls, so the magbi'ah is considered the main golel.[^tr33]  This is one reason many communities treat hagbah as the more important of the two honours.
 
@@ -503,7 +514,7 @@ In many communities gelilah is given to a boy under bar mitzvah, to train him in
 
 ## When More Than One Torah Is Read {#multiple-scrolls}
 
-On some days the reading comes from two or three different places in the Torah.  The scroll is not rolled from one place to another in front of the congregation, out of respect for the congregation (*kevod ha-tzibbur*, כְּבוֹד הַצִּבּוּר).  So a separate scroll is prepared for each reading.  If the community has only one kosher scroll (for example, a small minyan, or a second scroll found to be *pasul* [פָּסוּל]), the one scroll is rolled to the second reading in front of the congregation.[^tr34]  Each scroll gets its own hagbah and its own golel, so the gabbai needs to arrange **two or three pairs** of people before the service.
+On some days the reading comes from two or three different places in the Torah.  The scroll is not rolled from one place to another in front of the congregation, out of respect for the congregation (*kevod ha-tzibbur*, כְּבוֹד הַצִּבּוּר).  So a separate scroll is prepared for each reading.  If the community has only one kosher scroll (for example, a small minyan, or a second scroll found to be *pasul* [פָּסוּל]; see [A Defect Found in the Scroll](#scroll-defect)), the one scroll is rolled to the second reading in front of the congregation.[^tr34]  Each scroll gets its own hagbah and its own golel, so the gabbai needs to arrange **two or three pairs** of people before the service.
 
 | Number of Scrolls | Days                                                                                                                                                                                 |
 | :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -563,10 +574,116 @@ Sephardic congregations also take all the scrolls out together.[^tr37a]  The ord
 
 The gabbai must follow the reading carefully in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error (*ta'ut me'akevet*, טָעוּת מְעַכֶּבֶת) occurs.[^tr42]
 
-An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]
+An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]  A word left out is always corrected, even if the meaning is unchanged.[^tr43b]  A stricter view, reported in the name of R. Chaim Soloveitchik, has the reader repeat even for a slight error in cantillation, but the accepted practice is to go back only when the meaning changes.[^tr43a]
 
 ::: note-sephardic
 The *Shulchan Aruch* itself sends the reader back even for an error in a single letter's *dikduk* (דִּקְדּוּק, grammatical detail); the leniency above is the Rema's.  Follow the established custom of the congregation.[^tr44]
+:::
+
+### Where the Reader Resumes {#where-the-reader-resumes}
+
+The reader stops as soon as he realises that he has made a significant error, and reads the words again correctly.  There are three opinions on where he begins again when the error is in the middle of a verse:
+
+- from the beginning of the verse;
+- from the word he misread; or
+- from the beginning of the phrase that contains the error.
+
+The common practice is the third: he goes back to the beginning of the phrase and reads on from there.[^tr45a]
+
+If the error is noticed after the verse has been finished but before the oleh says the closing blessing, the reader goes back to the place of the error and reads on in order.[^tr45g]  If it is noticed only after the closing blessing, the next oleh begins from the verse with the error.[^tr45b]  If a misread word is noticed only after the whole reading is finished, the scroll is not taken out again for new blessings; ask the rabbi what else to do.[^tr45c]  A word or verse that was left out is different: on Shabbat morning it must be read even after the scroll has been returned, so ask the rabbi at once.[^tr45h]
+
+### When the Divine Name Has Been Read {#error-after-divine-name}
+
+The same applies when the reader has already said the divine name in that verse: he stops at once and goes back to the beginning of the phrase.[^tr45d]  In many congregations the reader finishes the verse first and then repeats it.[^tr45e]  Follow the custom of the congregation, and ask the rabbi if there is none.  Even where that is the custom, he does not finish the verse first if the part not yet read has the divine name again: he stops where he is, corrects the error and reads on.[^tr45i]
+
+### Doubtful Readings {#doubtful-readings}
+
+In a few places there are two traditions of how a word is read.  The common practice is to read the phrase both ways, one after the other, without necessarily repeating the whole verse.[^tr45f]  The gabbai should expect this and not correct the reader for it.
+
+| Verse             | Printed text                                 | Also read                                  |
+|-------------------|----------------------------------------------|--------------------------------------------|
+| Deuteronomy 25:19 | זֵכֶר עֲמָלֵק (*zeicher Amalek*)             | זֶכֶר עֲמָלֵק (*zecher Amalek*)            |
+| Esther 8:11       | וְלַהֲרֹג וּלְאַבֵּד (*ve-laharog u-le'abed*) | לַהֲרֹג וּלְאַבֵּד (*laharog u-le'abed*)   |
+| Esther 9:2        | לֹא־עָמַד לִפְנֵיהֶם (*lo amad lifneihem*)   | לֹא־עָמַד בִּפְנֵיהֶם (*lo amad bifneihem*) |
+
+::: note-chabad
+The columns above do not show the order of reading.  The Chabad custom in both verses of Esther is to read the words under "Also read" first: *laharog u-le'abed* (8:11) and *lo amad bifneihem* (9:2).[^tr45j]
+:::
+
+## A Defect Found in the Scroll {#scroll-defect}
+
+<!-- Editors: a rabbi should review this whole section, and the table above all, before publication (issue #176).  No Chabad source was found: Sefaria has no text of Shulchan Aruch HaRav for siman 143. -->
+
+This section is about a mistake in the scroll itself.  For a mistake made by the reader, see [Correcting Errors](#correcting-errors).
+
+A scroll known to be defective (*pasul*) is not taken out for the reading.[^trsd1]  If a defect is found once the reading has begun:
+
+1. Stop the reading, and note the verse and which oleh is at the bimah.  He does not say his closing blessing yet, and does not talk while the question is settled.
+2. Show the place to the rabbi, who decides whether it is a defect.
+3. If it is, continue as in [Continuing the Reading](#scroll-defect-continue) below.
+4. Afterwards, set the scroll apart so that it is not taken out again by mistake, and arrange for a scribe (*sofer*, סוֹפֵר) to correct it.  A scroll with mistakes may not be left uncorrected for more than thirty days.[^trsd2]  A scroll in which three mistakes have been found is not read from again until it has been checked through.[^trsd33]
+
+### What Counts as a Defect {#scroll-defect-what}
+
+**Another scroll is taken out** for a definite mistake, such as:[^trsd3]
+
+- a word or a letter that is missing, extra or replaced by another;
+- a word written the way it is read aloud (*keri*, קְרֵי) instead of the way it must be written in the scroll (*ketiv*, כְּתִיב);
+- an open paragraph written as a closed one or the reverse, or a paragraph break that is missing or in the wrong place;
+- two words so close that they look like one, or one word so spread out that it looks like two;
+- letters that touch along their whole length, or whose shape has changed because they touch.
+
+**Another scroll is not taken out** for a *vav* or *yod* (יוֹד) that is missing or extra, if neither the meaning nor the pronunciation of the word changes.  Our scrolls are not so exact that another could be assumed to be better.  If either the meaning or the pronunciation changes, it is a definite mistake.  So is leaving out a *yod* that belongs to the root of a word, as the one in תִּירָא does.[^trsd4]  Nor is another scroll taken out over the unusual letters handed down by tradition (large, small or inverted ones), or over missing dots.[^trsd32]
+
+**Letters that touch slightly** and keep their shape are a question for the rabbi, since the ruling depends on how they came to touch.  A scroll known to have such letters is not taken out until they have been separated.  If they are found during the reading:[^trsd5]
+
+- Where the contact is at the end of a letter, so that scraping it away is enough, someone who knows how separates them on a weekday.  Where that cannot easily be done, and on Shabbat or Yom Tov, when it may not be done, the reading may continue in this scroll.
+- Where the letters joined while the beginning or middle of a letter was being written, another scroll is taken out, though some are lenient if the shape is unchanged.
+
+**A doubtful letter** is shown to a child who knows the letters and is neither especially bright nor slow.  If he reads it correctly, it is valid; if not, it is not.  If several children disagree, the majority is followed.  It is customary, though not required, to cover the letters before the doubtful one.  The child is asked only where there is a doubt.  A letter that has plainly lost its proper form is invalid even if the child can read it.[^trsd6]
+
+**Damage to the scroll** can also make it unfit:
+
+- **Worn or faded ink.**  Letters partly rubbed away need no other scroll if such a child can still read them.  A letter whose ink has flaked off, so that it is no longer properly black, is invalid.  Ink that has turned reddish is a question for the rabbi, though the *Mishnah Berurah* is not strict about taking out another scroll for it.[^trsd29]
+- **Torn stitching** between two sheets.  Ask the rabbi, since rulings differ on how much stitching must remain.[^trsd30]
+- **Wax or tallow** on the letters is removed on a weekday.  On Shabbat or Yom Tov the scroll is read if the letters can still be seen.  If a word that must be read is hidden, and the wax cannot be made to fall off indirectly, as by bending the parchment once it has hardened, the scroll is not read.[^trsd31]
+
+::: pagebreak
+:::
+
+### Continuing the Reading {#scroll-defect-continue}
+
+The olim who have already said their closing blessing count, and the reading does not go back to the beginning.[^trsd7]  What happens next depends on when the defect is found and whether there is another scroll.  In the table, an "ordinary Shabbat" is one on which the maftir only repeats the end of the weekly portion.  Where the maftir has a reading of his own, as on Yom Tov, it is read from its own scroll as usual; if there is none, ask the rabbi.
+
+::: keep-widths
+| When it is found | Another scroll is available | No other scroll |
+| ------------------ | ------------------------------------------- | -------------------- |
+| Between aliyot | Call the next oleh in the new scroll, starting where the last one stopped.  On Shabbat, call seven more olim in it if the reading allows.[^trsd8] | The rest is read without blessings.[^trsd9]  Ask the rabbi. |
+| After the opening blessing, before the reading | The same oleh reads in the new scroll and does not repeat the blessing, if he has not talked in between.  Where the custom is to repeat it, there is support for that.[^trsd10] | Ask the rabbi. |
+| During an aliyah, before three verses have been read or where he cannot stop | The same oleh continues in the new scroll, for at least three verses, and says only the closing blessing.[^trsd11] | Opinions differ (see below).  Ask the rabbi. |
+| During an aliyah, after three verses, where he can stop | He stops and says the closing blessing.  The next oleh is called in the new scroll.[^trsd12] | Opinions differ (see below).  Ask the rabbi. |
+| After the last aliyah, before Kaddish | The reading stands, and no scroll is taken out to repeat it.  On an ordinary Shabbat no maftir is called: the last oleh reads the haftarah, and Kaddish is said after its blessings.[^trsd13] | The same. |
+| After Kaddish, before the maftir | On an ordinary Shabbat the maftir reads three verses in this scroll without blessings, and reads the haftarah with its blessings.  Kaddish is not repeated.[^trsd13] | The same. |
+| During the maftir | On an ordinary Shabbat he finishes in this scroll without a closing blessing, and reads the haftarah with its blessings.  On Yom Tov, the Four Parshiyot and other days with their own maftir reading, take out another scroll, as for any aliyah.[^trsd14] | On an ordinary Shabbat, the same.  Otherwise ask the rabbi. |
+:::
+
+- **Where to resume.**  If the reading stopped in the middle of a verse, start again in the new scroll from the beginning of that verse.[^trsd26]
+- **Where he can stop.**  He cannot stop with fewer than three verses left before the end of a paragraph.  He also cannot stop where the day's number of olim is fixed and his portion must be completed, such as the fourth aliyah on Rosh Chodesh.[^trsd15]
+- **During an aliyah, customs differ.**  The table follows the Rema, whose ruling the *Biur Halacha* recommends where there is no fixed custom.  The *Shulchan Aruch* has the oleh finish in the new scroll even after three verses.  Others follow the Rema where he can stop after three verses, but where he cannot, or has read fewer, have him finish the aliyah in the defective scroll, reading the mistaken word by heart, and only then take out another.  A congregation with an established custom keeps it.[^trsd16]
+- **During the seventh aliyah.**  Some have the oleh finish the portion in the same scroll, say the closing blessing and read the haftarah as the maftir.  Many disagree and treat it as any other aliyah.  The *Mishnah Berurah* inclines to the second view, unless the custom is otherwise.[^trsd17]
+- **Seven have been called but the portion is not finished.**  Another scroll must be taken out to complete it, with blessings, and olim may be added as on any Shabbat.[^trsd18]
+- **No other scroll, during an aliyah.**  One view is that the full number of olim is called with blessings, the seventh serving as maftir.  Another is that the oleh stays at the bimah while the rest is read for the other olim without blessings, and he says one closing blessing at the end.  A third is that the reading is completed without blessings.[^trsd19]  Whether the haftarah then has its blessings is also a question for the rabbi.[^trsd20]
+- **A defect in a different book.**  Where there is no other scroll and the defect cannot be corrected, some allow reading, with blessings, from one of the five books that has no mistake, even though there is a mistake in another.  Not everyone agrees, so ask the rabbi.[^trsd21]
+
+::: note-sephardic
+The Sephardic custom differs on these points:
+
+- Another scroll is taken out for any missing or extra letter, even a *vav* or *yod* that changes nothing, and for letters that touch.  On a weekday the scroll is corrected instead if that can be done.[^trsd22]
+- No closing blessing is said over the defective scroll, even after three verses.  The oleh reads at least three verses in the new scroll and then says it.[^trsd23]
+- In the seventh aliyah too, another scroll is taken out.[^trsd24]
+- On the view of the *Shulchan Aruch*, another scroll is taken out even for a defect found during the maftir on an ordinary Shabbat.  Other later authorities say not to, so ask the rabbi.[^trsd27]
+- Where the authorities disagree whether something is a defect, the *Kaf HaChaim* is strict: another scroll is taken out.[^trsd28]
+- Where there is no other scroll, the reading is completed without blessings.  A defect in a different book of the scroll is treated no more leniently.[^trsd25]
 :::
 
 ## When There Is No Scroll or No Reader {#no-scroll-or-reader}
@@ -579,7 +696,7 @@ Where there is no scroll, the portion is still read, so that the practice of the
 
 The haftarah may also be read, but without the blessings before and after it, since those are said only when the Torah has first been read from a scroll.[^tr46]
 
-If the only scroll is known beforehand to be *pasul*, it is not read with the blessings, even for the day's required reading.[^tr47]  If the fault is found during the reading and there is no other scroll, ask the rabbi.
+If the only scroll is known beforehand to be *pasul*, it is not read with the blessings, even for the day's required reading.[^tr47]  If the fault is found during the reading, see [A Defect Found in the Scroll](#scroll-defect).
 
 ### No One Who Can Read Unaided {#no-prepared-reader}
 
