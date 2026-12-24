@@ -3,9 +3,38 @@
 
 # Full Kaddish / קַדִּישׁ שָׁלֵם
 
-Said by the *shaliach tzibbur* to close a major section of the service: after the *Amidah* at *Maariv*; after the *Amidah* and *Tachanun* at *Mincha*; and after *Uva Letziyon* at *Shacharit* and *Musaf*.[^kd1]  (After *Tachanun* at *Shacharit*, and after *Hallel*, the Kaddish is a half-Kaddish, said before the Torah reading; see *Half Kaddish*.)  It adds *titkabal*, the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabal*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
+Said by the *shaliach tzibbur* to close a major section of the service: after the *Amidah* at Maariv; after the *Amidah* and *Tachanun* at Mincha; and after *Uva Letziyon* (וּבָא לְצִיּוֹן) at Shacharit and Musaf.[^kd1]  (After *Tachanun* at Shacharit, and after *Hallel*, the Kaddish is a half-Kaddish, said before the Torah reading; see *Half Kaddish*.)  It adds *titkabel* (תִּתְקַבֵּל), the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabel*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah (רֹאשׁ הַשָּׁנָה) through Yom Kippur (יוֹם כִּפּוּר), say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
+::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
+:::
+
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
+
+::: note-sephardic
+**Nusach Sefard and Edot HaMizrach:**
+
+```{.include}
+sephardic-opening.md
+```
+
+*Titkabal* includes the congregation's own prayers along with those of all Israel:
+
+תִּתְקַבַּל צְלוֹתָֽנָא וּבָֽעוּתָֽנָא, עִם צְלֽוֹתְהוֹן וּבָעֽוּתְהוֹן דְּכָל־בֵּית יִשְׂרָאֵל, קֳדָם אֲבוּנָא דְּבִשְׁמַיָּא וְאַרְעָא, וְאִמְרוּ אָמֵן.
+
+The closing paragraphs are:
+
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+
+עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+:::
+
+::: pagebreak
+:::
+
+::: prayer-title
+Full Kaddish / קַדִּישׁ שָׁלֵם
+:::
 
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)

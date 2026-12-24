@@ -1,0 +1,85 @@
+# The text of the home page, one block per section, in the order shown.
+# Text is Markdown.  The title, Hebrew title, subtitle and author come from
+# project.yaml.  Never copy the book's own text here.
+#
+# `enable: false` hides a section.  `menu` is its name in the navigation bar;
+# leave it out to keep the section off the bar.
+
+banner:
+  content: >-
+    A practical guide for the person who runs the Torah service: whom to call
+    and in what order, what to say, and what to do when something goes wrong.
+  # Where to get the book.  While `link` is empty the label is shown as a
+  # plain notice; with a link it becomes a button, here and in the
+  # navigation bar.
+  button:
+    label: "Coming soon"
+    link: ""
+
+preview:
+  enable: true
+  menu: "Look Inside"
+  title: "Look inside the book"
+  content: >-
+    What is said and done at the bimah comes first, in roughly the order it is
+    needed. The laws behind it are in two annexes at the back, followed by a glossary. Everything is sourced,
+    should you need to look up the specific halachic ruling.
+  points:
+    - "Prayer texts in large, vocalized Hebrew"
+    - "Additions for Shabbat, Festivals and High Holidays marked in colour"
+    - "Clear steps for when something goes wrong: a mistake in the reading, a defect in the scroll, or no scroll at all"
+    - "Chabad and Sephardic customs noted where they differ"
+    - "Sources given in numbered notes"
+  # Names from site/previews.yaml.  The first is shown large.
+  pages:
+    - name: mi-shebeirach
+      caption: "Mi Shebeirach"
+    - name: torah-reading
+      caption: "Torah Reading"
+    - name: kaddish
+      caption: "Kaddishim"
+    - name: aliyot-laws
+      caption: "Laws of Aliyot"
+    - name: glossary
+      caption: "Glossary"
+
+chapters:
+  enable: true
+  menu: "Chapters"
+  title: "What the book covers"
+  items:
+    - title: "Torah Reading"
+      content: "How many aliyot there are, calling each oleh, *hagbah* and *gelilah* step by step, reading from more than one scroll, correcting mistakes, and what to do when the scroll has a defect or there is no scroll or reader."
+    - title: "Torah and Haftarah Blessings"
+      content: "The blessings before and after each reading including *Birkat HaGomel*."
+    - title: "Mi Shebeirach"
+      content: "For the olim, the sick, a birth, a bar or bat mitzvah, a groom, a soldier and more."
+    - title: "Communal Prayers"
+      content: "For the government, the State of Israel, the soldiers of the IDF, and captives."
+    - title: "Kaddish and El Malei Rachamim"
+      content: "Each form of Kaddish and when it is said, and the memorial prayer."
+    - title: "The Laws (Halachot)"
+      content: "For aliyot as well as the duties and conduct of the gabbai."
+    - title: "Glossary"
+      content: "The Hebrew terms a gabbai meets, with vocalized Hebrew and a short meaning."
+
+# A quotation from a reader or an endorsement.
+quote:
+  enable: false
+  quote: ""
+  quoteBy: ""
+
+# To show this section: put the photo in site/assets/images/author.jpg (the
+# section also works without one), write the biography, and set enable: true.
+author:
+  enable: false
+  menu: "Author"
+  image: "images/author.jpg"
+  content: ""
+
+# How to get in touch, e.g. "[name@example.com](mailto:name@example.com)".
+contact:
+  enable: false
+  menu: "Contact"
+  title: "Contact"
+  content: "[info@gabbai.info](mailto:info@gabbai.info)"

@@ -1,21 +1,21 @@
-# Family / מִשְׁפָּחָה
+# Family / מִשְׁפָּחָה {#mi-shebeirach-family}
 
-Said for a man and his family.  The text follows the Ashkenazi formulas for the oleh and for the sick: he and his family are blessed "because he pledges charity for them".
+Said for a man and his family.  The text follows the Ashkenazic formulas for the oleh and for the sick: he and his family are blessed "because he pledges charity for them".
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב,
 הוּא יְבָרֵךְ אֶת [שֵׁם] בֶּן [שֵׁם הָאָב]
 וְאֶת [....]
 בַּעֲבוּר שֶׁהוּא נוֹדֵר צְדָקָה בַּעֲבוּרָם.
-בִּשְׂכַר זֶה הַקָּדוֹשׁ בָּרוּךְ הוּא יִשְׁמְרֵהם וְיַצִּילֵהם מִכָּל צָרָה וְצוּקָה וּמִכָּל נֶגַע וּמַחֲלָה,
+בִּשְׂכַר זֶה הַקָּדוֹשׁ בָּרוּךְ הוּא יִשְׁמְרֵם וְיַצִּילֵם מִכָּל צָרָה וְצוּקָה וּמִכָּל נֶגַע וּמַחֲלָה,
 וְיִשְׁלַח בְּרָכָה וְהַצְלָחָה בְּכָל מַעֲשֵׂה יְדֵיהֶם
 
 ::: prayer-chaggim
-ביו"ט: וְיִזְכּוּ לַעֲלוֹת לָרֶגֶל
+ביו״ט: וְיִזְכּוּ לַעֲלוֹת לָרֶגֶל
 :::
 
 ::: prayer-high-holidays
-בר"ה ויוה"כ: וְיִכָּתְבהם וְיֵחָתְמהם לְחַיִּים טוֹבִים בְּיוֹם הַדִּין הַזֶּה
+בר״ה ויו״כ: וְיִכְתְּבֵם וְיַחְתְּמֵם לְחַיִּים טוֹבִים בְּיוֹם הַדִּין הַזֶּה [(חב״ד:\ בְּזֶה\ יוֹם\ הַדִּין)]{.nusach-chabad}
 :::
 
 עִם כָּל יִשְׂרָאֵל אֲחֵיהֶם, וְנֹאמַר אָמֵן.

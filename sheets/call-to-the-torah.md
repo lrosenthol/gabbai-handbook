@@ -31,6 +31,13 @@ Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 
 Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
 
+::: note-chabad
+Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו]) on weekdays and at Shabbat Mincha, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.
+:::
+
+::: pagebreak
+:::
+
 ## Calling the Oleh
 
 ::: prayer
@@ -46,15 +53,29 @@ Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, fo
 :::
 
 ::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] מַפְטִיר
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-A Kohen or Levi called for a later aliyah or maftir: add *ha-Kohen* or *ha-Levi* after his name.
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
+
+A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or maftir: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
 
 No Kohen present:
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
+:::
+
+A Levi called first:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי בִּמְקוֹם כֹּהֵן
+:::
+
+::: note-sephardic
+A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Follow the established custom of the congregation.
 :::
 
 No Levi present (the same Kohen is called again):

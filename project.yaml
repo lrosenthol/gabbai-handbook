@@ -3,7 +3,7 @@ publication:
   # document properties.  content/00-cover.md contains no literals.
   title: "The Gabbai's Handbook"
   title_he: "מַדְרִיךְ לְגַּבַּאי"
-  subtitle: "A How-To Manual for Gabbi'im"
+  subtitle: "A How-To Manual for Gabbaim"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
   # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
@@ -122,8 +122,13 @@ content:
   # Not yet written: an empty chapter would print as a blank page.
   # - file: simchat-torah.md
   #   title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
-  # Annexes: the laws behind the practical chapters.
+  # Annexes: the laws behind the practical chapters, and the glossary.
   - file: aliyot-laws.md
     title: "Annex A: Laws of Aliyot / נִסְפָּח א: הֲלָכוֹת עֲלִיַּת הַתּוֹרָה"
   - file: gabbai-laws.md
     title: "Annex B: Laws of the Gabbai / נִסְפָּח ב: הֲלָכוֹת הַגַּבַּאי"
+  - file: glossary.md
+    title: "Annex C: Glossary / נִסְפָּח ג: מִלּוֹן"
+  # Back matter: every book cited in the notes, with a short account of each.
+  - file: bibliography.md
+    title: "Bibliography / מְקוֹרוֹת"

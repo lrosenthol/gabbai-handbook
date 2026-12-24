@@ -1,4 +1,4 @@
-.PHONY: all draft handbook sheets sheets-draft clean watch deps check lint FORCE
+.PHONY: all draft handbook sheets sheets-draft clean watch deps check lint previews site site-serve FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -71,6 +71,24 @@ $(SHEETS_TGT): $(SHEETS_PROJECT) $(SHEETS_MD) $(TYP_FILES) $(IMAGES) $(FONTS) $(
 
 FORCE:
 
+# ── Website ──────────────────────────────────────────────────────────────────
+# The book's website (site/, built with Hugo) shows images of pages of the
+# book, rendered from the current build; see site/previews.yaml.
+
+HUGO       := hugo
+
+# Images of the pages listed in site/previews.yaml → build/previews/
+previews: all
+	$(PYTHON) scripts/page_previews.py
+
+# Build the website into build/site/
+site: previews
+	$(HUGO) --source site --minify
+
+# Serve the website locally with live reload (http://localhost:1313/)
+site-serve: previews
+	$(HUGO) server --source site
+
 # ── Utility targets ───────────────────────────────────────────────────────────
 
 clean:
@@ -82,14 +100,16 @@ check:
 	@echo "Checking dependencies..."
 	@command -v pandoc  >/dev/null 2>&1 && echo "  pandoc:  OK ($(shell pandoc --version | head -1))" || echo "  pandoc:  MISSING — install from https://pandoc.org/"
 	@command -v typst   >/dev/null 2>&1 && echo "  typst:   OK ($(shell typst --version))"            || echo "  typst:   MISSING — install from https://typst.app/"
+	@command -v $(HUGO) >/dev/null 2>&1 && echo "  hugo:    OK ($(shell $(HUGO) version 2>/dev/null | cut -d' ' -f2))" || echo "  hugo:    MISSING (website only) — install from https://gohugo.io/"
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
 
-# Content checks: maqaf and divine name (run before `make all`)
+# Content checks: maqaf, divine name and style-sheet spellings (run before `make all`)
 LINT_DIRS := content notes sheets
 lint:
 	$(PYTHON) scripts/check_maqaf.py $(LINT_DIRS)
 	$(PYTHON) scripts/check_divine_name.py $(LINT_DIRS)
+	$(PYTHON) scripts/check_style.py
 
 # Install Python dependencies
 deps:

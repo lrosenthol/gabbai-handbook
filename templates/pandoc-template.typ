@@ -55,6 +55,31 @@ $else$
 #let draft-mark = []
 $endif$
 
+// ── Hebrew in titles ─────────────────────────────────────────────────────────
+
+// Keep each Hebrew phrase of a title on one line: a line break inside it reads
+// badly, above all in an English title, where the second line starts at the
+// left.  An unbreakable box moves the whole phrase to the next line when it
+// does not fit after the English; only a phrase wider than the page wraps.
+// A phrase runs across spaces and punctuation up to Latin letters or digits:
+// two boxes in an English title would be laid out left to right, putting the
+// Hebrew in the wrong order.  A bracket belongs to the phrase only with its
+// partner, so in "Hagbah (X)" both stay outside the box.  The box is set
+// right to left so that brackets and punctuation at its ends fall correctly.
+// Also used for the running header and the table of contents (see the filter).
+#let hebrew-gap = "[^\\p{Latin}\\p{Nd}()\\[\\]]"
+#let hebrew-words = "\\p{Hebrew}+(?:" + hebrew-gap + "+\\p{Hebrew}+)*"
+#let hebrew-item = (
+  "(?:\\(" + hebrew-words + "[.,:;!?]?\\)"
+    + "|\\[" + hebrew-words + "[.,:;!?]?\\]"
+    + "|" + hebrew-words + ")"
+)
+#let hebrew-phrase = regex(hebrew-item + "(?:" + hebrew-gap + "*" + hebrew-item + ")*")
+#let keep-hebrew(body) = {
+  show hebrew-phrase: it => box(text(dir: rtl, it))
+  body
+}
+
 // ── Running header / footer helpers ──────────────────────────────────────────
 
 // The footer row.  Final build: the book's title, centred.  Draft: the title
@@ -79,7 +104,7 @@ $endif$
   let chapter = if starting.len() > 0 { starting.first() } else {
     chapters.filter(h => h.location().page() < page).at(-1, default: none)
   }
-  if chapter != none { chapter.body }
+  if chapter != none { keep-hebrew(chapter.body) }
 }
 
 // ── Page layout ──────────────────────────────────────────────────────────────
@@ -200,37 +225,37 @@ $endif$
   #set text(size: heading-size(1), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 2): it => context block(above: heading-above(2), below: heading-below(2))[
   #set text(size: heading-size(2), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 3): it => context block(above: heading-above(3), below: heading-below(3))[
   #set text(size: heading-size(3), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 4): it => context block(above: heading-above(4), below: heading-below(4))[
   #set text(size: heading-size(4), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 5): it => block(above: heading-above(5), below: heading-below(5))[
   #set text(size: heading-size(5), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 6): it => block(above: heading-above(6), below: heading-below(6))[
   #set text(size: heading-size(6), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #it.body
+  #keep-hebrew(it.body)
 ]
 
 // ── Lists ─────────────────────────────────────────────────────────────────────
@@ -260,6 +285,18 @@ $endif$
 // Justification opens wide gaps in narrow cells, so turn it off.
 #show table: set align(start)
 #show table: set par(justify: false)
+// Keep the Hebrew words of a phrase in a cell on one line by joining them with
+// no-break spaces.  Not the box used for titles ("Hebrew in titles"): colour,
+// bold or a footnote mark on part of a phrase splits the box, and the parts
+// then print in the wrong order.  A phrase wider than its column overflows.
+#let hebrew-run = regex("\\p{Hebrew}+(?:[,.;:]? +\\p{Hebrew}+)+")
+#show table: it => {
+  show hebrew-run: run => {
+    show " ": sym.space.nobreak
+    run
+  }
+  it
+}
 // Pandoc wraps tables in a figure, which will not split across pages by
 // default; long tables then overflow the page and overprint the next rows.
 #show figure.where(kind: table): set block(breakable: true)

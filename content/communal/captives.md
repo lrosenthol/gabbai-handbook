@@ -1,6 +1,6 @@
 # Mi Shebeirach for Captives / מִי שֶׁבֵּרַךְ לִשְׁבוּיִים וְלַנֶּעְדָּרִים {#mi-shebeirach-captives}
 
-This is the older standard form of the Mi Shebeirach for missing soldiers and captives.  Since 2023 many congregations open with הַחֲטוּפִים, הַשְּׁבוּיִים וְהַנֶּעֱדָרִים ("the hostages, the captives and the missing"); the rest of the prayer is the same.  Where it is the custom, the names of the captives (each with his or her mother's name) are read after the opening line.
+This is the older standard form of the *Mi Shebeirach* for missing soldiers and captives.  Since 2023 many congregations open with הַחֲטוּפִים, הַשְּׁבוּיִים וְהַנֶּעֱדָרִים ("the hostages, the captives and the missing"); the rest of the prayer is the same.  Where it is the custom, the names of the captives (each with his or her mother's name) are read after the opening line.
 
 ::: prayer
 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב יוֹסֵף מֹשֶׁה וְאַהֲרֹן דָּוִד וּשְׁלֹמֹה,

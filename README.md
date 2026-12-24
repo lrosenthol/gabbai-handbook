@@ -1,6 +1,6 @@
 # Gabbai Handbook / מַדְרִיךְ לְגַּבַּאי
 
-*The Gabbai's Handbook: A How-To Manual for Gabbi'im* — a bilingual
+*The Gabbai's Handbook: A How-To Manual for Gabbaim* — a bilingual
 Hebrew–English handbook for synagogue officers (gabbaim), built with a
 Markdown → Pandoc → Typst → PDF pipeline.
 
@@ -13,13 +13,14 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Haftarah Blessings**
 - **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
   or many; male, female or mixed), births (a boy, a girl, or several children,
-  grandparents), bar mitzvah, chatan, new members, soldiers and the va'ad
+  grandparents), bar mitzvah, groom, new members, soldiers and the va'ad
 - **Communal Prayers** — for the government (US, UK, other countries), the
   State of Israel, the IDF and captives
 - **Kaddishim** — Mourner's, Full, Rabbis' and Half Kaddish
 - **El Malei Rachamim**
 - **Simchat Torah**
-- **Annex A: Laws of Aliyot** and **Annex B: Laws of the Gabbai**
+- **Annex A: Laws of Aliyot**, **Annex B: Laws of the Gabbai** and
+  **Annex C: Glossary** (transliteration, Hebrew and meaning)
 
 ## Gabbai Bimah Sheets
 
@@ -48,7 +49,8 @@ contents and these sheets:
 - Citations kept apart from the text in `notes/`, set as footnotes or as
   endnotes (per chapter or at the end of the book) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
-- Content lints for the maqaf (־) and the divine name (ה׳)
+- Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
+  spellings
 - Print-ready, two-sided A4 PDF with RTL binding
 
 ## Prerequisites
@@ -58,10 +60,11 @@ contents and these sheets:
   on first run)
 - Python 3 with [PyYAML](https://pyyaml.org/) and
   [pandocfilters](https://pypi.org/project/pandocfilters/)
+- [Hugo](https://gohugo.io/) (extended edition), for the website only
 
 ```bash
 make deps      # pip install -r requirements.txt
-make check     # verify pandoc, typst, python and pyyaml are installed
+make check     # verify pandoc, typst, hugo, python and pyyaml are installed
 ```
 
 ## Building
@@ -72,7 +75,7 @@ make handbook  # lint, then build "Gabbai's Handbook.pdf" only
 make sheets    # lint, then build "Gabbai Bimah Sheets.pdf" only
 make draft     # build both marked as drafts (same as `make DRAFT=1`)
 make sheets-draft  # build the bimah sheets as a draft (`make sheets DRAFT=1`)
-make lint      # check maqaf and divine-name spelling in content/, notes/ and sheets/
+make lint      # check maqaf, divine name and style-sheet spellings
 make clean     # remove build/ and the output PDFs
 make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
@@ -82,6 +85,40 @@ The build is driven by `scripts/build.py` (`python3 scripts/build.py [--draft]
 Markdown, runs Pandoc with the Typst template and the `typst_filter.py` filter,
 and compiles the result with Typst. The Makefile also rebuilds when the draft
 setting or the build date changes, since the cover shows the issue date.
+
+## Website
+
+`site/` holds a small website about the book and its author, built with
+[Hugo](https://gohugo.io/). It is not the book: it shows images of pages of
+the book, never its text.
+
+```bash
+make site-serve   # build the book, render the page images, serve the site
+                  # with live reload at http://localhost:1313/
+make site         # the same, built into build/site/
+```
+
+- The title, Hebrew title, subtitle and author come from `project.yaml`, and
+  the fonts from `fonts/`, so the site and the book stay in step.
+- The pages shown are listed in `site/previews.yaml`;
+  `scripts/page_previews.py` renders them from the current build with Typst.
+- The text is in `site/data/homepage.yaml`, one block per section. Sections
+  still to be written (author, contact, a quotation) are there with
+  `enable: false`, which hides them. To sell or offer the book, set the
+  banner's `button` label and link.
+- The design is the [Influencer](https://github.com/gethugothemes/influencer-hugo)
+  theme (MIT). The parts used are in `site/themes/influencer/`; the site's own
+  templates are in `site/layouts/` and its styles in `site/assets/scss/`.
+
+The workflow `.github/workflows/site.yml` builds the site for every pull
+request that touches it or the book, and publishes it to GitHub Pages when the
+change is merged into `main`. (One-time setup: in the repository's Settings →
+Pages, set the source to "GitHub Actions".)
+
+The site's address is <https://gabbai.info/>. The domain is set in the same
+place (Settings → Pages → Custom domain), not by a `CNAME` file, and its DNS
+records are kept at Squarespace. The workflow asks GitHub for the address;
+`baseURL` in `site/hugo.toml` is the default for local builds.
 
 ## Project structure
 
@@ -93,12 +130,16 @@ images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
 sheets/           Markdown sources of the Gabbai Bimah Sheets
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
+site/             The book's website (Hugo): content/, layouts/, assets/,
+                  previews.yaml (pages of the book shown on the site)
 scripts/
   build.py              build driver
   preprocess.py         image path rewriting
   typst_filter.py       Pandoc filter for layout classes and admonitions
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
+  check_style.py        lint: spellings from the style sheet in CLAUDE.md
+  page_previews.py      page images of the book for the website
 project.yaml      Handbook metadata, typography, layout, content order
 sheets.yaml       The same for the Gabbai Bimah Sheets
 ```

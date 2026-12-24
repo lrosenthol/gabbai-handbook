@@ -103,12 +103,27 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#align(center)[\n",
         "\n]\n",
     ),
+    # A centred title over a prayer on a page of its own: it looks like the
+    # prayer's level-2 heading but adds no contents entry.
+    "prayer-title": (
+        "#context block(width: 100%, inset: (bottom: heading-size(2) * 0.3))[\n"
+        "#set align(center)\n"
+        "#set par(leading: 0.35em, justify: false)\n"
+        "#set text(size: heading-size(2), hyphenate: false, ..heading-text)\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",
     ),
     "typst-left": (
         "#align(left)[\n",
+        "\n]\n",
+    ),
+    # Bibliography entries: a hanging indent sets each entry's first line
+    # (the title) off from the lines that follow.
+    "bibliography": (
+        "#block[\n#set par(hanging-indent: 1.5em)\n",
         "\n]\n",
     ),
     "typst-page": (
@@ -125,7 +140,7 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
     # Community-specific note boxes
     "note-chabad": (
         '#block(stroke: (left: 2pt + blue), inset: (left: 8pt), width: 100%)[\n'
-        '  #text(size: 9pt, fill: blue)[*Chabad / חב"ד*]\\\n',
+        '  #text(size: 9pt, fill: blue)[*Chabad / חב״ד*]\\\n',
         "\n]\n",
     ),
     "note-sephardic": (
@@ -223,7 +238,7 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    link(it.element.location())[\n"
         "      #grid(\n"
         "        columns: (auto, 1fr, auto),\n"
-        "        h((it.level - 1) * 1em) + it.element.body,\n"
+        "        h((it.level - 1) * 1em) + keep-hebrew(it.element.body),\n"
         "        box(width: 1fr, align(bottom, repeat[.])),\n"
         "        context counter(page).at(it.element.location()).first(),\n"
         "      )\n"
@@ -350,11 +365,20 @@ DIV_HANDLERS = {
 # reflect how the markdown happens to be padded, not the content (e.g. a
 # "Number of Scrolls" column squeezed to 9% of the width).  Drop them so the
 # template's table rules let Typst size each column to its content.
+#
+# Auto sizing gives columns of wrapping text about equal widths.  A table inside
+# `::: keep-widths` keeps the widths from its separator line instead.
 
 def _auto_table_widths(value):
     attr, caption, colspecs, head, bodies, foot = value
     colspecs = [[align, {"t": "ColWidthDefault"}] for align, _ in colspecs]
     return {"t": "Table", "c": [attr, caption, colspecs, head, bodies, foot]}
+
+
+def _keep_widths(blocks, meta):
+    """The blocks of a .keep-widths div: spans are styled, but tables keep
+    their column widths."""
+    return [walk(block, _span, "typst", meta) for block in blocks]
 
 
 # ── Recursive block processor ─────────────────────────────────────────────────
@@ -370,6 +394,9 @@ def _process_blocks(blocks, meta):
         if block.get('t') == 'Div':
             attrs, inner_blocks = block['c']
             ident, classes, kvs = attrs
+            if "keep-widths" in classes:
+                result.extend(_keep_widths(inner_blocks, meta))
+                continue
             matched = False
             for cls in classes:
                 if cls in DIV_HANDLERS:
@@ -610,6 +637,9 @@ def _transform(key, value, fmt, meta):
     if key == "Div":
         attrs, blocks = value
         ident, classes, kvs = attrs
+
+        if "keep-widths" in classes:
+            return _keep_widths(blocks, meta)
 
         # Complex handler takes precedence
         for cls in classes:
