@@ -11,7 +11,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 *Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah.
 
-*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah, and its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named.
+*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), and its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named.
 
 *Orchot Chayim*.  Rabbi Aharon HaKohen of Lunel; early 14th century.  A code of law and custom from Provence, covering prayer and the festivals in detail.  It is cited through the Rema and the *Beit Yosef*.
 
@@ -49,7 +49,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Biur Halacha*.  See *Mishnah Berurah*.
 
-*Chayyei Adam*.  Rabbi Avraham Danzig; 1810.  A popular summary of the laws of *Orach Chayyim* for daily life, written for those without time to study the full codes.  It is cited, through the *Mishnah Berurah*, on how a convert is named when called to the Torah.
+*Chayyei Adam*.  Rabbi Avraham Danzig; 1810.  A popular summary of the laws of *Orach Chayyim* for daily life, written for those without time to study the full codes.  It is cited on errors in the reading and, through the *Mishnah Berurah*, on how a convert is named when called to the Torah.
 
 *Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah.
 
@@ -60,6 +60,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
+
+"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error and on readings that are in doubt.
 
 *Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
@@ -83,11 +85,13 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Shulchan Aruch HaRav*.  Rabbi Shneur Zalman of Liadi (the Alter Rebbe), founder of Chabad; written in the late 18th century, first printed 1814–1816.  A restatement of the laws of the *Shulchan Aruch* with their reasons, and the primary source for Chabad rulings.  Much of the work was lost in a fire, and in *Orach Chayyim* no text survives for simanim 132–154, which include most of the laws of the Torah reading.
 
-*Works known only through another book*: *Perach Shushan*, *Shemen HaMishchah* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
+*Works known only through another book*: *Perach Shushan*, *Shemen HaMishchah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
 *Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
+
+"What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*.  An article on a common misconception about correcting the reader.  It is cited on an error in a verse where the divine name has been said, and for what the *Tzitz Eliezer* writes about it.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 :::
@@ -109,12 +113,14 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 
-*Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator and on whether a gabbai must keep Shabbat.
+*Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator, on whether a gabbai must keep Shabbat and, as reported by R. Ari Z. Zivotofsky, on an error in a verse containing the divine name.
 :::
 
 ## Chabad Sources
 
 ::: bibliography
+*Hayom Yom*.  Compiled by the Rebbe, Rabbi Menachem Mendel Schneerson; 1943.  A calendar with a short teaching or custom for each day of the year, drawn from the talks and letters of his father-in-law, the Rebbe Rayatz.  It is cited on the two phrases in Esther that are read both ways.
+
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
 *Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyah.
