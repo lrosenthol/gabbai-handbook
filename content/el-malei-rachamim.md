@@ -8,6 +8,10 @@ Many congregations say it after the Torah reading, for example near a yahrzeit. 
 El Malei Rachamim is not said on Shabbat or Yom Tov.[^em2]  At Yizkor (יִזְכּוֹר) on Yom Tov, only the Yizkor paragraph is said, without El Malei Rachamim.  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  In Chabad, the person observing the yahrzeit is instead called up for maftir on that Shabbat.[^em3]
 :::
 
+::: note-sephardic
+The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
+:::
+
 ## Male / לְזָכָר
 
 ::: prayer

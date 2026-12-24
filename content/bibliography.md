@@ -96,6 +96,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 "What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*, Summer 2001.  An article on a common misconception about correcting the reader, printed as the second part of the column "Legal-ease", under the title "A Purim Afterthought"; the title given here is that of the magazine's website.  It is cited on an error in a verse where the divine name has been said.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
+
+*Yalkut Yosef*.  Rabbi Yitzchak Yosef; 20th and 21st centuries.  A many-volume code of Jewish law that follows the rulings of the author's father, Rabbi Ovadia Yosef, for Sephardic practice.  It is cited on the pledge and the naming of the deceased in the Hashkavah.
 :::
 
 ## Responsa
@@ -161,7 +163,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  It was consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries.
 
-*Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording and placement of the Kaddishim.
+*Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording and placement of the Kaddishim, and the text of the Hashkavah.
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
 

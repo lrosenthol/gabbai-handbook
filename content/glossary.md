@@ -68,6 +68,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *hagbah* | הַגְבָּהָה | Lifting the open scroll to show it to the congregation; see [Hagbah and Gelilah](#hagbah-gelilah). |
 | *halacha* | הֲלָכָה | Jewish law; also a particular law. |
 | *Hallel* | הַלֵּל | Psalms 113–118, said on festivals, Chanukah and Rosh Chodesh. |
+| *Hashkavah* | הַשְׁכָּבָה | "Laying to rest": the Sephardic memorial prayer; see [Hashkavah](#hashkavah). |
 | *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
 | *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners; see [Kaddishim](#kaddishim). |
 | *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
@@ -144,6 +145,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *tallit* | טַלִּית | The prayer shawl. |
 | *talmid chacham* | תַּלְמִיד חָכָם | A Torah scholar. |
 | *ta'ut me'akevet* | טָעוּת מְעַכֶּבֶת | A reading error that must be corrected; see [Correcting Errors](#correcting-errors). |
+| *tevah* | תֵּיבָה | The reader's desk, the name many Sephardic communities use. |
 | *tik* | תִּיק | The rigid case in which many Sephardic communities keep the scroll. |
 | *tikkun* | תִּקּוּן | A book with the vowelised and unvowelised Torah text side by side. |
 | *tircha de-tzibbura* | טִרְחָא דְּצִבּוּרָא | A burden on the congregation, such as making it wait. |

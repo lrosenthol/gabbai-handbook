@@ -121,6 +121,8 @@ content:
       - mourners.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
+  - file: hashkavah.md
+    title: "Hashkavah / הַשְׁכָּבָה"
   # Not yet written: an empty chapter would print as a blank page.
   # - file: simchat-torah.md
   #   title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
