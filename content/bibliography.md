@@ -91,6 +91,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
 
+"What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*.  An article on a common misconception about correcting the reader.  It is cited on an error in a verse where the divine name has been said, and for what the *Tzitz Eliezer* writes about it.
+
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 :::
 
@@ -111,7 +113,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 
-*Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator and on whether a gabbai must keep Shabbat.
+*Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator, on whether a gabbai must keep Shabbat and, as reported by R. Ari Z. Zivotofsky, on an error in a verse containing the divine name.
 :::
 
 ## Chabad Sources
