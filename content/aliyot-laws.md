@@ -184,9 +184,9 @@ Conversely, a person who was called to the Torah is excused from saying the pers
 
 ## Special Situations
 
-### A Person Who Cannot Read Hebrew
+### A Person Who Cannot Read Hebrew {#cannot-read-hebrew}
 
-The *Shulchan Aruch* rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^al37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the ba'al korei reads on his behalf; he should repeat the words after the reader if he can.[^al38]
+The *Shulchan Aruch* rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^al37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the ba'al korei reads on his behalf; he should repeat the words after the reader if he can.[^al38]  For a congregation with only one person who can read, or none, see [When There Is No Scroll or No Reader](#no-scroll-or-reader).
 
 ### Two Brothers or a Father and Son in Succession
 

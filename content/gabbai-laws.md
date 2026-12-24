@@ -52,6 +52,7 @@ The gabbai is responsible for the honour and safety of the Torah scroll during t
 - The scroll is not left unattended while open
 - The scroll is not left lying open, or uncovered, during a pause in the reading (see [Covering the Scroll Between Readings](#covering-the-scroll))[^gb9a]
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
+- A scroll known to have a mistake is not used, and a mistake found during the reading is dealt with correctly (see [A Defect Found in the Scroll](#scroll-defect))
 
 <!-- Editors: needs a source on not leaving an open scroll unattended; Kitzur 23:3 is about how the oleh holds it. -->
 
