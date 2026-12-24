@@ -6,7 +6,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 
 ::: keep-widths
 | Term | Hebrew | Meaning |
-| ----------------- | ---------------- | --------------------------------------- |
+| ----------------- | ------------------- | --------------------------------------- |
 | *acharon* | אַחֲרוֹן | "Last": the last aliyah before maftir when aliyot are added; see [The *Acharon*](#acharon).  In the Bibliography, a later halachic authority. |
 | *aggadah* | אַגָּדָה | The non-legal teachings of the Sages. |
 | *Aleinu* | עָלֵינוּ | Prayer said near the end of each service. |

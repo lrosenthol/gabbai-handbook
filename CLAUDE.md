@@ -195,6 +195,13 @@ wrapping text come out about equal), put the table in `::: keep-widths`: the
 columns then follow the relative numbers of dashes.  Use at least 72 dashes in
 all, or the table is narrower than the page.
 
+In every table, the template joins the Hebrew words of a phrase with no-break
+spaces: a phrase that does not fit after the English moves whole to the next
+line, so cells need no manual line breaks.  A phrase wider than its column does
+not wrap but overflows it, so give that column more dashes in `::: keep-widths`.
+Words separated by `/` or a bracket are not joined, and a line can still break
+where formatting changes partway through a phrase.
+
 **Inline spans** — add a class to bracketed text:
 
 ```markdown

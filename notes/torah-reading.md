@@ -176,7 +176,19 @@
 
 [^tr29]: *Shulchan Aruch*, *Orach Chayyim* 134:2; *Mishnah Berurah* 134:8 (opening up to three columns, depending on the lifter's strength).
 
+[^tr29a]: *Sha'arei Ephraim* 10:17 (the magbi'ah should set both edges of the opening at seams, so that if anything tears, it is the stitching; though people are less particular now that the parchment is not pulled hard, one should still be strict when opening it on the table).  *Shulchan Aruch*, *Orach Chayyim* 147:3, and *Aruch HaShulchan*, *Orach Chayyim* 147:13, say the like of rolling the scroll closed.
+
+[^tr29b]: *Sha'arei Ephraim* 10:15 (he may hold the handles without a cloth, though it is good to clean his hands first; he should not touch the parchment with bare hands).
+
+[^tr29c]: *Sha'arei Ephraim* 10:13, 10:16; *Aruch HaShulchan*, *Orach Chayyim* 134:3; *Mishnah Berurah* 147:16.
+
+[^tr29d]: *Sha'arei Ephraim* 10:18.
+
+<!-- Editors: no source has been found for sliding the scroll half off the table, bending the knees or levering it upright; the text calls these practical advice.  See issue 178. -->
+
 [^tr30]: *Mishnah Berurah* 147:7, citing *Sha'arei Ephraim*.
+
+[^tr30c]: *Sha'arei Ephraim* 10:14.
 
 [^tr30a]: Custom of the Arizal, as recorded in *Sefer HaMinhagim* (Chabad); sources as in the following note.
 
