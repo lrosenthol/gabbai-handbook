@@ -2,27 +2,55 @@
 
 ## Purpose of This Guide
 
-This handbook is for synagogue officers (*gabbaim*) and those who help them run the Torah reading.  It covers the honours (*aliyot*, *hagbah*, *gelilah*), the blessings and prayers the gabbai calls for or says, and the laws behind them.
+This handbook is for synagogue officers (*gabbaim*, גַּבָּאִים) and those who help them run the Torah reading.  It covers the honours (*aliyot* [עֲלִיּוֹת], *hagbah* [הַגְבָּהָה], *gelilah* [גְּלִילָה]), the blessings and prayers the gabbai calls for or says, and the laws behind them.
 
 The gabbai has a central role in the service.  A well-prepared gabbai keeps the reading moving, gives out honours fairly, and corrects errors in the reading with care and without embarrassing the reader.
 
-## How to Use This Handbook 
+## How to Use This Handbook
 
 The practical chapters come first, in roughly the order the gabbai needs them:
 
-- [Torah Reading](#torah-reading) follows the reading through the service: the number of aliyot, how to call each oleh, maftir, hagbah and gelilah, reading from more than one scroll, and correcting errors.
-- [Torah and Gomel Blessings](#torah-and-gomel-blessings) and [Haftarah Blessings](#haftarah-blessings) give the blessings said by the oleh and the maftir.
-- [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, the sick, families and other occasions.
-- [Kaddishim](#kaddishim) gives each form of Kaddish and when it is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer, with the Sephardic [Hashkavah](#hashkavah).
+- [Torah Reading](#torah-reading) follows the reading through the service: how many aliyot there are and when more may be added, the readings said as the Torah is taken out, how to call each oleh (including a bar mitzvah), what to do when no Kohen or Levi is present, covering the scroll between readings and during a *Mi Shebeirach* (מִי שֶׁבֵּרַךְ), the prayer for the sick, maftir, hagbah and gelilah, reading from more than one scroll (including the order in which the scrolls are taken out and returned to the ark), correcting the reader's errors (which errors are corrected, where he resumes, and the words that are read two ways), what to do when a defect is found in the scroll itself, and what to do when there is no scroll or no one who can read from it.
+- [Torah and Gomel Blessings](#torah-and-gomel-blessings) gives the blessings the oleh says before and after his aliyah, and *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל).
+- [Haftarah Blessings](#haftarah-blessings) gives the blessings the maftir says before and after the haftarah, and which form of the closing blessing to use on each day.
+- [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, for hagbah and gelilah, for a family, for the sick, after a birth, for a bar or bat mitzvah, for a groom, for a new member, for a soldier and for the synagogue board.  Where the wording changes for a man or a woman, or for one person or several, each form is printed separately.
+- [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the State of Israel, for the soldiers of the IDF and for captives.
+- [Kaddishim](#kaddishim) gives the Half, Full, Rabbis' and Mourner's Kaddish and when each is said, and [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, with Psalm 23.
+- [Hashkavah](#hashkavah) gives the Sephardic memorial prayer for a man and for a woman, in short and longer forms, with when the gabbai arranges it and how the deceased is named.
 
-The laws are in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, in what order, and how the oleh conducts himself) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties, and fairness in giving out honours).
+The laws are in the first two of the three annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, who has a claim to an aliyah and in what order, other occasions for an aliyah, the names used, the laws of maftir, how the oleh conducts himself, and special cases such as mourners) and [Annex B: Laws of the Gabbai](#annex-b) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).  [Annex C: Glossary](#annex-c) lists the Hebrew terms alphabetically by transliteration, with the Hebrew and a short meaning.
 
-Each topic is covered in one place.  Where a practical section depends on a law, or a law has a practical side, a cross-reference gives the section name and its page number.  Hebrew terms are given next to their English equivalents, because the gabbai will hear both in the synagogue.
+Each topic is covered in one place.  Where a practical section depends on a law, or a law has a practical side, a cross-reference gives the section name and its page number.  Hebrew terms are transliterated.  The chapters give the Hebrew beside many of them, usually where a term is first explained, and the glossary also covers everyday words such as *bimah* and *minyan*, because the gabbai will meet these terms in Hebrew sources and hear them in the synagogue.
 
-In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and yellow for the High Holidays and the Ten Days of Repentance.
+In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where only a few words change, the other wording follows them in brackets, labelled with the day and in that day's colour, for example (בעשי״ת: …) in the Kaddishim; say it instead of the words just before it on that day.  The labels use the usual siddur abbreviations, often with a prefix such as בְּ ("on") or וְ ("and"): יו״ט for Yom Tov, חוה״מ for Chol HaMoed, ר״ה for Rosh Hashanah, יו״כ for Yom Kippur and עשי״ת for the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
+
+The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite, as well as others consulted in writing this book.
 
 ## Customs Followed
 
-Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz*.  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
+Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז).  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the Chabad wording of a prayer differs by only a few words, those words are printed inline in brackets, labelled חב״ד and in the blue of the Chabad boxes.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
 
-A gabbai who knows the *halacha* and the custom of his congregation can do his job with confidence.
+A gabbai who knows the halacha and the custom of his congregation can do his job with confidence.
+
+## Thanks To
+
+### People
+This handbook is better for the people who read it before it went to print.  My thanks to my reviewers, who read the drafts, caught my mistakes and suggested many improvements.  Any errors that remain are my own.
+
+- Rabbi Ian Silverman
+- Rabbi Shraga Sherman
+
+Above all, my thanks to my *b'sheret* (באַשערט), Marla Rosenthol, for her patience and encouragement while this book was being written.
+
+### Books
+
+The [Bibliography](#bibliography) describes every book, article and other source material used in the research for this book. In addition, a number of websites that make the texts and customs of our tradition available were invaluable:
+
+- [Sefaria](https://www.sefaria.org/), for the Talmud, the codes and their commentaries, and for the siddurim from which many of the prayer texts and translations are taken.
+- [Chabad.org](https://www.chabad.org/), for its Knowledge Base on Jewish practice and for the English text of *Sefer HaMinhagim*.
+- [OpenSiddur](https://opensiddur.org/), for its freely licensed siddur texts and translations.
+- [Hebrew Wikisource](https://he.wikisource.org/), for the opening line of the prayer for captives and for vocalized siddur texts used to check the *Mi Shebeirach* prayers.
+- [eGabbai](https://www.egabbai.com/), for its *Mi Shebeirach* cards, consulted on the occasions for which the prayer is said.
+- [Chabadpedia](https://chabadpedia.com/), for Chabad customs and the sources behind them.
+- [Shulchan Aruch HaRav](https://shulchanaruchharav.com/), Rabbi Yaakov Goldstein's English summaries of the halacha according to the Alter Rebbe.
+

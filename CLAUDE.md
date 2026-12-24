@@ -11,6 +11,10 @@ make clean      # remove build/ and the output PDF
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
+make lint       # check maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
+make previews   # build the book, then render the pages in site/previews.yaml as PNG
+make site       # build the website (Hugo) into build/site/
+make site-serve # serve the website with live reload (localhost:1313/)
 ```
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
@@ -18,14 +22,47 @@ The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py 
 records the draft setting and build date in `build/.build-state` and rebuilds
 when either changes, even if no source file did.
 
+## Website
+
+`site/` is a Hugo site *about* the book and its author (a marketing site),
+published to GitHub Pages by `.github/workflows/site.yml` when a change is
+merged into `main` (pull requests are built but not published). It is not
+an HTML edition of the book: show images of the book's pages, and never copy
+the book's text (prayers, laws, notes) into `site/`.
+
+- `site/hugo.toml` mounts `../project.yaml` as `site.Data.project` (templates
+  read `site.Data.project.publication.title`, `title_he`, `author`, …),
+  `../fonts` as `assets/fonts` (`layouts/partials/fonts.html` publishes only
+  the files it lists; Shofar is licensed for web use) and `../build/previews`
+  as `assets/images/pages`.
+- `site/previews.yaml` lists the pages shown, by their position in the PDF
+  (1 = the cover). `scripts/page_previews.py` renders them from
+  `build/document.typ` with `typst compile --format png --pages N`. Templates
+  get one with `resources.Get "images/pages/<name>.png"` and must cope with it
+  missing (see `layouts/partials/cover.html`).
+- `site/previews.yaml` page numbers do not follow the text: when chapters grow
+  or move, check that each still shows the page its caption (in
+  `site/data/homepage.yaml`) names.
+- The site is one page. Its text is in `site/data/homepage.yaml`, one block per
+  section; `enable: false` hides a section and `menu` names it in the
+  navigation bar. Never publish placeholder text: keep an unwritten section
+  disabled. When chapters are added, removed or renamed, update the
+  `chapters` block.
+- The design is the Influencer theme (MIT). `site/themes/influencer/` holds a
+  trimmed copy of its styles; do not edit it. The site's colours, fonts and
+  changes are in `site/assets/scss/`, its templates in `site/layouts/`. The site
+  uses no JavaScript, web fonts or other files from third parties.
+
 ## Pipeline architecture
 
 ```
 project.yaml  ──►  scripts/build.py
                         │
+                        ├─ includes expanded ({.include} blocks)
                         ├─ scripts/preprocess.py  (image path rewriting)
                         │         │
-                        │    content/*.md  (combined into build/combined.md)
+                        │    content/*.md  (combined into build/combined.md;
+                        │    notes/*.md    the notes the text cites are appended)
                         │
                         ├─ pandoc  --template templates/pandoc-template.typ
                         │         → build/document.typ
@@ -34,9 +71,42 @@ project.yaml  ──►  scripts/build.py
                                   → Gabbai's Handbook.pdf
 ```
 
-**`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running header and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.
+**`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running footer (title; issue date in drafts) and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
+
+**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints over `content/` and `notes/` (the last also reads `project.yaml`, `README.md` and `site/data/`) (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
+
+**`notes/`** holds the text of every citation, one file per chapter
+(`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
+ordinary Markdown note definitions: `[^id]: *Shulchan Aruch*, *Orach Chayyim* 135:1.`
+Content files only mark where a note goes, with `[^id]`. `build.py` loads all
+of `notes/` (so which file a note is in does not affect the build) and appends
+the definition of every note the text uses. It fails if a reference has no
+definition, if an id is defined twice, or if a `[^id]:` definition is left in a
+content file; it warns about notes nothing uses. A note can be cited from any
+chapter. Indent continuation lines to give a note more than one paragraph.
+HTML comments (`<!-- Editors: … -->`) in `notes/` are ignored: put editorial
+remarks there, never in the note text, which prints. A note on a heading is not
+reused by later citations (the heading is repeated in the table of contents).
+
+The `notes:` block of `project.yaml` sets one style for the whole book; the
+filter (`_notes` in `scripts/typst_filter.py`) does the layout:
+
+- `style: footnotes` (default): Typst footnotes. A note cited again is not
+  repeated; the later footnote reads "See note N" (`see_note` sets the words).
+  Every chapter that cites a note ends with a horizontal rule.
+- `style: endnotes`: superscript numbers linking to a numbered list.
+  `endnotes_placement: chapter` puts the list on a new page at the end of each
+  chapter (before the next level-1 heading), headed by `chapter_title`
+  ("Notes for {chapter}", with the English part of the chapter's heading,
+  i.e. the text before any " / "); numbering restarts and the heading is
+  listed in the TOC under its chapter. `book` puts one chapter headed `title`
+  ("Notes"), listed in the TOC, at the end of the book. A note cited twice
+  keeps one number.
+
+Pandoc does not keep note ids, so the filter treats notes with identical text
+as the same note.
 
 **`scripts/preprocess.py`** currently only rewrites image paths (`../images/` → `images/`). It runs per content file before pandoc.
 
@@ -56,8 +126,9 @@ under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
 inside the div are rendered centred below the dates.
 
 Setting `publication.draft: true` marks the build as a draft: a DRAFT watermark
-on the cover, DRAFT in the centre of every running header, and a "DRAFT
-<issue date>" footer on every page (including unnumbered ones).
+on the cover, and DRAFT (centre) and the issue date (right, in red) in the
+footer of every page (including unnumbered ones, which otherwise have no
+footer).  The running header is never marked, so long chapter titles fit.
 
 ```markdown
 ::: cover-page
@@ -65,6 +136,11 @@ on the cover, DRAFT in the centre of every running header, and a "DRAFT
 
 ::: typst-centered
 Any markdown here is centred.
+:::
+
+::: prayer-title
+A centred title at level-2 heading size, with no contents entry.  Use it to
+name a prayer whose text starts a new page, away from its heading.
 :::
 
 ::: typst-page-unnumbered
@@ -84,7 +160,11 @@ Same as prayer, coloured green.
 :::
 
 ::: prayer-high-holidays
-Same as prayer, coloured yellow.
+Same as prayer, coloured blue.
+:::
+
+::: bibliography
+Entries of content/bibliography.md, one paragraph each, with a hanging indent.
 :::
 
 ::: note
@@ -98,14 +178,46 @@ A paragraph that starts with `NOTE:` (or `TIP:`, `IMPORTANT:`, `WARNING:`,
 replaced by the label.  The box itself is the `admonition` function in
 `templates/pandoc-template.typ`.
 
+Every chapter (level-1 heading) starts on a new page: the filter
+(`_chapter_breaks`) puts a weak page break before each one, so content files
+need no `::: pagebreak` of their own (use it only for a break inside a chapter).
+
 Page numbers run consecutively through the book: the counter is reset once,
 at the end of the TOC, so the Introduction is page 1.  Pages created with
-`numbering: none` (cover, TOC, `typst-page-unnumbered`) have no running header.
+`numbering: none` (cover, TOC, `typst-page-unnumbered`) have no running header
+or footer.  The running header has the page number on the outer side and the
+current chapter's title (its level-1 heading) on the inner side, over a rule;
+the footer has a rule over the book's title (centred; on the left in a draft).
+
+A pipe table's columns are sized to their content, and the dashes in its
+separator line are ignored.  Where that gives poor widths (several columns of
+wrapping text come out about equal), put the table in `::: keep-widths`: the
+columns then follow the relative numbers of dashes.  Use at least 72 dashes in
+all, or the table is narrower than the page.
+
+In every table, the template joins the Hebrew words of a phrase with no-break
+spaces: a phrase that does not fit after the English moves whole to the next
+line, so cells need no manual line breaks.  A phrase wider than its column does
+not wrap but overflows it, so give that column more dashes in `::: keep-widths`.
+Words separated by `/` or a bracket are not joined, and a line can still break
+where formatting changes partway through a phrase.
 
 **Inline spans** — add a class to bracketed text:
 
 ```markdown
 [some text]{.typst-sc}   ← small caps
+```
+
+The prayer colour classes (`prayer-shabbat`, `prayer-chaggim`,
+`prayer-high-holidays`, `prayer-shabbat-chaggim`) also work on a few words
+inside a prayer line, and `nusach-chabad` (blue, like the Chabad boxes) marks
+the Chabad wording.  The span changes only the colour; the words keep the
+prayer block's size and weight.  Use them where a day or nusach changes only
+a few words, in the ArtScroll style: the other wording follows the words it
+replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
+
+```markdown
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו
 ```
 
 **Extending the filter** — open `scripts/typst_filter.py` and add to:
@@ -125,9 +237,97 @@ at the end of the TOC, so the Introduction is page 1.  Pages created with
 
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
+- A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators.
+- Any content file can include another with a fenced code block of class `include`, one path per line, relative to the including file (the syntax of pandoc's include-files Lua filter):
+
+  ````markdown
+  ```{.include}
+  haftarah-blessings/shabbat.md
+  ```
+  ````
+
+  `expand_includes` in `scripts/build.py` replaces the block with the file's text before anything else reads it, so notes cited in an included file, heading demotion and the link check all work as if the text were written in place. Includes may nest; `{.include shift-heading-level-by=1}` demotes the included headings. A missing file, a file outside the repository, an include cycle or a malformed `include` block (unknown attribute, no braces) stops the build. An included file is not listed in `project.yaml`. Use this for a text that stands on its own, such as each blessing in `content/haftarah-blessings/` (included by `content/haftarah-blessings.md`). An include block inside another code block is left alone.
+- Join Hebrew words with the maqaf `־` (U+05BE), never an ASCII hyphen `-`. `make lint` (`scripts/check_maqaf.py`) flags mistakes; `--fix` replaces them.
 - Write Hebrew and English naturally in the same file; `auto-bidi` detects direction per paragraph from the first strong character.
 - Images go in `images/` and are referenced as `![alt](images/foo.png)` or `![alt](../images/foo.png)` — preprocess normalises paths.
+- Write the divine name as ה׳ (Hebrew letter he + geresh U+05F3); never spell it out (יהוה / יְהֹוָה) or use an ASCII apostrophe. `make lint` (`scripts/check_divine_name.py`) enforces this.
 - Fonts go in `fonts/`; names used in `project.yaml` must match the font's internal name exactly.
+- Keep `content/00-introduction.md` up to date. Its "How to Use This Handbook" section describes every chapter and annex (with a link to each chapter's anchor), the colour coding of prayer blocks, the Chabad/Sephardic note boxes and where the notes are printed. When a change adds, removes, renames or reorders a chapter or a major section, adds a prayer colour or box style, or changes the `notes:` style or placement in `project.yaml`, update the introduction in the same change.
+- Keep practical chapters and the annexes separated ("each topic is covered in one place"):
+  - Practical chapters (`content/torah-reading.md`, `content/torah-blessings.md`, `content/haftarah-blessings.md`, etc.) hold what is said and done at the bimah: prayer/blessing Hebrew text, transliterations, *nusach* notes that comment on that wording, and brief stage cues.
+  - The law annexes (`content/aliyot-laws.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it.
+  - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
+- `content/glossary.md` (Annex C) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`, `hk`). `make lint` checks `notes/` too.
+- Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
+
+## Style sheet
+
+One spelling per term, in `content/`, `notes/`, `project.yaml`, `README.md` and
+the website's text. `make lint` (`scripts/check_style.py`) flags the clear-cut
+misspellings; when a spelling here changes, change its rule there too.
+
+| Write | Not |
+|-------|-----|
+| gabbai, gabbaim | Gabbi'im, gabbaei |
+| Mi Shebeirach / מִי שֶׁבֵּרַךְ | Mi Sheberach, Mishebairach (only the folder name `mishebairachs/` keeps it) |
+| *bimkom Kohen*, *bimkom Levi* | b'makom |
+| Kohen, Kohanim, Levi, Leviim, Yisrael, Yisraelim | Cohen |
+| *ya'amod* / יַעֲמֹד | Yaamod |
+| *ha-Kohen*, *ha-Levi*, *ha-acharon*, *ha-maftir* (prefix *ha-* with a hyphen) | hacharon, hamaftir |
+| Rema | Rama |
+| *Orach Chayyim*, *Yoreh De'ah* | Orach Chaim, Yoreh Deah |
+| Chol HaMoed | Chol Ha-Moed |
+| HaChodesh (the Shabbat and its reading) | Ha-Chodesh |
+| Ashkenazic, Sephardic (adjectives); Ashkenazim, Sephardim (people) | Ashkenazi, Sephardi |
+| chazzan, ba'al korei, Mincha | chazan, Minchah |
+| groom | bridegroom; chatan, except as a gloss or in the titles *Chatan Torah* and *Chatan Bereishit* |
+| *ta'ut me'akevet* / טָעוּת מְעַכֶּבֶת | taut me'akev |
+| Torah, Kaddish (always capitalised) | torah, kaddish |
+| half-Kaddish in running text; Half Kaddish as a heading or prayer title | half-kaddish |
+
+- **Hebrew day labels.** In prayer texts, label the words for particular days
+  בְּשַׁבָּת (written out), ביו״ט, ביו״ט וחוה״מ, בר״ה, ביו״כ, בר״ה ויו״כ and
+  בעשי״ת, without nikkud in the abbreviations. Write Yom Kippur יו״כ, not
+  יוה״כ or יוהכ״פ, and use the gershayim ״ (U+05F4), never an ASCII or curly
+  quote. `make lint` checks both. The introduction and the glossary explain
+  the abbreviations; add any new one there.
+  Use the prefix בְּ ("on") in every prayer, adding וְ to join two days
+  (ויו״ט). Some siddurim write ל in the oleh's *Mi Shebeirach* (ליו״ט,
+  לר״ה); keep ב there too, so that the prayers match, including when copying
+  a text from one of them. `make lint` does not check the prefix.
+- **Honour and person.** *Hagbah* and *gelilah* are the honours; the *magbi'ah*
+  and the *golel* are the people who do them. An *aliyah* is the honour, the
+  *oleh* (plural *olim*) the person. The *maftir* is both the last aliyah and
+  the person called for it; the *haftarah* is what he reads.
+- **Italics for transliterated terms.** Italicize an everyday term (aliyah,
+  oleh, maftir, haftarah, hagbah, gelilah, Kohen, Levi, bimah, tallit, minyan,
+  yahrzeit, bar mitzvah, brit, ba'al korei, Kaddish, Shacharit, Mincha, Maariv,
+  Musaf, chazzan, halacha, shiva) only where it is introduced or explained;
+  elsewhere it is roman. Keep less familiar terms (*acharon*, *posek*,
+  *gartel*, *siyum*), words the gabbai calls out (*ya'amod*, *bimkom Kohen*), and the names of prayers and passages
+  (*Amidah*, *Vayechal*, *Mi Shebeirach*) in italics. Book titles are always
+  italic and Hebrew script never is (see "Content authoring").
+- **Hebrew beside transliterated terms.** Give the Hebrew, with nikkud, at the
+  first use of each italic term in a chapter's text: `*bimkom Kohen* (בִּמְקוֹם כֹּהֵן)`;
+  before a gloss, `*tikkun* (תִּקּוּן, a printed book …)`; for a term that is itself in
+  parentheses, `(*mechilah*, מְחִילָה)`, or square brackets when it is one of several
+  words there, `(belt or *gartel* [גאַרטל], mantle)`. If the first use is only in
+  passing, put it where the term is explained. A folder counts as one chapter.
+  Names of festivals and fasts (Pesach, Purim, Tisha B'Av …) get it too, though
+  they are roman.
+  Skip headings, book titles, full transliterations of a prayer, and terms whose
+  Hebrew is already beside them (a prayer block or the chapter title). Check the
+  nikkud against a vocalized source and use the same form as the glossary.
+- **English.** British spelling: honour, colour, honoured. Use an en dash in
+  number ranges (282:20–21), never a hyphen.
+- **Note ids** are never printed (the build numbers the notes in order), so gaps
+  and letter suffixes (`al5a`) are fine. Don't renumber them; give a new note
+  any unused id with the chapter's prefix.
+- **Exceptions.** Keep the original spelling in quoted titles, people's names,
+  URLs, API references and file names. Put `<!-- style-ok -->` on a line the
+  lint should skip. Full transliterations of a prayer follow the pronunciation
+  described in `content/torah-blessings.md`.
 
 ## Researching and sourcing content
 
@@ -136,11 +336,26 @@ references rather than relying on memory. Hebrew liturgical text in particular
 must be copied from a reliable source, never reconstructed.
 
 - **[Sefaria](https://www.sefaria.org/)**: the main source for primary texts:
-  Tanakh, Talmud, Mishnah Berurah, Shulchan Aruch, Kitzur Shulchan Aruch,
+  Tanakh, Talmud, *Mishnah Berurah*, *Shulchan Aruch*, *Kitzur Shulchan Aruch*,
   siddurim and commentaries, in Hebrew with English translations. Use it to
-  check citations (e.g. `Shulchan Aruch, Orach Chayim 135–149` for Torah reading
+  check citations (e.g. `Shulchan Aruch, Orach Chayyim 135–149` for Torah reading
   laws) and to get exact Hebrew wording. Its public API returns text as JSON,
   e.g. `https://www.sefaria.org/api/v3/texts/Shulchan_Arukh,_Orach_Chayim.135`.
+- **[Shulchan Aruch HaRav on Sefaria](https://www.sefaria.org/Shulchan_Arukh_HaRav?tab=contents)**:
+  the Alter Rebbe's *Shulchan Aruch* in Hebrew, the primary source for the
+  Chabad ruling. Use it to check any *Shulchan Aruch HaRav* citation and to
+  read the ruling itself. The title in API references is `Shulchan Arukh HaRav`
+  (note the spelling), e.g.
+  `https://www.sefaria.org/api/texts/Shulchan_Arukh_HaRav,_Orach_Chayim.282.1?context=0&commentary=0`.
+  Use the older `/api/texts/` endpoint; `/api/v3/texts/` did not return it.
+  Coverage of *Orach Chayyim* is incomplete: there is no text for simanim 132–154
+  (which include 134, 135–147 and 149, the Torah reading laws), and a siman
+  with no text returns an empty list, not an error. Check
+  `https://www.sefaria.org/api/shape/Shulchan_Arukh_HaRav,_Orach_Chayim`
+  (a zero in `chapters` means no text) before concluding that the Alter Rebbe
+  says nothing on a point. When Sefaria has no text, do not cite
+  *Shulchan Aruch HaRav* for that siman; use the English summaries below to
+  find the ruling and say in the PR that Sefaria could not confirm it.
 - **[Chabad.org Knowledge Base](https://www.chabad.org/search/default_cdo/aid/67250/jewish/Knowledge-Base.htm)**:
   plain-language explanations of practice and custom (aliyot, Kaddish, Mi
   Sheberach, haftarah, holiday readings). Good for explanatory prose and for
@@ -149,10 +364,22 @@ must be copied from a reliable source, never reconstructed.
 - **[Chabadpedia](https://chabadpedia.com)**: a wiki of Chabad customs
   (minhagim), practice and Chabad literature. Use it to look up a specific
   Chabad custom and to find the primary source it rests on (e.g. the Alter
-  Rebbe's Shulchan Aruch or the Rebbe's *Hayom Yom*). It is a wiki, so verify
+  Rebbe's *Shulchan Aruch* or the Rebbe's *Hayom Yom*). It is a wiki, so verify
   claims against the cited source before relying on them, and label the
   result as Chabad custom. Check its Terms of Use before copying any text;
   paraphrase by default.
+- **[Shulchan Aruch HaRav](https://shulchanaruchharav.com/)**: Rabbi Yaakov
+  Goldstein's English summaries of halacha according to the Alter Rebbe's
+  *Shulchan Aruch*, with Chabad custom noted and sources in the footnotes. Use it
+  to find the Chabad ruling and practice on a question and the source it rests
+  on; cite that primary source (e.g. *Shulchan Aruch HaRav*, *Orach Chayyim*
+  282:1), not the site. The content is copyrighted, so paraphrase it.
+- **[Sefer HaMinhagim](https://www.chabad.org/library/article_cdo/aid/4125811/jewish/Sefer-HaMinhagim.htm)**:
+  the standard compilation of Chabad customs, in English on Chabad.org,
+  arranged by the order of the day and the year (prayer, Torah reading,
+  Shabbat, festivals). Use it as the primary reference for a Chabad minhag and
+  cite it by section (e.g. *Sefer HaMinhagim*, "Torah Reading"). Chabad.org
+  content is copyrighted, so paraphrase it.
 - **[OpenSiddur](https://opensiddur.org/)**: freely licensed siddur texts and
   translations. Its source repository
   ([github.com/opensiddur/opensiddur](https://github.com/opensiddur/opensiddur))
@@ -161,8 +388,13 @@ must be copied from a reliable source, never reconstructed.
 
 Guidelines:
 
-- Cite the primary source (book, siman, se'if) in the content where it helps the
-  gabbai. Don't cite a website as the authority.
+- Cite the primary source (book, siman, se'if) where it helps the gabbai, as a
+  note in `notes/` (see above). Don't cite a website as the authority.
+  *Sefer HaMinhagim* has no siman or se'if, so cite it by title and section
+  (`[^tr12]: *Sefer HaMinhagim*, "Torah Reading".`); cite *Shulchan Aruch HaRav*
+  by siman and se'if (`[^al3]: *Shulchan Aruch HaRav*, *Orach Chayyim* 282:1.`).
+- When sources disagree on a Chabad custom, prefer *Sefer HaMinhagim*, then
+  *Shulchan Aruch HaRav*, and finally Chabadpedia (a wiki, so a last resort).
 - Check the licence before copying a translation. Many Sefaria and OpenSiddur
   texts are CC-BY or CC-BY-SA and need attribution. Chabad.org content is
   copyrighted, so paraphrase it rather than copying it.
@@ -173,7 +405,7 @@ Guidelines:
 
 Boolean `rtl` (derived from `direction: rtl` in `project.yaml`) controls title-page order (Hebrew title first vs. English first) and binding side.
 
-Heading sizes: H1–H3 must never *look* smaller than any running text (H4+ may). The template measures Hebrew vs. Latin glyph heights at render time and sizes H3 from `prayer_size` and `prayer_hebrew_size` (the Latin and Hebrew sizes in `::: prayer` blocks, which the filter uses as the Typst variables `prayer-size` and `prayer-hebrew-size`); `heading_scale` is the H1 : H3 ratio. Headings and Hebrew prayer text request `stretch: 112.5%` because Shofar's bold face is registered as expanded, and plain `weight: "bold"` otherwise picks the regular face. All other typography and layout values (`hebrew-font`, `latin-font`, `body-size`, `paper`, margins, etc.) flow directly from `project.yaml` → front matter → pandoc template substitution.
+Heading sizes: H1–H3 must never *look* smaller than any running text (H4+ may). The template measures Hebrew vs. Latin glyph heights at render time and sizes H3 from `prayer_size` and `prayer_hebrew_size` (the Latin and Hebrew sizes in `::: prayer` blocks, which the filter uses as the Typst variables `prayer-size` and `prayer-hebrew-size`); `heading_scale` is the H1 : H3 ratio. Headings and Hebrew prayer text request `stretch: 112.5%` because Shofar's bold face is registered as expanded, and plain `weight: "bold"` otherwise picks the regular face. In headings, the running header and the table of contents, `keep-hebrew` in the template boxes each Hebrew phrase so that it is never broken across lines: all of it moves to the next line when it does not fit, so write long titles normally, with no manual line breaks. A phrase runs across spaces, punctuation and matched brackets, up to Latin letters or digits. Don't put bold, italic or other formatting on only part of the Hebrew in a title, and don't nest brackets in it: either splits the phrase, and the parts can print in the wrong order. All other typography and layout values (`hebrew-font`, `latin-font`, `body-size`, `paper`, margins, etc.) flow directly from `project.yaml` → front matter → pandoc template substitution.
 
 ## Dependencies
 

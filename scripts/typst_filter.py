@@ -18,7 +18,8 @@ Adding new layouts
 
 • Inline styling (e.g. a styled run of text): add an entry to SPAN_STYLES.
   The value is a Typst template string; use {text} as the placeholder for
-  the span's plain-text content.
+  the span's plain-text content.  For a colour that keeps the span's
+  markup (e.g. a few words inside a prayer line), add it to PRAYER_COLOURS.
 
 Native Typst pass-through
 ──────────────────────────
@@ -32,8 +33,10 @@ block or inline syntax directly in the markdown:
     [some text]{=typst}   ← inline raw (rarely needed)
 """
 
+import io
+import json
 import sys
-from pandocfilters import toJSONFilter, RawBlock, RawInline, stringify, Para
+from pandocfilters import walk, RawBlock, RawInline, stringify, Para, Str, Space
 
 
 # ── Prayer blocks ─────────────────────────────────────────────────────────────
@@ -65,6 +68,31 @@ def _prayer_wrapper(fill: str = "") -> tuple[str, str]:
     )
 
 
+# ── Prayer colours ────────────────────────────────────────────────────────────
+# The colour of the words said only on particular days.  Each class works on a
+# whole block (::: prayer-shabbat) or on a few words inside a line
+# ([words]{.prayer-high-holidays}); the span keeps the surrounding prayer
+# block's size and weight and changes only the colour.  nusach-chabad is
+# span-only: it marks the Chabad wording, in the colour of the Chabad boxes.
+
+PRAYER_COLOURS: dict[str, str] = {
+    "prayer-shabbat":         "red",
+    "prayer-chaggim":         "green",
+    "prayer-high-holidays":   "navy",
+    "prayer-shabbat-chaggim": "purple",
+    "nusach-chabad":          "blue",
+}
+
+
+def _prayer_div(colour: str = "") -> tuple[str, str]:
+    fill = f", fill: {colour}" if colour else ""
+    return (
+        f'#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold"{fill}, dir: rtl)\n'
+        '  #set par(justify: false)\n  #set align(right)\n',
+        "\n]\n",
+    )
+
+
 # ── Simple div wrappers ───────────────────────────────────────────────────────
 # Each entry: css-class → (typst_before, typst_after)
 # The inner content is converted to Typst by pandoc's writer as normal.
@@ -75,12 +103,27 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#align(center)[\n",
         "\n]\n",
     ),
+    # A centred title over a prayer on a page of its own: it looks like the
+    # prayer's level-2 heading but adds no contents entry.
+    "prayer-title": (
+        "#context block(width: 100%, inset: (bottom: heading-size(2) * 0.3))[\n"
+        "#set align(center)\n"
+        "#set par(leading: 0.35em, justify: false)\n"
+        "#set text(size: heading-size(2), hyphenate: false, ..heading-text)\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",
     ),
     "typst-left": (
         "#align(left)[\n",
+        "\n]\n",
+    ),
+    # Bibliography entries: a hanging indent sets each entry's first line
+    # (the title) off from the lines that follow.
+    "bibliography": (
+        "#block[\n#set par(hanging-indent: 1.5em)\n",
         "\n]\n",
     ),
     "typst-page": (
@@ -91,30 +134,13 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#page(numbering: none)[\n",
         "\n]\n",
     ),
-    "prayer": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-shabbat": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: red, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-chaggim": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: green, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-high-holidays": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: yellow, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
-    "prayer-shabbat-chaggim": (
-        '#block(width: 100%)[\n  #set text(size: prayer-size, weight: "bold", fill: purple, dir: rtl)\n  #set par(justify: false)\n  #set align(right)\n',
-        "\n]\n",
-    ),
+    "prayer": _prayer_div(),
+    **{cls: _prayer_div(colour) for cls, colour in PRAYER_COLOURS.items()
+       if cls.startswith("prayer-")},
     # Community-specific note boxes
     "note-chabad": (
         '#block(stroke: (left: 2pt + blue), inset: (left: 8pt), width: 100%)[\n'
-        '  #text(size: 9pt, fill: blue)[*Chabad / חב"ד*]\\\n',
+        '  #text(size: 9pt, fill: blue)[*Chabad / חב״ד*]\\\n',
         "\n]\n",
     ),
     "note-sephardic": (
@@ -212,17 +238,20 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    link(it.element.location())[\n"
         "      #grid(\n"
         "        columns: (auto, 1fr, auto),\n"
-        "        h((it.level - 1) * 1em) + it.element.body,\n"
+        "        h((it.level - 1) * 1em) + keep-hebrew(it.element.body),\n"
         "        box(width: 1fr, align(bottom, repeat[.])),\n"
         "        context counter(page).at(it.element.location()).first(),\n"
         "      )\n"
         "    ]\n"
         "  }\n"
+        # Entries repeat the headings; heading-note leaves their notes out.
+        "  #in-outline.update(true)\n"
         "  #outline(\n"
         f"    title: [{title}],\n"
         "    depth: 2,\n"
         "    indent: 1em,\n"
         "  )\n"
+        "  #in-outline.update(false)\n"
         # Reset at the end of the (last) TOC page so the following page is
         # numbered 1.  An update placed *after* the TOC would land on the
         # next page after its header was drawn, so that header would still
@@ -336,11 +365,20 @@ DIV_HANDLERS = {
 # reflect how the markdown happens to be padded, not the content (e.g. a
 # "Number of Scrolls" column squeezed to 9% of the width).  Drop them so the
 # template's table rules let Typst size each column to its content.
+#
+# Auto sizing gives columns of wrapping text about equal widths.  A table inside
+# `::: keep-widths` keeps the widths from its separator line instead.
 
 def _auto_table_widths(value):
     attr, caption, colspecs, head, bodies, foot = value
     colspecs = [[align, {"t": "ColWidthDefault"}] for align, _ in colspecs]
     return {"t": "Table", "c": [attr, caption, colspecs, head, bodies, foot]}
+
+
+def _keep_widths(blocks, meta):
+    """The blocks of a .keep-widths div: spans are styled, but tables keep
+    their column widths."""
+    return [walk(block, _span, "typst", meta) for block in blocks]
 
 
 # ── Recursive block processor ─────────────────────────────────────────────────
@@ -356,6 +394,9 @@ def _process_blocks(blocks, meta):
         if block.get('t') == 'Div':
             attrs, inner_blocks = block['c']
             ident, classes, kvs = attrs
+            if "keep-widths" in classes:
+                result.extend(_keep_widths(inner_blocks, meta))
+                continue
             matched = False
             for cls in classes:
                 if cls in DIV_HANDLERS:
@@ -374,11 +415,217 @@ def _process_blocks(blocks, meta):
             if not matched:
                 result.append(block)
         elif block.get('t') == 'Table':
+            block = walk(block, _span, "typst", meta)
             result.append(_auto_table_widths(block['c']))
         else:
+            block = walk(block, _span, "typst", meta)
             converted = _admonition_para(block)
             result.extend(converted if converted is not None else [block])
     return result
+
+
+def _span(key, value, fmt, meta):
+    """Inline styles.  Called from _transform and, because walk does not
+    reach blocks inside a replaced Div, from _process_blocks too."""
+    if key != "Span":
+        return None
+    attrs, inlines = value
+    _, classes, _ = attrs
+    for cls in classes:
+        if cls in PRAYER_COLOURS:
+            inner = walk(inlines, _span, fmt, meta)
+            return ([RawInline("typst", f"#text(fill: {PRAYER_COLOURS[cls]})[")]
+                    + inner + [RawInline("typst", "]")])
+        if cls in SPAN_STYLES:
+            text = stringify(inlines)
+            return RawInline("typst", SPAN_STYLES[cls].format(text=text))
+    return None
+
+
+# ── Notes: footnotes or endnotes ──────────────────────────────────────────────
+# build.py appends the text of every note the content uses (from notes/), so
+# pandoc hands us ordinary Note elements.  project.yaml's `notes:` block,
+# passed in as metadata, chooses the layout:
+#
+#   footnotes  Each note is a Typst footnote.  A note cited again later is
+#              not printed again: the later footnote says "See note N".  A
+#              chapter that cites any note ends with a horizontal rule.
+#   endnotes   Each note becomes a superscript number linking to a numbered
+#              list.  With `endnotes_placement: chapter` the list starts a new
+#              page at the end of every chapter, headed "Notes for <chapter>"
+#              (`chapter_title`), and numbering restarts with each chapter;
+#              with `book` there is one "Notes" chapter (`title`) at the end
+#              of the book.  A note cited more than once keeps its number.
+#
+# A chapter is everything from one top-level level-1 heading to the next.
+# Pandoc does not keep the [^id] of a note, so a repeated citation is
+# recognised by its content: two notes with identical text are one note.
+# The Typst helpers (note-number, endnote-ref) are in the template.
+
+def _meta_str(meta, key, default):
+    value = meta.get(key)
+    return stringify(value) if value else default
+
+
+def _note_key(blocks):
+    return json.dumps(blocks, sort_keys=True)
+
+
+def _words(text):
+    """Plain text as pandoc inlines (Str and Space)."""
+    out = []
+    for i, word in enumerate(text.split(" ")):
+        if i:
+            out.append(Space())
+        if word:
+            out.append(Str(word))
+    return out
+
+
+def _english_part(inlines):
+    """The part of a bilingual heading ("English / Hebrew") before the " / "
+    separator; the whole heading if it has none."""
+    for i, inline in enumerate(inlines):
+        if inline.get("t") == "Str" and inline["c"] == "/":
+            head = inlines[:i]
+            while head and head[-1].get("t") in ("Space", "SoftBreak"):
+                head = head[:-1]
+            return head
+    return inlines
+
+
+def _map_notes(node, fn, in_header=False):
+    """Replace every Note in node with the inlines fn(note, in_header)
+    returns, in document order, recursing into every block and inline
+    container.  in_header says whether the note is part of a heading."""
+    if isinstance(node, list):
+        out = []
+        for item in node:
+            if isinstance(item, dict) and item.get("t") == "Note":
+                out.extend(fn(item, in_header))
+            else:
+                out.append(_map_notes(item, fn, in_header))
+        return out
+    if isinstance(node, dict):
+        in_header = in_header or node.get("t") == "Header"
+        return {k: _map_notes(v, fn, in_header) for k, v in node.items()}
+    return node
+
+
+def _heading_note(inline):
+    """A heading's note, left out where the table of contents repeats it."""
+    return [RawInline("typst", "#heading-note["), inline,
+            RawInline("typst", "]")]
+
+
+def _is_pagebreak(block):
+    return (block.get("t") == "Div" and "pagebreak" in block["c"][0][1])
+
+
+def _by_chapter(blocks, on_note, end_chapter):
+    """Pass every note to on_note, and insert the blocks end_chapter(title)
+    returns at the end of each chapter, before any page break that opens the
+    next one.  title is the chapter's heading (inlines, notes removed), or
+    None for anything before the first heading."""
+    result, title = [], None
+    for block in blocks:
+        if block.get("t") == "Header" and block["c"][0] == 1:
+            breaks = []
+            while result and _is_pagebreak(result[-1]):
+                breaks.insert(0, result.pop())
+            result += end_chapter(title) + breaks
+            title = _map_notes(block["c"][2], lambda note, in_header: [])
+        result.append(_map_notes(block, on_note))
+    return result + end_chapter(title)
+
+
+def _footnotes(blocks, meta):
+    see = _meta_str(meta, "notes-see", "See note")
+    labels = {}
+    cited = False   # whether the current chapter cites a note
+
+    def on_note(note, in_header):
+        nonlocal cited
+        cited = True
+        # A heading is repeated in the table of contents, which would
+        # duplicate its label, so its notes are never labelled or reused.
+        if in_header:
+            return _heading_note(note)
+        key = _note_key(note["c"])
+        if key not in labels:
+            labels[key] = f"note-{len(labels) + 1}"
+            return [note, RawInline("typst", f"<{labels[key]}>")]
+        para = Para(_words(see + " ")
+                    + [RawInline("typst", f"#note-number(<{labels[key]}>)"), Str(".")])
+        return [{"t": "Note", "c": [para]}]
+
+    def end_chapter(title):
+        nonlocal cited
+        rule = [{"t": "HorizontalRule"}] if cited else []
+        cited = False
+        return rule
+
+    return _by_chapter(blocks, on_note, end_chapter)
+
+
+def _endnotes(blocks, meta):
+    per_chapter = _meta_str(meta, "notes-placement", "chapter") == "chapter"
+    book_title = _meta_str(meta, "notes-title", "Notes")
+    chapter_title = _meta_str(meta, "notes-chapter-title", "Notes for {chapter}")
+    section = 1
+    numbers = {}   # note content → its number in the current section
+    pending = []   # the current section's notes, in number order
+
+    def on_note(note, in_header):
+        key = _note_key(note["c"])
+        if key not in numbers:
+            numbers[key] = len(numbers) + 1
+            pending.append(note["c"])
+        ref = RawInline("typst",
+                        f"#endnote-ref(<endnote-{section}-{numbers[key]}>, "
+                        f"{numbers[key]})")
+        return _heading_note(ref) if in_header else [ref]
+
+    def notes_list(heading):
+        nonlocal section
+        if not pending:
+            return []
+        items = []
+        for n, body in enumerate(pending, 1):
+            anchor = RawInline("typst", f"#metadata(none)<endnote-{section}-{n}>")
+            body = list(body)
+            if body and body[0].get("t") in ("Para", "Plain"):
+                body[0] = {"t": body[0]["t"], "c": [anchor] + body[0]["c"]}
+            else:
+                body.insert(0, {"t": "Plain", "c": [anchor]})
+            items.append(body)
+        pending.clear()
+        numbers.clear()
+        section += 1
+        return [RawBlock("typst", "#pagebreak(weak: true)"), heading,
+                {"t": "OrderedList",
+                 "c": [[1, {"t": "Decimal"}, {"t": "Period"}], items]}]
+
+    def end_chapter(title):
+        if not per_chapter:
+            return []
+        before, _, after = chapter_title.partition("{chapter}")
+        inlines = _words(before) + _english_part(title or []) + _words(after)
+        # Level 2, so the TOC lists it under its chapter.
+        return notes_list({"t": "Header",
+                           "c": [2, ["", [], []], inlines]})
+
+    result = _by_chapter(blocks, on_note, end_chapter)
+    if not per_chapter:
+        result += notes_list({"t": "Header",
+                              "c": [1, ["", [], []], _words(book_title)]})
+    return result
+
+
+def _notes(blocks, meta):
+    if _meta_str(meta, "notes-style", "footnotes") == "endnotes":
+        return _endnotes(blocks, meta)
+    return _footnotes(blocks, meta)
 
 
 # ── Filter entry point ────────────────────────────────────────────────────────
@@ -390,6 +637,9 @@ def _transform(key, value, fmt, meta):
     if key == "Div":
         attrs, blocks = value
         ident, classes, kvs = attrs
+
+        if "keep-widths" in classes:
+            return _keep_widths(blocks, meta)
 
         # Complex handler takes precedence
         for cls in classes:
@@ -409,15 +659,36 @@ def _transform(key, value, fmt, meta):
         return _admonition_para({"t": key, "c": value})
 
     if key == "Span":
-        attrs, inlines = value
-        _, classes, _ = attrs
-        for cls in classes:
-            if cls in SPAN_STYLES:
-                text = stringify(inlines)
-                return RawInline("typst", SPAN_STYLES[cls].format(text=text))
+        return _span(key, value, fmt, meta)
 
     return None
 
 
+def _chapter_breaks(blocks):
+    """Start every chapter (level-1 heading) on a new page.  The break is
+    weak, so it does nothing where the chapter already starts a page (e.g.
+    after an explicit ::: pagebreak or at the end of the TOC)."""
+    result = []
+    for block in blocks:
+        if block.get("t") == "Header" and block["c"][0] == 1:
+            result.append(RawBlock("typst", "#pagebreak(weak: true)"))
+        result.append(block)
+    return result
+
+
+def main():
+    """Like pandocfilters.toJSONFilter, but lays out the notes first: that
+    needs the whole document (numbering, and endnotes at chapter ends), not
+    one element at a time."""
+    doc = json.load(io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8"))
+    fmt = sys.argv[1] if len(sys.argv) > 1 else ""
+    meta = doc.get("meta", {})
+    if fmt == "typst":
+        doc["blocks"] = _chapter_breaks(_notes(doc["blocks"], meta))
+    doc = walk(doc, _transform, fmt, meta)
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+    json.dump(doc, sys.stdout)
+
+
 if __name__ == "__main__":
-    toJSONFilter(_transform)
+    main()

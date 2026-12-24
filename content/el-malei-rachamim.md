@@ -2,9 +2,17 @@
 
 This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.
 
-The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
+Many congregations say it after the Torah reading, for example near a yahrzeit.  Whether, and on which days, the dead are recalled after the reading depends on the custom of each place.[^em1]
 
-## לְזָכָר (for a male)
+::: note-chabad
+El Malei Rachamim is not said on Shabbat or Yom Tov.[^em2]  At Yizkor (יִזְכּוֹר) on Yom Tov, only the Yizkor paragraph is said, without El Malei Rachamim.  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  In Chabad, the person observing the yahrzeit is instead called up for maftir on that Shabbat.[^em3]
+:::
+
+::: note-sephardic
+The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
+:::
+
+## Male / לְזָכָר
 
 ::: prayer
 אֵל מָלֵא רַחֲמִים שׁוֹכֵן בַּמְּרוֹמִים,
@@ -28,7 +36,7 @@ The Lord is his portion; may he rest in peace upon his resting place. And let us
 
 ---
 
-## לִנְקֵבָה (for a female)
+## Female / לִנְקֵבָה
 
 ::: prayer
 אֵל מָלֵא רַחֲמִים שׁוֹכֵן בַּמְּרוֹמִים,
@@ -52,10 +60,10 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 
 ## Psalm 23 / מִזְמוֹר כ״ג
 
-Psalm 23 may be used as an alternative memorial reading:
+Psalm 23 (*Tehillim* 23) may be used as an alternative memorial reading:
 
 ::: prayer
-מִזְמוֹר לְדָוִד יְהֹוָה רֹעִי לֹא אֶחְסָר.
+מִזְמוֹר לְדָוִד ה׳ רֹעִי לֹא אֶחְסָר.
 
 בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנוּחוֹת יְנַהֲלֵנִי.
 
@@ -67,7 +75,7 @@ Psalm 23 may be used as an alternative memorial reading:
 תַּעֲרֹךְ לְפָנַי שֻׁלְחָן נֶגֶד צֹרְרָי דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי כּוֹסִי רְוָיָה.
 
 אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי
-וְשַׁבְתִּי בְּבֵית־יְהֹוָה לְאֹרֶךְ יָמִים.
+וְשַׁבְתִּי בְּבֵית־ה׳ לְאֹרֶךְ יָמִים.
 :::
 
 **English translation**

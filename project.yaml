@@ -1,15 +1,15 @@
 publication:
-  # Single source of truth for the cover page, running header and PDF
+  # Single source of truth for the cover page, running footer and PDF
   # document properties.  content/00-cover.md contains no literals.
   title: "The Gabbai's Handbook"
   title_he: "מַדְרִיךְ לְגַּבַּאי"
-  subtitle: "A How-To Manual for Gabbi'im"
+  subtitle: "A How-To Manual for Gabbaim"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
   # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
   # to use the build date (e.g. "29 November 2026").
   issue_date: auto
-  # When true, the cover and every page header/footer are marked DRAFT.
+  # When true, the cover and every page footer are marked DRAFT.
   draft: false
   language: he        # primary language: "he" (Hebrew) or "en" (English)
   direction: rtl      # primary text direction: "rtl" or "ltr"
@@ -39,6 +39,21 @@ layout:
 output:
   filename: "Gabbai's Handbook.pdf"
 
+# Citations.  Content marks a note with [^id]; the note's text lives in
+# notes/<chapter>.md as "[^id]: text".  One style is used for the whole book.
+notes:
+  style: endnotes             # "footnotes" or "endnotes"
+  # Endnotes only: "chapter" puts a Notes list at the end of each chapter
+  # (numbering restarts per chapter); "book" puts one Notes chapter at the end.
+  endnotes_placement: chapter
+  # Endnotes headings: per chapter (each list starts a new page; {chapter} is
+  # the chapter's title, English part only, i.e. before any " / ") and for the
+  # single list at the end of the book.
+  chapter_title: "Notes for {chapter}"
+  title: "Notes"
+  # Footnotes only: a note cited again is printed as "<see_note> N".
+  see_note: "See note"
+
 # Ordered list of content files relative to the content/ directory.
 # title is optional; if omitted, the first H1 in the file is used.
 content:
@@ -52,6 +67,10 @@ content:
     title: "Torah and Gomel Blessings / בִּרְכוֹת הַתּוֹרָה וְהַגּוֹמֵל"
   - file: haftarah-blessings.md
     title: "Haftarah Blessings / בִּרְכוֹת הַהַפְטָרָה"
+  # In a folder, each file's "#" becomes a level-2 heading.  Write
+  # {file: name, level: 3} to nest a file one level deeper, e.g. one variant
+  # of a prayer under its parent section; consecutive variants get a rule
+  # between them.
   - folder: mishebairachs/
     title: "Mi Shebeirach / מִי שֶׁבֵּרַךְ"
     id: mi-shebeirach   # anchor for cross-references ([text](#mi-shebeirach))
@@ -60,29 +79,58 @@ content:
       - hagbah-gelilah.md
       - family.md
       - ill-one.md
+      - {file: ill-one/male.md, level: 3}
+      - {file: ill-one/female.md, level: 3}
       - ill-many.md
+      - {file: ill-many/male.md, level: 3}
+      - {file: ill-many/female.md, level: 3}
+      - {file: ill-many/mixed.md, level: 3}
       - birth.md
+      - {file: birth/boy.md, level: 3}
+      - {file: birth/girl.md, level: 3}
+      - {file: birth/boys.md, level: 3}
+      - {file: birth/girls.md, level: 3}
+      - {file: birth/boys-and-girls.md, level: 3}
+      - {file: birth/grandparent.md, level: 3}
       - barmitzvah.md
       - chatan.md
       - new-member.md
       - soldier.md
       - vaad.md
+  - folder: communal/
+    title: "Communal Prayers / תְּפִלּוֹת לִשְׁלוֹם הַצִּבּוּר"
+    id: communal-prayers   # anchor for cross-references ([text](#communal-prayers))
+    files:
+      - intro.md
+      - government.md
+      - {file: government/us.md, level: 3}
+      - {file: government/uk.md, level: 3}
+      - {file: government/other.md, level: 3}
+      - israel.md
+      - idf.md
+      - captives.md
   - folder: kaddishim/
     title: "Kaddishim / קדישים"
     id: kaddishim   # anchor for cross-references ([text](#kaddishim))
     files:
-      - mourners.md
+      - half.md
       - full.md
       - rabbis.md
-      - half.md
+      - mourners.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
   - file: hashkavah.md
     title: "Hashkavah / הַשְׁכָּבָה"
-  - file: simchat-torah.md
-    title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
-  # Annexes: the laws behind the practical chapters.
+  # Not yet written: an empty chapter would print as a blank page.
+  # - file: simchat-torah.md
+  #   title: "Simchat Torah / שִׂמְחַת תּוֹרָה"
+  # Annexes: the laws behind the practical chapters, and the glossary.
   - file: aliyot-laws.md
     title: "Annex A: Laws of Aliyot / נִסְפָּח א: הֲלָכוֹת עֲלִיַּת הַתּוֹרָה"
   - file: gabbai-laws.md
     title: "Annex B: Laws of the Gabbai / נִסְפָּח ב: הֲלָכוֹת הַגַּבַּאי"
+  - file: glossary.md
+    title: "Annex C: Glossary / נִסְפָּח ג: מִלּוֹן"
+  # Back matter: every book cited in the notes, with a short account of each.
+  - file: bibliography.md
+    title: "Bibliography / מְקוֹרוֹת"

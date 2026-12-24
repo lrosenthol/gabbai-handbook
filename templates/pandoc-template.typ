@@ -7,6 +7,7 @@
 //   rtl (bool), hebrew-font, latin-font, code-font
 //   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
 //   top-margin, bottom-margin, right-margin, left-margin, two-sided
+//   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
 
 // ── PDF document properties ──────────────────────────────────────────────────
 // Title and author come from project.yaml (publication.title / .author), the
@@ -44,7 +45,7 @@ $endif$
 
 // ── Draft marking ────────────────────────────────────────────────────────────
 // `publication.draft: true` in project.yaml marks the cover (see the
-// cover-page handler in scripts/typst_filter.py), the running header and the
+// cover-page handler in scripts/typst_filter.py) and the
 // footer of every page.  `draft-mark` is empty for a final build.
 
 #let draft-color = rgb("#c0392b")
@@ -53,6 +54,58 @@ $if(draft)$
 $else$
 #let draft-mark = []
 $endif$
+
+// ── Hebrew in titles ─────────────────────────────────────────────────────────
+
+// Keep each Hebrew phrase of a title on one line: a line break inside it reads
+// badly, above all in an English title, where the second line starts at the
+// left.  An unbreakable box moves the whole phrase to the next line when it
+// does not fit after the English; only a phrase wider than the page wraps.
+// A phrase runs across spaces and punctuation up to Latin letters or digits:
+// two boxes in an English title would be laid out left to right, putting the
+// Hebrew in the wrong order.  A bracket belongs to the phrase only with its
+// partner, so in "Hagbah (X)" both stay outside the box.  The box is set
+// right to left so that brackets and punctuation at its ends fall correctly.
+// Also used for the running header and the table of contents (see the filter).
+#let hebrew-gap = "[^\\p{Latin}\\p{Nd}()\\[\\]]"
+#let hebrew-words = "\\p{Hebrew}+(?:" + hebrew-gap + "+\\p{Hebrew}+)*"
+#let hebrew-item = (
+  "(?:\\(" + hebrew-words + "[.,:;!?]?\\)"
+    + "|\\[" + hebrew-words + "[.,:;!?]?\\]"
+    + "|" + hebrew-words + ")"
+)
+#let hebrew-phrase = regex(hebrew-item + "(?:" + hebrew-gap + "*" + hebrew-item + ")*")
+#let keep-hebrew(body) = {
+  show hebrew-phrase: it => box(text(dir: rtl, it))
+  body
+}
+
+// ── Running header / footer helpers ──────────────────────────────────────────
+
+// The footer row.  Final build: the book's title, centred.  Draft: the title
+// on the left, DRAFT in the centre and the issue date (red) on the right.
+// Unnumbered pages show only the draft marking.
+$if(draft)$
+#let footer-row(numbered) = grid(columns: (1fr, auto, 1fr), column-gutter: 1em,
+  align(left)[#if numbered [$title$]],
+  draft-mark,
+  align(right, text(fill: draft-color)[$issue-date$]),
+)
+$else$
+#let footer-row(numbered) = if numbered { align(center)[$title$] }
+$endif$
+
+// The title of the chapter (level-1 heading listed in the TOC) the current
+// page belongs to: one that starts on this page, else the last one before it.
+#let current-chapter() = {
+  let page = here().page()
+  let chapters = query(heading.where(level: 1, outlined: true))
+  let starting = chapters.filter(h => h.location().page() == page)
+  let chapter = if starting.len() > 0 { starting.first() } else {
+    chapters.filter(h => h.location().page() < page).at(-1, default: none)
+  }
+  if chapter != none { keep-hebrew(chapter.body) }
+}
 
 // ── Page layout ──────────────────────────────────────────────────────────────
 
@@ -70,35 +123,39 @@ $endif$
   // Page numbers run consecutively through the whole book: the counter is
   // reset once, after the table of contents, and never per chapter.  Pages
   // set with `numbering: none` (cover, TOC, `typst-page-unnumbered`) get no
-  // running header.  The page number appears only in the header; the footer
-  // is used only to mark drafts (on every page, including unnumbered ones).
+  // running header or footer, except the draft marking (see below).
+  //
+  // Header: page number on the outer side, the current chapter's title on
+  // the inner side; a rule underneath.
+  // Footer: a rule, then `footer-row` (book title; DRAFT and date in drafts).
   numbering: "1",
   header: context {
     if here().page-numbering() != none [
       #set text(size: 0.85em)
+      #let chapter = current-chapter()
       #if calc.odd(counter(page).get().first()) [
-        #grid(columns: (1fr, auto, 1fr),
+        #grid(columns: (auto, 1fr), column-gutter: 1em,
           align(left)[#counter(page).display()],
-          draft-mark,
-          align(right)[$title$],
+          align(right)[#chapter],
         )
       ] else [
-        #grid(columns: (1fr, auto, 1fr),
-          align(left)[$title$],
-          draft-mark,
+        #grid(columns: (1fr, auto), column-gutter: 1em,
+          align(left)[#chapter],
           align(right)[#counter(page).display()],
         )
       ]
       #line(length: 100%, stroke: 0.4pt)
     ]
   },
-$if(draft)$
-  footer: align(center, text(size: 0.85em, fill: draft-color)[
-    #draft-mark #h(0.5em) $issue-date$
-  ]),
-$else$
-  footer: none,
-$endif$
+  footer: context {
+    set text(size: 0.85em)
+    if here().page-numbering() != none [
+      #line(length: 100%, stroke: 0.4pt)
+      #footer-row(true)
+    ] else [
+      #footer-row(false)
+    ]
+  },
 )
 
 // ── Typography ────────────────────────────────────────────────────────────────
@@ -129,8 +186,9 @@ $endif$
 // biggest-looking glyphs in prayer text.  H2 and H1 then step up
 // geometrically, H1 = heading-scale x H3.
 //
-// H4 and deeper may be smaller than prayer text; they use body size and are
-// distinguished by weight/style only.
+// H4 and deeper may be smaller than prayer text.  H4 sits a full
+// heading-scale step below H3 (so the H3 -> H4 drop is not much larger than
+// H2 -> H3); H5 and H6 use body size and are distinguished by weight/style.
 //
 // Shofar registers its bold face with an expanded stretch (112.5%), and
 // Typst matches stretch before weight, so "bold" alone silently selects the
@@ -148,7 +206,7 @@ $endif$
 )).height
 
 #let heading-size(level) = {
-  if level >= 4 { return $body-size$ }
+  if level >= 5 { return $body-size$ }
   let hebrew = _ink("$hebrew-font$", "ה")
   let latin  = _ink("$latin-font$", "x")
   // Make the smallest heading glyph match the largest prayer glyph.  The
@@ -156,6 +214,7 @@ $endif$
   let prayer-ink = calc.max(hebrew * (prayer-hebrew-size / 100pt),
                             latin  * (prayer-size / 100pt))
   let h3 = 100pt * (prayer-ink / calc.min(hebrew, latin))
+  if level == 4 { return h3 / $heading-scale$ }
   h3 * calc.pow($heading-scale$, (3 - level) / 2)
 }
 
@@ -164,33 +223,39 @@ $endif$
 
 #show heading.where(level: 1): it => context block(above: heading-above(1), below: heading-below(1))[
   #set text(size: heading-size(1), ..heading-text)
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 2): it => context block(above: heading-above(2), below: heading-below(2))[
   #set text(size: heading-size(2), ..heading-text)
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 3): it => context block(above: heading-above(3), below: heading-below(3))[
   #set text(size: heading-size(3), ..heading-text)
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
-#show heading.where(level: 4): it => block(above: heading-above(4), below: heading-below(4))[
+#show heading.where(level: 4): it => context block(above: heading-above(4), below: heading-below(4))[
   #set text(size: heading-size(4), ..heading-text)
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 5): it => block(above: heading-above(5), below: heading-below(5))[
   #set text(size: heading-size(5), weight: "semibold", style: "italic")
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
 #show heading.where(level: 6): it => block(above: heading-above(6), below: heading-below(6))[
   #set text(size: heading-size(6), weight: "semibold", style: "italic")
-  #set par(leading: 0em)
-  #it.body
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  #keep-hebrew(it.body)
 ]
 
 // ── Lists ─────────────────────────────────────────────────────────────────────
@@ -220,6 +285,18 @@ $endif$
 // Justification opens wide gaps in narrow cells, so turn it off.
 #show table: set align(start)
 #show table: set par(justify: false)
+// Keep the Hebrew words of a phrase in a cell on one line by joining them with
+// no-break spaces.  Not the box used for titles ("Hebrew in titles"): colour,
+// bold or a footnote mark on part of a phrase splits the box, and the parts
+// then print in the wrong order.  A phrase wider than its column overflows.
+#let hebrew-run = regex("\\p{Hebrew}+(?:[,.;:]? +\\p{Hebrew}+)+")
+#show table: it => {
+  show hebrew-run: run => {
+    show " ": sym.space.nobreak
+    run
+  }
+  it
+}
 // Pandoc wraps tables in a figure, which will not split across pages by
 // default; long tables then overflow the page and overprint the next rows.
 #show figure.where(kind: table): set block(breakable: true)
@@ -273,6 +350,23 @@ $endif$
     it
   }
 }
+
+// ── Notes ────────────────────────────────────────────────────────────────────
+// Used by scripts/typst_filter.py; `notes.style` in project.yaml picks one.
+// Both link to a location rather than a label, so the cross-reference rule
+// above does not append a page number.
+
+// Footnotes: the number of an earlier footnote, for "See note N".
+#let note-number(target) = context {
+  link(locate(target), numbering("1", ..counter(footnote).at(target)))
+}
+
+// Endnotes: the superscript marker in the text, linking to the note.
+#let endnote-ref(target, n) = context super(link(locate(target), str(n)))
+// A note on a heading is left out of the table of contents, which repeats
+// the heading (the TOC handler in the filter sets this state).
+#let in-outline = state("in-outline", false)
+#let heading-note(body) = context if not in-outline.get() { body }
 
 // ── Body ──────────────────────────────────────────────────────────────────────
 

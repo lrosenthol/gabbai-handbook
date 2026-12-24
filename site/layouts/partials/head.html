@@ -1,0 +1,20 @@
+{{- $pub := site.Data.project.publication -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ $pub.title }}{{ else }}{{ .Title }} · {{ $pub.title }}{{ end }}</title>
+<meta name="description" content="{{ .Description | default $pub.subtitle }}">
+<meta name="author" content="{{ $pub.author }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ $pub.title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:description" content="{{ .Description | default $pub.subtitle }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+{{- with resources.Get "images/pages/cover.png" }}
+{{- $og := .Resize "600x png" }}
+<meta property="og:image" content="{{ $og.Permalink }}">
+<link rel="icon" type="image/png" href="{{ (.Fill "64x64 png Top").RelPermalink }}">
+{{- end }}
+{{ partial "fonts.html" . }}
+{{- $bootstrap := resources.Get "css/bootstrap.min.css" }}
+{{- $main := resources.Get "scss/main.scss" | css.Sass }}
+{{- $css := slice $bootstrap $main | resources.Concat "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

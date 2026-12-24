@@ -1,4 +1,4 @@
-.PHONY: all draft clean watch deps check FORCE
+.PHONY: all draft clean watch deps check lint previews site site-serve FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -9,7 +9,7 @@ space      := $(subst ,, )
 OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
 # Source dependencies
-MD_FILES   := $(shell find content -name '*.md')
+MD_FILES   := $(shell find content notes -name '*.md')
 TYP_FILES  := $(wildcard templates/*.typ)
 IMAGES     := $(wildcard images/*)
 FONTS      := $(wildcard fonts/*)
@@ -34,7 +34,7 @@ endif
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: $(OUTPUT_TGT)
+all: lint $(OUTPUT_TGT)
 
 draft:
 	$(MAKE) all DRAFT=1
@@ -44,6 +44,24 @@ $(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/bu
 	@echo "$(STATE_TEXT)" > $(STATE)
 
 FORCE:
+
+# ── Website ──────────────────────────────────────────────────────────────────
+# The book's website (site/, built with Hugo) shows images of pages of the
+# book, rendered from the current build; see site/previews.yaml.
+
+HUGO       := hugo
+
+# Images of the pages listed in site/previews.yaml → build/previews/
+previews: all
+	$(PYTHON) scripts/page_previews.py
+
+# Build the website into build/site/
+site: previews
+	$(HUGO) --source site --minify
+
+# Serve the website locally with live reload (http://localhost:1313/)
+site-serve: previews
+	$(HUGO) server --source site
 
 # ── Utility targets ───────────────────────────────────────────────────────────
 
@@ -56,8 +74,15 @@ check:
 	@echo "Checking dependencies..."
 	@command -v pandoc  >/dev/null 2>&1 && echo "  pandoc:  OK ($(shell pandoc --version | head -1))" || echo "  pandoc:  MISSING — install from https://pandoc.org/"
 	@command -v typst   >/dev/null 2>&1 && echo "  typst:   OK ($(shell typst --version))"            || echo "  typst:   MISSING — install from https://typst.app/"
+	@command -v $(HUGO) >/dev/null 2>&1 && echo "  hugo:    OK ($(shell $(HUGO) version 2>/dev/null | cut -d' ' -f2))" || echo "  hugo:    MISSING (website only) — install from https://gohugo.io/"
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
+
+# Content checks: maqaf, divine name and style-sheet spellings (run before `make all`)
+lint:
+	$(PYTHON) scripts/check_maqaf.py content notes
+	$(PYTHON) scripts/check_divine_name.py
+	$(PYTHON) scripts/check_style.py
 
 # Install Python dependencies
 deps:
@@ -68,9 +93,9 @@ watch:
 	@echo "Watching for changes (Ctrl-C to stop)..."
 	@$(MAKE) all
 	@if command -v fswatch >/dev/null 2>&1; then \
-		fswatch -o content/ templates/ images/ fonts/ $(PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
+		fswatch -o content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
 	elif command -v inotifywait >/dev/null 2>&1; then \
-		while inotifywait -qre modify content/ templates/ images/ fonts/ $(PROJECT) scripts/; do $(MAKE) all; done; \
+		while inotifywait -qre modify content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/; do $(MAKE) all; done; \
 	else \
 		echo "Install fswatch (macOS: brew install fswatch) or inotify-tools (Linux) for watch support."; \
 	fi
