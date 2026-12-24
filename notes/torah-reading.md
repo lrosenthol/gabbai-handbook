@@ -248,11 +248,11 @@
 
 [^trsd3]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:1–3.  The *Mishnah Berurah* adds that where the authorities dispute whether something is a defect, one may be lenient and not take out another scroll.
 
-[^trsd4]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:26; *Kitzur Shulchan Aruch* 24:1 (but a missing *yod* that belongs to the root of the word is a definite mistake).
+[^trsd4]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:26; *Kitzur Shulchan Aruch* 24:1 (which gives the example of the root *yod*).
 
-[^trsd5]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:3.
+[^trsd5]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:3, which puts the test a little differently: whether the letters were joined while being written or afterwards.
 
-[^trsd6]: *Shulchan Aruch* and Rema, *Orach Chayyim* 32:16 (on tefillin); *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:4–5.
+[^trsd6]: *Shulchan Aruch* and Rema, *Orach Chayyim* 32:16 (on tefillin); *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:4–6.
 
 [^trsd7]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13–15.
 
@@ -266,7 +266,7 @@
 
 [^trsd12]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:23.
 
-[^trsd13]: *Mishnah Berurah* 143:14 and 143:23.  The *Kitzur Shulchan Aruch* 78:8 would take out another scroll if the defect is found before the maftir's opening blessing.
+[^trsd13]: *Mishnah Berurah* 143:14 and 143:23.  The *Kitzur Shulchan Aruch* 78:8 would take out another scroll if the defect is found before the maftir's opening blessing.  The haftarah keeps its blessings (*Kitzur Shulchan Aruch* 79:10).
 
 [^trsd14]: *Mishnah Berurah* 143:23; *Kitzur Shulchan Aruch* 78:8.
 
@@ -284,10 +284,26 @@
 
 [^trsd21]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:30–32; *Kitzur Shulchan Aruch* 24:10 (but not at Mincha on Shabbat).  The *Biur Halacha* 143:4 cites authorities who question this leniency, but would not object to those who rely on it.
 
-[^trsd22]: *Kaf HaChaim* 143:32–33 and 143:35 (but where it is doubtful whether letters touch, another scroll is not taken out).
+[^trsd22]: *Kaf HaChaim*, *Orach Chayyim* 143:32–33 and 143:35 (but where it is doubtful whether letters touch, another scroll is not taken out).
 
-[^trsd23]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Kaf HaChaim* 143:19–21.
+[^trsd23]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Kaf HaChaim*, *Orach Chayyim* 143:19–21.
 
-[^trsd24]: *Kaf HaChaim* 143:22 (the custom of Jerusalem, which he recommends everywhere; some places followed the *Knesset HaGedolah*, who does not take out another scroll once three verses have been read).
+[^trsd24]: *Kaf HaChaim*, *Orach Chayyim* 143:22–23 (the custom of Jerusalem, which he recommends everywhere; some places followed the *Knesset HaGedolah*, who does not take out another scroll once three verses have been read).
 
-[^trsd25]: *Kaf HaChaim* 143:18 and 143:43–44.
+[^trsd25]: *Kaf HaChaim*, *Orach Chayyim* 143:18 and 143:43–44.
+
+[^trsd26]: *Kitzur Shulchan Aruch* 24:8.
+
+[^trsd27]: *Kaf HaChaim*, *Orach Chayyim* 143:22 and 143:25.
+
+[^trsd28]: *Kaf HaChaim*, *Orach Chayyim* 143:33.  The *Mishnah Berurah* 143:25 is lenient.
+
+[^trsd29]: *Mishnah Berurah* 143:25 and 32:128; *Kitzur Shulchan Aruch* 24:4.
+
+[^trsd30]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:11.
+
+[^trsd31]: *Kitzur Shulchan Aruch* 24:12.
+
+[^trsd32]: *Mishnah Berurah* 143:27.
+
+[^trsd33]: *Shulchan Aruch*, *Yoreh De'ah* 279:3.
