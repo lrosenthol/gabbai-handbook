@@ -174,6 +174,8 @@
 
 [^tr28]: *Shulchan Aruch*, *Orach Chayyim* 134:2 (the *mechaber* prescribes hagbah before the reading, the Sephardic practice); Rema ad loc. (records the Ashkenazic practice of hagbah after the reading); *Mishnah Berurah* 134:8.
 
+[^tr28a]: *Sha'arei Ephraim* 10:18 (the custom is to say the *Mi Shebeirach* for the magbi'ah and the golel before hagbah).
+
 [^tr29]: *Shulchan Aruch*, *Orach Chayyim* 134:2; *Mishnah Berurah* 134:8 (opening up to three columns, depending on the lifter's strength).
 
 [^tr29a]: *Sha'arei Ephraim* 10:17 (the magbi'ah should set both edges of the opening at seams, so that if anything tears, it is the stitching; though people are less particular now that the parchment is not pulled hard, one should still be strict when opening it on the table).  *Shulchan Aruch*, *Orach Chayyim* 147:3, and *Aruch HaShulchan*, *Orach Chayyim* 147:13, say the like of rolling the scroll closed.
