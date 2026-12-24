@@ -23,10 +23,30 @@ Each topic is covered in one place.  Where a practical section depends on a law,
 
 In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where only a few words change, the other wording follows them in brackets, labelled with the day and in that day's colour, for example (בעשי״ת: …) in the Kaddishim; say it instead of the words just before it on that day.  The labels use the usual siddur abbreviations, often with a prefix such as בְּ ("on") or וְ ("and"): יו״ט for Yom Tov, חוה״מ for Chol HaMoed, ר״ה for Rosh Hashanah, יו״כ for Yom Kippur and עשי״ת for the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
 
-The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite: its author, when it was written and why it matters to the gabbai.
+The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite, and the others consulted in writing this one: the author, when it was written and why it matters to the gabbai.
 
 ## Customs Followed
 
 Unless a section says otherwise, the book follows Ashkenazic custom, and the prayer texts follow *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז).  Where Chabad or Sephardic practice differs, a note in a box marked *Chabad* or *Sephardic* explains the difference.  Where the Chabad wording of a prayer differs by only a few words, those words are printed inline in brackets, labelled חב״ד and in the blue of the Chabad boxes.  Where the book and the congregation's established custom disagree, follow the congregation and ask its rabbi.
 
 A gabbai who knows the halacha and the custom of his congregation can do his job with confidence.
+
+## Thanks To
+
+<!-- Editors: replace each [bracketed] placeholder below with the names. -->
+
+This handbook is better for the people who read it before it went to print.  My thanks to [names of reviewers], who read the drafts, caught my mistakes and suggested many improvements.  Any errors that remain are my own.
+
+Above all, my thanks to my *b'sheret* (באַשערט), [name], for her patience and encouragement while this book was being written.
+
+Much of the research for this book was done with the help of websites that make the texts and customs of our tradition freely available:
+
+- [Sefaria](https://www.sefaria.org/), for the Talmud, the codes and their commentaries, and for the siddurim from which many of the prayer texts and translations are taken.
+- [Chabad.org](https://www.chabad.org/), for its Knowledge Base on Jewish practice and for the English text of *Sefer HaMinhagim*.
+- [OpenSiddur](https://opensiddur.org/), for its freely licensed siddur texts and translations.
+- [Hebrew Wikisource](https://he.wikisource.org/), for the opening line of the prayer for captives and for vocalized siddur texts used to check the *Mi Shebeirach* prayers.
+- [eGabbai](https://www.egabbai.com/), for its *Mi Shebeirach* cards, consulted on the occasions for which the prayer is said.
+- [Chabadpedia](https://chabadpedia.com/), for Chabad customs and the sources behind them.
+- [Shulchan Aruch HaRav](https://shulchanaruchharav.com/), Rabbi Yaakov Goldstein's English summaries of the halacha according to the Alter Rebbe.
+
+The notes cite the books themselves rather than these websites, and the [Bibliography](#bibliography) describes each book and the others consulted, but this handbook could not have been written without the websites.
