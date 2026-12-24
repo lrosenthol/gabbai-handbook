@@ -431,7 +431,7 @@ The gabbai usually calls both people together, so the golel is already at the bi
 יַעַמְדוּ הַמַּגְבִּיהַ וְהַגּוֹלֵל
 :::
 
-If the congregation recites a *Mi Shebeirach* for them, see *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
+If the congregation recites a *Mi Shebeirach* for them, the custom is to say it before the scroll is lifted.[^tr28a]  The text is under *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
 
 When more than one scroll is read, each scroll has its own magbi'ah and golel (see [When More Than One Torah Is Read](#multiple-scrolls)).  When calling hagbah and gelilah on such a day, some gabbaim name which scroll it is so there is no confusion.  
 
