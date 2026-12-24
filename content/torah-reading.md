@@ -473,16 +473,23 @@ The magbi'ah opens the scroll about three columns wide (more if he can lift it s
 וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
-Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
+Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.  With a large, heavy scroll, or if he is not strong, the magbi'ah may rest the heavy side against his shoulder; this is no disrespect to the mitzvah.  The scroll should not be rolled toward the middle just to balance it, which keeps the congregation waiting, unless it is hard to lift any other way.[^tr30c]
 
-The magbi'ah then sits down holding the scroll, and the golel rolls it closed.
+Before the lifting, the gabbai should go over the technique with the magbi'ah, especially if he is new to it.  The way of getting the scroll off the table given here (steps 2–4) is practical advice, not halacha.  In the usual Ashkenazic order, the magbi'ah:
+
+1. While the scroll is still on the table, opens it about three columns wide (more if he can lift it safely), rolling it to a nearby seam between two sheets of parchment if need be.  There should be a seam at each edge of the opening if possible, or else one showing near the centre, so that any strain falls on the stitching.[^tr29a]
+2. Takes one lower handle in each hand, without touching the parchment with his bare hands,[^tr29b] and slides the scroll toward himself until about half of it is off the table.
+3. Bends his knees and presses down on the lower handles, using the edge of the table as a lever, until the scroll stands upright.
+4. Straightens his legs and lifts, keeping the parchment taut but not pulled hard.
+5. Keeping the writing toward himself, turns slowly so that everyone can see it, as described above.[^tr29c]
+6. Sits down with the scroll upright, holding it by the handles and not resting it on his knees,[^tr29d] and the golel rolls it closed.
 
 NOTE: The gabbai should have the chair ready behind the magbi'ah while he is lifting.  
 
 ::: note-chabad
 Hagbah is done after the reading, as in Ashkenazic communities, but the scroll is lifted twice: first open and then closed, so that the honour is done according to every opinion.  The magbi'ah:
 
-1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it.
+1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it (not half, as in the general steps above).
 2. Presses down and lifts, opening it a little more in the air so that three columns show.
 3. Without moving his feet, turns the scroll to the right, to the left, and to the right again.
 4. Puts the scroll back down on the bimah and closes it.  He does **not** sit down while the scroll is still open.
@@ -493,9 +500,13 @@ The congregation does not point at the scroll with a finger.  Following the Ariz
 The Rebbe insisted on putting the scroll back on the bimah between hagbah and gelilah.[^tr30b]  Because this order leaves the scroll open at the edge of the bimah, give it only to someone strong and experienced (see above).  The usual Ashkenazic order, sitting with the open scroll, remains correct for other communities; this box does not replace it.
 :::
 
-### Gelilah (גְּלִילָה)
+### Gelilah (גְּלִילָה) {#gelilah}
 
 The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*, יָד) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
+
+- **Where the gartel goes.**  Fasten it around the upper half of the scroll, as it stands upright in the magbi'ah's hands.
+- **How to fasten it.**  The writing faces the magbi'ah.  The golel starts on his own side, behind the writing, passes the gartel around the scroll, and finishes between the scroll and the magbi'ah.[^tr31a]  It is safest to pull towards the magbi'ah, not towards himself, so that the scroll does not slip out of the magbi'ah's hands.  Many are not particular about where to start, since today one person holds the scroll while another wraps it, and it is less likely to fall.[^tr31b]  It is better to wind the gartel around the scroll than to turn the scroll to wind it on.[^tr31d]
+- **On Shabbat and Yom Tov.**  Do not tie a knot with a bow over it (as on a shoelace) unless it will be undone the same day.  A bow with no knot under it is permitted.[^tr31c]  If the scroll will not be opened again that day, as after Mincha on Shabbat, the simplest way is to wind the gartel around several times and tuck in the end on the writing side, facing the magbi'ah, with no knot at all.
 
 NOTE: Today one person lifts and another rolls, so the magbi'ah is considered the main golel.[^tr33]  This is one reason many communities treat hagbah as the more important of the two honours.
 
@@ -563,10 +574,40 @@ Sephardic congregations also take all the scrolls out together.[^tr37a]  The ord
 
 The gabbai must follow the reading carefully in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error (*ta'ut me'akevet*, טָעוּת מְעַכֶּבֶת) occurs.[^tr42]
 
-An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]
+An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]  A word left out is always corrected, even if the meaning is unchanged.[^tr43b]  A stricter view, reported in the name of R. Chaim Soloveitchik, has the reader repeat even for a slight error in cantillation, but the accepted practice is to go back only when the meaning changes.[^tr43a]
 
 ::: note-sephardic
 The *Shulchan Aruch* itself sends the reader back even for an error in a single letter's *dikduk* (דִּקְדּוּק, grammatical detail); the leniency above is the Rema's.  Follow the established custom of the congregation.[^tr44]
+:::
+
+### Where the Reader Resumes {#where-the-reader-resumes}
+
+The reader stops as soon as he realises that he has made a significant error, and reads the words again correctly.  There are three opinions on where he begins again when the error is in the middle of a verse:
+
+- from the beginning of the verse;
+- from the word he misread; or
+- from the beginning of the phrase that contains the error.
+
+The common practice is the third: he goes back to the beginning of the phrase and reads on from there.[^tr45a]
+
+If the error is noticed after the verse has been finished but before the oleh says the closing blessing, the reader goes back to the place of the error and reads on in order.[^tr45g]  If it is noticed only after the closing blessing, the next oleh begins from the verse with the error.[^tr45b]  If a misread word is noticed only after the whole reading is finished, the scroll is not taken out again for new blessings; ask the rabbi what else to do.[^tr45c]  A word or verse that was left out is different: on Shabbat morning it must be read even after the scroll has been returned, so ask the rabbi at once.[^tr45h]
+
+### When the Divine Name Has Been Read {#error-after-divine-name}
+
+The same applies when the reader has already said the divine name in that verse: he stops at once and goes back to the beginning of the phrase.[^tr45d]  In many congregations the reader finishes the verse first and then repeats it.[^tr45e]  Follow the custom of the congregation, and ask the rabbi if there is none.  Even where that is the custom, he does not finish the verse first if the part not yet read has the divine name again: he stops where he is, corrects the error and reads on.[^tr45i]
+
+### Doubtful Readings {#doubtful-readings}
+
+In a few places there are two traditions of how a word is read.  The common practice is to read the phrase both ways, one after the other, without necessarily repeating the whole verse.[^tr45f]  The gabbai should expect this and not correct the reader for it.
+
+| Verse             | Printed text                                 | Also read                                  |
+|-------------------|----------------------------------------------|--------------------------------------------|
+| Deuteronomy 25:19 | זֵכֶר עֲמָלֵק (*zeicher Amalek*)             | זֶכֶר עֲמָלֵק (*zecher Amalek*)            |
+| Esther 8:11       | וְלַהֲרֹג וּלְאַבֵּד (*ve-laharog u-le'abed*) | לַהֲרֹג וּלְאַבֵּד (*laharog u-le'abed*)   |
+| Esther 9:2        | לֹא־עָמַד לִפְנֵיהֶם (*lo amad lifneihem*)   | לֹא־עָמַד בִּפְנֵיהֶם (*lo amad bifneihem*) |
+
+::: note-chabad
+The columns above do not show the order of reading.  The Chabad custom in both verses of Esther is to read the words under "Also read" first: *laharog u-le'abed* (8:11) and *lo amad bifneihem* (9:2).[^tr45j]
 :::
 
 ## A Defect Found in the Scroll {#scroll-defect}

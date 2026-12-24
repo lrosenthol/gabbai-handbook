@@ -6,7 +6,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 
 ::: keep-widths
 | Term | Hebrew | Meaning |
-| ----------------- | ---------------- | --------------------------------------- |
+| ----------------- | ------------------- | --------------------------------------- |
 | *acharon* | אַחֲרוֹן | "Last": the last aliyah before maftir when aliyot are added; see [The *Acharon*](#acharon).  In the Bibliography, a later halachic authority. |
 | *aggadah* | אַגָּדָה | The non-legal teachings of the Sages. |
 | *Aleinu* | עָלֵינוּ | Prayer said near the end of each service. |
@@ -59,7 +59,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
-| *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll, or one worn for prayer. |
+| *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll (see [Gelilah](#gelilah)), or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
 | *ger* | גֵּר | A convert. |
 | *get* | גֵּט | A bill of divorce. |
