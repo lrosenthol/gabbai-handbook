@@ -176,6 +176,10 @@
 
 [^tr29]: *Shulchan Aruch*, *Orach Chayyim* 134:2; *Mishnah Berurah* 134:8 (opening up to three columns, depending on the lifter's strength).
 
+[^tr29a]: *Shulchan Aruch*, *Orach Chayyim* 147:3, says this of the one who rolls the scroll: he sets it at the seam, so that if it tears, it tears there.  The Rema (147:4) calls the one who lifts the main golel, so the same care is fitting when the scroll is opened for lifting.
+
+<!-- Editors: no source has been found for the lifting method itself (sliding the scroll half off the table, bending the knees, using the handles as a lever); the text calls it practical advice.  FUTURE: check Sha'arei Ephraim ch. 10 for the technique, and 10:17, which is reported to say that people had become lax about the seam; add it to note tr29a if confirmed.  See issue 178. -->
+
 [^tr30]: *Mishnah Berurah* 147:7, citing *Sha'arei Ephraim*.
 
 [^tr30a]: Custom of the Arizal, as recorded in *Sefer HaMinhagim* (Chabad); sources as in the following note.
