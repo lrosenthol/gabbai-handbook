@@ -70,8 +70,10 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Hallel* | הַלֵּל | Psalms 113–118, said on festivals, Chanukah and Rosh Chodesh. |
 | *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
 | *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners; see [Kaddishim](#kaddishim). |
+| *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
 | *keriat ha-Torah* | קְרִיאַת הַתּוֹרָה | The public reading of the Torah. |
 | *Keriat Shema* | קְרִיאַת שְׁמַע | The recitation of the Shema. |
+| *ketiv* | כְּתִיב | The way a word is written in the scroll, where this differs from the way it is read (*keri*). |
 | *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
 | *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
 | *Korbanot* | קָרְבָּנוֹת | The passages about the offerings, said early in the morning service. |
@@ -101,7 +103,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *nusach* | נוּסָח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז) or *Nusach Sefard* (נוּסַח סְפָרַד). |
 | *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
-| *pasul* | פָּסוּל | Unfit for use. |
+| *pasul* | פָּסוּל | Unfit for use; for a Torah scroll, see [A Defect Found in the Scroll](#scroll-defect). |
 | *Pesach* | פֶּסַח | Passover, the festival of the Exodus from Egypt. |
 | *Pesukei de-Zimra* | פְּסוּקֵי דְזִמְרָה | The psalms and verses of praise that open the morning service. |
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
@@ -135,6 +137,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *siddur* | סִדּוּר | The prayer book. |
 | *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
 | *siyum* | סִיּוּם | A celebration on completing the study of a tractate or other work. |
+| *sofer* | סוֹפֵר | A scribe, who writes and corrects Torah scrolls, tefillin and mezuzot. |
 | *Sukkot* | סֻכּוֹת | The Feast of Booths. |
 | *Ta'anit Esther* | תַּעֲנִית אֶסְתֵּר | The Fast of Esther, kept on the day before Purim, or on the Thursday before when Purim falls on Sunday. |
 | *Tachanun* | תַּחֲנוּן | Prayers of supplication said on ordinary weekdays. |

@@ -241,3 +241,53 @@
 [^tr43]: Rema, *Orach Chayyim* 142:1 (the reader is sent back only for a change that alters the meaning; for an error in cantillation or vowels he is not sent back, but is rebuked); *Mishnah Berurah* 142:4 (a vowel or cantillation error that does change the meaning is corrected).
 
 [^tr44]: *Shulchan Aruch*, *Orach Chayyim* 142:1.
+
+[^trsd1]: *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said over it, even in a village that has no kosher scroll); *Mishnah Berurah* 143:11 and 143:29 (it is not taken out even for the day's obligatory reading).  The Rema (143:4) cites an opinion that allows it, with blessings, in an extenuating circumstance.
+
+[^trsd2]: *Shulchan Aruch*, *Yoreh De'ah* 279:1.
+
+[^trsd3]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:1–3.  The *Mishnah Berurah* adds that where the authorities dispute whether something is a defect, one may be lenient and not take out another scroll.
+
+[^trsd4]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:26; *Kitzur Shulchan Aruch* 24:1 (but a missing *yod* that belongs to the root of the word is a definite mistake).
+
+[^trsd5]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:3.
+
+[^trsd6]: *Shulchan Aruch* and Rema, *Orach Chayyim* 32:16 (on tefillin); *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:4–5.
+
+[^trsd7]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13–15.
+
+[^trsd8]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:15–16; *Kitzur Shulchan Aruch* 24:7.
+
+[^trsd9]: *Mishnah Berurah* 143:29; *Kitzur Shulchan Aruch* 24:9.
+
+[^trsd10]: *Mishnah Berurah* 143:20; *Kitzur Shulchan Aruch* 24:8.
+
+[^trsd11]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:18–19 and 143:22; *Kitzur Shulchan Aruch* 24:8 (if fewer than three verses remain in the portion, he starts a little further back).
+
+[^trsd12]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:23.
+
+[^trsd13]: *Mishnah Berurah* 143:14 and 143:23.  The *Kitzur Shulchan Aruch* 78:8 would take out another scroll if the defect is found before the maftir's opening blessing.
+
+[^trsd14]: *Mishnah Berurah* 143:23; *Kitzur Shulchan Aruch* 78:8.
+
+[^trsd15]: *Mishnah Berurah* 143:13 and 143:22.
+
+[^trsd16]: *Shulchan Aruch* and Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13 and 143:23; *Biur Halacha* 143:4.  The third view is that of the *Mordechai*, which the *Magen Avraham* favours.  The *Kitzur Shulchan Aruch* 24:8 follows the *Shulchan Aruch* where there is no fixed custom.
+
+[^trsd17]: *Mishnah Berurah* 143:23, citing the *Magen Avraham* for the first view.
+
+[^trsd18]: *Mishnah Berurah* 143:23.
+
+[^trsd19]: The first two views are in *Mishnah Berurah* 143:29; the third is that of the *Kitzur Shulchan Aruch* 24:9.
+
+[^trsd20]: *Mishnah Berurah* 143:29; *Kitzur Shulchan Aruch* 79:10.
+
+[^trsd21]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:30–32; *Kitzur Shulchan Aruch* 24:10 (but not at Mincha on Shabbat).  The *Biur Halacha* 143:4 cites authorities who question this leniency, but would not object to those who rely on it.
+
+[^trsd22]: *Kaf HaChaim* 143:32–33 and 143:35 (but where it is doubtful whether letters touch, another scroll is not taken out).
+
+[^trsd23]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Kaf HaChaim* 143:19–21.
+
+[^trsd24]: *Kaf HaChaim* 143:22 (the custom of Jerusalem, which he recommends everywhere; some places followed the *Knesset HaGedolah*, who does not take out another scroll once three verses have been read).
+
+[^trsd25]: *Kaf HaChaim* 143:18 and 143:43–44.
