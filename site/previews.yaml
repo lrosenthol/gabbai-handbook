@@ -12,12 +12,12 @@ pages:
     page: 1
   # Check these when chapters grow or move: the page numbers do not follow.
   - name: torah-reading
-    page: 6
+    page: 7
   - name: mi-shebeirach
-    page: 60
+    page: 61
   - name: kaddish
-    page: 76
+    page: 77
   - name: aliyot-laws
-    page: 89
+    page: 90
   - name: glossary
-    page: 111
+    page: 112
