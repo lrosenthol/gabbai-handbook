@@ -77,6 +77,8 @@ content:
     files:
       - aliyot.md
       - hagbah-gelilah.md
+      - {file: hagbah-gelilah/one.md, level: 3}
+      - {file: hagbah-gelilah/both.md, level: 3}
       - family.md
       - ill-one.md
       - {file: ill-one/male.md, level: 3}

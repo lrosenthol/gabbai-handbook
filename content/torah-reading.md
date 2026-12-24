@@ -431,7 +431,7 @@ The gabbai usually calls both people together, so the golel is already at the bi
 יַעַמְדוּ הַמַּגְבִּיהַ וְהַגּוֹלֵל
 :::
 
-If the congregation recites a *Mi Shebeirach* for them, see *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
+If the congregation recites a *Mi Shebeirach* for them, the custom is to say it before the scroll is lifted.[^tr28a]  The text is under *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
 
 When more than one scroll is read, each scroll has its own magbi'ah and golel (see [When More Than One Torah Is Read](#multiple-scrolls)).  When calling hagbah and gelilah on such a day, some gabbaim name which scroll it is so there is no confusion.  
 
@@ -594,7 +594,7 @@ If the error is noticed after the verse has been finished but before the oleh sa
 
 ### When the Divine Name Has Been Read {#error-after-divine-name}
 
-The same applies when the reader has already said the divine name in that verse: he stops at once and goes back to the beginning of the phrase.[^tr45d]  In many congregations the reader finishes the verse first and then repeats it.[^tr45e]  Follow the custom of the congregation, and ask the rabbi if there is none.  Even where that is the custom, he does not finish the verse first if the part not yet read has the divine name again: he stops where he is, corrects the error and reads on.[^tr45i]
+The same applies when the reader has already said the divine name in that verse: he stops at once and goes back to the beginning of the phrase.[^tr45d]  In many congregations the reader finishes the verse first and then repeats it.[^tr45e]  Follow the custom of the congregation, and ask the rabbi if there is none.  Even where that is the custom, he does not finish the verse first if the part not yet read has the divine name again: he stops where he is, goes back to the beginning of the verse and reads all of it again.[^tr45i]
 
 ### Doubtful Readings {#doubtful-readings}
 
