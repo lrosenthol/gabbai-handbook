@@ -563,8 +563,34 @@ Sephardic congregations also take all the scrolls out together.[^tr37a]  The ord
 
 The gabbai must follow the reading carefully in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error (*ta'ut me'akevet*, טָעוּת מְעַכֶּבֶת) occurs.[^tr42]
 
-An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]
+An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]  A stricter view, reported in the name of R. Chaim Soloveitchik, has the reader repeat even for a slight error in cantillation, but the accepted practice is to go back only when the meaning changes.[^tr43a]
 
 ::: note-sephardic
 The *Shulchan Aruch* itself sends the reader back even for an error in a single letter's *dikduk* (דִּקְדּוּק, grammatical detail); the leniency above is the Rema's.  Follow the established custom of the congregation.[^tr44]
 :::
+
+### Where the Reader Resumes {#where-the-reader-resumes}
+
+The reader stops as soon as he realises that he has made a significant error, and reads the words again correctly.  There are three opinions on where he begins again when the error is in the middle of a verse:
+
+- from the beginning of the verse;
+- from the word he misread; or
+- from the beginning of the phrase that contains the error.
+
+The common practice is the third: he goes back to the beginning of the phrase and reads on from there.[^tr45a]
+
+If the error is noticed only after the oleh has said the closing blessing, the next oleh begins from the verse with the error.[^tr45b]  If it is noticed only after the whole reading is finished, ask the rabbi, since authorities differ on whether to go back.[^tr45c]
+
+### When the Divine Name Has Been Read {#error-after-divine-name}
+
+The same applies when the reader has already said the divine name in that verse: he stops at once and goes back to the beginning of the phrase.[^tr45d]  Some readers finish the verse first and then repeat it.[^tr45e]  Follow the custom of the congregation, and ask the rabbi if there is none.
+
+### Doubtful Readings {#doubtful-readings}
+
+In a few places there are two traditions of how a word is read.  The common practice is to read the phrase both ways, one after the other, without necessarily repeating the whole verse.[^tr45f]  The gabbai should expect this and not correct the reader for it.
+
+| Verse             | One reading                                  | The other reading                          |
+|-------------------|----------------------------------------------|--------------------------------------------|
+| Deuteronomy 25:19 | זֵכֶר עֲמָלֵק (*zeicher Amalek*)             | זֶכֶר עֲמָלֵק (*zecher Amalek*)            |
+| Esther 8:11       | וְלַהֲרֹג וּלְאַבֵּד (*ve-laharog u-le'abed*) | לַהֲרֹג וּלְאַבֵּד (*laharog u-le'abed*)   |
+| Esther 9:2        | לֹא עָמַד לִפְנֵיהֶם (*lo amad lifneihem*)   | לֹא עָמַד בִּפְנֵיהֶם (*lo amad bifneihem*) |

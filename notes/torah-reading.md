@@ -240,4 +240,22 @@
 
 [^tr43]: Rema, *Orach Chayyim* 142:1 (the reader is sent back only for a change that alters the meaning; for an error in cantillation or vowels he is not sent back, but is rebuked); *Mishnah Berurah* 142:4 (a vowel or cantillation error that does change the meaning is corrected).
 
+[^tr43a]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 48, reporting R. Joseph B. Soloveitchik in the name of R. Chaim, who derived it from Rambam, *Hilchot Tefillah* 12:6.  The Rambam's own words are that the reader is sent back "even for the precise reading of one letter"; *Aruch HaShulchan*, *Orach Chayyim* 142:3, takes him to mean a change to the word itself, not an error in cantillation.
+
 [^tr44]: *Shulchan Aruch*, *Orach Chayyim* 142:1.
+
+[^tr45a]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 49, citing *Tosafot Anshei Shem* on Mishnah *Berachot* 2:3; he gives the third opinion as that of the Alter Rebbe (the Ba'al HaTanya) and as the one most commonly followed.  On an error in reading the *Shema*, however, *Shulchan Aruch HaRav*, *Orach Chayyim* 64:2, sends the reader back to the beginning of the verse.
+
+<!-- Editors: TO INVESTIGATE (issue 170): Tosafot Anshei Shem on Berachot 2:3 is not on Sefaria and has not been seen.  Check that it gives the three opinions and names the Alter Rebbe for the third, and how that fits Shulchan Aruch HaRav 64:2 (which refers to siman 142, where his text is lost).  The page and note numbers of R. Schachter's article are from issue 170; only its main text has been read, in an online copy, so check the notes against the printed siddur. -->
+
+[^tr45b]: *Mishnah Berurah* 142:2 (he reads from that verse to the end of the portion, and three more verses of the next).
+
+[^tr45c]: *Biur Halacha* 142:1, discussing *Chayyei Adam* 31:31 (who holds that the scroll is not taken out again with new blessings), and in doubt whether one goes back at all on a weekday or at Shabbat Mincha.
+
+[^tr45d]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, pp. E26–E27 and note 51.  *Chayyei Adam* 5:2 allows a reader who erred in the cantillation to read the words again without repeating the whole verse, although he says the divine name.
+
+[^tr45e]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26, who mentions the practice and rejects it.
+
+<!-- Editors: TO INVESTIGATE (issue 170): R. Schachter also cites Sha'arei Rachamim on Sha'arei Ephraim 3:18, which has not been seen; Sha'arei Ephraim 3:18 itself is about covering the head, and errors are in 3:16.  R. Yaakov Goldstein (shulchanaruchharav.com) cites Chayyei Adam 5:2, Chesed LaAlafim 215:10 and Sha'arei Rachamim 3:18 for repeating from the beginning of the verse once the divine name was said, and Tzitz Eliezer 12:40 for finishing the verse first.  Chayyei Adam 5:2 does not say this; the others have not been checked. -->
+
+[^tr45f]: *Mishnah Berurah* 685:18 (on *zecher Amalek*: it is proper to read both ways, to satisfy both opinions); *Hayom Yom*, 14 Adar II (the two phrases in Esther, each read both ways); R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 50 (all three, repeating only the phrase).
