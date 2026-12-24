@@ -473,16 +473,23 @@ The magbi'ah opens the scroll about three columns wide (more if he can lift it s
 וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
-Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
+Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.  With a large, heavy scroll, or if he is not strong, the magbi'ah may rest the heavy side against his shoulder; this is no disrespect to the mitzvah.  The scroll should not be rolled toward the middle just to balance it, which keeps the congregation waiting, unless it is hard to lift any other way.[^tr30c]
 
-The magbi'ah then sits down holding the scroll, and the golel rolls it closed.
+Before the lifting, the gabbai should go over the technique with the magbi'ah, especially if he is new to it.  The way of getting the scroll off the table given here (steps 2–4) is practical advice, not halacha.  In the usual Ashkenazic order, the magbi'ah:
+
+1. While the scroll is still on the table, opens it about three columns wide (more if he can lift it safely), rolling it to a nearby seam between two sheets of parchment if need be.  There should be a seam at each edge of the opening if possible, or else one showing near the centre, so that any strain falls on the stitching.[^tr29a]
+2. Takes one lower handle in each hand, without touching the parchment with his bare hands,[^tr29b] and slides the scroll toward himself until about half of it is off the table.
+3. Bends his knees and presses down on the lower handles, using the edge of the table as a lever, until the scroll stands upright.
+4. Straightens his legs and lifts, keeping the parchment taut but not pulled hard.
+5. Keeping the writing toward himself, turns slowly so that everyone can see it, as described above.[^tr29c]
+6. Sits down with the scroll upright, holding it by the handles and not resting it on his knees,[^tr29d] and the golel rolls it closed.
 
 NOTE: The gabbai should have the chair ready behind the magbi'ah while he is lifting.  
 
 ::: note-chabad
 Hagbah is done after the reading, as in Ashkenazic communities, but the scroll is lifted twice: first open and then closed, so that the honour is done according to every opinion.  The magbi'ah:
 
-1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it.
+1. Opens the scroll a little less than three columns.  He stands with his feet together and lowers the scroll over the front edge of the bimah until about a third of it extends beyond it (not half, as in the general steps above).
 2. Presses down and lifts, opening it a little more in the air so that three columns show.
 3. Without moving his feet, turns the scroll to the right, to the left, and to the right again.
 4. Puts the scroll back down on the bimah and closes it.  He does **not** sit down while the scroll is still open.
@@ -493,9 +500,13 @@ The congregation does not point at the scroll with a finger.  Following the Ariz
 The Rebbe insisted on putting the scroll back on the bimah between hagbah and gelilah.[^tr30b]  Because this order leaves the scroll open at the edge of the bimah, give it only to someone strong and experienced (see above).  The usual Ashkenazic order, sitting with the open scroll, remains correct for other communities; this box does not replace it.
 :::
 
-### Gelilah (גְּלִילָה)
+### Gelilah (גְּלִילָה) {#gelilah}
 
 The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*, יָד) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
+
+- **Where the gartel goes.**  Fasten it around the upper half of the scroll, as it stands upright in the magbi'ah's hands.
+- **How to fasten it.**  The writing faces the magbi'ah.  The golel starts on his own side, behind the writing, passes the gartel around the scroll, and finishes between the scroll and the magbi'ah.[^tr31a]  It is safest to pull towards the magbi'ah, not towards himself, so that the scroll does not slip out of the magbi'ah's hands.  Many are not particular about where to start, since today one person holds the scroll while another wraps it, and it is less likely to fall.[^tr31b]  It is better to wind the gartel around the scroll than to turn the scroll to wind it on.[^tr31d]
+- **On Shabbat and Yom Tov.**  Do not tie a knot with a bow over it (as on a shoelace) unless it will be undone the same day.  A bow with no knot under it is permitted.[^tr31c]  If the scroll will not be opened again that day, as after Mincha on Shabbat, the simplest way is to wind the gartel around several times and tuck in the end on the writing side, facing the magbi'ah, with no knot at all.
 
 NOTE: Today one person lifts and another rolls, so the magbi'ah is considered the main golel.[^tr33]  This is one reason many communities treat hagbah as the more important of the two honours.
 

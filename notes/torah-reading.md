@@ -176,7 +176,19 @@
 
 [^tr29]: *Shulchan Aruch*, *Orach Chayyim* 134:2; *Mishnah Berurah* 134:8 (opening up to three columns, depending on the lifter's strength).
 
+[^tr29a]: *Sha'arei Ephraim* 10:17 (the magbi'ah should set both edges of the opening at seams, so that if anything tears, it is the stitching; though people are less particular now that the parchment is not pulled hard, one should still be strict when opening it on the table).  *Shulchan Aruch*, *Orach Chayyim* 147:3, and *Aruch HaShulchan*, *Orach Chayyim* 147:13, say the like of rolling the scroll closed.
+
+[^tr29b]: *Sha'arei Ephraim* 10:15 (he may hold the handles without a cloth, though it is good to clean his hands first; he should not touch the parchment with bare hands).
+
+[^tr29c]: *Sha'arei Ephraim* 10:13, 10:16; *Aruch HaShulchan*, *Orach Chayyim* 134:3; *Mishnah Berurah* 147:16.
+
+[^tr29d]: *Sha'arei Ephraim* 10:18.
+
+<!-- Editors: no source has been found for sliding the scroll half off the table, bending the knees or levering it upright; the text calls these practical advice.  See issue 178. -->
+
 [^tr30]: *Mishnah Berurah* 147:7, citing *Sha'arei Ephraim*.
+
+[^tr30c]: *Sha'arei Ephraim* 10:14.
 
 [^tr30a]: Custom of the Arizal, as recorded in *Sefer HaMinhagim* (Chabad); sources as in the following note.
 
@@ -185,6 +197,21 @@
 <!-- Editors: volume and number of the 14 Sivan letter not yet identified. -->
 
 [^tr31]: *Shulchan Aruch*, *Orach Chayyim* 147:3.
+
+<!-- Editors (#174): points from R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", *Siddur Avodat HaLev*, p. E29, nn. 67-69, whose sources are not all confirmed.
+     - Bereishit side above the Devarim side: NOT PRINTED until a source is found.  The article gives *Sha'arei Ephraim* 10:17, which was checked and does not contain the point (it tells the magbi'ah to leave the scroll open at a seam); do not cite it for this.  Nothing in gate 10 relates Bereishit or Devarim to the rollers.  Check also what "above" means before printing.
+     - Gartel on the upper half of the scroll: printed without a citation; the article names no separate source.
+     - Pulling towards the magbi'ah: printed as advice.  Source still to be found: *Sha'arei Chayyim* 10:21.
+     - Shabbat, and winding the gartel round and tucking in the end: sources still to be found: *Sha'arei Rachamim* no. 18 and *Sha'arei Chayyim* no. 22, on *Sha'arei Ephraim* ch. 10.  (*Sha'arei Ephraim* 10:19 supports only where the end is tucked.)  The article forbids even a bow that will last more than 24 hours; the text follows *Mishnah Berurah* 317:29 instead (a bow alone is permitted, and a bow over a knot only if it will be undone the same day).  If these commentaries do forbid a bow alone, add that as a stricter view.
+     The two commentaries may be printed with *Sha'arei Ephraim* in HebrewBooks no. 34320 (unconfirmed: the scan has not been opened).  Add them to the bibliography when they are cited. -->
+
+[^tr31a]: *Shulchan Aruch* and Rema, *Orach Chayyim* 147:4, of the wrapper, applied here to the *gartel* (begin on the outside and fasten the end on the inside, so that the fastening is found there when the scroll is next opened; where one person lifts and another rolls, the writing faces the magbi'ah); *Sha'arei Ephraim* 10:19 (the end is tucked in facing the magbi'ah).
+
+[^tr31b]: *Mishnah Berurah* 147:17.
+
+[^tr31c]: *Shulchan Aruch* and Rema, *Orach Chayyim* 317:5; *Mishnah Berurah* 317:29 (a bow over a knot is permitted only when it is to be undone the same day; otherwise only a bow is made, or one bow over another); *Biur Halacha* 317:5 (a bow alone is permitted even if it is meant to last).
+
+[^tr31d]: *Shulchan Aruch*, *Orach Chayyim* 147:5; *Sha'arei Ephraim* 10:19 (both of the wrapper).
 
 [^tr32]: Talmud Bavli, *Megillah* 32a; see also *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
