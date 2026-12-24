@@ -27,6 +27,7 @@ preview:
   points:
     - "Prayer texts in large, vocalized Hebrew"
     - "Additions for Shabbat, Festivals and High Holidays marked in colour"
+    - "Clear steps for when something goes wrong: a mistake in the reading, a defect in the scroll, or no scroll at all"
     - "Chabad and Sephardic customs noted where they differ"
     - "Sources given in numbered notes"
   # Names from site/previews.yaml.  The first is shown large.
@@ -48,7 +49,7 @@ chapters:
   title: "What the book covers"
   items:
     - title: "Torah Reading"
-      content: "How many aliyot there are, calling each oleh, reading from more than one scroll, and correcting mistakes."
+      content: "How many aliyot there are, calling each oleh, *hagbah* and *gelilah* step by step, reading from more than one scroll, correcting mistakes, and what to do when the scroll has a defect or there is no scroll or reader."
     - title: "Torah and Haftarah Blessings"
       content: "The blessings before and after each reading including *Birkat HaGomel*."
     - title: "Mi Shebeirach"
