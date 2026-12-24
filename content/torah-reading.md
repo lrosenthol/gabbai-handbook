@@ -473,16 +473,16 @@ The magbi'ah opens the scroll about three columns wide (more if he can lift it s
 וְזֹאת הַתּוֹרָה אֲשֶׁר שָׂם מֹשֶׁה לִפְנֵי בְּנֵי יִשְׂרָאֵל עַל פִּי ה׳ בְּיַד מֹשֶׁה
 :::
 
-Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.
+Lifting a full, open scroll takes strength and practice.  The gabbai should only give hagbah to someone who can do it safely and is comfortable doing it.  The gabbai should not give hagbah to someone whose hands shake badly, or to someone elderly or weak who would have to sit down right away instead of holding the scroll up long enough for the congregation to see it.  Such a person should also decline the honour himself.[^tr30]  When the scroll is heavy or most of the parchment is wound on one side (for example, in Bereishit or late in Devarim), the gabbai should choose someone with experience.  With a large, heavy scroll, or if he is not strong, the magbi'ah may rest the heavy side against his shoulder; this is no disrespect to the mitzvah.  The scroll should not be rolled toward the middle just to balance it, which keeps the congregation waiting, unless it is hard to lift any other way.[^tr30c]
 
-Before the lifting, the gabbai should go over the technique with the magbi'ah, especially if he is new to it.  The method of lifting given here is practical advice, not halacha.  In the usual Ashkenazic order, the magbi'ah:
+Before the lifting, the gabbai should go over the technique with the magbi'ah, especially if he is new to it.  The way of getting the scroll off the table given here (steps 2–4) is practical advice, not halacha.  In the usual Ashkenazic order, the magbi'ah:
 
-1. Rolls the scroll to a nearby seam between two sheets of parchment and opens it about three columns wide, with the seam as near the centre as possible, so that the seam takes the strain.[^tr29a]
-2. Takes one lower handle in each hand and slides the scroll toward himself until about half of it is off the table.
-3. Bends his knees and presses down on the handles, using the edge of the table as a lever, until the scroll stands upright.
-4. Straightens his legs and lifts, keeping the parchment taut but not stretched.
-5. Turns so that everyone can see the writing, as described above.
-6. Sits down holding the scroll upright, and the golel rolls it closed.
+1. While the scroll is still on the table, opens it about three columns wide (more if he can lift it safely), rolling it to a nearby seam between two sheets of parchment if need be.  There should be a seam at each edge of the opening if possible, or else one showing near the centre, so that any strain falls on the stitching.[^tr29a]
+2. Takes one lower handle in each hand, without touching the parchment with his bare hands,[^tr29b] and slides the scroll toward himself until about half of it is off the table.
+3. Bends his knees and presses down on the lower handles, using the edge of the table as a lever, until the scroll stands upright.
+4. Straightens his legs and lifts, keeping the parchment taut but not pulled hard.
+5. Keeping the writing toward himself, turns slowly so that everyone can see it, as described above.[^tr29c]
+6. Sits down with the scroll upright, holding it by the handles and not resting it on his knees,[^tr29d] and the golel rolls it closed.
 
 NOTE: The gabbai should have the chair ready behind the magbi'ah while he is lifting.  
 
