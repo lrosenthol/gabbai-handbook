@@ -6,7 +6,7 @@ The maftir says one blessing before the haftarah and a set of blessings after it
 
 - **The first three blessings after the haftarah** (*Tzur kol ha-olamim* [צוּר כָּל הָעוֹלָמִים], *Rachem al Tziyon* [רַחֵם עַל צִיּוֹן] and *Samchenu* [שַׂמְּחֵנוּ]) are the same every time.
 - **The fourth blessing** (*Al ha-Torah*, עַל הַתּוֹרָה) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and one for Yom Kippur (יוֹם כִּפּוּר), and each of these has a Shabbat form.
-- **At fast-day Mincha, Tisha B'Av (תִּשְׁעָה בְּאָב; morning and Mincha) and Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
+- **At fast-day Mincha, Tisha B'Av (תִּשְׁעָה בְּאָב; morning and Mincha) and, for Ashkenazim, Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
 
 The congregation answers *Amen* (אָמֵן) after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
@@ -34,7 +34,7 @@ The colours used below are:
 | Rosh Hashanah on Shabbat                                 | Three blessings + Rosh Hashanah on Shabbat | *mekadesh ha-Shabbat ve-Yisrael ve-yom ha-zikaron* (מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַזִּכָּרוֹן) |
 | Yom Kippur (morning)                                     | Three blessings + Yom Kippur        | *mekadesh Yisrael ve-yom ha-Kippurim* (מְקַדֵּשׁ יִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים) |
 | Yom Kippur on Shabbat (morning)                          | Three blessings + Yom Kippur on Shabbat | *mekadesh ha-Shabbat ve-Yisrael ve-yom ha-Kippurim* (מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְיוֹם הַכִּפֻּרִים) |
-| Yom Kippur (Mincha)                                      | Three blessings only                | *Magen David* (מָגֵן דָּוִד) |
+| Yom Kippur (Mincha)                                      | Three blessings only (Ashkenazim)   | *Magen David* (מָגֵן דָּוִד) |
 | Public fast days (Mincha) and Tisha B'Av (morning haftarah and Mincha)     | Three blessings only | *Magen David* (מָגֵן דָּוִד) |
 :::
 
@@ -85,6 +85,10 @@ The Sephardic custom is not to read a haftarah at Mincha on an ordinary fast day
 ### Yom Kippur Mincha
 
 At Yom Kippur Mincha the haftarah is the Book of Jonah, with the blessing before and after.[^hb4]  The maftir says the **first three blessings** after the haftarah and stops at *Magen David*.  There is no fourth blessing.
+
+::: note-sephardic
+At Yom Kippur Mincha, Sephardim also say the fourth blessing (*Al ha-Torah*), as in the morning.[^hb10]
+:::
 
 ### Shabbat
 
