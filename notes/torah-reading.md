@@ -186,6 +186,19 @@
 
 [^tr31]: *Shulchan Aruch*, *Orach Chayyim* 147:3.
 
+<!-- Editors (#174): these sources still need to be located and checked; until then the text gives the points without a citation.  They are cited in R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", *Siddur Avodat HaLev*, p. E29, nn. 67-69.
+     - Bereishit side above the Devarim side: *Sha'arei Ephraim* 10:17.
+     - Gartel on the upper half of the scroll: the article names no separate source.
+     - Pulling towards the magbi'ah: *Sha'arei Chayyim* 10:21.
+     - Shabbat, and winding the gartel round and tucking in the end: *Sha'arei Rachamim* no. 18 and *Sha'arei Chayyim* no. 22, on *Sha'arei Ephraim* ch. 10.  The article forbids even a bow that will last more than 24 hours; the text follows *Mishnah Berurah* 317:29 instead (a bow alone is permitted, and a bow over a knot only if it will be undone the same day).  If these commentaries do forbid a bow alone, add that as a stricter view.
+     Both commentaries appear to be printed with *Sha'arei Ephraim* (HebrewBooks no. 34320); add them to the bibliography when they are cited. -->
+
+[^tr31a]: Rema, *Orach Chayyim* 147:4 (begin on the outside and fasten the end on the inside, so that the fastening is found there when the scroll is next opened; where one person lifts and another rolls, the writing faces the magbi'ah).  The Rema gives the order of wrapping for one person who does both.
+
+[^tr31b]: *Mishnah Berurah* 147:17.
+
+[^tr31c]: *Shulchan Aruch* and Rema, *Orach Chayyim* 317:5; *Mishnah Berurah* 317:29 (a bow over a knot is permitted only when it is to be undone the same day; otherwise only a bow is made, or one bow over another); *Biur Halacha* 317:5 (a bow alone is permitted even if it is meant to last).
+
 [^tr32]: Talmud Bavli, *Megillah* 32a; see also *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
 [^tr33]: Rema, *Orach Chayyim* 147:4.

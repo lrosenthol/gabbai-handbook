@@ -493,9 +493,14 @@ The congregation does not point at the scroll with a finger.  Following the Ariz
 The Rebbe insisted on putting the scroll back on the bimah between hagbah and gelilah.[^tr30b]  Because this order leaves the scroll open at the edge of the bimah, give it only to someone strong and experienced (see above).  The usual Ashkenazic order, sitting with the open scroll, remains correct for other communities; this box does not replace it.
 :::
 
-### Gelilah (גְּלִילָה)
+### Gelilah (גְּלִילָה) {#gelilah}
 
 The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*, יָד) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
+
+- **Which roller goes on top.**  The common practice is to rest the *Bereishit* side of the scroll above the *Devarim* side.
+- **Where the gartel goes.**  Fasten it around the upper half of the scroll, as it stands upright in the magbi'ah's hands.
+- **How to fasten it.**  The writing faces the magbi'ah.  The golel starts on his own side, behind the writing, passes the gartel around the scroll, and finishes between the scroll and the magbi'ah.[^tr31a]  He pulls towards the magbi'ah, not towards himself, so that the scroll does not slip out of the magbi'ah's hands.  Many are not particular about where to start, since today one person holds the scroll while another wraps it, and it is less likely to fall.[^tr31b]
+- **On Shabbat and Yom Tov.**  Do not tie a knot with a bow over it (as on a shoelace) unless it will be undone the same day.  A bow with no knot under it is permitted.[^tr31c]  If the scroll will not be opened again that day, as after Mincha on Shabbat, the simplest way is to wind the gartel around several times and tuck in the end, with no knot at all.
 
 NOTE: Today one person lifts and another rolls, so the magbi'ah is considered the main golel.[^tr33]  This is one reason many communities treat hagbah as the more important of the two honours.
 
