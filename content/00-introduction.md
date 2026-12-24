@@ -23,7 +23,7 @@ Each topic is covered in one place.  Where a practical section depends on a law,
 
 In the prayer texts, colour marks the words added on particular days: red for Shabbat, green for the festivals, purple for words that belong to both Shabbat and the festivals, and blue for the High Holidays and the Ten Days of Repentance.  Where only a few words change, the other wording follows them in brackets, labelled with the day and in that day's colour, for example (בעשי״ת: …) in the Kaddishim; say it instead of the words just before it on that day.  The labels use the usual siddur abbreviations, often with a prefix such as בְּ ("on") or וְ ("and"): יו״ט for Yom Tov, חוה״מ for Chol HaMoed, ר״ה for Rosh Hashanah, יו״כ for Yom Kippur and עשי״ת for the Ten Days of Repentance.  Where a name is to be inserted, the text gives a placeholder in brackets, such as [שֵׁם].
 
-The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite, and the others consulted in writing this one: the author, when it was written and why it matters to the gabbai.
+The sources for the laws and customs are given in numbered notes, listed at the end of each chapter.  The [Bibliography](#bibliography) at the end of the book describes every book the notes cite, as well as others consulted in writing this book.
 
 ## Customs Followed
 
@@ -33,13 +33,17 @@ A gabbai who knows the halacha and the custom of his congregation can do his job
 
 ## Thanks To
 
-<!-- Editors: replace each [bracketed] placeholder below with the names. -->
+### People
+This handbook is better for the people who read it before it went to print.  My thanks to my reviewers, who read the drafts, caught my mistakes and suggested many improvements.  Any errors that remain are my own.
 
-This handbook is better for the people who read it before it went to print.  My thanks to [names of reviewers], who read the drafts, caught my mistakes and suggested many improvements.  Any errors that remain are my own.
+- Rabbi Ian Silverman
+- Rabbi Shraga Sherman
 
-Above all, my thanks to my *b'sheret* (באַשערט), [name], for her patience and encouragement while this book was being written.
+Above all, my thanks to my *b'sheret* (באַשערט), Marla Rosenthol, for her patience and encouragement while this book was being written.
 
-Much of the research for this book was done with the help of websites that make the texts and customs of our tradition freely available:
+### Books
+
+The [Bibliography](#bibliography) describes every book, article and the others source material that was used in the research for this book. In addition, the a number of websites that make the texts and customs of our tradition available were invaluable:
 
 - [Sefaria](https://www.sefaria.org/), for the Talmud, the codes and their commentaries, and for the siddurim from which many of the prayer texts and translations are taken.
 - [Chabad.org](https://www.chabad.org/), for its Knowledge Base on Jewish practice and for the English text of *Sefer HaMinhagim*.
@@ -49,4 +53,3 @@ Much of the research for this book was done with the help of websites that make 
 - [Chabadpedia](https://chabadpedia.com/), for Chabad customs and the sources behind them.
 - [Shulchan Aruch HaRav](https://shulchanaruchharav.com/), Rabbi Yaakov Goldstein's English summaries of the halacha according to the Alter Rebbe.
 
-The notes cite the books themselves rather than these websites, and the [Bibliography](#bibliography) describes each book and the others consulted, but this handbook could not have been written without the websites.
