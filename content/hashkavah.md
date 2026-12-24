@@ -11,7 +11,7 @@ The Hashkavah is said by the *chazzan* or by the person leading the service, oft
 - **On Yom Tov and Yom Kippur.**  In some communities Hashkavot are said on the festivals, and on the night of Kol Nidre a Hashkavah is read for all the community's deceased members.  This is community custom with no written source cited here, so check with the rabbi.
 - **At a funeral and during the shivah**, outside the Torah service, in some communities.  This too is community custom, not a cited rule.
 
-In Sephardic and Edot HaMizrach communities the Hashkavah commonly follows a pledge (*neder*).  This is a communal custom with no written source cited here.  The oleh, or the family, promises a donation to the synagogue or to charity in memory of the deceased, and the chazzan mentions it before the Hashkavah.  As a practical suggestion (not a cited practice), the gabbai can record the pledge with the other pledges made at the Torah.
+In Sephardic and Edot HaMizrach communities the Hashkavah commonly follows a pledge (*neder*).  This is a communal custom with no written source cited here.  The pledge is not a condition, however: a Hashkavah should not be withheld even if no charity is pledged.[^hk3]  The oleh, or the family, promises a donation to the synagogue or to charity in memory of the deceased, and the chazzan mentions it before the Hashkavah.  As a practical suggestion (not a cited practice), the gabbai can record the pledge with the other pledges made at the Torah.
 
 Before the service, the gabbai should find out:
 
@@ -92,3 +92,4 @@ The Merciful One, to whom mercy belongs, by whose word the worlds were created, 
 
 [^hk1]: *Siddur Edot HaMizrach*, Fast Days and Mourning, Mourning, *Hashkavah le-ish* and *Hashkavah le-ishah*, on Sefaria: <https://www.sefaria.org/Siddur_Edot_HaMizrach%2C_Fast_Days_and_Mourning%2C_Mourning> (Torat Emet 357 edition, public domain; Shaliehsaboo edition, CC0).  The short forms follow the Torat Emet edition; the longer forms follow the Shaliehsaboo edition, with cantillation marks removed.  The Divine Name is printed as ה׳ throughout.  The English translations were made for this handbook.
 [^hk2]: *Yalkut Yosef*, *Aveilut* 32:3 (2004 edition, p. 536).  The source of the mother's-name practice is *Shabbat* 66b, where Abaye says incantations are intoned using the mother's name; that passage concerns healing, not the Hashkavah.
+[^hk3]: *Yalkut Yosef*, *Aveilut* 32:1 (2004 edition, p. 535).
