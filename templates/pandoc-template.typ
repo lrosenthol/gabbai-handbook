@@ -66,7 +66,8 @@ $endif$
 // Hebrew in the wrong order.  A bracket belongs to the phrase only with its
 // partner, so in "Hagbah (X)" both stay outside the box.  The box is set
 // right to left so that brackets and punctuation at its ends fall correctly.
-// Also used for the running header and the table of contents (see the filter).
+// Also used for the running header, the table of contents (see the filter) and
+// table cells.
 #let hebrew-gap = "[^\\p{Latin}\\p{Nd}()\\[\\]]"
 #let hebrew-words = "\\p{Hebrew}+(?:" + hebrew-gap + "+\\p{Hebrew}+)*"
 #let hebrew-item = (
@@ -285,6 +286,9 @@ $endif$
 // Justification opens wide gaps in narrow cells, so turn it off.
 #show table: set align(start)
 #show table: set par(justify: false)
+// Keep each Hebrew phrase in a cell on one line (see "Hebrew in titles"); only
+// a phrase wider than its column wraps.
+#show table: keep-hebrew
 // Pandoc wraps tables in a figure, which will not split across pages by
 // default; long tables then overflow the page and overprint the next rows.
 #show figure.where(kind: table): set block(breakable: true)
