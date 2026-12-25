@@ -25,9 +25,13 @@ Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century,
 
 *Pirkei Avot*.  Tractate of the *Mishnah*; compiled about 200 CE.  Sayings of the sages on conduct and character.  It is said or studied in the synagogue on Shabbat afternoons in summer, and the notes cite it on praying for the welfare of the government and on the Kaddish said after it.
 
+*Piskei HaRosh*.  Rabbi Asher ben Yechiel (the Rosh); late 13th and early 14th centuries.  A digest of the Talmud's rulings with the views of the earlier authorities, one of the three main sources of the *Shulchan Aruch*.  It is cited on a Kohen who yields the first aliyah.
+
 Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma* and *Bava Metzia*.
 
 Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; completed about 400 CE.  The Gemara of the academies of the Land of Israel, shorter and less studied than the Babylonian Talmud.  The handbook cites its tractate *Bikkurim* on the wording a convert uses.
+
+Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critical notes on the Babylonian Talmud, printed beside the text opposite Rashi.  They are cited on *Gittin* 59b (whether a Kohen may yield the first aliyah on a weekday).
 
 *Zohar*.  Traditionally attributed to Rabbi Shimon bar Yochai; first circulated in Castile in the late 13th century.  The central work of the Kabbalah, a mystical commentary on the Torah in Aramaic.  It is cited, through the *Kaf HaChaim*, on how the oleh greets the congregation before his first blessing.
 :::
@@ -51,6 +55,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Chayyei Adam*.  Rabbi Avraham Danzig; 1810.  A popular summary of the laws of *Orach Chayyim* for daily life, written for those without time to study the full codes.  It is cited on errors in the reading and, through the *Mishnah Berurah*, on how a convert is named when called to the Torah.
 
+*Chazon Ovadia*.  Rabbi Ovadia Yosef; 20th and 21st centuries.  A series of volumes on the laws of the festivals and other subjects, following Sephardic practice.  Its volume on Purim is cited, through the *Yalkut Yosef*, on who is called to the Torah on Ta'anit Esther.
+
 *Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah, and, through the *Tzitz Eliezer*, on an error in a verse where the divine name occurs again.
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
@@ -61,7 +67,7 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
 
-"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error and on readings that are in doubt.
+"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, and on a Kohen who gives up his aliyah.
 
 *Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
@@ -74,6 +80,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 *Mishnah Berurah*.  Rabbi Yisrael Meir Kagan (the Chafetz Chaim); 1884–1907.  A commentary on *Orach Chayyim* in six volumes that decides each law on the basis of the later authorities.  It is the standard guide to Ashkenazic practice and is the handbook's main source for the laws of the reading.  It includes the *Biur Halacha*, longer discussions of difficult points, and the *Sha'ar HaTziyun*, its source notes.
 
 *Mordechai*.  Rabbi Mordechai ben Hillel HaKohen (died 1298); Germany.  A collection of rulings arranged by the tractates of the Talmud, and a main source of early Ashkenazic practice.  It is cited, through the *Mishnah Berurah*, on a mistake found in the scroll during an aliyah.
+
+*Nefesh HaRav*.  Rabbi Hershel Schachter; late 20th century.  A collection of the rulings and customs of his teacher, Rabbi Joseph B. Soloveitchik.  It is cited, through the author's "Lesser-Known Laws of Torah Reading", on not calling a Levi first when there is no Kohen.
 
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
 
@@ -91,13 +99,13 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
-*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings.
+*Tur* (*Arba'ah Turim*).  Rabbi Yaakov ben Asher; early 14th century.  A code of law in four sections (*turim*, טוּרִים), whose arrangement and section names (*Orach Chayyim*, *Yoreh De'ah*, *Even HaEzer*, *Choshen Mishpat*) the *Shulchan Aruch* took over.  It is cited on the number of haftarah blessings and on a Kohen who yields the first aliyah on a weekday.
 
 "What's the Truth About … Errors in Laining?".  Rabbi Ari Z. Zivotofsky; *Jewish Action*, Summer 2001.  An article on a common misconception about correcting the reader, printed as the second part of the column "Legal-ease", under the title "A Purim Afterthought"; the title given here is that of the magazine's website.  It is cited on an error in a verse where the divine name has been said.
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 
-*Yalkut Yosef*.  Rabbi Yitzchak Yosef; 20th and 21st centuries.  A many-volume code of Jewish law that follows the rulings of the author's father, Rabbi Ovadia Yosef, for Sephardic practice.  It is cited on the pledge and the naming of the deceased in the Hashkavah.
+*Yalkut Yosef*.  Rabbi Yitzchak Yosef; 20th and 21st centuries.  A many-volume code of Jewish law that follows the rulings of the author's father, Rabbi Ovadia Yosef, for Sephardic practice.  It is cited on the pledge and the naming of the deceased in the Hashkavah, and on who is called to the Torah on Ta'anit Esther.
 :::
 
 ## Responsa
@@ -107,9 +115,9 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read; the Rashbatz and some later authorities dispute it.
 
-*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, and on whether a gabbai must keep Shabbat.
+*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat and, through R. Hershel Schachter, on a Kohen who gives up his aliyah on a weekday.
 
-Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah.
+Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
 
 Responsa of the Maharshal.  Rabbi Shlomo Luria; 16th century.  Responsa of one of the leading early Ashkenazic authorities in Poland.  It is cited, through the *Taz* and the *Aruch HaShulchan*, against calling a mourner to the Torah.
 
@@ -118,6 +126,8 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 
 *Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator, on whether a gabbai must keep Shabbat and on an error in a verse containing the divine name.
+
+*Yabia Omer*.  Rabbi Ovadia Yosef; 20th and 21st centuries.  The main collection of responsa of the leading Sephardic authority of his time.  It is cited, through the *Yalkut Yosef*, on who is called to the Torah on Ta'anit Esther.
 :::
 
 ## Chabad Sources

@@ -100,11 +100,11 @@
 
 [^tr0w]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).  The Rema there adds that a Kohen called simply as maftir raises no concern about his lineage, since his name is not mentioned.
 
-[^tr0x]: *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that some authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
+[^tr0x]: *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that many early and later authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
 
 [^tr0y]: *Shulchan Aruch*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
 
-[^tr0z]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37.
+[^tr0z]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37 (in a case of need, such as Simchat Torah, a Kohen or Levi may be called as soon as the first three olim have been called; but many early and later authorities permit this only in a new sequence of Kohen, Levi and Yisrael, so it is right to be careful to call them in that order, even after the seventh aliyah).
 
 [^tr0aa]: *Mishnah Berurah* 135:35; *Kitzur Shulchan Aruch* 78:2.
 
@@ -113,6 +113,10 @@
 [^tr2]: Talmud Bavli, *Gittin* 59b; *Shulchan Aruch*, *Orach Chayyim* 135:6.
 
 [^tr3]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
+
+[^tr3a]: *Kaf HaChaim*, *Orach Chayyim* 135:40, citing the *Bach* (not calling the Levi satisfies every opinion).  For Rabbi Soloveitchik: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
+
+<!-- Editors: Nefesh HaRav p. 130 has not been seen (issue 165). -->
 
 [^tr4]: Rema, *Orach Chayyim* 135:6 (citing the *Tur*); *Mishnah Berurah* 135:25.
 
@@ -146,7 +150,17 @@
 
 [^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
 
-[^tr17c]: Rema, *Orach Chayyim* 686:2 says this fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community".  *Mishnah Berurah* 566:21 names only the fasts written in Scripture; applying its rule to Ta'anit Esther is the cautious course.  *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called, but *Mishnah Berurah* 566:21 records a dispute and tells the Kohen to stay out of the room.  In case of doubt, ask the rabbi.
+[^tr17c]: That only those who are fasting are called at Mincha on Ta'anit Esther: *Yalkut Yosef*, *Orach Chayyim* 686:11, citing *Yabia Omer*, vol. 9, *Orach Chayyim* 3:3, and *Chazon Ovadia* (*Purim*), p. 45.  That the Kohen should leave is inferred from the rule for the public fasts (*Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21), which names only "the fasts written in Scripture".  *Aruch HaShulchan*, *Orach Chayyim* 566:7 and 686:3, counts Ta'anit Esther among the fasts fixed for all Israel, which every healthy person keeps; and 135:14 applies the Rema's advice that the Kohen leave to every public fast on which he is not fasting, though without naming Ta'anit Esther there.  Against this, the Rema, *Orach Chayyim* 686:2, says that the fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community"; and *Aruch HaShulchan* 566:11 holds that on any fixed fast even someone who is not fasting may go up, since the reading is an obligation of the day.  This appears to contradict 135:14, which rejects that very argument.
+
+<!-- Editors: Yalkut Yosef 686:11 was read on yalkut.info; the Yabia Omer and Chazon Ovadia references are the ones it gives and have not been seen (issue 158). -->
+
+[^tr17d]: *Magen Avraham* 566:8 (at Shacharit on a Monday or Thursday someone who is not fasting may go up, since the Torah would be read anyway; not so on a fast in the middle of the week); *Aruch HaShulchan*, *Orach Chayyim* 566:11, citing him; *Sha'arei Ephraim* 1:9 (he may be called "if there is need"; otherwise it is better to call someone who will complete the fast).  *Mishnah Berurah* 566:19 records that some later authorities question the *Magen Avraham*, but says that if he was already called, all agree that he goes up.  At Mincha, *Sha'arei Ephraim* 1:9 says that he does not go up even if he was called; *Mishnah Berurah* 566:21 records a dispute, and lets a Torah scholar who would be embarrassed to say that he is not fasting rely on the lenient view.
+
+[^tr17e]: *Mishnah Berurah* 135:29; *Sha'arei Ephraim* 1:15 (the Levi leaves, and the Kohen is called in his place) and 1:9 (which speaks of anyone who is not fasting).  On Ta'anit Esther at Mincha: *Yalkut Yosef*, *Orach Chayyim* 686:11 (the Levi is not called, whether or not he leaves the room).
+
+[^tr17f]: *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:20 and *Sha'arei Ephraim* 1:9 (one who does not intend to complete the fast).
+
+[^tr17g]: *Sha'arei Ephraim* 1:12.  *Aruch HaShulchan*, *Orach Chayyim* 135:14, would not give such a person any honour, including hagbah, gelilah, and taking out or returning the scroll.
 
 [^tr18]: *Shulchan Aruch*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:19–20.
 
