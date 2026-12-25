@@ -172,7 +172,7 @@ After the reading he touches the scroll with his tallit at the end of the passag
 After his portion is read, the oleh does not leave the bimah until the next oleh has come up, so that the Torah is not left on its own.  He should stay until the next oleh's portion has been read and his closing blessing said, and go down between one aliyah and the next, so that he does not miss any of the reading while walking back.  Some wait only until the next oleh begins his opening blessing, but the scrupulous wait until the aliyah is complete.[^al34]  When he leaves, he walks back unhurriedly, not as if glad to be rid of a burden.
 
 ::: note-chabad
-Chabad custom follows the stricter practice: the oleh waits on the bimah until the next reading is finished, and steps down before the following oleh comes up.[^al34a]
+Chabad custom follows the stricter practice: the oleh waits on the bimah until the next reading is finished, and steps down before the following oleh comes up.  Before stepping down, he touches the outside of the closed scroll with his tallit and kisses the part of the tallit that touched it.[^al34a]
 :::
 
 ### When a Person Has Already Said the Torah Blessing
