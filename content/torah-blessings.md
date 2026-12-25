@@ -6,6 +6,8 @@ NOTE: For the detailed halachot of taking an aliyah (approaching, locating and h
 
 Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen* (אָמֵן); after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
+On Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר) morning, Ashkenazic congregations customarily expect the olim to chant the Torah blessings to the High Holiday *nusach* (נוּסָח, melody), and the gabbai should remind them beforehand so that they are not caught off guard.  At Yom Kippur Mincha, where the Torah is widely read to the regular year-round melody rather than the High Holiday tune, the blessings are likewise commonly recited to the regular melody.[^tgb23]  Practices vary; follow the congregation's custom.
+
 The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
 ### Before the Reading
