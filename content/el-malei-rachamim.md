@@ -8,9 +8,9 @@ The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communit
 
 ## When It Is Said {#el-malei-when}
 
-Many congregations say it after the Torah reading, on Monday and Thursday or on Shabbat, for example near a yahrzeit.  Whether, and on which days, the dead are recalled after the reading (*hazkarat neshamot*, הַזְכָּרַת נְשָׁמוֹת) depends on the custom of each place.[^em1]  The general Ashkenazic custom is given here; ask the rabbi what the congregation does.
+Many congregations say it after the Torah reading, on Monday and Thursday or, within the limits given [below](#el-malei-shabbat), on Shabbat, for example near a yahrzeit.  Whether, and on which days, the dead are recalled after the reading (*hazkarat neshamot*, הַזְכָּרַת נְשָׁמוֹת) depends on the custom of each place.[^em1]  The general Ashkenazic custom is given here; ask the rabbi what the congregation does.
 
-The rule follows *Tachanun* (תַּחֲנוּן), the prayer of supplication said on ordinary weekdays.  It is left out on festivals and other days that have something of a festival about them, because they are not days for pleading or grief.  Recalling the dead is left out for the same reason, so the general custom is that on a day when *Tachanun* is not said, *El Malei Rachamim* is not said after the reading.[^em4]
+The rule follows *Tachanun* (תַּחֲנוּן), the prayer of supplication said on ordinary weekdays.  It is left out on festivals and other days that have something of a festival about them, because they are not days for pleading or grief.  By custom, recalling the dead is also left out on these days: in general, on a day when *Tachanun* is not said, *El Malei Rachamim* is not said after the reading.[^em4]
 
 ### Weekdays When It Is Not Said {#el-malei-weekdays}
 
@@ -23,31 +23,39 @@ In the order of the year, these are:[^em5]
 - **Sivan (סִיוָן):** from Rosh Chodesh until after Shavuot (שָׁבוּעוֹת), including the day after the festival.  Some continue until 13 Sivan.
 - **Av (אָב):** Tisha B'Av (תִּשְׁעָה בְּאָב), which is itself called a festival (*mo'ed*, מוֹעֵד), and Tu B'Av (ט״ו בְּאָב).
 - **Every month:** Rosh Chodesh (רֹאשׁ חֹדֶשׁ).
-- **Any day:** when there is a brit (בְּרִית) or a groom in the synagogue.
+- **Any weekday:** when there is a brit (בְּרִית) or a groom in the synagogue.
+
+Many congregations do not say *Tachanun* on Yom Ha'atzmaut (יוֹם הָעַצְמָאוּת) or Yom Yerushalayim (יוֹם יְרוּשָׁלַיִם); ask the rabbi whether the dead are recalled on them.
 
 ### On Shabbat {#el-malei-shabbat}
 
 *Tachanun* is never said on Shabbat, yet the custom of recalling the dead on Shabbat remained.  It is left out on:
 
-- a Shabbat on which *Tachanun* would not be said if it were a weekday, such as any Shabbat in Nissan or during Chanukah, or the Shabbat between Yom Kippur and Sukkot;[^em6] and
-- *Shabbat Mevarchim* (שַׁבַּת מְבָרְכִים), when the coming month is blessed.  Many make an exception for someone who died that week, though not all agree.[^em7]
+- a Shabbat on which *Tachanun* would not be said if it were a weekday, such as any Shabbat in Nissan or during Chanukah, or the Shabbat between Yom Kippur and Sukkot;[^em6]
+- *Shabbat Mevarchim* (שַׁבַּת מְבָרְכִים), when the coming month is blessed.  Some make an exception for someone who died that week, though not all agree;[^em7] and
+- in some communities, the Four Parshiyot (אַרְבַּע פָּרָשִׁיּוֹת); customs differ.[^em11]
+
+Tisha B'Av that falls on Shabbat is an exception to the first of these: the dead are recalled then as on other Shabbatot.[^em6]
+
+Even on an ordinary Shabbat, the custom recorded in *Sha'arei Ephraim* is to say *El Malei Rachamim* only for someone who died within the past year.[^em10]
 
 The Shabbat before Rosh Hashanah is not one of these, since the month of Tishrei is not blessed, and the dead are recalled on it.[^em8]  The *Aruch HaShulchan* adds that even on a Shabbat when the dead are not usually recalled, it may be done if there is a need.[^em6]  Ask the rabbi before relying on this.
 
 ### Yizkor
 
-*Yizkor* (יִזְכּוֹר) is an exception.  Ashkenazic congregations say it on Yom Kippur, Shemini Atzeret (שְׁמִינִי עֲצֶרֶת), the last day of Pesach and Shavuot (the second day, outside Israel), although *Tachanun* is not said on those days, and many include *El Malei Rachamim* in it.[^em9]
+*Yizkor* (יִזְכּוֹר) is an exception.  Ashkenazic congregations say it on Yom Kippur, Shemini Atzeret (שְׁמִינִי עֲצֶרֶת), the last day of Pesach and Shavuot (the second day, outside Israel), although *Tachanun* is not said on those days, and *El Malei Rachamim* is said then.[^em9]
 
 ::: note-chabad
-El Malei Rachamim is not said on Shabbat or Yom Tov.[^em2]  At Yizkor (יִזְכּוֹר) on Yom Tov, only the Yizkor paragraph is said, without El Malei Rachamim.  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  In Chabad, the person observing the yahrzeit is instead called up for maftir on that Shabbat.[^em3]
+El Malei Rachamim is not said on Shabbat or Yom Tov.[^em2]  This includes the Shabbat before a yahrzeit, when other communities often say it after the Torah reading.  At Yizkor (יִזְכּוֹר) on Yom Tov, only the Yizkor paragraph is said, without El Malei Rachamim.  In Chabad, the person observing the yahrzeit is instead called up for maftir on that Shabbat.[^em3]
 :::
 
 ### Planning Ahead {#el-malei-planning}
 
-When a yahrzeit falls on or near one of these days, tell the family early and offer them a suitable reading **before** it.  Check the calendar well ahead of the two long gaps:
+When a yahrzeit falls on or near one of these days, tell the family early and offer them a suitable reading **before** it.  Check the calendar well ahead of the three long gaps:
 
 - **Before Nissan.**  The Shabbat before Rosh Chodesh Nissan is *Shabbat Mevarchim*, so the last opportunity is usually a Monday or Thursday reading at the end of Adar.
-- **Before Yom Kippur.**  From Erev Yom Kippur there is no suitable reading until after Sukkot, or until Cheshvan where that is the custom.
+- **Before Sivan.**  From Rosh Chodesh Sivan until after Shavuot, or until 13 Sivan where that is the custom, there is no weekday reading for this, and the Shabbat before Rosh Chodesh is *Shabbat Mevarchim*.  The last opportunity is usually a Monday or Thursday reading at the end of Iyar.  Yizkor is still said on Shavuot.
+- **Before Yom Kippur.**  From Erev Yom Kippur there is no suitable weekday or Shabbat reading until after Sukkot, or until Cheshvan where that is the custom.  Yizkor is still said on Yom Kippur and Shemini Atzeret.
 
 The family can still observe the yahrzeit on its own day with Kaddish.  For the aliyah, see [Precedence Among Yisraelim](#precedence) in Annex A.
 

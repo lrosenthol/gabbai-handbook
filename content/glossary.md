@@ -170,7 +170,9 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Yehallelu* | יְהַלְלוּ | What the chazzan says as the scrolls are taken back to the ark. |
 | *Yisrael* (plural *Yisraelim*) | יִשְׂרָאֵל (יִשְׂרְאֵלִים) | A Jew who is neither a Kohen nor a Levi. |
 | *Yizkor* | יִזְכּוֹר | "May He remember": the memorial prayers for the departed, said on certain festivals. |
+| *Yom Ha'atzmaut* | יוֹם הָעַצְמָאוּת | Israel's Independence Day, 5 Iyar. |
 | *Yom Kippur* | יוֹם כִּפּוּר | The Day of Atonement; abbreviated יו״כ in the prayer texts. |
 | *Yom Tov* | יוֹם טוֹב | A festival day on which work is restricted; abbreviated יו״ט in the prayer texts. |
+| *Yom Yerushalayim* | יוֹם יְרוּשָׁלַיִם | Jerusalem Day, 28 Iyar. |
 | *zeh ha-klal* | זֶה הַכְּלָל | "This is the rule": the Mishnah's words introducing a general rule. |
 :::
