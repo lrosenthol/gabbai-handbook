@@ -82,7 +82,7 @@
 
 [^al34]: Rema, *Orach Chayyim* 141:7, citing the Mordechai (he does not go down until the next reader has come up); *Mishnah Berurah* 141:26 (the custom of waiting until the next oleh begins the blessing, the scrupulous who wait until he has finished his reading, and walking back slowly).
 
-[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).
+[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8).
 
 [^al35]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17 (the scroll is rolled closed before the closing blessing, since it must be closed between one oleh and the next); *Kitzur Shulchan Aruch* 23:3 (he takes hold with both hands, rolls the scroll closed and says the last blessing).
 
