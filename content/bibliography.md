@@ -57,6 +57,8 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
 
+*Halichot Shlomo*.  The rulings of Rabbi Shlomo Zalman Auerbach of Jerusalem (20th century), compiled by others.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
+
 *Kaf HaChaim*.  Rabbi Yaakov Chaim Sofer; Jerusalem, early 20th century.  A commentary on *Orach Chayyim* and parts of *Yoreh De'ah* that gathers the earlier authorities, with special attention to the Kabbalah and to the customs of Jerusalem and the Sephardic communities.  It is the handbook's main source for Sephardic practice in the Torah reading.
 
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
@@ -115,7 +117,11 @@ Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; comple
 
 *Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, and on whether a gabbai must keep Shabbat, and, through *Peninei Halakhah*, on the name of an adopted convert.
 
+*Lev Aryeh*.  Rabbi Aryeh Leib Grossnass, of the London Beth Din; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
+
 *Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
+
+*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
@@ -128,6 +134,8 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 
 *Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator, on whether a gabbai must keep Shabbat and on an error in a verse containing the divine name.
+
+*Tzur Yaakov*.  Rabbi Avraham Yaakov HaLevi Horowitz; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of an adopted child.
 :::
 
 ## Chabad Sources
