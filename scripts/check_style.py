@@ -7,14 +7,16 @@ skipped.  A line that must keep such a spelling (a quoted title, a person's
 name) can carry the comment <!-- style-ok -->.
 
 Usage: python3 scripts/check_style.py [path ...]
-       (default: content/ notes/ project.yaml README.md site/data/)
+       (default: content/ notes/ sheets/ project.yaml sheets.yaml README.md
+       site/data/)
 """
 
 import re
 import sys
 from pathlib import Path
 
-DEFAULT_PATHS = ["content", "notes", "project.yaml", "README.md", "site/data"]
+DEFAULT_PATHS = ["content", "notes", "sheets", "project.yaml", "sheets.yaml",
+                 "README.md", "site/data"]
 ALLOW = "<!-- style-ok -->"
 
 # Hebrew for the abbreviation rules: vowel points and accents (not the maqaf),

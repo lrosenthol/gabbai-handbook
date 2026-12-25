@@ -17,6 +17,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from preprocess import preprocess  # noqa: E402
 
 ROOT       = Path(__file__).resolve().parent.parent
+# Where a publication's sources and build files live.  These are the
+# defaults (the handbook); a project file can change them in its `paths:`
+# block, which configure_paths() applies before the build starts.
 BUILD_DIR  = ROOT / "build"
 CONTENT    = ROOT / "content"
 NOTES      = ROOT / "notes"
@@ -32,8 +35,34 @@ def load_project(path: Path) -> dict[str, Any]:
         return yaml.safe_load(f)
 
 
+PATH_KEYS = ("content", "notes", "build")
+
+
+def configure_paths(project: dict[str, Any]) -> None:
+    """Apply the project file's `paths:` block (folders relative to the
+    repository root), so that one build script serves every publication:
+    the handbook reads content/ and notes/ and builds in build/; the bimah
+    sheets read sheets/ and build in build/sheets/."""
+    global CONTENT, NOTES, BUILD_DIR
+    paths = project.get("paths") or {}
+    if not isinstance(paths, dict):
+        sys.exit(f"Error: paths in the project file must be a block of "
+                 f"settings, e.g. \"content: sheets\" (got {paths!r})")
+    unknown = sorted(str(k) for k in set(paths) - set(PATH_KEYS))
+    if unknown:
+        sys.exit(f"Error: unknown paths setting(s): {', '.join(unknown)} "
+                 f"(expected {', '.join(PATH_KEYS)})")
+    resolved = {k: (ROOT / str(v)).resolve() for k, v in paths.items()}
+    for key, path in resolved.items():
+        if not path.is_relative_to(ROOT):
+            sys.exit(f"Error: paths.{key} is outside the repository: {path}")
+    CONTENT   = resolved.get("content", CONTENT)
+    NOTES     = resolved.get("notes", NOTES)
+    BUILD_DIR = resolved.get("build", BUILD_DIR)
+
+
 def ensure_dirs() -> None:
-    BUILD_DIR.mkdir(exist_ok=True)
+    BUILD_DIR.mkdir(parents=True, exist_ok=True)
     (BUILD_DIR / "images").mkdir(exist_ok=True)
 
 
@@ -188,7 +217,7 @@ def load_notes() -> dict[str, str]:
                               f"continuation lines)")
                 current = None
     if errors:
-        sys.exit("Error in notes/:\n  " + "\n  ".join(errors))
+        sys.exit(f"Error in {_rel(NOTES)}/:\n  " + "\n  ".join(errors))
     return {k: v.rstrip() for k, v in notes.items()}
 
 
@@ -217,11 +246,11 @@ def append_notes(text: str) -> str:
     used = list(dict.fromkeys(_NOTE_REF.findall(text)))
     missing = [i for i in used if i not in notes]
     if missing:
-        sys.exit("Error: notes referenced but not defined in notes/: "
+        sys.exit(f"Error: notes referenced but not defined in {_rel(NOTES)}/: "
                  + ", ".join(f"[^{i}]" for i in missing))
     unused = sorted(set(notes) - set(used))
     if unused:
-        print("Warning: notes defined in notes/ but never used: "
+        print(f"Warning: notes defined in {_rel(NOTES)}/ but never used: "
               + ", ".join(f"[^{i}]" for i in unused), file=sys.stderr)
     if not used:
         return text
@@ -427,8 +456,8 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
         parts.append(processed)
 
     if stray_notes:
-        sys.exit("Error: note definitions belong in notes/, not in content "
-                 "files:\n  " + "\n  ".join(stray_notes))
+        sys.exit(f"Error: note definitions belong in {_rel(NOTES)}/, not in "
+                 "content files:\n  " + "\n  ".join(stray_notes))
 
     combined_path = BUILD_DIR / "combined.md"
     text = append_notes("\n".join(parts))
@@ -511,6 +540,7 @@ def main() -> None:
 
     project_file = args.project
     project      = load_project(project_file)
+    configure_paths(project)
     if args.draft:
         project.setdefault("publication", {})["draft"] = True
     output_pdf   = ROOT / project.get("output", {}).get("filename", "Gabbai's Handbook.pdf")

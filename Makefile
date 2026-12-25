@@ -1,4 +1,4 @@
-.PHONY: all draft clean watch deps check lint previews site site-serve FORCE
+.PHONY: all draft handbook sheets sheets-draft clean watch deps check lint previews site site-serve FORCE
 
 PYTHON     := python3
 BUILD_DIR  := build
@@ -8,8 +8,16 @@ OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJEC
 space      := $(subst ,, )
 OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
+# Second publication: the Gabbai Bimah Sheets (sheets.yaml, sources in
+# sheets/, built in build/sheets/).
+SHEETS_PROJECT := sheets.yaml
+SHEETS_BUILD   := $(BUILD_DIR)/sheets
+SHEETS_OUTPUT  := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(SHEETS_PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Gabbai Bimah Sheets.pdf")
+SHEETS_TGT     := $(subst $(space),\ ,$(SHEETS_OUTPUT))
+
 # Source dependencies
 MD_FILES   := $(shell find content notes -name '*.md')
+SHEETS_MD  := $(shell find sheets -name '*.md')
 TYP_FILES  := $(wildcard templates/*.typ)
 IMAGES     := $(wildcard images/*)
 FONTS      := $(wildcard fonts/*)
@@ -27,21 +35,39 @@ DRAFT_FLAG := $(if $(filter 1 yes true,$(DRAFT)),--draft)
 # which macOS make only resolves to the second.)
 TODAY      := $(shell date +%Y-%m-%d)
 STATE      := $(BUILD_DIR)/.build-state
+SHEETS_STATE := $(SHEETS_BUILD)/.build-state
 STATE_TEXT := draft=$(if $(DRAFT_FLAG),1,0) date=$(TODAY)
 ifneq ($(shell cat $(STATE) 2>/dev/null),$(STATE_TEXT))
 $(OUTPUT_TGT): FORCE
 endif
+ifneq ($(shell cat $(SHEETS_STATE) 2>/dev/null),$(STATE_TEXT))
+$(SHEETS_TGT): FORCE
+endif
 
 # ── Main target ──────────────────────────────────────────────────────────────
 
-all: lint $(OUTPUT_TGT)
+# Builds both publications.  `make handbook` or `make sheets` builds one.
+all: lint $(OUTPUT_TGT) $(SHEETS_TGT)
+
+handbook: lint $(OUTPUT_TGT)
+
+sheets: lint $(SHEETS_TGT)
 
 draft:
 	$(MAKE) all DRAFT=1
 
-$(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) scripts/build.py scripts/preprocess.py scripts/typst_filter.py
+sheets-draft:
+	$(MAKE) sheets DRAFT=1
+
+BUILD_SCRIPTS := scripts/build.py scripts/preprocess.py scripts/typst_filter.py
+
+$(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) $(BUILD_SCRIPTS)
 	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(PROJECT)
 	@echo "$(STATE_TEXT)" > $(STATE)
+
+$(SHEETS_TGT): $(SHEETS_PROJECT) $(SHEETS_MD) $(TYP_FILES) $(IMAGES) $(FONTS) $(BUILD_SCRIPTS)
+	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(SHEETS_PROJECT)
+	@echo "$(STATE_TEXT)" > $(SHEETS_STATE)
 
 FORCE:
 
@@ -67,7 +93,7 @@ site-serve: previews
 
 clean:
 	rm -rf $(BUILD_DIR)
-	rm -f "$(OUTPUT)"
+	rm -f "$(OUTPUT)" "$(SHEETS_OUTPUT)"
 
 # Check that required tools are installed
 check:
@@ -79,9 +105,10 @@ check:
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
 
 # Content checks: maqaf, divine name and style-sheet spellings (run before `make all`)
+LINT_DIRS := content notes sheets
 lint:
-	$(PYTHON) scripts/check_maqaf.py content notes
-	$(PYTHON) scripts/check_divine_name.py
+	$(PYTHON) scripts/check_maqaf.py $(LINT_DIRS)
+	$(PYTHON) scripts/check_divine_name.py $(LINT_DIRS)
 	$(PYTHON) scripts/check_style.py
 
 # Install Python dependencies
@@ -93,9 +120,9 @@ watch:
 	@echo "Watching for changes (Ctrl-C to stop)..."
 	@$(MAKE) all
 	@if command -v fswatch >/dev/null 2>&1; then \
-		fswatch -o content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
+		fswatch -o content/ notes/ sheets/ templates/ images/ fonts/ $(PROJECT) $(SHEETS_PROJECT) scripts/ | xargs -n1 -I{} $(MAKE) all; \
 	elif command -v inotifywait >/dev/null 2>&1; then \
-		while inotifywait -qre modify content/ notes/ templates/ images/ fonts/ $(PROJECT) scripts/; do $(MAKE) all; done; \
+		while inotifywait -qre modify content/ notes/ sheets/ templates/ images/ fonts/ $(PROJECT) $(SHEETS_PROJECT) scripts/; do $(MAKE) all; done; \
 	else \
 		echo "Install fswatch (macOS: brew install fswatch) or inotify-tools (Linux) for watch support."; \
 	fi

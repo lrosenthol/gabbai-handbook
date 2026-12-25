@@ -5,13 +5,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Build commands
 
 ```bash
-make all        # full build: Markdown → Pandoc → Typst → PDF
+make all        # full build of both publications: Markdown → Pandoc → Typst → PDF
+make handbook   # the handbook only (project.yaml)
+make sheets     # the Gabbai Bimah Sheets only (sheets.yaml)
 make DRAFT=1    # build marked as a draft (same as `make draft`)
-make clean      # remove build/ and the output PDF
+make sheets-draft  # the bimah sheets as a draft (same as `make sheets DRAFT=1`)
+make clean      # remove build/ and the output PDFs
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
-make lint       # check maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
+make lint       # check content/, notes/ and sheets/: maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
 make previews   # build the book, then render the pages in site/previews.yaml as PNG
 make site       # build the website (Hugo) into build/site/
 make site-serve # serve the website with live reload (localhost:1313/)
@@ -19,8 +22,28 @@ make site-serve # serve the website with live reload (localhost:1313/)
 
 The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py [--draft] [project.yaml]`.
 `--draft` overrides `publication.draft` for that build only. The Makefile
-records the draft setting and build date in `build/.build-state` and rebuilds
-when either changes, even if no source file did.
+records the draft setting and build date in `build/.build-state` (and
+`build/sheets/.build-state`) and rebuilds when either changes, even if no
+source file did.
+
+## Publications
+
+The repository builds two publications with the same pipeline, template and
+filter; each has its own project file:
+
+| Publication          | Project file   | Sources              | Build folder    | Output                    |
+|----------------------|----------------|----------------------|-----------------|---------------------------|
+| The Gabbai's Handbook | `project.yaml` | `content/`, `notes/` | `build/`        | `Gabbai's Handbook.pdf`   |
+| Gabbai Bimah Sheets  | `sheets.yaml`  | `sheets/`, `sheets/notes/` | `build/sheets/` | `Gabbai Bimah Sheets.pdf` |
+
+The folders come from the optional `paths:` block of the project file
+(`content`, `notes`, `build`, relative to the repository root; defaults
+`content`, `notes`, `build`), applied by `configure_paths` in `build.py`.
+Everything below about `project.yaml` and `content/` applies equally to
+`sheets.yaml` and `sheets/`.  The bimah sheets are large-type, single-sided
+reference pages: each sheet is a level-1 heading (so it starts a new page and
+is listed in the TOC).  A sheet's texts are copied from the handbook chapter
+that has their sources; keep the two in step.
 
 ## Website
 
@@ -75,7 +98,7 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints over `content/` and `notes/` (the last also reads `project.yaml`, `README.md` and `site/data/`) (`make lint`, run automatically by `make all`). The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
+**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
 
 **`notes/`** holds the text of every citation, one file per chapter
 (`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
@@ -263,7 +286,8 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 
 ## Style sheet
 
-One spelling per term, in `content/`, `notes/`, `project.yaml`, `README.md` and
+One spelling per term, in `content/`, `notes/`, `sheets/`, `project.yaml`,
+`sheets.yaml`, `README.md` and
 the website's text. `make lint` (`scripts/check_style.py`) flags the clear-cut
 misspellings; when a spelling here changes, change its rule there too.
 

@@ -1,0 +1,59 @@
+# Gabbai Bimah Sheets: loose reference pages for the gabbai to keep on the
+# bimah.  Built by the same pipeline as the handbook (scripts/build.py), with
+# its own sources in sheets/ and its own build folder.
+publication:
+  # Single source of truth for the cover page, running footer and PDF
+  # document properties.  sheets/00-cover.md contains no literals.
+  title: "Gabbai Bimah Sheets"
+  title_he: "דַּפֵּי בִּימָה לְגַּבַּאי"
+  subtitle: "Quick-Reference Sheets for the Bimah"
+  author: "Rabbi Leonard Rosenthol"
+  date: "5786 / 2026"
+  # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
+  # to use the build date.
+  issue_date: auto
+  # When true, the cover and every page footer are marked DRAFT
+  # (`make sheets-draft` or `make DRAFT=1` does this for one build).
+  draft: false
+  language: he
+  direction: rtl
+
+# Where this publication's files live, relative to the repository root.
+# (The handbook uses the defaults: content/, notes/ and build/.)
+paths:
+  content: sheets
+  notes: sheets/notes     # citation text, as in notes/; none are used yet
+  build: build/sheets
+
+typography:
+  hebrew_font: "Shofar"
+  latin_font: "Source Sans 3"
+  latin_font_serif: "Source Serif 4"
+  code_font: "Source Code Pro"
+  # Larger than the handbook: the sheets are read standing at the bimah.
+  body_size: "14pt"
+  prayer_size: "20pt"
+  prayer_hebrew_size: "24pt"
+  heading_scale: 1.15   # smaller than the handbook: the prayer text is already large
+
+layout:
+  paper: "a4"
+  # Loose single-sided sheets: no binding side.
+  top_margin: "2cm"
+  bottom_margin: "2cm"
+  right_margin: "2cm"
+  left_margin: "2cm"
+  two_sided: false
+
+output:
+  filename: "Gabbai Bimah Sheets.pdf"
+
+notes:
+  style: footnotes
+
+# Ordered list of files relative to the sheets/ directory.  Each sheet is a
+# level-1 heading, so it starts on a new page and is listed in the TOC.
+content:
+  - file: 00-cover.md
+  - file: 01-toc.md
+  - file: call-to-the-torah.md
