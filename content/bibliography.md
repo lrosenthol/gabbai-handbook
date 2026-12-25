@@ -11,7 +11,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 *Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah.
 
-*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), and its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named.
+*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named, and its *Hilchot De'ot* (Laws of Character) on not embarrassing others.
 
 *Orchot Chayim*.  Rabbi Aharon HaKohen of Lunel; early 14th century.  A code of law and custom from Provence, covering prayer and the festivals in detail.  It is cited through the Rema and the *Beit Yosef*.
 
