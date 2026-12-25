@@ -24,21 +24,21 @@ The Kohen's precedence applies even to an unlearned Kohen before a great scholar
 
 #### When a Kohen Wishes to Yield {#kohen-yielding}
 
-Some authorities allow a Kohen to give up the first aliyah on a weekday.  The Talmud applied the rule only to Shabbat and Yom Tov, when many people come to the synagogue.  Tosafot extended it to Mondays and Thursdays because by their time weekday attendance was as large, but today it is again usually smaller.[^al6a]  Those who are lenient set conditions:
+Some authorities allow a Kohen to give up the first aliyah on a weekday.  The Talmud applied the rule only to Shabbat and Yom Tov, when many people come to the synagogue.  Tosafot extended it to Mondays and Thursdays because by their time weekday attendance was as large, but today it is again usually smaller.  The early authorities who allowed a weekday waiver speak of a Kohen who yields to his teacher or to someone greater than himself.[^al6a]  Those who are lenient set conditions:
 
 - The Kohen must be sincerely willing.  It is not enough for the gabbai to announce that the Kohen has waived his aliyah.
-- Many require him to leave the room, and to stay out until the oleh called in his place has begun the blessing.
-- The leniency is for weekdays only, not for Shabbat or Yom Tov.
+- Some require him to leave the room, and to stay out until the oleh called in his place has begun the blessing.
+- The leniency is for weekdays only, not for Shabbat or Yom Tov.  (A long-standing custom of selling the first aliyah on Shabbat Bereishit is a separate case.)
 
-Others do not allow a waiver on any day, and some object to asking a Kohen to leave even when there is no Levi and he would receive two aliyot.[^al6b]  The gabbai should therefore call the Kohen first as usual, and should not arrange for him to yield without the rabbi's approval.
+Others do not allow a waiver on any day, and some object to asking a Kohen to leave, since that is a way of avoiding the mitzvah of honouring him.  Even so, if the Kohanim themselves choose to leave before the reading, a Yisrael is called.[^al6b]  The gabbai should therefore call the Kohen first as usual, and should not arrange for him to yield without the rabbi's approval.
 
-<!-- Editors: needs a rabbi's review (issue 165).  Confirm that the book should mention the weekday leniency, and on what conditions.  Igrot Moshe, Orach Chayyim 2:34 and 3:20 have not been seen: R. Schachter reports that the Kohen must step out, but R. Yaakov Goldstein (shulchanaruchharav.com) lists the same responsa as not requiring it on weekdays. -->
+<!-- Editors: needs a rabbi's review (issue 165).  Confirm that the book should mention the weekday leniency, and on what conditions.  Igrot Moshe, Orach Chayyim 2:34 and 3:20 have not been seen: R. Schachter reports that the Kohen must step out, but R. Yaakov Goldstein (shulchanaruchharav.com) lists the same responsa as not requiring it on weekdays.  Check there too whether the leniency is limited to a teacher or someone greater, as in the Rosh and the Tur.  On Shabbat: R. Goldstein also reports a custom, in rare cases of need and not limited to weekdays, of asking the Kohen to forgo the aliyah and leave; decide whether to mention it.  The responsa he lists have not been seen. -->
 
 ::: note-chabad
 The Rebbe (Rabbi Menachem Mendel Schneerson) ruled that it is preferable that the Kohen himself declare his waiver (*mechilah*, מְחִילָה) aloud before the first aliyah is called, and that asking him to leave the room is not the preferred method. The Kohen remains present but explicitly yields precedence.[^al7]
 :::
 
-<!-- Editors: needs a rabbi's review.  The Chabad box above allows a waiver, against Mishnah Berurah 135:9 and Kitzur 23:9, and its sources have not been checked.  Confirm it or remove it (issue 157).  Shulchan Aruch HaRav, Orach Chayyim 128:60 (in parentheses) does say that a Kohen may let a Yisrael read and bless before him, and refers to siman 135, whose text is lost; it does not say whether he should stay in the room.  Sefer HaMinhagim says only that the order is kept at every reading. -->
+<!-- Editors: needs a rabbi's review.  The Chabad box above allows a waiver, against Mishnah Berurah 135:9 and Kitzur 23:9, and its sources have not been checked.  Confirm it or remove it (issue 157).  Shulchan Aruch HaRav, Orach Chayyim 128:60 (in parentheses) does say that a Kohen may let a Yisrael read and bless before him, and refers to siman 135, whose text is lost; it does not say whether he should stay in the room.  Sefer HaMinhagim says only that the order is kept at every reading.  R. Goldstein, citing Sichat HaShavua (Pinat Halacha 459, not seen), reports that the Rebbe once had a Kohen forgo the aliyah and leave, which does not fit the box. -->
 
 ### Precedence Among Yisraelim {#precedence}
 

@@ -23,9 +23,9 @@ Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century,
 
 *Mishnah*.  Rabbi Yehudah HaNasi; edited about 200 CE.  The first written collection of the Oral Law, in six orders; the Gemara is its discussion.  The handbook cites it for the early rules of the Torah reading in *Megillah*.
 
-*Piskei HaRosh*.  Rabbi Asher ben Yechiel (the Rosh); late 13th and early 14th centuries.  A digest of the Talmud's rulings with the views of the earlier authorities, one of the three main sources of the *Shulchan Aruch*.  It is cited on a Kohen who yields the first aliyah.
-
 *Pirkei Avot*.  Tractate of the *Mishnah*; compiled about 200 CE.  Sayings of the sages on conduct and character.  It is said or studied in the synagogue on Shabbat afternoons in summer, and the notes cite it on praying for the welfare of the government and on the Kaddish said after it.
+
+*Piskei HaRosh*.  Rabbi Asher ben Yechiel (the Rosh); late 13th and early 14th centuries.  A digest of the Talmud's rulings with the views of the earlier authorities, one of the three main sources of the *Shulchan Aruch*.  It is cited on a Kohen who yields the first aliyah.
 
 Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma* and *Bava Metzia*.
 
@@ -67,7 +67,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
 
-"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, and on a Kohen who gives up his aliyah.
+"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, and on a Kohen who gives up his aliyah.
 
 *Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
