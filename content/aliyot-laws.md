@@ -131,13 +131,13 @@ The oleh should approach the bimah promptly.[^al28] He should take the shorter p
 
 Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the parchment with a bare hand.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
 
-Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are customary:
+Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are reported:
 
 - **Beside the line:** the blank space between the columns, next to the line with the first word of the reading (or, after the reading, the last).[^al31f]
 - **Above or below the column:** the top or bottom margin.[^al31g]
 
 ::: note-chabad
-The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
+The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (In the custom of recent years, the touching before the blessing is beginning, end and then the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
 :::
 
 ### Reciting the Blessings {#reciting-the-blessings}
