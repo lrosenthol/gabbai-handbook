@@ -42,7 +42,7 @@
 
 [^al20b]: *Peninei Halakhah*, *Giyur* 8:12, note 12 (*Avinu* is not added, so that the convert is not hurt by the mention of his conversion; many converts do not want it mentioned, especially those who converted young).
 
-[^al20c]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59 (in a responsum on the sons of a convert: the custom is to call a convert *ben Avraham Avinu*, which presents the conversion as praise and is not hurtful speech).  *Pri Megadim*, *Mishbetzot Zahav* 139:1, takes it that a convert is called *ben Avraham Avinu* or *ben Avraham ha-ger* ("the convert"), and suggests, with "perhaps", that a foundling or a person of unknown father is called to the Torah in the same way.
+[^al20c]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59 (in a responsum on the sons of a convert: the custom is to call a convert *ben Avraham Avinu*, which presents the conversion as praise and is not hurtful speech).  *Pri Megadim*, *Mishbetzot Zahav* 139:1, takes it that a convert is called *ben Avraham Avinu* or *ben Avraham ha-ger* ("the convert"), and suggests, with "perhaps", that a foundling or a person of unknown father is called to the Torah in the same way.  *Minchat Yitzchak* 1:136 holds that the call to the Torah follows the *get*, which says *ben Avraham Avinu*.
 
 [^al20e]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59, calls this "our custom".
 
@@ -52,9 +52,9 @@
 
 [^al21a]: *Peninei Halakhah*, *Giyur* 8:12 and note 12 (he should be called by that father's name where the usual form distresses him or his father), citing, among others, *Igrot Moshe*, *Yoreh De'ah* 1:161; *Lev Aryeh* 1:55; and R. Shlomo Zalman Auerbach, *Halichot Shlomo* 12:18.  *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59, permits it for one whose father also converted.
 
-[^al21b]: *Minchat Yitzchak* 1:136, on a convert whose father was born a Jew; *Mishneh Halachot* 4:167; and, for an adopted son, *Tzur Yaakov* 1:33; all as cited in *Peninei Halakhah*, *Giyur* 8:12, note 12.
+[^al21b]: *Minchat Yitzchak* 1:136, on a convert whose father was born a Jew and raised him as a Jew: he is called *ben Avraham Avinu*, although there is a case, from the responsa of the Chatam Sofer, for using the name of the man who raised a child.  So also *Mishneh Halachot* 4:167 and, for an adopted son, *Tzur Yaakov* 1:33, as cited in *Peninei Halakhah*, *Giyur* 8:12, note 12.
 
-<!-- Editors: Igrot Moshe YD 1:161, Lev Aryeh 1:55, Halichot Shlomo 12:18, Minchat Yitzchak 1:136, Mishneh Halachot 4:167 and Tzur Yaakov 1:33 were not seen in the original. Check them before citing them directly. That Minchat Yitzchak 1:136 concerns a son of a born Jew is from two second-hand accounts (Piskei Din Yerushalayim, Dinei Mamonot 7, p. 524; R. David Golinkin's 2016 responsum). They differ on the form he requires: Peninei Halakhah reports ben Avraham, Golinkin ben Avraham Avinu. The text says only "the usual convert's name" until the original is checked. -->
+<!-- Editors: Igrot Moshe YD 1:161, Lev Aryeh 1:55, Halichot Shlomo 12:18, Mishneh Halachot 4:167 and Tzur Yaakov 1:33 were not seen in the original. Check them before citing them directly. Minchat Yitzchak 1:136 was read in a scan: it requires ben Avraham Avinu (Peninei Halakhah's summary says only ben Avraham). -->
 
 [^al21c]: Kehunah and Leviah pass only by descent from the father (Numbers 1:2; Talmud Bavli, *Bava Batra* 109b), so adoption does not confer them; and the child of a non-Jewish mother takes her status (*Shulchan Aruch*, *Even HaEzer* 8:5).
 

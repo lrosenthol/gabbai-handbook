@@ -108,20 +108,20 @@ A convert (*ger*, גֵּר) is called בֶּן אַבְרָהָם (son of Abraha
 **The fuller form.**  The gabbai does not add אָבִינוּ ("our Father") on his own initiative.  He says בֶּן אַבְרָהָם אָבִינוּ only if the oleh gives his name that way or the rabbi says to use it.  The authorities differ on this form:
 
 - **Without אָבִינוּ.**  This is the common practice among Ashkenazim and some Sephardim.  *Ben Avraham* can be anyone whose father is named Avraham, but the fuller form tells the whole congregation that the oleh is a convert, and he may be hurt by it.[^al20b]
-- **With אָבִינוּ.**  Some authorities favour the fuller form.  In their view it is praise to mention that a person chose to join the Jewish people, and no slight to him.[^al20c]
+- **With אָבִינוּ.**  Some authorities favour the fuller form.  Some hold that it is praise to mention that a person chose to join the Jewish people, and no slight to him; others, that he should be called to the Torah as he is named in a *get* (גֵּט).[^al20c]
 
 ::: note-sephardic
 Some Sephardic communities customarily call a convert בֶּן אַבְרָהָם אָבִינוּ.  A gabbai in such a community asks the rabbi whether to follow that custom.[^al20e]
 :::
 
-The Torah warns repeatedly against wronging a convert, and the Sages include hurtful words (*ona'at devarim*, אוֹנָאַת דְּבָרִים): one may not say to the child of converts, "Remember the deeds of your ancestors".[^al20d]  This does not itself forbid the fuller form, but it is reason to follow the oleh's own wishes.  Nor does the wording of a *get* (גֵּט) settle the question.  A convert's *get* does say בֶּן אַבְרָהָם אָבִינוּ, but there the purpose is to identify him exactly.[^al21]
+The Torah warns repeatedly against wronging a convert, and the Sages include hurtful words (*ona'at devarim*, אוֹנָאַת דְּבָרִים): one may not say to the child of converts, "Remember the deeds of your ancestors".[^al20d]  This does not itself forbid the fuller form, but it is reason to follow the oleh's own wishes.  Nor does the wording of a *get* by itself settle the question.  A convert's *get* does say בֶּן אַבְרָהָם אָבִינוּ, but there the purpose is to identify him exactly.[^al21]
 
 **A convert whose father is Jewish.**  Someone who converted together with his father, who was adopted and converted as a child, or whose father was born a Jew, may be distressed at being called בֶּן אַבְרָהָם, or his father may be.  Here too the authorities differ:
 
 - **By his father's name.**  Many permit calling him as the son of the father who converted with him or who adopted him, and some say that this should be done where the usual form would cause distress.[^al21a]
-- **As any other convert.**  Others require the usual convert's name even so, for fear that his conversion will be forgotten and that the wrong name will be written in a *get*.[^al21b]
+- **As any other convert.**  Others require the usual convert's name even so: he should not be treated differently from other converts, nor should his conversion be forgotten, so that the wrong name is written in a *get*.[^al21b]
 
-The rulings cited here for using the father's name concern a father who converted or who adopted.  For the son of a born Jew and a non-Jewish mother, the ruling cited here requires the usual convert's name.
+The rulings cited here for using the father's name concern a father who converted or who adopted.  For the son of a born Jew and a non-Jewish mother, the ruling cited here requires the usual convert's name, in the fuller form בֶּן אַבְרָהָם אָבִינוּ, as in a *get*.
 
 The gabbai should ask the rabbi which to follow, and should do so privately and before the service.  A convert is called as a Yisrael, even if his adoptive father is a Kohen or a Levi.[^al21c]  Some hold that such an adoptive father's name should not be used at all, since people may take the son for a Kohen or a Levi too.[^al21d]
 
