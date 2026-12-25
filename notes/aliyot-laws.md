@@ -66,9 +66,21 @@
 
 [^al31d]: Custom rather than a ruling of the *Shulchan Aruch*, which says only that he opens the scroll and finds the place (139:4); on not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
-[^al31e]: *Kitzur Shulchan Aruch* 23:3, with the footnote citing *Sha'arei Ephraim* 4:3 (touching the place with the tallit and kissing it; others prohibit this lest letters be erased).
+[^al31e]: *Sha'arei Ephraim* 4:3 (the oleh passes the tallit or the scroll's mantle over part of the column where he is to read, and kisses it; an old and respected custom).  That others prohibit this lest letters be erased: the footnote to *Kitzur Shulchan Aruch* 23:3 (Feldheim edition); *Nimukei Orach Chayyim* 139, as cited by later writers.
 
-<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Feldheim footnote, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy. -->
+<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Feldheim footnote, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy.
+     Checked on Sefaria (#260): Sha'arei Ephraim 4:3 and 4:17 describe the custom of touching the place; neither mentions the prohibition or the margin.  Nimukei Orach Chayyim 139 has not been seen; it is cited for the prohibition by R. Shlomo Aviner (SMS responsa, kipa.co.il), R. Yaakov Goldstein (shulchanaruchharav.com, "The Seder of getting an Aliyah", n. 36) and Halachically Speaking vol. 16 no. 4, n. 53. -->
+
+[^al31f]: On touching only blank parchment: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah", in its notes on this custom, reports the opinion of those who touch only the margin, naming *Sha'arei Tamim* and *Sha'arei Chayyim* on *Sha'arei Ephraim* 4:3 and 4:17; Chabad custom does not follow it.  Compare *Shulchan Aruch HaMekutzar*, *Orach Chayyim* 22:8 (Yemenite custom: one who kisses the scroll itself should kiss a place without writing, or the cloth, so as not to spoil the letters).  No source was found that specifies the space beside the line; it is recorded here as a reported custom.
+
+[^al31g]: A reported custom; no source was found that specifies the top or bottom margin.  The opinion reported in *Sefer HaMinhagim* speaks of "the margin" without saying which.
+
+<!-- Editors (#260): SOURCES STILL TO BE FOUND for the exact spot in al31f and al31g.
+     - Not seen, so not cited as read: Sha'arei Tamim and Sha'arei Chayyim on Sha'arei Ephraim 4:3, 4:17.  R. Aviner cites Sha'arei Chayyim, gate 4, no. 20, that some kiss a place with no writing.  "Sha'arei Tamim" is the spelling of the English Sefer HaMinhagim; it may be Sha'arei Rachamim, which Halachically Speaking cites at 4:4 on erasing letters.
+     - R. Goldstein (n. 36) cites Makor Chesed on Sefer Chassidim 255 for touching only the blank parchment at the side.  Not seen; Sefer Chassidim 255 itself speaks only of kissing the scroll after the reading.
+     - Halachically Speaking vol. 16 no. 4, n. 54, gives touching the parchment near the letters in the name of R. Yisroel Belsky.
+     - The only text found that names the space between the columns, beside the place, is an unsourced synagogue guide (Congregation Agudas Achim, "Receiving an Aliyah to the Torah").
+     - Shulchan Aruch HaMekutzar 22:8 was read online (maharitz.co.il); its concern is saliva from kissing with the lips, not rubbing with the tallit. -->
 
 [^al31a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the older custom of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
