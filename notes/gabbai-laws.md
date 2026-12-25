@@ -1,6 +1,10 @@
 [^gb3]: *Responsa Tzitz Eliezer* 8:12; cf. *Igrot Moshe*, *Orach Chayyim* 2:27.
 
-[^gb4]: Rema, *Orach Chayyim* 139:3.
+[^gb4]: Cf. Rema, *Orach Chayyim* 139:3 (olim are called by name, "so-and-so son of so-and-so", and the father's name is chosen so as not to shame the oleh in public).
+
+<!-- Editors: no source found that rules on the gabbai preparing the names; the duty is practice, resting on gb4a. Aruch HaShulchan 139:3 is about an oleh who cannot read, and Mishnah Berurah 139:12 about a blind oleh. -->
+
+[^gb4a]: Talmud Bavli, *Bava Metzia* 58b (shaming someone in public); *Shulchan Aruch*, *Choshen Mishpat* 228:1 (wronging someone with words).
 
 [^gb6]: *Shulchan Aruch*, *Orach Chayyim* 135:1; 282:1.
 
