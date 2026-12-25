@@ -129,10 +129,15 @@ The oleh should approach the bimah promptly.[^al28] He should take the shorter p
 
 ### Looking at the Place in the Scroll {#looking-at-the-place-in-the-scroll}
 
-Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the bare parchment.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
+Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the parchment with a bare hand.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
+
+Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are reported:
+
+- **Beside the line:** the blank space between the columns, next to the line with the first word of the reading (or, after the reading, the last).[^al31f]
+- **Above or below the column:** the top or bottom margin.[^al31g]
 
 ::: note-chabad
-The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
+The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (In the custom of recent years, the touching before the blessing is beginning, end and then the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
 :::
 
 ### Reciting the Blessings {#reciting-the-blessings}
@@ -160,7 +165,7 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 
 ### After the Reading {#oleh-after-the-reading}
 
-After the ba'al korei has completed the assigned passage, the oleh marks the closing words in the same way, touching them with his tallit (or *gartel*/cloth) and kissing it, not the parchment.[^al36e]  He rolls the scroll closed (in Ashkenazic practice; Sephardim leave it open and spread a cloth over it) and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
+After the ba'al korei has completed the assigned passage, the oleh marks the closing words in the same way, touching them (or, if that is his custom, the [blank parchment](#looking-at-the-place-in-the-scroll) near them) with his tallit (or *gartel*/cloth) and kissing it, not the parchment.[^al36e]  He rolls the scroll closed (in Ashkenazic practice; Sephardim leave it open and spread a cloth over it) and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
