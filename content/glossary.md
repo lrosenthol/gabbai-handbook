@@ -69,6 +69,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *halacha* | הֲלָכָה | Jewish law; also a particular law. |
 | *Hallel* | הַלֵּל | Psalms 113–118, said on festivals, Chanukah and Rosh Chodesh. |
 | *Hashkavah* | הַשְׁכָּבָה | "Laying to rest": the Sephardic memorial prayer; see [Hashkavah](#hashkavah). |
+| *hazkarat neshamot* | הַזְכָּרַת נְשָׁמוֹת | "Recalling the souls": prayers for the dead, said after the Torah reading; see [When It Is Said](#el-malei-when). |
 | *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
 | *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners; see [Kaddishim](#kaddishim). |
 | *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
@@ -95,6 +96,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *minhag* | מִנְהָג | A custom. |
 | *minyan* | מִנְיָן | The quorum of ten men needed for public prayer and Torah reading. |
 | *mitzvah* (plural *mitzvot*) | מִצְוָה (מִצְוֹת) | A commandment; also a good deed. |
+| *mo'ed* | מוֹעֵד | A festival or appointed time. |
 | *mohel* | מוֹהֵל | The person who performs a circumcision. |
 | *mosif acharon* | מוֹסִיף אַחֲרוֹן | A name some congregations use for the *acharon*. |
 | *Musaf* | מוּסָף | The additional service on Shabbat, Rosh Chodesh and festivals. |
@@ -106,9 +108,11 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
 | *pasul* | פָּסוּל | Unfit for use; for a Torah scroll, see [A Defect Found in the Scroll](#scroll-defect). |
 | *Pesach* | פֶּסַח | Passover, the festival of the Exodus from Egypt. |
+| *Pesach Sheni* | פֶּסַח שֵׁנִי | The "Second Pesach", 14 Iyar, when one who had missed the Pesach offering could bring it. |
 | *Pesukei de-Zimra* | פְּסוּקֵי דְזִמְרָה | The psalms and verses of praise that open the morning service. |
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
 | *Purim* | פּוּרִים | The day marking the deliverance told in the Book of Esther. |
+| *Purim Katan* | פּוּרִים קָטָן | "Little Purim": 14 and 15 Adar I in a leap year. |
 | *Rosh Chodesh* | רֹאשׁ חֹדֶשׁ | The beginning of a Hebrew month. |
 | *Rosh Hashanah* | רֹאשׁ הַשָּׁנָה | The New Year; abbreviated ר״ה in the prayer texts. |
 | *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
@@ -116,6 +120,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
 | *Shabbat* | שַׁבָּת | The Sabbath. |
 | *Shabbat HaChodesh* | שַׁבַּת הַחֹדֶשׁ | The Shabbat on or before Rosh Chodesh Nissan, when Exodus 12:1–20 is read for maftir. |
+| *Shabbat Mevarchim* | שַׁבַּת מְבָרְכִים | The Shabbat before Rosh Chodesh, when the coming month is blessed. |
 | *Shabbat Parah* | שַׁבַּת פָּרָה | The Shabbat before Shabbat HaChodesh, when the passage of the red heifer (Numbers 19:1–22) is read for maftir. |
 | *Shabbat Shekalim* | שַׁבַּת שְׁקָלִים | The Shabbat on or before Rosh Chodesh Adar (the second Adar in a leap year), when the passage of the half-shekel (Exodus 30:11–16) is read for maftir. |
 | *Shabbat Shuvah* | שַׁבַּת שׁוּבָה | The Shabbat between Rosh Hashanah and Yom Kippur, named for the opening word of its haftarah. |
@@ -152,6 +157,8 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Tisha B'Av* | תִּשְׁעָה בְּאָב | The Ninth of Av, a fast mourning the destruction of the Temple. |
 | *titkabel* | תִּתְקַבֵּל | "May it be accepted": the paragraph that marks the Full Kaddish.  Some siddurim, including the *Edot HaMizrach* text in this book, read *titkabal* (תִּתְקַבַּל). |
 | *Torah* | תּוֹרָה | The Five Books of Moses; also Jewish teaching as a whole. |
+| *Tu B'Av* | ט״ו בְּאָב | The fifteenth of Av, a minor festival. |
+| *Tu BiShvat* | ט״ו בִּשְׁבָט | The fifteenth of Shevat, the New Year of the trees. |
 | *Tzom Gedaliah* | צוֹם גְּדַלְיָה | The Fast of Gedaliah, after Rosh Hashanah, mourning the murder of Gedaliah, governor of Judah. |
 | *Uva Letziyon* | וּבָא לְצִיּוֹן | Prayer said near the end of Shacharit, and at Mincha on Shabbat and Yom Tov. |
 | *Vayavo Amalek* | וַיָּבֹא עֲמָלֵק | The Torah reading for Purim (Exodus 17:8–16). |
