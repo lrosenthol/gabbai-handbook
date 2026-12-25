@@ -145,6 +145,8 @@ The oleh recites the blessing before the reading (*brachah rishonah*, בְּרָ
 
 If the oleh said the blessing over one place and the reading is in another, so that the scroll must be rolled, authorities disagree whether he repeats the blessing.  The practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him when he blessed.[^al33]
 
+On Rosh Hashanah and Yom Kippur morning, Ashkenazic custom expects the olim to recite the blessings in the High Holiday *nusach* (נוּסָח, melody), so the gabbai should tell them beforehand.  At Yom Kippur Mincha, where the Torah is widely read to the regular year-round melody, the blessings are commonly said to the regular melody as well.[^tgb23]  Follow the congregation's custom.
+
 For the full text of the blessings, transliterations, and the congregation's responses, see [Torah Blessings](#torah-and-gomel-blessings).
 
 
