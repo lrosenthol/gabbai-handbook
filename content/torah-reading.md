@@ -13,34 +13,37 @@ The number of Torah portions (*aliyot*, עֲלִיּוֹת) called varies by day
 
 NOTE: The Gemara (*Megillah* 21a–23a) says the numbers rise with the day's holiness and gives the reasons for 3, 5 and 7.  It also asks whether a public fast gets three or four and concludes three (22a–b).  It doesn't discuss Chanukah or Purim; see the note below the table.
 
-The Maftir column marks the days when a *maftir* (מַפְטִיר) is called.  The maftir is the name for the oleh who will read the *haftarah* (הַפְטָרָה).  See the explanation below the table for when the maftir is an extra aliyah and when he is the last of the olim.
+The Maftir column marks the days when a *maftir* (מַפְטִיר) is called, and shows whether the maftir is an extra aliyah (from the same, second or third scroll) or the last of the olim.  The maftir is the name for the oleh who will read the *haftarah* (הַפְטָרָה).
 
 | Day                                              | Number of Aliyot   | Maftir |
 | ------------------------------------------------ | :----------------: | :----: |
 | Monday / Thursday / Shabbat Mincha[^trn1]        | 3                  |        |
-| Shabbat Morning[^trn2]                           | 7                  | YES    |
+| Shabbat Morning[^trn2]                           | 7                  | Same scroll |
 | Rosh Chodesh / Chol HaMoed[^trn3]                | 4                  |        |
-| Rosh Chodesh on Shabbat[^trn13]                  | 7                  | YES    |
-| Shabbat Chol HaMoed[^trn4]                       | 7                  | YES    |
-| Yom Tov (three Pilgrimage Festivals)[^trn5]      | 5                  | YES    |
-| Yom Tov on Shabbat[^trn5a]                       | 7                  | YES    |
-| Shemini Atzeret (שְׁמִינִי עֲצֶרֶת)[^trn6]       | 5                  | YES    |
-| Shemini Atzeret on Shabbat                       | 7                  | YES    |
-| Simchat Torah (שִׂמְחַת תּוֹרָה)[^trn7]          | 5 or more          | YES    |
-| Rosh Hashanah (רֹאשׁ הַשָּׁנָה)[^trn8]           | 5                  | YES    |
-| Rosh Hashanah on Shabbat                         | 7                  | YES    |
-| Yom Kippur (יוֹם כִּפּוּר, Morning)[^trn9]                      | 6                  | YES    |
-| Yom Kippur (Morning) on Shabbat                  | 7                  | YES    |
-| Yom Kippur (Afternoon)[^trn10]                   | 2                  | YES    |
+| Rosh Chodesh on Shabbat[^trn13]                  | 7                  | Second scroll |
+| Shabbat Chol HaMoed[^trn4]                       | 7                  | Second scroll |
+| Yom Tov (three Pilgrimage Festivals)[^trn5]      | 5                  | Second scroll |
+| Yom Tov on Shabbat[^trn5a]                       | 7                  | Second scroll |
+| Shemini Atzeret (שְׁמִינִי עֲצֶרֶת)[^trn6]       | 5                  | Second scroll |
+| Shemini Atzeret on Shabbat                       | 7                  | Second scroll |
+| Simchat Torah (שִׂמְחַת תּוֹרָה)[^trn7]          | 5 or more          | Third scroll |
+| Rosh Hashanah (רֹאשׁ הַשָּׁנָה)[^trn8]           | 5                  | Second scroll |
+| Rosh Hashanah on Shabbat                         | 7                  | Second scroll |
+| Yom Kippur (יוֹם כִּפּוּר, Morning)[^trn9]       | 6                  | Second scroll |
+| Yom Kippur (Morning) on Shabbat                  | 7                  | Second scroll |
+| Yom Kippur (Afternoon)[^trn10]                   | 3                  | 3rd oleh |
 | Chanukah (weekday)[^trn14]                       | 3                  |        |
 | Rosh Chodesh Tevet (weekday, during Chanukah)[^trn15] | 4 (3 + 1 from the second scroll) |        |
-| Chanukah on Shabbat[^trn16]                      | 7                  | YES    |
+| Chanukah on Shabbat[^trn16]                      | 7                  | Second scroll |
+| Shabbat Rosh Chodesh Tevet (Chanukah)[^trn15]    | 7 (6 + 1 from the second scroll) | Third scroll |
+| Shabbat Shekalim (שַׁבַּת שְׁקָלִים) on Rosh Chodesh Adar[^trn21] | 7 (6 + 1 from the second scroll) | Third scroll |
+| Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ) on Rosh Chodesh Nisan[^trn22] | 7 (6 + 1 from the second scroll) | Third scroll |
 | Purim[^trn17]                                    | 3                  |        |
 | Fast Days (Morning, except Tisha B'Av)[^trn11]   | 3                  |        |
-| Tisha B'Av (Morning)[^trn12]                     | 2                  | YES    |
-| Fast Days, including Tisha B'Av (Afternoon)      | 2                  | YES\*  |
+| Tisha B'Av (Morning)[^trn12]                     | 3                  | 3rd oleh |
+| Fast Days, including Tisha B'Av (Afternoon)      | 3                  | 3rd oleh\* |
 
-The maftir is called in addition to the number of aliyot shown.  On Shabbat, Yom Tov, Rosh Hashanah and Yom Kippur morning, this is an extra aliyah after the required ones.  At Yom Kippur Mincha, on Tisha B'Av morning and at fast-day Mincha, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The exception is Mincha with two grooms in the synagogue, where the Rema allows a fourth aliyah, since for them the day is like Yom Tov; he applies the same to two fathers celebrating a brit.[^trn20]
+Where the Maftir column names a scroll, the maftir is an extra aliyah called in addition to the number shown: from the same scroll on an ordinary Shabbat, from a second scroll on Yom Tov, Rosh Hashanah, Yom Kippur morning, Shabbat Rosh Chodesh, Shabbat Chol HaMoed and Shabbat Chanukah, and from a third scroll on Simchat Torah, Shabbat Rosh Chodesh Tevet, and Shekalim or HaChodesh when it falls on Rosh Chodesh.  On Shabbat Zachor, Shabbat Parah, and Shekalim or HaChodesh when not on Rosh Chodesh, the weekly portion and maftir follow the ordinary Shabbat row (7 + maftir), with the maftir read from a second scroll (see [When More Than One Torah Is Read](#multiple-scrolls)).  Where the column says **3rd oleh**, the number shown already includes the maftir: at Yom Kippur Mincha, on Tisha B'Av morning and at fast-day Mincha, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The exception is Mincha with two grooms in the synagogue, where the Rema allows a fourth aliyah, since for them the day is like Yom Tov; he applies the same to two fathers celebrating a brit.[^trn20]
 
 ::: note-sephardic
 Many Sephardic communities read no haftarah at Mincha of an ordinary fast, so the third oleh there is not a maftir (see the Sephardic note under [Calling the Maftir](#maftir)).
