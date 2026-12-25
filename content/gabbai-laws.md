@@ -24,7 +24,7 @@ Some authorities require that a gabbai be personally Shabbat-observant, since he
 
 ### Knowing the Names {#knowing-the-names}
 
-The gabbai is responsible for knowing the Hebrew names (including father's name) of those receiving aliyot before the service begins.[^gb4] He should confirm names beforehand and not guess or improvise during the reading, as announcing an incorrect name is embarrassing for the oleh.  For which names are used, see [Names Used When Calling an Oleh](#names-in-announcement) in Annex A; for the announcement itself, see [Calling an Oleh](#calling-an-oleh).
+The gabbai is responsible for knowing the Hebrew names (including father's name) of those receiving aliyot before the service begins.[^gb4] He should confirm names beforehand and not guess or improvise during the reading, as announcing an incorrect name is embarrassing for the oleh.  If he learns that someone is a convert, he should ask privately how that person wishes to be called (see [Calling a Convert](#calling-a-convert) in Annex A).  For which names are used, see [Names Used When Calling an Oleh](#names-in-announcement) in Annex A; for the announcement itself, see [Calling an Oleh](#calling-an-oleh).
 
 <!-- Editors: needs a source on getting names right; Aruch HaShulchan 139:3 is about an oleh who cannot read, and Mishnah Berurah 139:12 about a blind oleh. -->
 

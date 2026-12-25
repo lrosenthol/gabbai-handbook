@@ -38,7 +38,23 @@
 
 [^al20]: Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:11, citing Genesis 17:5 ("for I have made you the father of a multitude of nations"); *Taz*, *Orach Chayyim* 139:1. See Talmud Yerushalmi, *Bikkurim* 1:4 (the baraita of R. Yehuda that a convert recites "our fathers" at bikkurim, ruled as halachah by R. Yehoshua ben Levi, against the Mishnah there); Rambam, *Hilchot Bikkurim* 4:3.
 
-[^al21]: *Shulchan Aruch*, *Even HaEzer* 129:20.
+[^al20a]: *Peninei Halakhah*, *Giyur* 8:12.
+
+[^al20b]: *Peninei Halakhah*, *Giyur* 8:12, note 12 (*Avinu* is not added, so that the convert is not hurt by the mention of his conversion; many converts do not want it mentioned, especially those who converted young).  The Rema, *Orach Chayyim* 139:3, likewise says only that a convert is called by the name of Avraham, and *Mishnah Berurah* 139:11 and *Taz*, *Orach Chayyim* 139:1, write בֶּן אַבְרָהָם.
+
+[^al20c]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59 (on naming converts in general: the custom is *ben Avraham Avinu*, which presents the conversion as praise and is not hurtful speech).  *Pri Megadim*, *Mishbetzot Zahav* 139:1, suggests, with "perhaps", that at the Torah too one says *ben Avraham Avinu*, or *ben Avraham ha-ger* ("the convert"), as in a *get*.
+
+[^al20d]: Exodus 22:20; Mishnah, *Bava Metzia* 4:10; Talmud Bavli, *Bava Metzia* 58b and 59b (one who wrongs a convert transgresses three prohibitions); Rambam, *Hilchot Mechirah* 14:13 and 14:15; *Shulchan Aruch*, *Choshen Mishpat* 228:2 (one must be especially careful not to wrong a convert) and 228:4.
+
+[^al21]: *Shulchan Aruch*, *Even HaEzer* 129:20; *Beit Shmuel* 129:39 and *Aruch HaShulchan*, *Even HaEzer* 129:93 (*ben Avraham* alone would imply that his father was a man named Avraham, so the *get* must say either *Avinu* or that he is a convert).
+
+[^al21a]: *Peninei Halakhah*, *Giyur* 8:12 and note 12 (he should be called by that father's name where the usual form distresses him or his father), citing *Igrot Moshe*, *Yoreh De'ah* 1:161, among others.  *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59, permits it for one whose father also converted.
+
+[^al21b]: *Minchat Yitzchak* 1:136, as cited in *Peninei Halakhah*, *Giyur* 8:12, note 12.  His case is reported to be a convert whose father was born a Jew.
+
+<!-- Editors: Igrot Moshe YD 1:161 and Minchat Yitzchak 1:136 were not seen in the original. Piskei Din Yerushalayim, Dinei Mamonot 7, p. 524, describes Minchat Yitzchak 1:136 as about a convert whose father is a Jew by birth. Later responsa of his also deal with adoption. Check both before citing them directly. -->
+
+[^al21c]: Adoption does not make a child a Kohen or a Levi.  For this reason some hold that where the adoptive father is a Kohen or a Levi, the son should not be called by his name at all, since people may take the son for one too: R. Moshe Findling, "Adoption of Children" (Hebrew), *Noam* 4 (5721), p. 77, as cited in *Sefer Puah*, vol. 4, chapter 96.
 
 [^al22]: Talmud Bavli, *Megillah* 23a; *Shulchan Aruch*, *Orach Chayyim* 282:4.
 

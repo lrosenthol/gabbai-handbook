@@ -101,7 +101,23 @@ The oleh is called by his Hebrew name and his father's Hebrew name.[^al18]  For 
 
 Under normal circumstances the father's name is used. A foundling (*asufi*, אֲסוּפִי) or a person whose father is unknown (*shetuki*, שְׁתוּקִי) is called by the name of his maternal grandfather; if that too is unknown, he is called בֶּן אַבְרָהָם, as a convert is.[^al19]
 
-A convert (*ger*, גֵּר) is called בֶּן אַבְרָהָם (son of Abraham), since Abraham is regarded as the spiritual father of all converts.[^al20] Some communities use the fuller form בֶּן אַבְרָהָם אָבִינוּ (son of Abraham our Father), which is the formula the *Shulchan Aruch* prescribes for a convert's name in a *get* (גֵּט).[^al21]
+### Calling a Convert {#calling-a-convert}
+
+A convert (*ger*, גֵּר) is called בֶּן אַבְרָהָם (son of Abraham), since Abraham is regarded as the spiritual father of all converts.[^al20] The same name is used in his *Mi Shebeirach*.[^al20a]
+
+**The fuller form.**  The gabbai does not add אָבִינוּ ("our Father") on his own initiative.  He says בֶּן אַבְרָהָם אָבִינוּ only if the oleh gives his name that way or the rabbi says to use it.  The authorities differ on this form:
+
+- **Without אָבִינוּ.**  This is the common practice.  *Ben Avraham* can be anyone whose father is named Avraham, but the fuller form tells the whole congregation that the oleh is a convert, and he may be hurt by it.[^al20b]
+- **With אָבִינוּ.**  Some authorities favour the fuller form.  In their view it is praise to mention that a person chose to join the Jewish people, and no slight to him.[^al20c]
+
+The Torah warns repeatedly against wronging a convert, and the Sages include hurtful words (*ona'at devarim*, אוֹנָאַת דְּבָרִים): one may not say to the child of converts, "Remember the deeds of your ancestors".[^al20d]  This does not itself forbid the fuller form, but it is reason to follow the oleh's own wishes.  Nor does the wording of a *get* (גֵּט) settle the question.  A convert's *get* does say בֶּן אַבְרָהָם אָבִינוּ, but there the purpose is to identify him exactly.[^al21]
+
+**A convert whose father is Jewish.**  Someone who converted together with his father, who was adopted and converted as a child, or whose father was born a Jew, may be distressed at being called בֶּן אַבְרָהָם, or his father may be.  Here too the authorities differ:
+
+- **By his father's name.**  Many permit calling him as the son of the father who converted with him or who adopted him, and some say that this should be done where the usual form would cause distress.[^al21a]
+- **As any other convert.**  Others require בֶּן אַבְרָהָם even so, for fear that his conversion will be forgotten and that the wrong name will be written in a *get*.[^al21b]
+
+The gabbai should ask the rabbi which to follow, and should do so privately and before the service.  Whichever name is used, a convert is called as a Yisrael, even if his adoptive father is a Kohen or a Levi.[^al21c]
 
 ## Laws of Maftir {#laws-of-maftir}
 
