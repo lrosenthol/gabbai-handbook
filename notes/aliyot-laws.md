@@ -10,7 +10,13 @@
 
 [^al5a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30, citing *Likkutei Dibburim*).
 
-[^al6]: *Shulchan Aruch*, *Orach Chayyim* 135:4, with Rema; *Mishnah Berurah* 135:9 (for the reading in the synagogue the Kohen and Levi cannot waive); *Kitzur Shulchan Aruch* 23:9 (waiver does not help).
+[^al6]: *Shulchan Aruch*, *Orach Chayyim* 135:4, with Rema; *Mishnah Berurah* 135:9 (for the reading in the synagogue the Kohen and Levi cannot waive, on weekdays as on Shabbat); *Kitzur Shulchan Aruch* 23:9 (waiver does not help); *Aruch HaShulchan*, *Orach Chayyim* 135:9–10.
+
+[^al6a]: Talmud Bavli, *Gittin* 59b, with Tosafot s.v. *aval*; the Rosh, *Gittin* 5:20, and the *Tur*, *Orach Chayyim* 135 (on Monday and Thursday the Kohen may yield to his teacher or to someone greater than himself).  The leniency for today, with its conditions: *Igrot Moshe*, *Orach Chayyim* 2:34 and 3:20, as reported by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, pp. E19–E20 and notes 16–18.  On when the oleh's blessing counts as begun, see [A Kohen Who Arrives Late](#kohen-arrives-late).
+
+[^al6b]: *Mishnah Berurah* 135:9, citing the *Pri Megadim*; *Aruch HaShulchan*, *Orach Chayyim* 135:10 (waiver does not help today, unless the Kohanim choose to leave the synagogue before the reading).  Against asking him to leave: Responsa of the Maharam Schick, *Orach Chayyim* 61, as cited by R. Schachter, p. E19 and note 15.  *Mishnah Berurah* 135:18 accepts an old custom, agreed to by the Kohanim, of selling the first aliyah on Shabbat Bereishit, but not the making of a new one without their consent.
+
+<!-- Editors: Igrot Moshe 2:34 and 3:20 and Maharam Schick 61 have not been seen; they are cited from the article, as summarised in issue 165.  The article also refers to R. Yosef Eliyahu Henkin, Edut LeYisrael p. 164 (Gevurot Eliyahu, Orach Chayyim p. 84), on why many communities were not careful about this; not cited, since it has not been seen. -->
 
 [^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
 
