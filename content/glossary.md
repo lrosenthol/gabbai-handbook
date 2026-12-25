@@ -61,7 +61,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
 | *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll (see [Gelilah](#gelilah)), or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
-| *ger* | גֵּר | A convert. |
+| *ger* | גֵּר | A convert; see [Calling a Convert](#calling-a-convert). |
 | *get* | גֵּט | A bill of divorce. |
 | *golel* | גּוֹלֵל | The person who does gelilah. |
 | *haftarah* | הַפְטָרָה | The passage from the Prophets read after the Torah reading. |
@@ -103,6 +103,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *nitperdah ha-chavilah* | נִתְפָּרְדָה הַחֲבִילָה | "The bundle has come apart": the usual order lapses when there is no Kohen. |
 | *nusach* | נוּסָח | The wording of the prayers a community follows, such as *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז) or *Nusach Sefard* (נוּסַח סְפָרַד). |
 | *oleh* (plural *olim*) | עוֹלֶה (עוֹלִים) | The person called for an aliyah. |
+| *ona'at devarim* | אוֹנָאַת דְּבָרִים | Wronging a person with hurtful words. |
 | *onen* | אוֹנֵן | A mourner between the death and the burial. |
 | *pasul* | פָּסוּל | Unfit for use; for a Torah scroll, see [A Defect Found in the Scroll](#scroll-defect). |
 | *Pesach* | פֶּסַח | Passover, the festival of the Exodus from Egypt. |

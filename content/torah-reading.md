@@ -124,7 +124,7 @@ When calling a person to the Torah, the gabbai announces him in Hebrew by his ow
 
 <!-- Editors: the numbered formula is ya'amod … [ordinal] (e.g. שְׁלִישִׁי), deliberately without la'aliyat / לַעֲלִיָּה, which an earlier draft used. -->
 
-Which name to use for a convert, or for someone whose father is unknown, is covered under [Names Used When Calling an Oleh](#names-in-announcement) in Annex A.  Learning the names before the service is one of the gabbai's duties (see [Knowing the Names](#knowing-the-names) in Annex B).
+Which name to use for someone whose father is unknown is covered under [Names Used When Calling an Oleh](#names-in-announcement) in Annex A, and for a convert under [Calling a Convert](#calling-a-convert).  Learning the names before the service is one of the gabbai's duties (see [Knowing the Names](#knowing-the-names) in Annex B).
 
 ### Introductory Readings {#introductory-torah-readings}
 
