@@ -130,7 +130,9 @@
 
     Rema, *Orach Chayyim* 141:7, citing the Mordechai (he does not go down until the next reader has come up); *Mishnah Berurah* 141:26 (the custom of waiting until the next oleh begins the blessing, the scrupulous who wait until he has finished his reading, and walking back slowly).
 
-[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8, on waiting until the next reading finishes).
+[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8).
+
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8, on waiting until the next reading finishes).
 
 [^al35]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17; *Kitzur Shulchan Aruch* 23:3.
 
