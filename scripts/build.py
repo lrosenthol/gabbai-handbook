@@ -126,10 +126,12 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
     return fm
 
 
-NOTE_STYLES     = ("footnotes", "endnotes")
+NOTE_STYLES     = ("footnotes", "endnotes", "split")
 NOTE_PLACEMENTS = ("chapter", "book")
 NOTE_KEYS       = ("style", "endnotes_placement", "chapter_title", "title",
-                   "see_note")
+                   "see_note", "footnote_size", "endnote_size")
+NOTE_SIZES      = {"footnote_size": "9pt", "endnote_size": "10pt"}   # defaults
+_POINTS         = re.compile(r"(\d+(?:\.\d+)?)pt")
 
 
 def notes_settings(project: dict[str, Any]) -> dict[str, str]:
@@ -153,7 +155,21 @@ def notes_settings(project: dict[str, Any]) -> dict[str, str]:
     if placement not in NOTE_PLACEMENTS:
         sys.exit(f"Error: notes.endnotes_placement must be one of "
                  f"{', '.join(NOTE_PLACEMENTS)} (got {placement!r})")
+    sizes = {key: str(notes.get(key, default))
+             for key, default in NOTE_SIZES.items()}
+    body_size = str((project.get("typography") or {}).get("body_size", "12pt"))
+    body = _POINTS.fullmatch(body_size)
+    for key, size in sizes.items():
+        points = _POINTS.fullmatch(size)
+        if not points or float(points[1]) <= 0:
+            sys.exit(f"Error: notes.{key} must be a size in points, e.g. "
+                     f"{NOTE_SIZES[key]} (got {size!r})")
+        if body and float(points[1]) >= float(body[1]):
+            sys.exit(f"Error: notes.{key} ({size}) must be smaller than "
+                     f"typography.body_size ({body_size})")
     return {
+        "footnote-size":   sizes["footnote_size"],
+        "endnote-size":    sizes["endnote_size"],
         "notes-style":     style,
         "notes-placement": placement,
         "notes-title":     str(notes.get("title", "Notes")),
@@ -166,8 +182,9 @@ def notes_settings(project: dict[str, Any]) -> dict[str, str]:
 # Content files mark a note with [^id]; the note text lives in notes/, one
 # file per chapter, as ordinary Markdown note definitions ("[^id]: text").
 # The build appends the definition of every note the text uses, so pandoc
-# sees an ordinary footnote; typst_filter.py then sets it as a footnote or
-# an endnote according to project.yaml.
+# sees an ordinary footnote; typst_filter.py then sets it as a footnote, an
+# endnote or both according to project.yaml.  A note's first paragraph is its
+# short reference; the paragraphs after it, if any, are the detailed note.
 
 _NOTE_DEF = re.compile(r"^\[\^([^\]\s]+)\]:")
 _NOTE_REF = re.compile(r"\[\^([^\]\s]+)\](?!:)")
