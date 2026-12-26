@@ -6,6 +6,10 @@ a term is italic, are not.  Link targets, heading ids, URLs and code spans are
 skipped.  A line that must keep such a spelling (a quoted title, a person's
 name) can carry the comment <!-- style-ok -->.
 
+In notes/ folders it also flags a quotation in a note's short reference (its
+first paragraph, the footnote), which gives only the sources.  A quoted section
+or article title, after a comma and starting with a capital, is allowed.
+
 Usage: python3 scripts/check_style.py [path ...]
        (default: content/ notes/ sheets/ project.yaml sheets.yaml README.md
        site/data/)
@@ -90,11 +94,36 @@ def problems(line, is_yaml=False):
             yield m[0], good
 
 
+NOTE_DEF = re.compile(r"^\[\^[^\]\s]+\]:")
+# A section or article title: ', "The Reading of the Torah"'.
+QUOTED_TITLE = re.compile(r',\s+["“][A-Z][^"“”]*["”]')
+
+
+def quotes_in_references(lines):
+    """Yield the number of each line of a short reference (a note's first
+    paragraph) that holds a quotation."""
+    in_reference = False
+    for n, line in enumerate(lines, 1):
+        if NOTE_DEF.match(line):
+            in_reference = True
+        elif not line.strip() or line.lstrip().startswith("<!--"):
+            in_reference = False
+        if (in_reference and ALLOW not in line
+                and re.search(r'["“”]', QUOTED_TITLE.sub("", line))):
+            yield n
+
+
 def main(argv):
     found = 0
     for path in files(argv or DEFAULT_PATHS):
         fenced = False
-        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        if path.suffix == ".md" and "notes" in path.parts:
+            for n in quotes_in_references(lines):
+                print(f"  style: {path}:{n}: quotation in a note's short "
+                      f"reference; move it to the detailed note")
+                found += 1
+        for n, line in enumerate(lines, 1):
             if path.suffix == ".md" and line.lstrip().startswith("```"):
                 fenced = not fenced
                 continue
