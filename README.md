@@ -47,8 +47,9 @@ contents and these sheets:
   section
 - Includes: a prayer text kept in its own file and pulled into a chapter with
   a `{.include}` block
-- Citations kept apart from the text in `notes/`, set as footnotes or as
-  endnotes (per chapter or at the end of the book) from `project.yaml`
+- Citations kept apart from the text in `notes/`, set as footnotes, as
+  endnotes (per chapter or at the end of the book) or as both (short
+  references in footnotes, details in endnotes) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
 - Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
   spellings
@@ -164,13 +165,16 @@ haftarah-blessings/shabbat.md
 ````
 
 Citations are marked in the text with `[^id]`; their text goes in
-`notes/<chapter>.md` as `[^id]: Shulchan Aruch, *Orach Chayyim* 135:1.`
+`notes/<chapter>.md` as `[^id]: *Shulchan Aruch*, *Orach Chayyim* 135:1.`
+A detailed note, if there is one, follows as a second, indented paragraph.
 The `notes:` block of `project.yaml` chooses how they are printed:
 
 ```yaml
 notes:
-  style: endnotes             # or footnotes (the default)
-  endnotes_placement: book    # or chapter
+  style: split                # or endnotes, or footnotes (the default)
+  endnotes_placement: chapter # or book
+  footnote_size: "9pt"        # both must be smaller than body_size
+  endnote_size: "10pt"
 ```
 
 Content authoring rules (maqaf, divine name, sourcing from

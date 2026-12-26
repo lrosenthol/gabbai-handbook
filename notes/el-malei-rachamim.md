@@ -2,27 +2,47 @@
 <!-- em2: page and se'if checked against the scan at hebrewbooks.org/16002 (p. 69). The chapter number is not visible in the scan; add it if known. -->
 <!-- em3: add the page of Sefer HaMinhagim (a page near 31 was reported but not verified). -->
 
-[^em1]: Rema, *Orach Chayyim* 284:7 (the custom is to recall the souls of the dead after the Torah reading, each place according to its custom).
+[^em1]: Rema, *Orach Chayyim* 284:7.
 
-[^em2]: *Sha'ar HaKollel* (R. Avraham Dovid Lavut), p. 69, se'if 6 (on Yizkor on the festivals: El Malei Rachamim is a shortened *Tefillat HaShkava*, said at burial and grave visits and not on days when *Tachanun* is omitted, certainly not on the three festivals; Yizkor is only a request that the soul be bound in the bond of life).
+    Rema, *Orach Chayyim* 284:7 (the custom is to recall the souls of the dead after the Torah reading, each place according to its custom).
 
-[^em3]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (on the Shabbat before a yahrzeit, or on the yahrzeit itself if it is Shabbat, one is called up for maftir).
+[^em2]: *Sha'ar HaKollel* (R. Avraham Dovid Lavut), p. 69, se'if 6.
+
+    *Sha'ar HaKollel* (R. Avraham Dovid Lavut), p. 69, se'if 6 (on Yizkor on the festivals: El Malei Rachamim is a shortened *Tefillat HaShkava*, said at burial and grave visits and not on days when *Tachanun* is omitted, certainly not on the three festivals; Yizkor is only a request that the soul be bound in the bond of life).
+
+[^em3]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals".
+
+    *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (on the Shabbat before a yahrzeit, or on the yahrzeit itself if it is Shabbat, one is called up for maftir).
 
 <!-- em4: Igrot Moshe, Orach Chayyim 2:74, reportedly states this rule about El Malei Rachamim by name, and explains why the custom on Shabbat differs.  It has been seen only as quoted on a website; add it once the printed text is checked. -->
 <!-- Planning Ahead: offering an earlier date is practical advice; no primary source has been found.  Gesher HaChaim ch. 32 was reported to have the custom but has not been checked. -->
 
-[^em4]: *Sha'arei Ephraim* 10:27.  Like most of the sources in these notes, it speaks of "recalling souls" (*hazkarat neshamot*) in general and does not name *El Malei Rachamim*.  The Rema gives the same rule for *Tzidduk HaDin*, the prayer said at a burial: *Yoreh De'ah* 401:6, with *Mishnah Berurah* 420:3 (it tends to lead to eulogy).
+[^em4]: *Sha'arei Ephraim* 10:27; compare Rema, *Yoreh De'ah* 401:6, and *Mishnah Berurah* 420:3.
 
-[^em5]: *Sha'arei Ephraim* 10:27 lists these days, with the customs of those who add to them, for the Monday and Thursday readings.  Compare the days without *Tachanun* in *Shulchan Aruch* and Rema, *Orach Chayyim* 131:6–7, and *Mishnah Berurah* 131:33 (both days of Purim, and Purim Katan).  For Rosh Hashanah, see *Sha'arei Ephraim* 10:31.  For Nissan, see also *Mishnah Berurah* 429:8; for Tisha B'Av, *Shulchan Aruch*, *Orach Chayyim* 559:4.
+    *Sha'arei Ephraim* 10:27.  Like most of the sources in these notes, it speaks of "recalling souls" (*hazkarat neshamot*) in general and does not name *El Malei Rachamim*.  The Rema gives the same rule for *Tzidduk HaDin*, the prayer said at a burial: *Yoreh De'ah* 401:6, with *Mishnah Berurah* 420:3 (it tends to lead to eulogy).
 
-[^em6]: *Aruch HaShulchan*, *Orach Chayyim* 284:15.  For Nissan, including after Pesach: *Mishnah Berurah* 284:18.  For the Shabbat between Yom Kippur and Sukkot: *Mateh Ephraim* 624:14.  When Tisha B'Av falls on Shabbat, the dead are recalled as on any Shabbat: *Mishnah Berurah* 284:16.
+[^em5]: *Sha'arei Ephraim* 10:27 and 10:31; *Mishnah Berurah* 429:8; *Shulchan Aruch*, *Orach Chayyim* 559:4; compare *Shulchan Aruch* and Rema, *Orach Chayyim* 131:6–7, and *Mishnah Berurah* 131:33.
 
-[^em7]: *Mishnah Berurah* 284:17, citing the *Magen Avraham* for the exception and the *Pri Megadim* against it; *Aruch HaShulchan*, *Orach Chayyim* 284:15.
+    *Sha'arei Ephraim* 10:27 lists these days, with the customs of those who add to them, for the Monday and Thursday readings.  Compare the days without *Tachanun* in *Shulchan Aruch* and Rema, *Orach Chayyim* 131:6–7, and *Mishnah Berurah* 131:33 (both days of Purim, and Purim Katan).  For Rosh Hashanah, see *Sha'arei Ephraim* 10:31.  For Nissan, see also *Mishnah Berurah* 429:8; for Tisha B'Av, *Shulchan Aruch*, *Orach Chayyim* 559:4.
+
+[^em6]: *Aruch HaShulchan*, *Orach Chayyim* 284:15; *Mishnah Berurah* 284:16 and 284:18; *Mateh Ephraim* 624:14.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 284:15.  For Nissan, including after Pesach: *Mishnah Berurah* 284:18.  For the Shabbat between Yom Kippur and Sukkot: *Mateh Ephraim* 624:14.  When Tisha B'Av falls on Shabbat, the dead are recalled as on any Shabbat: *Mishnah Berurah* 284:16.
+
+[^em7]: *Mishnah Berurah* 284:17, citing the *Magen Avraham* and the *Pri Megadim*; *Aruch HaShulchan*, *Orach Chayyim* 284:15.
+
+    *Mishnah Berurah* 284:17, citing the *Magen Avraham* for the exception and the *Pri Megadim* against it; *Aruch HaShulchan*, *Orach Chayyim* 284:15.
 
 [^em8]: *Mateh Ephraim* 581:47.
 
-[^em9]: *Sha'arei Ephraim* 10:31 (lists these days and the announcement of *Yizkor*; it adds that the custom is not to recall the dead on a Yom Tov that falls on Shabbat, though some do) and 10:32 (on saying El Malei Rachamim on Yom Tov).  See also Rema, *Orach Chayyim* 621:6 (Yom Kippur); *Mishnah Berurah* 494:17 (the second day of Shavuot, and every festival day on which *Kol HaBechor* is read, such as the last day of Pesach outside Israel) and 668:15 (Shemini Atzeret); *Mishnah Berurah* 547:8 (recalling the dead with *El Malei Rachamim* is permitted even on the festival itself, since it is a prayer for them and not a eulogy).
+[^em9]: *Sha'arei Ephraim* 10:31–32; Rema, *Orach Chayyim* 621:6; *Mishnah Berurah* 494:17, 547:8 and 668:15.
 
-[^em10]: *Sha'arei Ephraim* 10:33, which names El Malei Rachamim: it is not customary to say it on Shabbat except for someone who died within the year, although on Yom Tov many are recalled.
+    *Sha'arei Ephraim* 10:31 (lists these days and the announcement of *Yizkor*; it adds that the custom is not to recall the dead on a Yom Tov that falls on Shabbat, though some do) and 10:32 (on saying El Malei Rachamim on Yom Tov).  See also Rema, *Orach Chayyim* 621:6 (Yom Kippur); *Mishnah Berurah* 494:17 (the second day of Shavuot, and every festival day on which *Kol HaBechor* is read, such as the last day of Pesach outside Israel) and 668:15 (Shemini Atzeret); *Mishnah Berurah* 547:8 (recalling the dead with *El Malei Rachamim* is permitted even on the festival itself, since it is a prayer for them and not a eulogy).
 
-[^em11]: *Magen Avraham* 685:1, citing the Maharil (the dead are not recalled on them); *Kaf HaChaim*, *Orach Chayyim* 685:36 (in Prague they were).
+[^em10]: *Sha'arei Ephraim* 10:33.
+
+    *Sha'arei Ephraim* 10:33, which names El Malei Rachamim: it is not customary to say it on Shabbat except for someone who died within the year, although on Yom Tov many are recalled.
+
+[^em11]: *Magen Avraham* 685:1, citing the Maharil; but see *Kaf HaChaim*, *Orach Chayyim* 685:36.
+
+    *Magen Avraham* 685:1, citing the Maharil (the dead are not recalled on them); *Kaf HaChaim*, *Orach Chayyim* 685:36 (in Prague they were).
