@@ -98,7 +98,7 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
+**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`, and flags a quotation in a note's short reference. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
 
 **`notes/`** holds the text of every citation, one file per chapter
 (`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
@@ -108,7 +108,23 @@ of `notes/` (so which file a note is in does not affect the build) and appends
 the definition of every note the text uses. It fails if a reference has no
 definition, if an id is defined twice, or if a `[^id]:` definition is left in a
 content file; it warns about notes nothing uses. A note can be cited from any
-chapter. Indent continuation lines to give a note more than one paragraph.
+chapter.
+The first paragraph of a note is its **short reference**: only the sources, with
+no quotation or explanation. If there is more to say, add the **detailed note**
+as a second paragraph, indented four spaces (more may follow). It must stand on
+its own, so it gives the sources again in full:
+
+```markdown
+[^tr0g]: *Mishnah Berurah* 135:2.
+
+    *Mishnah Berurah* 135:2 ("because of the loss of work to the people").
+```
+
+Every source in the short reference must also be in the detailed note; when one
+changes, change the other. A note with nothing to add has no second paragraph.
+A footnote's sources read as support for the text, so mark one that disagrees
+with "but see" (or label the sides "For …:" and "Against:").  `make lint` flags
+a quotation in a short reference.
 HTML comments (`<!-- Editors: … -->`) in `notes/` are ignored: put editorial
 remarks there, never in the note text, which prints. A note on a heading is not
 reused by later citations (the heading is repeated in the table of contents).
@@ -116,6 +132,13 @@ reused by later citations (the heading is repeated in the table of contents).
 The `notes:` block of `project.yaml` sets one style for the whole book; the
 filter (`_notes` in `scripts/typst_filter.py`) does the layout:
 
+- `style: split` (used by the handbook): the short reference is a footnote. If
+  the note has a detailed part, that is an endnote with the same number, and the
+  footnote ends "See note N, p. X", so the endnotes skip some numbers. A note
+  cited again repeats its reference and points to the first endnote.
+  `endnotes_placement` and the headings work as for `endnotes`, and numbering
+  restarts in each chapter (with `book`, it runs through the book).
+- In the other two styles a note prints once, in its detailed form if it has one.
 - `style: footnotes` (default): Typst footnotes. A note cited again is not
   repeated; the later footnote reads "See note N" (`see_note` sets the words).
   Every chapter that cites a note ends with a horizontal rule.
@@ -127,6 +150,9 @@ filter (`_notes` in `scripts/typst_filter.py`) does the layout:
   listed in the TOC under its chapter. `book` puts one chapter headed `title`
   ("Notes"), listed in the TOC, at the end of the book. A note cited twice
   keeps one number.
+
+In every style, `footnote_size` (default 9pt) and `endnote_size` (default 10pt)
+set the type size; the build fails unless both are smaller than `body_size`.
 
 Pandoc does not keep note ids, so the filter treats notes with identical text
 as the same note.
@@ -281,7 +307,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
   - The law annexes (`content/aliyot-laws.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it.
   - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
 - `content/glossary.md` (Annex C) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
-- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file. Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`, `hk`). `make lint` checks `notes/` too.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`, `hk`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
 ## Style sheet
