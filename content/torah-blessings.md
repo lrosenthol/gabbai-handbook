@@ -92,7 +92,7 @@ The gabbai should call him ahead of others where he can, but he does not displac
 The congregation answers:
 
 ::: prayer
-מִי שֶׁגְּמָלְךָ טוֹב הוּא יִגְמָלְךָ טוֹב סֶלָה.
+מִי שֶׁגְּמָלְךָ טוֹב הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה.
 :::
 
 *Mi she-gemalcha tov, hu yigmalcha kol tov sela.*
