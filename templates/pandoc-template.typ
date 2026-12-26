@@ -8,6 +8,7 @@
 //   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
 //   top-margin, bottom-margin, right-margin, left-margin, two-sided
 //   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
+//   footnote-size, endnote-size
 
 // ── PDF document properties ──────────────────────────────────────────────────
 // Title and author come from project.yaml (publication.title / .author), the
@@ -356,6 +357,13 @@ $endif$
 // Both link to a location rather than a label, so the cross-reference rule
 // above does not append a page number.
 
+// Both print smaller than the text (`footnote_size`, `endnote_size`).
+#show footnote.entry: set text(size: $footnote-size$)
+#let endnote-list(body) = {
+  set text(size: $endnote-size$)
+  body
+}
+
 // Footnotes: the number of an earlier footnote, for "See note N".
 #let note-number(target) = context {
   link(locate(target), numbering("1", ..counter(footnote).at(target)))
@@ -363,6 +371,12 @@ $endif$
 
 // Endnotes: the superscript marker in the text, linking to the note.
 #let endnote-ref(target, n) = context super(link(locate(target), str(n)))
+// Split notes: the number and page of the endnote with a footnote's details,
+// after the footnote's "See note".
+#let detail-ref(target, n) = context {
+  let place = locate(target)
+  link(place)[#n, p.~#counter(page).at(place).first()]
+}
 // A note on a heading is left out of the table of contents, which repeats
 // the heading (the TOC handler in the filter sets this state).
 #let in-outline = state("in-outline", false)
