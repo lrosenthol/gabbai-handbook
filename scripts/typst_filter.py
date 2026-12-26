@@ -245,13 +245,13 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    ]\n"
         "  }\n"
         # Entries repeat the headings; heading-note leaves their notes out.
-        "  #in-outline.update(true)\n"
+        "  #in-repeat.update(true)\n"
         "  #outline(\n"
         f"    title: [{title}],\n"
         "    depth: 2,\n"
         "    indent: 1em,\n"
         "  )\n"
-        "  #in-outline.update(false)\n"
+        "  #in-repeat.update(false)\n"
         # Reset at the end of the (last) TOC page so the following page is
         # numbered 1.  An update placed *after* the TOC would land on the
         # next page after its header was drawn, so that header would still
@@ -442,11 +442,21 @@ def _span(key, value, fmt, meta):
     return None
 
 
-# ── Notes: footnotes or endnotes ──────────────────────────────────────────────
+# ── Notes: footnotes, endnotes or both ────────────────────────────────────────
 # build.py appends the text of every note the content uses (from notes/), so
 # pandoc hands us ordinary Note elements.  project.yaml's `notes:` block,
-# passed in as metadata, chooses the layout:
+# passed in as metadata, chooses the layout.  A note's first paragraph is its
+# short reference; any paragraphs after it are the detailed note, which gives
+# the sources again in full:
 #
+#   split      The short reference is a footnote.  If the note has a detailed
+#              part, that is an endnote with the footnote's number, and the
+#              footnote ends "See note N, p. X"; the list of endnotes
+#              therefore skips the numbers of notes without one.  A note cited
+#              again repeats the reference and points to the first endnote.
+#              The list is placed and headed as in the endnotes style.
+#              The other two styles print only the detailed part of a note
+#              that has one, and the reference of a note that does not.
 #   footnotes  Each note is a Typst footnote.  A note cited again later is
 #              not printed again: the later footnote says "See note N".  A
 #              chapter that cites any note ends with a horizontal rule.
@@ -460,7 +470,7 @@ def _span(key, value, fmt, meta):
 # A chapter is everything from one top-level level-1 heading to the next.
 # Pandoc does not keep the [^id] of a note, so a repeated citation is
 # recognised by its content: two notes with identical text are one note.
-# The Typst helpers (note-number, endnote-ref) are in the template.
+# The Typst helpers (note-number, endnote-ref, detail-ref) are in the template.
 
 def _meta_str(meta, key, default):
     value = meta.get(key)
@@ -568,19 +578,50 @@ def _footnotes(blocks, meta):
     return _by_chapter(blocks, on_note, end_chapter)
 
 
-def _endnotes(blocks, meta):
+def _full_text(blocks):
+    """Drop the short reference of every note that has a detailed part, which
+    repeats the sources in full."""
+    def on_note(note, in_header):
+        return [{"t": "Note", "c": note["c"][1:] or note["c"]}]
+    return _map_notes(blocks, on_note)
+
+
+def _endnotes(blocks, meta, split=False):
     per_chapter = _meta_str(meta, "notes-placement", "chapter") == "chapter"
     book_title = _meta_str(meta, "notes-title", "Notes")
     chapter_title = _meta_str(meta, "notes-chapter-title", "Notes for {chapter}")
     section = 1
+    see = _meta_str(meta, "notes-see", "See note")
     numbers = {}   # note content → its number in the current section
-    pending = []   # the current section's notes, in number order
+    pending = []   # the current section's (number, blocks), in number order
+    footnotes = 0  # split: footnotes so far in the current section
+
+    def on_split_note(note, in_header):
+        nonlocal footnotes
+        footnotes += 1   # the number Typst gives this footnote
+        reference, detail = note["c"][0], note["c"][1:]
+        if detail:
+            # "See note" is added to the end of the reference's line.
+            if reference["t"] not in ("Para", "Plain"):
+                sys.exit("Error: a note with a detailed part must start with "
+                         "a paragraph giving its sources, not a list, quote "
+                         "or other block; the note reads: "
+                         f"{stringify(note['c'])[:80]!r}")
+            key = _note_key(note["c"])
+            if key not in numbers:
+                numbers[key] = footnotes
+                pending.append((footnotes, detail))
+            n = numbers[key]
+            link = RawInline("typst", f"~#detail-ref(<endnote-{section}-{n}>, {n})")
+            note = {"t": "Note", "c": [Para(reference["c"] + [Space()]
+                                            + _words(see) + [link, Str(".")])]}
+        return _heading_note(note) if in_header else [note]
 
     def on_note(note, in_header):
         key = _note_key(note["c"])
         if key not in numbers:
             numbers[key] = len(numbers) + 1
-            pending.append(note["c"])
+            pending.append((numbers[key], note["c"]))
         ref = RawInline("typst",
                         f"#endnote-ref(<endnote-{section}-{numbers[key]}>, "
                         f"{numbers[key]})")
@@ -591,31 +632,37 @@ def _endnotes(blocks, meta):
         if not pending:
             return []
         items = []
-        for n, body in enumerate(pending, 1):
+        for n, body in pending:
             anchor = RawInline("typst", f"#metadata(none)<endnote-{section}-{n}>")
             body = list(body)
             if body and body[0].get("t") in ("Para", "Plain"):
                 body[0] = {"t": body[0]["t"], "c": [anchor] + body[0]["c"]}
             else:
                 body.insert(0, {"t": "Plain", "c": [anchor]})
-            items.append(body)
+            items += [RawBlock("typst", f"#enum.item({n})["), *body,
+                      RawBlock("typst", "]")]
         pending.clear()
         numbers.clear()
         section += 1
         return [RawBlock("typst", "#pagebreak(weak: true)"), heading,
-                {"t": "OrderedList",
-                 "c": [[1, {"t": "Decimal"}, {"t": "Period"}], items]}]
+                RawBlock("typst", "#endnote-list["), *items,
+                RawBlock("typst", "]")]
 
     def end_chapter(title):
+        nonlocal footnotes
         if not per_chapter:
             return []
+        reset = []
+        if footnotes:
+            reset = [RawBlock("typst", "#counter(footnote).update(0)")]
+            footnotes = 0
         before, _, after = chapter_title.partition("{chapter}")
         inlines = _words(before) + _english_part(title or []) + _words(after)
         # Level 2, so the TOC lists it under its chapter.
         return notes_list({"t": "Header",
-                           "c": [2, ["", [], []], inlines]})
+                           "c": [2, ["", [], []], inlines]}) + reset
 
-    result = _by_chapter(blocks, on_note, end_chapter)
+    result = _by_chapter(blocks, on_split_note if split else on_note, end_chapter)
     if not per_chapter:
         result += notes_list({"t": "Header",
                               "c": [1, ["", [], []], _words(book_title)]})
@@ -623,7 +670,11 @@ def _endnotes(blocks, meta):
 
 
 def _notes(blocks, meta):
-    if _meta_str(meta, "notes-style", "footnotes") == "endnotes":
+    style = _meta_str(meta, "notes-style", "footnotes")
+    if style == "split":
+        return _endnotes(blocks, meta, split=True)
+    blocks = _full_text(blocks)
+    if style == "endnotes":
         return _endnotes(blocks, meta)
     return _footnotes(blocks, meta)
 
