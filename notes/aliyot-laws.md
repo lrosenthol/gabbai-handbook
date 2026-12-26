@@ -54,7 +54,7 @@
 
 [^al18]: Rema, *Orach Chayyim* 139:3.
 
-[^al19]: Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:10–11; *Taz* 139:1; *Chayyei Adam*, cited in *Mishnah Berurah* 139:10.
+[^al19]: Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:10–11; but see *Taz* 139:1 and *Chayyei Adam*, cited in *Mishnah Berurah* 139:10.
 
     Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:10–11. The *Taz* (139:1) and *Chayyei Adam*, cited in *Mishnah Berurah* 139:10, prefer בֶּן אַבְרָהָם even when the maternal grandfather is known.
 
@@ -94,7 +94,7 @@
 
 [^al31]: *Shulchan Aruch*, *Orach Chayyim* 139:4.
 
-[^al31c]: Rema, *Orach Chayyim* 139:4, citing the *Kol Bo*; *Mishnah Berurah* 139:19; *Biur Halacha* 139:4; *Sefer HaMinhagim* (Chabad).
+[^al31c]: Rema, *Orach Chayyim* 139:4, citing the *Kol Bo*; *Mishnah Berurah* 139:19; *Biur Halacha* 139:4; but see *Sefer HaMinhagim* (Chabad).
 
     Rema, *Orach Chayyim* 139:4, citing the *Kol Bo* (turn the face to the left, so that he not appear to be blessing from the Torah); *Mishnah Berurah* 139:19 (some later authorities hold that turning away is not right, and it is better to close the eyes); *Biur Halacha* 139:4 (some hold it is better to roll the scroll closed and then bless, and some places do so; "each river follows its course").  *Sefer HaMinhagim* (Chabad) has the oleh turn slightly to the right; see the Chabad note under [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
 
@@ -188,11 +188,11 @@
 
     *Shulchan Aruch*, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2.  Shabbat counting towards the seven days, with only private mourning observed, is in the same se'if.
 
-[^al47]: Rema, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2; *Aruch HaShulchan*, *Yoreh De'ah* 400:9; *Sha'arei Ephraim* 8:109; Responsa *Tashbetz* 2:276.
+[^al47]: Rema, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2; *Aruch HaShulchan*, *Yoreh De'ah* 400:9; Responsa *Tashbetz* 2:276; but see *Sha'arei Ephraim* 8:109.
 
     Rema, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2 (better that he leave before the Torah is taken out); *Aruch HaShulchan*, *Yoreh De'ah* 400:9 (better not to tell him to leave, since that is public; he leaves on his own before the reading, but once it has begun he stays and is called).  *Sha'arei Ephraim* 8:109 differs and says it is good to tell him to leave.  Responsa *Tashbetz* 2:276, on a mourner who is the only Kohen: on a weekday he is not called but need not leave; on Shabbat he is called, and leaving after he has come in would be an even more public display of mourning.
 
-[^al48]: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 6; *Kitzur Shulchan Aruch* 219:2; *Aruch HaShulchan*, *Yoreh De'ah* 400:8, citing Responsa *Maharshal*.
+[^al48]: For calling him: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 6; *Kitzur Shulchan Aruch* 219:2.  Against: Responsa *Maharshal*, cited in *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
 
     For calling him: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 6 (yahrzeit, or a wife who has given birth); *Kitzur Shulchan Aruch* 219:2 (a son's brit milah where the father's aliyah is a *chiyuv*, though it is better that he not be in the synagogue during the reading).  Against: Responsa *Maharshal*, cited by the *Taz* and by *Aruch HaShulchan*, *Yoreh De'ah* 400:8, which also questions extending Rabbeinu Tam's case.
 

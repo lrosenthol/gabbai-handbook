@@ -245,13 +245,13 @@ def _handle_toc(blocks, classes, kvs, meta):
         "    ]\n"
         "  }\n"
         # Entries repeat the headings; heading-note leaves their notes out.
-        "  #in-outline.update(true)\n"
+        "  #in-repeat.update(true)\n"
         "  #outline(\n"
         f"    title: [{title}],\n"
         "    depth: 2,\n"
         "    indent: 1em,\n"
         "  )\n"
-        "  #in-outline.update(false)\n"
+        "  #in-repeat.update(false)\n"
         # Reset at the end of the (last) TOC page so the following page is
         # numbered 1.  An update placed *after* the TOC would land on the
         # next page after its header was drawn, so that header would still
@@ -601,6 +601,12 @@ def _endnotes(blocks, meta, split=False):
         footnotes += 1   # the number Typst gives this footnote
         reference, detail = note["c"][0], note["c"][1:]
         if detail:
+            # "See note" is added to the end of the reference's line.
+            if reference["t"] not in ("Para", "Plain"):
+                sys.exit("Error: a note with a detailed part must start with "
+                         "a paragraph giving its sources, not a list, quote "
+                         "or other block; the note reads: "
+                         f"{stringify(note['c'])[:80]!r}")
             key = _note_key(note["c"])
             if key not in numbers:
                 numbers[key] = footnotes

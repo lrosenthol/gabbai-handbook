@@ -240,7 +240,7 @@
 
 [^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
 
-[^tr17c]: Rema, *Orach Chayyim* 686:2; *Mishnah Berurah* 566:21; *Aruch HaShulchan*, *Orach Chayyim* 566:11.
+[^tr17c]: Rema, *Orach Chayyim* 686:2; *Mishnah Berurah* 566:21; but see *Aruch HaShulchan*, *Orach Chayyim* 566:11.
 
     Rema, *Orach Chayyim* 686:2 says this fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community".  *Mishnah Berurah* 566:21 names only the fasts written in Scripture; applying its rule to Ta'anit Esther is the cautious course.  *Aruch HaShulchan*, *Orach Chayyim* 566:11 holds that on the fixed fasts someone who is not fasting may go up if called, but *Mishnah Berurah* 566:21 records a dispute and tells the Kohen to stay out of the room.  In case of doubt, ask the rabbi.
 
@@ -511,7 +511,7 @@
 
 [^trsd12]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:23.
 
-[^trsd13]: *Mishnah Berurah* 143:14 and 143:23; *Kitzur Shulchan Aruch* 78:8.
+[^trsd13]: *Mishnah Berurah* 143:14 and 143:23; *Kitzur Shulchan Aruch* 79:10; but see *Kitzur Shulchan Aruch* 78:8.
 
     *Mishnah Berurah* 143:14 and 143:23.  The *Kitzur Shulchan Aruch* 78:8 would take out another scroll if the defect is found before the maftir's opening blessing.  The haftarah keeps its blessings (*Kitzur Shulchan Aruch* 79:10).
 
@@ -575,7 +575,7 @@
 
     Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3 (such as where they had no scroll to read from; if they read from a scroll that was afterwards found to be *pasul*, the haftarah is read with its blessings); *Kaf HaChaim*, *Orach Chayyim* 143:11 (the haftarah is read without its blessing).
 
-[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3; Rema and *Biur Halacha*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:29.
+[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3; Rema and *Biur Halacha*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:29; *Kaf HaChaim*, *Orach Chayyim* 143:43–44.
 
     *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said, even in villages that have no kosher scroll); *Mishnah Berurah* 143:29 (the later authorities ruled that such a scroll is not taken out in the first place, even for the day's required reading).  The Rema, *Orach Chayyim* 143:4, records a view permitting the blessings in a pressing situation, where there is no other scroll and no one who can correct it, and a view forbidding them; he is also lenient where the book of the *Chumash* being read is free of errors, though others are not.  The *Biur Halacha* there reports that this last leniency is not the custom, though those who follow it need not be stopped.  Sephardim follow the *Shulchan Aruch* (*Kaf HaChaim*, *Orach Chayyim* 143:43–44).
 

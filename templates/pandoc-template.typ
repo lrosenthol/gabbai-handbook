@@ -96,6 +96,12 @@ $else$
 #let footer-row(numbered) = if numbered { align(center)[$title$] }
 $endif$
 
+// A note on a heading is left out where the heading is repeated: in the table
+// of contents (the TOC handler in the filter sets this state) and in the
+// running header.
+#let in-repeat = state("in-repeat", false)
+#let heading-note(body) = context if not in-repeat.get() { body }
+
 // The title of the chapter (level-1 heading listed in the TOC) the current
 // page belongs to: one that starts on this page, else the last one before it.
 #let current-chapter() = {
@@ -105,7 +111,13 @@ $endif$
   let chapter = if starting.len() > 0 { starting.first() } else {
     chapters.filter(h => h.location().page() < page).at(-1, default: none)
   }
-  if chapter != none { keep-hebrew(chapter.body) }
+  // Like the table of contents, the header repeats the heading without its
+  // note: a second footnote mark would also advance the footnote counter.
+  if chapter != none {
+    in-repeat.update(true)
+    keep-hebrew(chapter.body)
+    in-repeat.update(false)
+  }
 }
 
 // ── Page layout ──────────────────────────────────────────────────────────────
@@ -377,10 +389,6 @@ $endif$
   let place = locate(target)
   link(place)[#n, p.~#counter(page).at(place).first()]
 }
-// A note on a heading is left out of the table of contents, which repeats
-// the heading (the TOC handler in the filter sets this state).
-#let in-outline = state("in-outline", false)
-#let heading-note(body) = context if not in-outline.get() { body }
 
 // ── Body ──────────────────────────────────────────────────────────────────────
 

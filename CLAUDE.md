@@ -98,7 +98,7 @@ project.yaml  ──►  scripts/build.py
 
 **`templates/pandoc-template.typ`** is a pandoc template (dollar-sign variable syntax), not a plain Typst file. Pandoc renders it into a complete `.typ` file. It imports `@preview/auto-bidi:0.1.0` for automatic per-paragraph RTL/LTR detection — no manual direction wrappers are needed in content.
 
-**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
+**`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`, and flags a quotation in a note's short reference. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
 
 **`notes/`** holds the text of every citation, one file per chapter
 (`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
@@ -122,6 +122,9 @@ its own, so it gives the sources again in full:
 
 Every source in the short reference must also be in the detailed note; when one
 changes, change the other. A note with nothing to add has no second paragraph.
+A footnote's sources read as support for the text, so mark one that disagrees
+with "but see" (or label the sides "For …:" and "Against:").  `make lint` flags
+a quotation in a short reference.
 HTML comments (`<!-- Editors: … -->`) in `notes/` are ignored: put editorial
 remarks there, never in the note text, which prints. A note on a heading is not
 reused by later citations (the heading is repeated in the table of contents).
