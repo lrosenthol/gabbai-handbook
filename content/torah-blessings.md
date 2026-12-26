@@ -92,12 +92,12 @@ The gabbai should call him ahead of others where he can, but he does not displac
 The congregation answers:
 
 ::: prayer
-מִי שֶׁגְּמָלְךָ טוֹב הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה.
+אָמֵן. מִי שֶׁגְּמָלְךָ כָּל טוֹב הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה.
 :::
 
-*Mi she-gemalcha tov, hu yigmalcha kol tov sela.*
+*Amen. Mi she-gemalcha kol tov, hu yigmalcha kol tov sela.*
 
-The wording above is that of the *Kitzur Shulchan Aruch*; the *Shulchan Aruch* has *kol tov* (כָּל טוֹב) in both places, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
+The wording above is that of the *Shulchan Aruch*; the *Kitzur Shulchan Aruch* has *tov* (טוֹב) in the first half, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
 
 ::: note-sephardic
 Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]
