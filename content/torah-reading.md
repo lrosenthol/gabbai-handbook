@@ -36,14 +36,23 @@ The Maftir column marks the days when a *maftir* (מַפְטִיר) is called, a
 | Rosh Chodesh Tevet (weekday, during Chanukah)[^trn15] | 4 (3 + 1 from the second scroll) |        |
 | Chanukah on Shabbat[^trn16]                      | 7                  | Second scroll |
 | Shabbat Rosh Chodesh Tevet (Chanukah)[^trn15]    | 7 (6 + 1 from the second scroll) | Third scroll |
-| Shabbat Shekalim (שַׁבַּת שְׁקָלִים) on Rosh Chodesh Adar[^trn21] | 7 (6 + 1 from the second scroll) | Third scroll |
-| Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ) on Rosh Chodesh Nisan[^trn22] | 7 (6 + 1 from the second scroll) | Third scroll |
+| Shabbat Zachor (שַׁבַּת זָכוֹר) or Parah (שַׁבַּת פָּרָה); Shekalim (שַׁבַּת שְׁקָלִים) or HaChodesh (שַׁבַּת הַחֹדֶשׁ) not on Rosh Chodesh | 7 | Second scroll |
+| Shabbat Shekalim on Rosh Chodesh Adar[^trn21] | 7 (6 + 1 from the second scroll) | Third scroll |
+| Shabbat HaChodesh on Rosh Chodesh Nissan[^trn22] | 7 (6 + 1 from the second scroll) | Third scroll |
 | Purim[^trn17]                                    | 3                  |        |
 | Fast Days (Morning, except Tisha B'Av)[^trn11]   | 3                  |        |
 | Tisha B'Av (Morning)[^trn12]                     | 3                  | 3rd oleh |
 | Fast Days, including Tisha B'Av (Afternoon)      | 3                  | 3rd oleh\* |
 
-Where the Maftir column names a scroll, the maftir is an extra aliyah called in addition to the number shown: from the same scroll on an ordinary Shabbat, from a second scroll on Yom Tov, Rosh Hashanah, Yom Kippur morning, Shabbat Rosh Chodesh, Shabbat Chol HaMoed and Shabbat Chanukah, and from a third scroll on Simchat Torah, Shabbat Rosh Chodesh Tevet, and Shekalim or HaChodesh when it falls on Rosh Chodesh.  On Shabbat Zachor, Shabbat Parah, and Shekalim or HaChodesh when not on Rosh Chodesh, the weekly portion and maftir follow the ordinary Shabbat row (7 + maftir), with the maftir read from a second scroll (see [When More Than One Torah Is Read](#multiple-scrolls)).  Where the column says **3rd oleh**, the number shown already includes the maftir: at Yom Kippur Mincha, on Tisha B'Av morning and at fast-day Mincha, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The exception is Mincha with two grooms in the synagogue, where the Rema allows a fourth aliyah, since for them the day is like Yom Tov; he applies the same to two fathers celebrating a brit.[^trn20]
+\* Sephardic practice differs; see the Sephardic note below.
+
+Where the Maftir column names a scroll, the maftir is an extra aliyah called in addition to the number shown (for the order of reading, see [When More Than One Torah Is Read](#multiple-scrolls)):
+
+- Same scroll: an ordinary Shabbat.
+- Second scroll: Yom Tov, Rosh Hashanah, Yom Kippur morning, Shabbat Rosh Chodesh, Shabbat Chol HaMoed, Shabbat Chanukah, Shabbat Zachor and Parah, and Shekalim or HaChodesh when not on Rosh Chodesh.
+- Third scroll: Simchat Torah, Shabbat Rosh Chodesh Tevet, and Shekalim or HaChodesh when it falls on Rosh Chodesh.
+
+Where it says 3rd oleh, the number shown already includes the maftir.  At Yom Kippur Mincha, on Tisha B'Av morning and at fast-day Mincha, no aliyah may be added, so there are three aliyot in all and the third oleh is the maftir who reads the haftarah (see [Calling the Maftir](#maftir)).  The reason is that on a weekday the number is fixed[^trn18] and adding is forbidden, so the maftir has to be one of the olim.[^trn19]  The exception is Mincha with two grooms in the synagogue, where the Rema allows a fourth aliyah, since for them the day is like Yom Tov; he applies the same to two fathers celebrating a brit.[^trn20]
 
 ::: note-sephardic
 Many Sephardic communities read no haftarah at Mincha of an ordinary fast, so the third oleh there is not a maftir (see the Sephardic note under [Calling the Maftir](#maftir)).

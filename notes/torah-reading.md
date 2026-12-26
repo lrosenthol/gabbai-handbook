@@ -56,7 +56,7 @@
 
 [^trn21]: *Shulchan Aruch*, *Orach Chayyim* 685:1 (three scrolls: the weekly portion in the first, Rosh Chodesh in the second, and maftir in Shekalim from the third).
 
-[^trn22]: *Mishnah Berurah* 685:13, citing *Sha'arei Ephraim*, on *Shulchan Aruch*, *Orach Chayyim* 685:4 (when HaChodesh falls on Shabbat Rosh Chodesh Nisan, three scrolls: the weekly portion in the first, Rosh Chodesh in the second, and maftir in HaChodesh from the third).  *Shulchan Aruch* 685:4 itself gives the case of the fifth Shabbat on 29 Adar, with two scrolls.
+[^trn22]: *Mishnah Berurah* 685:13, citing *Sha'arei Ephraim*, on *Shulchan Aruch*, *Orach Chayyim* 685:4 (when HaChodesh falls on Shabbat Rosh Chodesh Nissan, three scrolls: the weekly portion in the first, Rosh Chodesh in the second, and maftir in HaChodesh from the third).  *Shulchan Aruch* 685:4 itself gives the case of the fifth Shabbat on 29 Adar, with two scrolls.
 
 [^tr0f]: Mishnah *Megillah* 4:1 (three); 4:2 (four, and Yom Tov, Yom Kippur and Shabbat).
 
