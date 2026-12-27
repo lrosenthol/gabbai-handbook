@@ -58,14 +58,15 @@ Because charity has been given in memory of her soul, may her rest be in the Gar
 Please, Master of compassion, shelter her beneath the shelter of Your wings forever, and bind her soul in the bond of life.
 The Lord is her portion; may she rest in peace upon her resting place. And let us say: Amen.
 
-## Psalm 23 / מִזְמוֹר כ״ג
+<!-- Psalm 23 is left out for now: no source was found for saying it instead of
+El Malei Rachamim (issue 258). Kept here for the egalitarian version (issue 268).
 
-Psalm 23 (*Tehillim* 23) may be used as an alternative memorial reading:
+## Psalm 23 / מִזְמוֹר כ״ג
 
 ::: prayer
 מִזְמוֹר לְדָוִד ה׳ רֹעִי לֹא אֶחְסָר.
 
-בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנוּחוֹת יְנַהֲלֵנִי.
+בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי.
 
 נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ.
 
@@ -91,3 +92,4 @@ Even though I walk through the valley of deepest darkness, I fear no harm, for Y
 You prepare a table before me in the presence of my enemies; You anoint my head with oil; my cup overflows.
 
 Surely goodness and kindness will pursue me all the days of my life, and I will dwell in the house of the Lord for length of days.
+-->
