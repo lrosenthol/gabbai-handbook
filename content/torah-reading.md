@@ -349,11 +349,11 @@ After his portion has been read, the oleh rolls the scroll closed and then says 
 The *Shulchan Aruch* records the custom of leaving the scroll open and covering the writing with a cloth between one oleh and the next.  Most Sephardic communities follow it: the *mappah* (מַפָּה, a cloth) is spread over the open scroll instead of rolling it closed.  The cloth is spread before the oleh says the closing blessing; some also spread it before the opening blessing.  Where the scroll stands in a wooden case (*tik*, תִּיק), the case is closed between the last aliyah and maftir.[^trcv4]
 :::
 
-### During a Pause in the Reading
+### During a Pause in the Reading {#pause-in-reading}
 
 Whenever the reading stops for some time, the scroll is covered (with its mappah or a cloth), even if it is already rolled closed.  This includes:[^trcv5]
 
-- the half-Kaddish before maftir (see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
+- the half-Kaddish before maftir (see [Half Kaddish](#half-kaddish); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
 - a long *Mi Shebeirach*, or a series of them (for the olim, for the sick, after a birth);
 - singing for a groom or a bar mitzvah;
 - any other long pause at the bimah.
@@ -366,11 +366,52 @@ The gabbai makes sure that:
 
 ## Half-Kaddish and the Order of the Scrolls {#kaddish-and-scrolls}
 
-**Half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ).**  Where the maftir is an extra aliyah, after the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.  Some congregations have a mourner recite it instead, to give him an additional Kaddish.[^tr24a]
+The reader says half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ) once the obligatory reading is complete.[^tr24]  Customs differ on the exact order, so follow the practice of your congregation.  It depends on the day:
+
+- **Shabbat and Yom Tov morning:** half-Kaddish is said after the last aliyah of the day's reading (the *acharon*, if aliyot were added) and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^trhk2]  With one scroll, as on an ordinary Shabbat, the maftir is called straight after it and reads from the same scroll, and hagbah and gelilah follow the maftir.  With more, follow the [Order with Two Scrolls](#order-two-scrolls) or the [Order with Three Scrolls](#order-three-scrolls).
+- **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): half-Kaddish follows the last aliyah directly.  In the Ashkenaz siddur it comes before hagbah.[^trhk4]  When two scrolls are read, see [Two Scrolls Without a Maftir](#order-two-scrolls-no-maftir).
+- **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^trhk5]
+- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]
+
+A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]
 
 **Which scroll the maftir reads from.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, see [When More Than One Torah Is Read](#multiple-scrolls).
 
-With one scroll, as on an ordinary Shabbat, the maftir is called straight after half-Kaddish.  With two or three, follow the order below.
+### Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
+
+<!--
+Editors: the bimah sheet sheets/kaddishim/half.md repeats this section and the
+list of days above it.  The prayer is shared (half-kaddish-prayer.md); keep the
+list of days and the Sephardic wording (sheets/kaddishim/sephardic-opening.md) in step.
+The prayer should stay whole on one page: if it splits when the text before it
+changes, put a page break before the heading.
+-->
+
+During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^trhk7]
+
+```{.include}
+half-kaddish-prayer.md
+```
+
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^trhk8]
+:::
+
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note trhk9). -->
+
+::: note-sephardic
+**Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
+
+In *Nusach Sefard* the opening paragraph adds the words also said by Chabad: וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ.  The word (קֵץ) in parentheses is optional in that siddur.[^trhk9]
+
+In *Edot HaMizrach* the opening paragraph reads:[^trhk10]
+
+בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
+
+This siddur marks an אָמֵן from the congregation after וִיקָרֵב מְשִׁיחֵהּ and after שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא, where other siddurim have the response בְּרִיךְ הוּא.  Some Sephardic communities answer בְּרִיךְ הוּא, so read the responses from the congregation's siddur.  Spelling and vocalization differ slightly elsewhere.
+:::
+
+The half-Kaddish said elsewhere in the service, and the Full, Rabbis' and Mourner's Kaddish, are in the companion *Gabbai Bimah Sheets*.
 
 ### Order with Two Scrolls {#order-two-scrolls}
 

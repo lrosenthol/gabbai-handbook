@@ -37,7 +37,7 @@ preview:
     - name: torah-reading
       caption: "Torah Reading"
     - name: kaddish
-      caption: "Kaddishim"
+      caption: "Half Kaddish"
     - name: aliyot-laws
       caption: "Laws of Aliyot"
     - name: glossary
@@ -49,15 +49,15 @@ chapters:
   title: "What the book covers"
   items:
     - title: "Torah Reading"
-      content: "How many aliyot there are, calling each oleh, *hagbah* and *gelilah* step by step, when to say a *Mi Shebeirach*, reading from more than one scroll, and correcting mistakes."
+      content: "How many aliyot there are, calling each oleh, the half-Kaddish, *hagbah* and *gelilah* step by step, when to say a *Mi Shebeirach*, reading from more than one scroll, and correcting mistakes."
     - title: "Torah and Haftarah Blessings"
       content: "The blessings before and after each reading including *Birkat HaGomel*."
     - title: "Mi Shebeirach"
       content: "For the olim, the sick, a birth, a bar or bat mitzvah, a groom, a soldier and more."
     - title: "Communal Prayers"
       content: "For the government, the State of Israel, the soldiers of the IDF, and captives."
-    - title: "Kaddish and Memorial Prayers"
-      content: "Each form of Kaddish and when it is said, El Malei Rachamim and the Sephardic Hashkavah."
+    - title: "Memorial Prayers"
+      content: "El Malei Rachamim and the Sephardic Hashkavah."
     - title: "The Laws (Halachot)"
       content: "For aliyot as well as the duties and conduct of the gabbai."
     - title: "Special Situations"

@@ -8,7 +8,6 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | Term | Hebrew | Meaning |
 | ----------------- | ------------------- | --------------------------------------- |
 | *acharon* | אַחֲרוֹן | "Last": the last aliyah before maftir when aliyot are added; see [The *Acharon*](#acharon).  In the Bibliography, a later halachic authority. |
-| *aggadah* | אַגָּדָה | The non-legal teachings of the Sages. |
 | *Aleinu* | עָלֵינוּ | Prayer said near the end of each service. |
 | *aliyah* (plural *aliyot*) | עֲלִיָּה (עֲלִיּוֹת) | The honour of being called to the Torah; also the portion read for that person. |
 | *Amen* | אָמֵן | The congregation's answer to a blessing. |
@@ -22,7 +21,6 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *avel* | אָבֵל | A mourner; see [Mourners](#mourners). |
 | *ayin hara* | עַיִן הָרָע | The evil eye. |
 | *ba'al korei* | בַּעַל קוֹרֵא | The person who reads the Torah aloud for the congregation. |
-| *Bameh Madlikin* | בַּמֶּה מַדְלִיקִין | Chapter of the Mishnah (tractate *Shabbat*) said on Friday night. |
 | *bar mitzvah* | בַּר מִצְוָה | A boy who has reached the age of thirteen years and one day, and the occasion itself. |
 | *Barchu* | בָּרְכוּ | The oleh's call to the congregation to bless, said before the first blessing. |
 | *be-chavod* | בְּכָבוֹד | "With honour": a greeting to one going up to the Torah. |
@@ -71,18 +69,16 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Hashkavah* | הַשְׁכָּבָה | "Laying to rest": the Sephardic memorial prayer; see [Hashkavah](#hashkavah). |
 | *hazkarat neshamot* | הַזְכָּרַת נְשָׁמוֹת | "Recalling the souls": prayers for the dead, said after the Torah reading; see [When It Is Said](#el-malei-when). |
 | *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
-| *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners; see [Kaddishim](#kaddishim). |
+| *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners.  For the one said at the Torah reading, see [Half Kaddish](#half-kaddish). |
 | *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
 | *keriat ha-Torah* | קְרִיאַת הַתּוֹרָה | The public reading of the Torah. |
 | *Keriat Shema* | קְרִיאַת שְׁמַע | The recitation of the Shema. |
 | *ketiv* | כְּתִיב | The way a word is written in the scroll, where this differs from the way it is read (*keri*). |
 | *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
 | *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
-| *Korbanot* | קָרְבָּנוֹת | The passages about the offerings, said early in the morning service. |
 | *Lag BaOmer* | ל״ג בָּעֹמֶר | The thirty-third day of the Omer, between Pesach and Shavuot. |
 | *lechatchilah* | לְכַתְּחִלָּה | From the outset; what should be done where there is a choice. |
 | *Levi* (plural *Leviim*) | לֵוִי (לְוִיִּם) | A man of the tribe of Levi who is not a Kohen, called for the second aliyah. |
-| *Maariv* | מַעֲרִיב | The evening service. |
 | *machzor* (plural *machzorim*) | מַחֲזוֹר (מַחֲזוֹרִים) | A festival or High Holiday prayer book. |
 | *maftir* | מַפְטִיר | The last aliyah when there is a haftarah, and the person called for it; see [Calling the Maftir](#maftir). |
 | *magbi'ah* | מַגְבִּיהַּ | The person who does hagbah. |
@@ -110,7 +106,6 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *pasul* | פָּסוּל | Unfit for use; for a Torah scroll, see [A Defect Found in the Scroll](#scroll-defect). |
 | *Pesach* | פֶּסַח | Passover, the festival of the Exodus from Egypt. |
 | *Pesach Sheni* | פֶּסַח שֵׁנִי | The "Second Pesach", 14 Iyar, when one who had missed the Pesach offering could bring it. |
-| *Pesukei de-Zimra* | פְּסוּקֵי דְזִמְרָה | The psalms and verses of praise that open the morning service. |
 | *posek* (plural *poskim*) | פּוֹסֵק (פּוֹסְקִים) | A halachic authority. |
 | *Purim* | פּוּרִים | The day marking the deliverance told in the Book of Esther. |
 | *Purim Katan* | פּוּרִים קָטָן | "Little Purim": 14 and 15 Adar I in a leap year. |
@@ -136,14 +131,12 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |
 | *shevi'i* | שְׁבִיעִי | The seventh aliyah. |
 | *shishi* | שִׁשִּׁי | The sixth aliyah. |
-| *shiur* | שִׁעוּר | A Torah lesson. |
 | *shiva* | שִׁבְעָה | The seven days of mourning after a burial. |
 | *Shiv'ah Asar b'Tammuz* | שִׁבְעָה עָשָׂר בְּתַמּוּז | The Seventeenth of Tammuz, a fast marking the breaching of the walls of Jerusalem. |
 | *shloshim* | שְׁלֹשִׁים | The thirty days of mourning after a burial. |
 | *shoteh* | שׁוֹטֶה | A person who lacks mental capacity. |
 | *siddur* | סִדּוּר | The prayer book. |
 | *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
-| *siyum* | סִיּוּם | A celebration on completing the study of a tractate or other work. |
 | *sofer* | סוֹפֵר | A scribe, who writes and corrects Torah scrolls, tefillin and mezuzot. |
 | *Sukkot* | סֻכּוֹת | The Feast of Booths. |
 | *Ta'anit Esther* | תַּעֲנִית אֶסְתֵּר | The Fast of Esther, kept on the day before Purim, or on the Thursday before when Purim falls on Sunday. |
@@ -156,7 +149,6 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *tikkun* | תִּקּוּן | A book with the vowelised and unvowelised Torah text side by side. |
 | *tircha de-tzibbura* | טִרְחָא דְּצִבּוּרָא | A burden on the congregation, such as making it wait. |
 | *Tisha B'Av* | תִּשְׁעָה בְּאָב | The Ninth of Av, a fast mourning the destruction of the Temple. |
-| *titkabel* | תִּתְקַבֵּל | "May it be accepted": the paragraph that marks the Full Kaddish.  Some siddurim, including the *Edot HaMizrach* text in this book, read *titkabal* (תִּתְקַבַּל). |
 | *Torah* | תּוֹרָה | The Five Books of Moses; also Jewish teaching as a whole. |
 | *Tu B'Av* | ט״ו בְּאָב | The fifteenth of Av, a minor festival. |
 | *Tu BiShvat* | ט״ו בִּשְׁבָט | The fifteenth of Shevat, the New Year of the trees. |

@@ -1,0 +1,38 @@
+<!--
+Editors: this sheet repeats "Half Kaddish" in content/torah-reading.md.  The
+prayer is shared (content/half-kaddish-prayer.md); keep the order at the Torah
+reading and sephardic-opening.md in step with that section.
+-->
+
+# Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
+
+```{.include}
+../../content/half-kaddish-prayer.md
+```
+
+## When It Is Said
+
+Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, before the *Amidah* of Musaf, and at weekday Shacharit after *Tachanun* (תַּחֲנוּן), before the Torah reading.[^kd6]  It is also said after *Hallel* (הַלֵּל) on a weekday of Chanukah other than Rosh Chodesh; on days with Musaf the Kaddish after *Hallel* is the Full Kaddish.[^kd20]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
+
+**At the Torah reading**, the order depends on the day (customs differ):
+
+- **Shabbat and Yom Tov morning:** after the last required aliyah, *before* the maftir is called.[^kd7]
+- **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): directly after the last aliyah.[^kd9]
+- **Weekdays when the maftir is one of the counted aliyot:** after the maftir, once the scroll has been returned to the ark.[^kd15]
+- **Shabbat and fast-day Mincha:** no Kaddish on the bimah; it is said at the *amud* (עַמּוּד), just before the *Amidah*.[^kd10]
+
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
+:::
+
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
+
+::: note-sephardic
+**Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
+
+```{.include}
+sephardic-opening.md
+```
+
+In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְזִמְרָה).[^kd16]
+:::

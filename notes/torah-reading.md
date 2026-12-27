@@ -303,7 +303,7 @@
 
 [^tr36a]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
 
-    Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27 (the second scroll is placed before the Kaddish).
+    Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27 (the second scroll is placed on the bimah before the Kaddish, so that it is said over both).
 
 [^tr36b]: *Mishnah Berurah* 282:26, 490:10 and 684:16.
 
@@ -436,3 +436,37 @@
 [^tr58]: *Mishnah Berurah* 139:21.
 
     *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
+
+<!-- Half Kaddish.  The bimah sheet repeats this section, with its own copy of these sources under sheets/notes/. -->
+
+[^trhk1]: *Shulchan Aruch*, *Orach Chayyim* 55:1; *Mishnah Berurah* 55:2.
+
+[^trhk2]: *Shulchan Aruch*, *Orach Chayyim* 282:4 and Rema; *Mishnah Berurah* 282:19, 282:20, 282:26.
+
+[^trhk4]: *Mishnah Berurah* 282:26 and 139:21; *The Metsudah Siddur* (Ashkenaz), weekday Shacharit.
+
+    *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday Shacharit (half-Kaddish before hagbah).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
+
+[^trhk5]: *Mishnah Berurah* 282:26.
+
+    *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
+
+[^trhk6]: *Mishnah Berurah* 292:4.
+
+[^trhk7]: *Mishnah Berurah* 582:16 and 56:2; *Aruch HaShulchan*, *Orach Chayyim* 582:8.
+
+    *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan*, *Orach Chayyim* 582:8 (the same doubling).
+
+[^trhk8]: *Siddur Tehilat Hashem* (Nusach Chabad); *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1.
+
+    *Siddur Tehilat Hashem* (Nusach Chabad), the opening of the Kaddish; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
+
+[^trhk9]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit.
+
+    *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit.  Sefaria labels this siddur *Siddur Sefard*.  Hebrew text via Sefaria, CC-BY.
+
+[^trhk10]: *Siddur Edot HaMizrach*, weekday Shacharit.
+
+    *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+
+<!-- Editors: Shulchan Aruch HaRav 132:1 (note trhk8) has not been checked. -->
