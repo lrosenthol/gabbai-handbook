@@ -80,9 +80,13 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 282:6 (if the reader finished the portion with the sixth oleh and said Kaddish, no extra seventh oleh is called; the maftir rereads from what the sixth read, since by basic law the maftir counts toward the seven); *Mishnah Berurah* 282:33 (if noticed before Kaddish, a seventh oleh is called to reread and finish the portion, then Kaddish is said, and then maftir is called as usual) and 282:34 (when noticed after Kaddish, Kaddish is not repeated); *Biur Halacha* 282:6, s.v. *de-kayma lan* (rereading verses counts toward the seven here because no unread verses remain); *Aruch HaShulchan*, *Orach Chayyim* 282:18; *Sha'arei Ephraim* 9:7.
 
-[^ssa41c]: *Sha'arei Ephraim* 9:7.
+[^ssa41c]: *Sha'arei Ephraim* 9:7; compare *Mishnah Berurah* 282:33.
 
-    *Sha'arei Ephraim* 9:7 (if the portion was finished with the fifth oleh, two more olim are called, rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir; on a Shabbat with two scrolls, the count is completed with the second scroll and the maftir counts as the seventh).
+    *Sha'arei Ephraim* 9:7 (if the portion was finished with the fifth oleh and Kaddish was said, two more olim are called, rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir).  For a mistake noticed before Kaddish, compare *Mishnah Berurah* 282:33, which speaks of a portion finished with the sixth oleh: the missing seventh is called before Kaddish, and the maftir after it.  The same procedure is applied here to two missing olim.
+
+[^ssa41g]: *Sha'arei Ephraim* 9:7; *Kaf HaChaim*, *Orach Chayyim* 282:69.
+
+    *Sha'arei Ephraim* 9:7 (on a Shabbat with two scrolls, the count is completed in the second scroll, and the maftir counts as the seventh); *Kaf HaChaim*, *Orach Chayyim* 282:69 (on a Yom Tov that fell on Shabbat, when the portion was finished with the fifth oleh and Kaddish was said, two are called in the second scroll, and the second of them is the maftir; whether Kaddish is said again is disputed, and it is better not to, except in Sephardic communities that say a Kaddish after each scroll).
 
 [^ssa41d]: *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7; *Mishnah Berurah* 137:8–9 and 282:35–36; *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18; *Sha'arei Ephraim* 7:6–7.
 
