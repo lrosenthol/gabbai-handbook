@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 make all        # full build of both publications: Markdown → Pandoc → Typst → PDF
 make handbook   # the handbook only (project.yaml)
-make sheets     # the Gabbai Bimah Sheets only (sheets.yaml)
+make sheets     # the bimah sheets only (sheets.yaml)
 make DRAFT=1    # build marked as a draft (same as `make draft`)
 make sheets-draft  # the bimah sheets as a draft (same as `make sheets DRAFT=1`)
 make clean      # remove build/ and the output PDFs
@@ -33,15 +33,15 @@ filter; each has its own project file:
 
 | Publication          | Project file   | Sources              | Build folder    | Output                    |
 |----------------------|----------------|----------------------|-----------------|---------------------------|
-| The Gabbai's Handbook | `project.yaml` | `content/`, `notes/` | `build/`        | `Gabbai's Handbook.pdf`   |
-| Gabbai Bimah Sheets  | `sheets.yaml`  | `sheets/`, `sheets/notes/` | `build/sheets/` | `Gabbai Bimah Sheets.pdf` |
+| Ya'amod (the handbook) | `project.yaml` | `content/`, `notes/` | `build/`       | `Ya'amod.pdf`             |
+| Ya'amod: Bimah Sheets | `sheets.yaml` | `sheets/`, `sheets/notes/` | `build/sheets/` | `Ya'amod - Bimah Sheets.pdf` |
 
 The folders come from the optional `paths:` block of the project file
 (`content`, `notes`, `build`, relative to the repository root; defaults
 `content`, `notes`, `build`), applied by `configure_paths` in `build.py`.
 Everything below about `project.yaml` and `content/` applies equally to
-`sheets.yaml` and `sheets/`.  The bimah sheets are large-type, single-sided
-reference pages: each sheet is a level-1 heading (so it starts a new page and
+`sheets.yaml` and `sheets/`.  The bimah sheets are large-type reference
+pages, two-sided and bound on the right (the handbook is bound on the left): each sheet is a level-1 heading (so it starts a new page and
 is listed in the TOC).  A sheet's texts are copied from the handbook chapter
 that has their sources; keep the two in step.  The exception is the Full,
 Rabbis' and Mourner's Kaddish (`sheets/kaddishim/`), which are only in the
@@ -96,7 +96,7 @@ project.yaml  ──►  scripts/build.py
                         │         → build/document.typ
                         │
                         └─ typst compile
-                                  → Gabbai's Handbook.pdf
+                                  → Ya'amod.pdf
 ```
 
 **`project.yaml`** is the single source of truth for metadata (title, Hebrew title, subtitle, author, date, fonts, margins, paper size) and content ordering. The cover page, running footer (title; issue date in drafts) and PDF document properties (title/author) are all generated from it. `build.py` reads it, injects all values as YAML front matter into the combined markdown, and pandoc substitutes them into the template via `$variable$` tokens.
@@ -175,7 +175,8 @@ processed by pandoc; only the wrapper changes.
 The `cover-page` div is filled entirely from the `publication:` block of
 `project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`,
 `issue_date`); do not put title text in `content/00-cover.md`. For RTL
-publications the Hebrew title is shown first. `issue_date` is a full date shown
+publications the Hebrew title is shown first; an empty `title_he` (as in the
+handbook) leaves it out, on the cover and on the website. `issue_date` is a full date shown
 under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
 inside the div are rendered centred below the dates.
 
@@ -458,7 +459,7 @@ Guidelines:
 
 ## Key variables passed through the template
 
-Boolean `rtl` (derived from `direction: rtl` in `project.yaml`) controls title-page order (Hebrew title first vs. English first) and binding side.
+Boolean `rtl` (derived from `direction: rtl` in `project.yaml`) controls title-page order (Hebrew title first vs. English first), the binding side and the outer side of the running header. The handbook is `ltr` (bound on the left), the bimah sheets `rtl` (bound on the right). `inner_margin` is the margin at the binding; with `two_sided: true` it changes sides on every page.
 
 Heading sizes: H1–H3 must never *look* smaller than any running text (H4+ may). The template measures Hebrew vs. Latin glyph heights at render time and sizes H3 from `prayer_size` and `prayer_hebrew_size` (the Latin and Hebrew sizes in `::: prayer` blocks, which the filter uses as the Typst variables `prayer-size` and `prayer-hebrew-size`); `heading_scale` is the H1 : H3 ratio. Headings and Hebrew prayer text request `stretch: 112.5%` because Shofar's bold face is registered as expanded, and plain `weight: "bold"` otherwise picks the regular face. In headings, the running header and the table of contents, `keep-hebrew` in the template boxes each Hebrew phrase so that it is never broken across lines: all of it moves to the next line when it does not fit, so write long titles normally, with no manual line breaks. A phrase runs across spaces, punctuation and matched brackets, up to Latin letters or digits. Don't put bold, italic or other formatting on only part of the Hebrew in a title, and don't nest brackets in it: either splits the phrase, and the parts can print in the wrong order. All other typography and layout values (`hebrew-font`, `latin-font`, `body-size`, `paper`, margins, etc.) flow directly from `project.yaml` → front matter → pandoc template substitution.
 

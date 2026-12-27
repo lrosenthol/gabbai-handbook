@@ -1,9 +1,9 @@
 publication:
   # Single source of truth for the cover page, running footer and PDF
   # document properties.  content/00-cover.md contains no literals.
-  title: "The Gabbai's Handbook"
-  title_he: "מַדְרִיךְ לְגַּבַּאי"
-  subtitle: "A How-To Manual for Gabbaim"
+  title: "Ya'amod"
+  title_he: ""        # no Hebrew title; if set, it is printed on the cover and the website
+  subtitle: "A Gabbai's Guide to the Torah Service"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
   # Full date shown on the cover under `date`.  Omit it, or set it to "auto",
@@ -11,8 +11,8 @@ publication:
   issue_date: auto
   # When true, the cover and every page footer are marked DRAFT.
   draft: false
-  language: he        # primary language: "he" (Hebrew) or "en" (English)
-  direction: rtl      # primary text direction: "rtl" or "ltr"
+  language: en        # primary language: "he" (Hebrew) or "en" (English)
+  direction: ltr      # "ltr" binds the book on the left, "rtl" on the right
 
 typography:
   hebrew_font: "Shofar"
@@ -28,16 +28,16 @@ typography:
 
 layout:
   paper: "a4"
-  # For RTL books, "inner" is the right (binding) side.
-  # Typst uses inside/outside for two-sided layouts; here we use explicit sides.
+  # The inner margin is at the binding: on the left for `direction: ltr`, on
+  # the right for `rtl`.  In a two-sided book it changes sides on every page.
   top_margin: "2.5cm"
   bottom_margin: "2.5cm"
-  right_margin: "3cm"    # inner/binding margin for RTL
-  left_margin: "2cm"     # outer margin for RTL
+  inner_margin: "3cm"
+  outer_margin: "2cm"
   two_sided: true
 
 output:
-  filename: "Gabbai's Handbook.pdf"
+  filename: "Ya'amod.pdf"
 
 # Citations.  Content marks a note with [^id]; the note's text lives in
 # notes/<chapter>.md as "[^id]: short reference", with any detailed note as a

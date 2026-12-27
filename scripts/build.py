@@ -118,8 +118,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "paper":         layout.get("paper",          "a4"),
         "top-margin":    layout.get("top_margin",    "2.5cm"),
         "bottom-margin": layout.get("bottom_margin", "2.5cm"),
-        "right-margin":  layout.get("right_margin",  "3cm"),
-        "left-margin":   layout.get("left_margin",   "2cm"),
+        "inner-margin":  layout.get("inner_margin",  "3cm"),
+        "outer-margin":  layout.get("outer_margin",  "2cm"),
         "two-sided":     layout.get("two_sided",     True),
     }
     fm.update(notes_settings(project))
@@ -560,7 +560,7 @@ def main() -> None:
     configure_paths(project)
     if args.draft:
         project.setdefault("publication", {})["draft"] = True
-    output_pdf   = ROOT / project.get("output", {}).get("filename", "Gabbai's Handbook.pdf")
+    output_pdf   = ROOT / project.get("output", {}).get("filename", "Ya'amod.pdf")
 
     ensure_dirs()
     copy_assets()

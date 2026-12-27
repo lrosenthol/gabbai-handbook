@@ -201,7 +201,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
 
-*The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws; a different work from this one, though it has the same title.  Its chapter on the laws of aliyot was compared with this handbook point by point.
+*The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws.  Its chapter on the laws of aliyot was compared with this handbook point by point.
 
 *The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 

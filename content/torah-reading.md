@@ -411,7 +411,7 @@ In *Edot HaMizrach* the opening paragraph reads:[^trhk10]
 This siddur marks an אָמֵן from the congregation after וִיקָרֵב מְשִׁיחֵהּ and after שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא, where other siddurim have the response בְּרִיךְ הוּא.  Some Sephardic communities answer בְּרִיךְ הוּא, so read the responses from the congregation's siddur.  Spelling and vocalization differ slightly elsewhere.
 :::
 
-The half-Kaddish said elsewhere in the service, and the Full, Rabbis' and Mourner's Kaddish, are in the companion *Gabbai Bimah Sheets*.
+The half-Kaddish said elsewhere in the service, and the Full, Rabbis' and Mourner's Kaddish, are in the companion *Ya'amod: Bimah Sheets*.
 
 ### Order with Two Scrolls {#order-two-scrolls}
 

@@ -18,7 +18,7 @@ The practical chapters come first, in roughly the order the gabbai needs them:
 - [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, and the days on which it is not said.
 - [Hashkavah](#hashkavah) gives the Sephardic memorial prayer for a man and for a woman, in short and longer forms, with when the gabbai arranges it and how the deceased is named.
 
-The Full, Rabbis' and Mourner's Kaddish are not in this book; they are in the companion *Gabbai Bimah Sheets*, with the half-Kaddish.
+The Full, Rabbis' and Mourner's Kaddish are not in this book; they are in the companion *Ya'amod: Bimah Sheets*, with the half-Kaddish.
 
 The laws are in the first three of the four annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) (who may be called, who has a claim to an aliyah and in what order, when a Kohen or Levi may be called for an added aliyah, other occasions for an aliyah, the names used, the laws of maftir, and how the oleh conducts himself), [Annex B: Special Situations](#annex-b) (what to do when no Kohen or Levi is present, when an aliyah was skipped, with relatives called one after the other, with someone who cannot read Hebrew, with mourners, when a defect is found in the scroll, and when there is no scroll or no one who can read from it) and [Annex C: Laws of the Gabbai](#annex-c) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).  [Annex D: Glossary](#annex-d) lists the Hebrew terms alphabetically by transliteration, with the Hebrew and a short meaning.
 
