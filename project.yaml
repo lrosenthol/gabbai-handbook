@@ -137,10 +137,12 @@ content:
   # Annexes: the laws behind the practical chapters, and the glossary.
   - file: aliyot-laws.md
     title: "Annex A: Laws of Aliyot / נִסְפָּח א: הֲלָכוֹת עֲלִיַּת הַתּוֹרָה"
+  - file: special-situations.md
+    title: "Annex B: Special Situations / נִסְפָּח ב: מַצָּבִים מְיֻחָדִים"
   - file: gabbai-laws.md
-    title: "Annex B: Laws of the Gabbai / נִסְפָּח ב: הֲלָכוֹת הַגַּבַּאי"
+    title: "Annex C: Laws of the Gabbai / נִסְפָּח ג: הֲלָכוֹת הַגַּבַּאי"
   - file: glossary.md
-    title: "Annex C: Glossary / נִסְפָּח ג: מִלּוֹן"
+    title: "Annex D: Glossary / נִסְפָּח ד: מִלּוֹן"
   # Back matter: every book cited in the notes, with a short account of each.
   - file: bibliography.md
     title: "Bibliography / מְקוֹרוֹת"

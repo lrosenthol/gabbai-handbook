@@ -84,7 +84,13 @@ No Levi present (the same Kohen is called again):
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
 :::
 
-## After the Call
+Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
+:::
+
+## After the First Call Only
 
 The gabbai:
 

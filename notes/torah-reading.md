@@ -184,38 +184,6 @@
 
     The name *acharon* for this aliyah: *Sha'arei Ephraim* 1:17 ("where they add and call *acharon*").
 
-[^tr0w]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35.
-
-    Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).  The Rema there adds that a Kohen called simply as maftir raises no concern about his lineage, since his name is not mentioned.
-
-[^tr0x]: *Mishnah Berurah* 135:36, citing the *Levush*, and 135:37; *Kitzur Shulchan Aruch* 78:1.
-
-    *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that many early and later authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
-
-[^tr0y]: *Shulchan Aruch*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
-
-[^tr0z]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37.
-
-    Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37 (in a case of need, such as Simchat Torah, a Kohen or Levi may be called as soon as the first three olim have been called; but many early and later authorities permit this only in a new sequence of Kohen, Levi and Yisrael, so it is right to be careful to call them in that order, even after the seventh aliyah).
-
-[^tr0aa]: *Mishnah Berurah* 135:35; *Kitzur Shulchan Aruch* 78:2.
-
-[^tr0bb]: *Kitzur Shulchan Aruch* 78:1; *Mishnah Berurah* 135:36.
-
-[^tr2]: Talmud Bavli, *Gittin* 59b; *Shulchan Aruch*, *Orach Chayyim* 135:6.
-
-[^tr3]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
-
-[^tr3a]: *Kaf HaChaim*, *Orach Chayyim* 135:40, citing the *Bach*; R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
-
-    *Kaf HaChaim*, *Orach Chayyim* 135:40, citing the *Bach* (not calling the Levi satisfies every opinion).  For Rabbi Soloveitchik: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
-
-<!-- Editors: Nefesh HaRav p. 130 has not been seen (issue 165). -->
-
-[^tr4]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:25.
-
-    Rema, *Orach Chayyim* 135:6 (citing the *Tur*); *Mishnah Berurah* 135:25.
-
 [^tr5]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:25; *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9.
 
     Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:25 (the announcement applies whether a Yisrael or a Levi is called *bimkom Kohen*); *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9 ("*Levi bimkom Kohen*" or "*Yisrael bimkom Kohen*").
@@ -230,63 +198,7 @@
 
 [^tr8]: *Shulchan Aruch*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:23.
 
-[^tr9]: *Shulchan Aruch*, *Orach Chayyim* 135:9; *Mishnah Berurah* 135:30.
-
-    *Shulchan Aruch*, *Orach Chayyim* 135:9 (two Leviim are not called one after the other); *Mishnah Berurah* 135:30 (the concern is that people will suspect one of them is disqualified).
-
-[^tr10]: Talmud Bavli, *Gittin* 59b; *Shulchan Aruch*, *Orach Chayyim* 135:8.
-
 [^tr11]: *Levush*, *Orach Chayyim* 135:8; *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9.
-
-[^tr12]: *Shulchan Aruch*, *Orach Chayyim* 135:8; *Mishnah Berurah* 135:28.
-
-[^tr13]: *Mishnah Berurah* 135:29.
-
-[^tr14]: *Shulchan Aruch*, *Orach Chayyim* 135:5; *Mishnah Berurah* 135:16–17.
-
-[^tr15]: *Mishnah Berurah* 135:17.
-
-[^tr16]: *Kitzur Shulchan Aruch* 23:10.
-
-[^tr17]: Rema, *Orach Chayyim* 135:5; *Mishnah Berurah* 135:18.
-
-[^tr17a]: *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21; *Taz*, *Orach Chayyim* 135:5; *Kaf HaChaim*, *Orach Chayyim* 135:32.
-
-    *Shulchan Aruch*, *Orach Chayyim* 566:6 (a Kohen who is not fasting leaves the synagogue, and a fasting Yisrael is called); *Mishnah Berurah* 566:21 (on the Vayechal fasts there is no concern if he stays, "but on the fasts written in Scripture, which everyone fasts except the sick, there is a stigma if he does not leave"); *Taz*, *Orach Chayyim* 135:5; *Kaf HaChaim*, *Orach Chayyim* 135:32 (the *Beit Yosef* is lenient only for the Vayechal fasts; on a public fast even Maran rules that he must leave). The *Mishnah Berurah* adds that if a non-fasting Kohen was called at Mincha anyway, the authorities disagree on whether he goes up (the concern being a blessing in vain), so he should be careful to be out of the room.
-
-[^tr17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
-
-[^tr17c]: *Yalkut Yosef*, *Orach Chayyim* 686:11; *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21; *Aruch HaShulchan*, *Orach Chayyim* 135:14, 566:7 and 686:3; but see Rema, *Orach Chayyim* 686:2, and *Aruch HaShulchan*, *Orach Chayyim* 566:11.
-
-    That only those who are fasting are called at Mincha on Ta'anit Esther: *Yalkut Yosef*, *Orach Chayyim* 686:11, citing *Yabia Omer*, vol. 9, *Orach Chayyim* 3:3, and *Chazon Ovadia* (*Purim*), p. 45.  That the Kohen should leave is inferred from the rule for the public fasts (*Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21), which names only "the fasts written in Scripture".  *Aruch HaShulchan*, *Orach Chayyim* 566:7 and 686:3, counts Ta'anit Esther among the fasts fixed for all Israel, which every healthy person keeps; and 135:14 applies the Rema's advice that the Kohen leave to every public fast on which he is not fasting, though without naming Ta'anit Esther there.  Against this, the Rema, *Orach Chayyim* 686:2, says that the fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community"; and *Aruch HaShulchan* 566:11 holds that on any fixed fast even someone who is not fasting may go up, since the reading is an obligation of the day.  This appears to contradict 135:14, which rejects that very argument.
-
-<!-- Editors: Yalkut Yosef 686:11 was read on yalkut.info; the Yabia Omer and Chazon Ovadia references are the ones it gives and have not been seen (issue 158). -->
-
-[^tr17d]: For Shacharit: *Magen Avraham* 566:8; *Aruch HaShulchan*, *Orach Chayyim* 566:11; *Sha'arei Ephraim* 1:9; *Mishnah Berurah* 566:19.  For Mincha: *Sha'arei Ephraim* 1:9; but see *Mishnah Berurah* 566:21.
-
-    *Magen Avraham* 566:8 (at Shacharit on a Monday or Thursday someone who is not fasting may go up, since the Torah would be read anyway; not so on a fast in the middle of the week); *Aruch HaShulchan*, *Orach Chayyim* 566:11, citing him; *Sha'arei Ephraim* 1:9 (he may be called "if there is need"; otherwise it is better to call someone who will complete the fast).  *Mishnah Berurah* 566:19 records that some later authorities question the *Magen Avraham*, but says that if he was already called, all agree that he goes up.  At Mincha, *Sha'arei Ephraim* 1:9 says that he does not go up even if he was called; *Mishnah Berurah* 566:21 records a dispute, and lets a Torah scholar who would be embarrassed to say that he is not fasting rely on the lenient view.
-
-[^tr17e]: *Mishnah Berurah* 135:29; *Sha'arei Ephraim* 1:9 and 1:15; *Yalkut Yosef*, *Orach Chayyim* 686:11.
-
-    *Mishnah Berurah* 135:29; *Sha'arei Ephraim* 1:15 (the Levi leaves, and the Kohen is called in his place) and 1:9 (which speaks of anyone who is not fasting).  On Ta'anit Esther at Mincha: *Yalkut Yosef*, *Orach Chayyim* 686:11 (the Levi is not called, whether or not he leaves the room).
-
-[^tr17f]: *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:20; *Sha'arei Ephraim* 1:9.
-
-    *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:20 and *Sha'arei Ephraim* 1:9 (one who does not intend to complete the fast).
-
-[^tr17g]: *Sha'arei Ephraim* 1:12; but see *Aruch HaShulchan*, *Orach Chayyim* 135:14.
-
-    *Sha'arei Ephraim* 1:12.  *Aruch HaShulchan*, *Orach Chayyim* 135:14, would not give such a person any honour, including hagbah, gelilah, and taking out or returning the scroll.
-
-[^tr18]: *Shulchan Aruch*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:19–20.
-
-[^tr19]: *Shulchan Aruch*, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:21–22.
-
-[^tr20]: *Shulchan Aruch*, *Orach Chayyim* 135:11.
-
-[^tr21]: *Shulchan Aruch*, *Orach Chayyim* 135:12.
-
-[^tr22]: *Kitzur Shulchan Aruch* 23:9.
 
 [^tr23]: Rema, *Orach Chayyim* 566:1, 559:4 and 282:4; *Shulchan Aruch*, *Orach Chayyim* 622:2.
 
@@ -509,132 +421,14 @@
 
 [^tr45j]: *Hayom Yom*, 14 Adar II.
 
-[^trsd1]: *Shulchan Aruch*, *Orach Chayyim* 143:3; Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:11 and 143:29.
+[^tr56]: Rema, *Orach Chayyim* 306:6; *Mishnah Berurah* 306:32.
 
-    *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said over it, even in a village that has no kosher scroll); *Mishnah Berurah* 143:11 and 143:29 (it is not taken out even for the day's obligatory reading).  The Rema (143:4) cites an opinion that allows it, with blessings, in an extenuating circumstance.
+    Rema, *Orach Chayyim* 306:6 (the custom of a *Mi Shebeirach* for the one called to the Torah, who pledges to charity; the custom allows him to name the amount on Shabbat); *Mishnah Berurah* 306:32 (the stricter view: he asks for a *Mi Shebeirach* without naming a sum).
 
-[^trsd2]: *Shulchan Aruch*, *Yoreh De'ah* 279:1.
+[^tr57]: Rema, *Orach Chayyim* 284:7 and 288:10; *Mishnah Berurah* 288:28.
 
-[^trsd3]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:1–3.
+    Rema, *Orach Chayyim* 284:7 (blessing those who serve the community after the reading, "each place according to its custom"); Rema, *Orach Chayyim* 288:10 (a person who is dangerously ill may be blessed on Shabbat); *Mishnah Berurah* 288:28 (for one not in danger, the *Mi Shebeirach* adds *Shabbat hi mi-liz'ok*).
 
-    *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:1–3.  The *Mishnah Berurah* adds that where the authorities dispute whether something is a defect, one may be lenient and not take out another scroll.
+[^tr58]: *Mishnah Berurah* 139:21.
 
-[^trsd4]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:26; *Kitzur Shulchan Aruch* 24:1.
-
-    Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:26; *Kitzur Shulchan Aruch* 24:1 (which gives the example of the root *yod*).
-
-[^trsd5]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:3.
-
-    *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:3, which puts the test a little differently: whether the letters were joined while being written or afterwards.
-
-[^trsd6]: *Shulchan Aruch* and Rema, *Orach Chayyim* 32:16; *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:4–6.
-
-    *Shulchan Aruch* and Rema, *Orach Chayyim* 32:16 (on tefillin); *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:4–6.
-
-[^trsd7]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13–15.
-
-[^trsd8]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:15–16; *Kitzur Shulchan Aruch* 24:7.
-
-[^trsd9]: *Mishnah Berurah* 143:29; *Kitzur Shulchan Aruch* 24:9.
-
-[^trsd10]: *Mishnah Berurah* 143:20; *Kitzur Shulchan Aruch* 24:8.
-
-[^trsd11]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:18–19 and 143:22; *Kitzur Shulchan Aruch* 24:8.
-
-    *Shulchan Aruch*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:18–19 and 143:22; *Kitzur Shulchan Aruch* 24:8 (if fewer than three verses remain in the portion, he starts a little further back).
-
-[^trsd12]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:23.
-
-[^trsd13]: *Mishnah Berurah* 143:14 and 143:23; *Kitzur Shulchan Aruch* 79:10; but see *Kitzur Shulchan Aruch* 78:8.
-
-    *Mishnah Berurah* 143:14 and 143:23.  The *Kitzur Shulchan Aruch* 78:8 would take out another scroll if the defect is found before the maftir's opening blessing.  The haftarah keeps its blessings (*Kitzur Shulchan Aruch* 79:10).
-
-[^trsd14]: *Mishnah Berurah* 143:23; *Kitzur Shulchan Aruch* 78:8.
-
-[^trsd15]: *Mishnah Berurah* 143:13 and 143:22.
-
-[^trsd16]: *Shulchan Aruch* and Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13 and 143:23; *Biur Halacha* 143:4; *Kitzur Shulchan Aruch* 24:8.
-
-    *Shulchan Aruch* and Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:13 and 143:23; *Biur Halacha* 143:4.  The third view is that of the *Mordechai*, which the *Magen Avraham* favours.  The *Kitzur Shulchan Aruch* 24:8 follows the *Shulchan Aruch* where there is no fixed custom.
-
-[^trsd17]: *Mishnah Berurah* 143:23, citing the *Magen Avraham* for the first view.
-
-[^trsd18]: *Mishnah Berurah* 143:23.
-
-[^trsd19]: *Mishnah Berurah* 143:29; *Kitzur Shulchan Aruch* 24:9.
-
-    The first two views are in *Mishnah Berurah* 143:29; the third is that of the *Kitzur Shulchan Aruch* 24:9.
-
-[^trsd20]: *Mishnah Berurah* 143:29; *Kitzur Shulchan Aruch* 79:10.
-
-[^trsd21]: Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:30–32; *Kitzur Shulchan Aruch* 24:10; *Biur Halacha* 143:4.
-
-    Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:30–32; *Kitzur Shulchan Aruch* 24:10 (but not at Mincha on Shabbat).  The *Biur Halacha* 143:4 cites authorities who question this leniency, but would not object to those who rely on it.
-
-[^trsd22]: *Kaf HaChaim*, *Orach Chayyim* 143:32–33 and 143:35.
-
-    *Kaf HaChaim*, *Orach Chayyim* 143:32–33 and 143:35 (but where it is doubtful whether letters touch, another scroll is not taken out).
-
-[^trsd23]: *Shulchan Aruch*, *Orach Chayyim* 143:4; *Kaf HaChaim*, *Orach Chayyim* 143:19–21.
-
-[^trsd24]: *Kaf HaChaim*, *Orach Chayyim* 143:22–23.
-
-    *Kaf HaChaim*, *Orach Chayyim* 143:22–23 (the custom of Jerusalem, which he recommends everywhere; some places followed the *Knesset HaGedolah*, who does not take out another scroll once three verses have been read).
-
-[^trsd25]: *Kaf HaChaim*, *Orach Chayyim* 143:18 and 143:43–44.
-
-[^trsd26]: *Kitzur Shulchan Aruch* 24:8.
-
-[^trsd27]: *Kaf HaChaim*, *Orach Chayyim* 143:22 and 143:25.
-
-[^trsd28]: *Kaf HaChaim*, *Orach Chayyim* 143:33; *Mishnah Berurah* 143:25.
-
-    *Kaf HaChaim*, *Orach Chayyim* 143:33.  The *Mishnah Berurah* 143:25 is lenient.
-
-[^trsd29]: *Mishnah Berurah* 143:25 and 32:128; *Kitzur Shulchan Aruch* 24:4.
-
-[^trsd30]: *Mishnah Berurah* 143:25; *Kitzur Shulchan Aruch* 24:11.
-
-[^trsd31]: *Kitzur Shulchan Aruch* 24:12.
-
-[^trsd32]: *Mishnah Berurah* 143:27.
-
-[^trsd33]: *Shulchan Aruch*, *Yoreh De'ah* 279:3.
-
-[^tr45]: Rema, *Orach Chayyim* 143:2; *Mishnah Berurah* 143:9; *Kaf HaChaim*, *Orach Chayyim* 143:10–11.
-
-    Rema, *Orach Chayyim* 143:2 (no blessing is said over a printed *Chumash*, even one with all five books); *Mishnah Berurah* 143:9 (where there is no scroll it is right to read from a *Chumash* without a blessing, and how it is done); *Kaf HaChaim*, *Orach Chayyim* 143:10–11 (some permit the blessings, but the Sephardic ruling is that none are said, even under pressure; the chazzan alone reads the portion).
-
-[^tr46]: Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3; *Kaf HaChaim*, *Orach Chayyim* 143:11.
-
-    Rema, *Orach Chayyim* 284:1; *Mishnah Berurah* 284:3 (such as where they had no scroll to read from; if they read from a scroll that was afterwards found to be *pasul*, the haftarah is read with its blessings); *Kaf HaChaim*, *Orach Chayyim* 143:11 (the haftarah is read without its blessing).
-
-[^tr47]: *Shulchan Aruch*, *Orach Chayyim* 143:3; Rema and *Biur Halacha*, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:29; *Kaf HaChaim*, *Orach Chayyim* 143:43–44.
-
-    *Shulchan Aruch*, *Orach Chayyim* 143:3 (no blessing is said, even in villages that have no kosher scroll); *Mishnah Berurah* 143:29 (the later authorities ruled that such a scroll is not taken out in the first place, even for the day's required reading).  The Rema, *Orach Chayyim* 143:4, records a view permitting the blessings in a pressing situation, where there is no other scroll and no one who can correct it, and a view forbidding them; he is also lenient where the book of the *Chumash* being read is free of errors, though others are not.  The *Biur Halacha* there reports that this last leniency is not the custom, though those who follow it need not be stopped.  Sephardim follow the *Shulchan Aruch* (*Kaf HaChaim*, *Orach Chayyim* 143:43–44).
-
-[^tr48]: *Mishnah Berurah* 143:10 and 142:8; Rema, *Orach Chayyim* 143:2.
-
-    *Mishnah Berurah* 143:10 and 142:8 (the one reading from the *Chumash* does so quietly, only loud enough for the reader to hear).  The Rema, *Orach Chayyim* 143:2, records an earlier form of the custom, in which the chazzan reads from a vowelised *Chumash* and the oleh repeats after him from the kosher scroll.
-
-[^tr49]: *Shulchan Aruch*, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:5.
-
-    *Shulchan Aruch*, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:5 (it is forbidden to read even one letter other than from the written text).
-
-[^tr50]: *Mishnah Berurah* 143:33.
-
-    *Mishnah Berurah* 143:33 (on the custom recorded by the Rema, *Orach Chayyim* 139:3, seven are always called [on Shabbat] and say the blessings, and the reader reads for them).
-
-[^tr51]: *Shulchan Aruch*, *Orach Chayyim* 142:2.
-
-    *Shulchan Aruch*, *Orach Chayyim* 142:2 (even where no one can read correctly, with the vowels and cantillation, they read from the Torah with its blessings).
-
-[^tr52]: *Shulchan Aruch*, *Orach Chayyim* 142:2; *Mishnah Berurah* 142:7.
-
-    *Shulchan Aruch*, *Orach Chayyim* 142:2; *Mishnah Berurah* 142:7 (they read without the cantillation; several later authorities permit the blessings even if mistakes that change the meaning are certain, while others say to read without a blessing).
-
-[^tr53]: *Kaf HaChaim*, *Orach Chayyim* 142:15.
-
-[^tr54]: *Shulchan Aruch*, *Orach Chayyim* 143:5 and 139:2.
-
-[^tr55]: *Kaf HaChaim*, *Orach Chayyim* 143:46.
+    *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
