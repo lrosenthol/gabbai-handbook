@@ -119,14 +119,6 @@ content:
       - israel.md
       - idf.md
       - captives.md
-  - folder: kaddishim/
-    title: "Kaddishim / קדישים"
-    id: kaddishim   # anchor for cross-references ([text](#kaddishim))
-    files:
-      - half.md
-      - full.md
-      - rabbis.md
-      - mourners.md
   - file: el-malei-rachamim.md
     title: "El Malei Rachamim / אֵל מָלֵא רַחֲמִים"
   - file: hashkavah.md

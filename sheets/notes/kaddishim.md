@@ -26,27 +26,11 @@
 
     *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).
 
-[^kd6]: Rema, *Orach Chayyim* 54:3; *Shulchan Aruch*, *Orach Chayyim* 236:2; *Mishnah Berurah* 292:4.
+[^kd6]: Rema, *Orach Chayyim* 54:3 and 131:1; *Shulchan Aruch*, *Orach Chayyim* 236:2; *Mishnah Berurah* 292:4.
 
-    *Shulchan Aruch*, *Orach Chayyim* 54:3, Rema (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  The placement after *Hallel* and after *Tachanun* follows the common Ashkenazic siddur.
-
-<!-- Editors: no source yet for the after-Hallel and after-Tachanun placement; confirm it. -->
+    *Shulchan Aruch*, *Orach Chayyim* 54:3, Rema (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  For the half-Kaddish after *Tachanun*, see Rema, *Orach Chayyim* 131:1.
 
 [^kd7]: *Shulchan Aruch*, *Orach Chayyim* 282:4 and Rema; *Mishnah Berurah* 282:19, 282:20, 282:26.
-
-[^kd8]: *Mishnah Berurah* 147:27; Rema, *Orach Chayyim* 134:2.
-
-    *Mishnah Berurah* 147:27 (the second scroll is placed on the bimah before the Kaddish so that it is said over both; then hagbah and gelilah of the first).  Hagbah after the reading is the Ashkenazic custom: *Shulchan Aruch*, *Orach Chayyim* 134:2, Rema.
-
-[^kd9]: *Mishnah Berurah* 282:26 and 139:21; *The Metsudah Siddur* (Ashkenaz), weekday Shacharit.
-
-    *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday Shacharit (half-Kaddish before hagbah).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
-
-[^kd15]: *Mishnah Berurah* 282:26.
-
-    *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
-
-[^kd10]: *Mishnah Berurah* 292:4.
 
 [^kd16]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
@@ -59,3 +43,7 @@
 [^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 and 55:31–32.
 
     *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim, all of whom wish to say Kaddish, may do so even if fewer than ten; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.
+
+[^kd20]: *Shulchan Aruch*, *Orach Chayyim* 423:1; *Mishnah Berurah* 423:1 and 683:1.
+
+    *Shulchan Aruch*, *Orach Chayyim* 423:1 (on Rosh Chodesh, *Kaddish Titkabel* is said before the Torah is taken out); *Mishnah Berurah* 423:1 (the rule: on every day that has Musaf, *Kaddish Titkabel* is said after *Hallel*, because that ends the morning prayer); *Mishnah Berurah* 683:1 (on Chanukah, half-Kaddish after *Hallel*).
