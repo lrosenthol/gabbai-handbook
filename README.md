@@ -8,7 +8,7 @@ Markdown → Pandoc → Typst → PDF pipeline.
 
 - **Introduction** and table of contents
 - **Torah Reading** — the number of aliyot, adding aliyot, calling an oleh,
-  and what to do when no Kohen or Levi is present
+  maftir, hagbah and gelilah, and correcting errors
 - **Torah and Gomel Blessings**
 - **Haftarah Blessings**
 - **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
@@ -20,8 +20,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **El Malei Rachamim**
 - **Hashkavah** — the Sephardic memorial prayer
 - **Simchat Torah**
-- **Annex A: Laws of Aliyot**, **Annex B: Laws of the Gabbai** and
-  **Annex C: Glossary** (transliteration, Hebrew and meaning)
+- **Annex A: Laws of Aliyot**, **Annex B: Special Situations**,
+  **Annex C: Laws of the Gabbai** and **Annex D: Glossary** (transliteration, Hebrew and meaning)
 
 ## Gabbai Bimah Sheets
 

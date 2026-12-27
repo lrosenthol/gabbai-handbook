@@ -22,7 +22,7 @@ preview:
   title: "Look inside the book"
   content: >-
     What is said and done at the bimah comes first, in roughly the order it is
-    needed. The laws behind it are in two annexes at the back, followed by a glossary. Everything is sourced,
+    needed. The laws behind it are in three annexes at the back, followed by a glossary. Everything is sourced,
     should you need to look up the specific halachic ruling.
   points:
     - "Prayer texts in large, vocalized Hebrew"
@@ -49,7 +49,7 @@ chapters:
   title: "What the book covers"
   items:
     - title: "Torah Reading"
-      content: "How many aliyot there are, calling each oleh, *hagbah* and *gelilah* step by step, reading from more than one scroll, correcting mistakes, and what to do when the scroll has a defect or there is no scroll or reader."
+      content: "How many aliyot there are, calling each oleh, *hagbah* and *gelilah* step by step, when to say a *Mi Shebeirach*, reading from more than one scroll, and correcting mistakes."
     - title: "Torah and Haftarah Blessings"
       content: "The blessings before and after each reading including *Birkat HaGomel*."
     - title: "Mi Shebeirach"
@@ -60,6 +60,8 @@ chapters:
       content: "Each form of Kaddish and when it is said, El Malei Rachamim and the Sephardic Hashkavah."
     - title: "The Laws (Halachot)"
       content: "For aliyot as well as the duties and conduct of the gabbai."
+    - title: "Special Situations"
+      content: "What to do when there is no Kohen or Levi, for a mourner, when the scroll has a defect, and when there is no scroll or reader."
     - title: "Glossary"
       content: "The Hebrew terms a gabbai meets, with vocalized Hebrew and a short meaning."
 

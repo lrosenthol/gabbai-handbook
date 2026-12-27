@@ -1,4 +1,4 @@
-# Annex B: Laws of the Gabbai   {#annex-b}
+# Annex C: Laws of the Gabbai   {#annex-c}
 
 This annex covers who may serve as gabbai and how he conducts himself.  The practical steps of the reading are in [Torah Reading](#torah-reading), and the laws of who is called and in what order are in [Annex A: Laws of Aliyot](#annex-a).
 
@@ -30,7 +30,7 @@ The gabbai is responsible for knowing the Hebrew names of those receiving aliyot
 
 The gabbai must ensure that aliyot are distributed with proper dignity. He must be aware of:
 
-- Who is a Kohen, Levi, or Yisrael (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A, and [When a Kohen or Levi Isn't Present](#no-kohen-or-levi))
+- Who is a Kohen, Levi, or Yisrael (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A, and [When a Kohen or Levi Isn't Present](#no-kohen-or-levi) in Annex B)
 - Who has precedence: mourners, bar mitzvah, groom, yahrzeit, etc. (see [Precedence Among Yisraelim](#precedence) in Annex A)
 - The correct number of aliyot for that day (see [The Number of Aliyot](#number-of-aliyot))[^gb6]
 
@@ -50,7 +50,7 @@ The gabbai is responsible for the honour and safety of the Torah scroll during t
 - The scroll is not left unattended while open
 - The scroll is not left lying open, or uncovered, during a pause in the reading (see [Covering the Scroll Between Readings](#covering-the-scroll))[^gb9a]
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
-- A scroll known to have a mistake is not used, and a mistake found during the reading is dealt with correctly (see [A Defect Found in the Scroll](#scroll-defect))
+- A scroll known to have a mistake is not used, and a mistake found during the reading is dealt with correctly (see [A Defect Found in the Scroll](#scroll-defect) in Annex B)
 
 <!-- Editors: needs a source on not leaving an open scroll unattended; Kitzur 23:3 is about how the oleh holds it. -->
 
