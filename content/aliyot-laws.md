@@ -113,7 +113,29 @@ The oleh is called by his Hebrew name and his father's Hebrew name.[^al18]  For 
 
 Under normal circumstances the father's name is used. A foundling (*asufi*, אֲסוּפִי) or a person whose father is unknown (*shetuki*, שְׁתוּקִי) is called by the name of his maternal grandfather; if that too is unknown, he is called בֶּן אַבְרָהָם, as a convert is.[^al19]
 
-A convert (*ger*, גֵּר) is called בֶּן אַבְרָהָם (son of Abraham), since Abraham is regarded as the spiritual father of all converts.[^al20] Some communities use the fuller form בֶּן אַבְרָהָם אָבִינוּ (son of Abraham our Father), which is the formula the *Shulchan Aruch* prescribes for a convert's name in a *get* (גֵּט).[^al21]
+### Calling a Convert {#calling-a-convert}
+
+A convert (*ger*, גֵּר) is called בֶּן אַבְרָהָם (son of Abraham), since Abraham is regarded as the spiritual father of all converts.[^al20] The same name is used in the *Mi Shebeirach* after his aliyah.[^al20a]
+
+**The fuller form.**  The gabbai does not add אָבִינוּ ("our Father") on his own initiative.  He says בֶּן אַבְרָהָם אָבִינוּ only if the oleh gives his name that way or the rabbi says to use it.  The authorities differ on this form:
+
+- **Without אָבִינוּ.**  This is the common practice among Ashkenazim and some Sephardim.  *Ben Avraham* can be anyone whose father is named Avraham, but the fuller form tells the whole congregation that the oleh is a convert, and he may be hurt by it.[^al20b]
+- **With אָבִינוּ.**  Some authorities favour the fuller form.  Some hold that it is praise to mention that a person chose to join the Jewish people, and no slight to him; others, that he should be called to the Torah as he is named in a *get* (גֵּט).[^al20c]
+
+::: note-sephardic
+Some Sephardic communities customarily call a convert בֶּן אַבְרָהָם אָבִינוּ.  A gabbai in such a community asks the rabbi whether to follow that custom.[^al20e]
+:::
+
+The Torah warns repeatedly against wronging a convert, and the Sages include hurtful words (*ona'at devarim*, אוֹנָאַת דְּבָרִים): one may not say to the child of converts, "Remember the deeds of your ancestors".[^al20d]  This does not itself forbid the fuller form, but it is reason to follow the oleh's own wishes.  Nor does the wording of a *get* by itself settle the question.  A convert's *get* does say בֶּן אַבְרָהָם אָבִינוּ, but there the purpose is to identify him exactly.[^al21]
+
+**A convert whose father is Jewish.**  Someone who converted together with his father, who was adopted and converted as a child, or whose father was born a Jew, may be distressed at being called בֶּן אַבְרָהָם, or his father may be.  Here too the authorities differ:
+
+- **By his father's name.**  Many permit calling him as the son of the father who converted with him or who adopted him, and some say that this should be done where the usual form would cause distress.[^al21a]
+- **As any other convert.**  Others require the usual convert's name even so: he should not be treated differently from other converts, nor should his conversion be forgotten, so that the wrong name is written in a *get*.[^al21b]
+
+The rulings cited here for using the father's name concern a father who converted or who adopted.  For the son of a born Jew and a non-Jewish mother, the ruling cited here requires the usual convert's name, in the fuller form בֶּן אַבְרָהָם אָבִינוּ, as in a *get*.
+
+The gabbai should ask the rabbi which to follow, and should do so privately and before the service.  A convert is called as a Yisrael, even if his adoptive father is a Kohen or a Levi.[^al21c]  Some hold that such an adoptive father's name should not be used at all, since people may take the son for a Kohen or a Levi too.[^al21d]
 
 ## Laws of Maftir {#laws-of-maftir}
 
@@ -141,10 +163,15 @@ The oleh should approach the bimah promptly.[^al28] He should take the shorter p
 
 ### Looking at the Place in the Scroll {#looking-at-the-place-in-the-scroll}
 
-Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the bare parchment.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
+Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the parchment with a bare hand.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
+
+Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are reported:
+
+- **Beside the line:** the blank space between the columns, next to the line with the first word of the reading (or, after the reading, the last).[^al31f]
+- **Above or below the column:** the top or bottom margin.[^al31g]
 
 ::: note-chabad
-The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (An older custom touched the beginning, the end and the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
+The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (In the custom of recent years, the touching before the blessing is beginning, end and then the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
 :::
 
 ### Reciting the Blessings {#reciting-the-blessings}
@@ -156,6 +183,8 @@ So that he does not seem to be reading the blessing from the scroll, he either t
 The oleh recites the blessing before the reading (*brachah rishonah*, בְּרָכָה רִאשׁוֹנָה) and the blessing after the reading (*brachah achronah*, בְּרָכָה אַחֲרוֹנָה). He must recite them aloud, and the congregation responds *Amen* (אָמֵן).[^al32]  This matters: if the congregation did not hear him say *Barchu* (בָּרְכוּ), they may not answer *Baruch H' ha-m'vorach* (בָּרוּךְ ה׳ הַמְבֹרָךְ), even if they heard the chazzan answer.  Someone who did not hear the oleh may still answer with the congregation, but only if at least nine others heard the oleh himself.[^al67]
 
 If the oleh said the blessing over one place and the reading is in another, so that the scroll must be rolled, authorities disagree whether he repeats the blessing.  The practice recorded by the *Mishnah Berurah* is to repeat it, unless the correct passage was already open before him when he blessed.[^al33]
+
+On Rosh Hashanah and on Yom Kippur morning, Ashkenazic custom expects the olim to chant the blessings to the High Holiday *nusach* (נוּסָח, melody), so the gabbai should tell them beforehand.  At Yom Kippur Mincha, where the Torah is widely read to the regular year-round melody, the blessings are commonly said to the regular melody as well.[^tgb23]  Follow the congregation's custom.
 
 For the full text of the blessings, transliterations, and the congregation's responses, see [Torah Blessings](#torah-and-gomel-blessings).
 
@@ -172,7 +201,7 @@ The oleh reads along with the ba'al korei so quietly that even he cannot hear hi
 
 ### After the Reading {#oleh-after-the-reading}
 
-After the ba'al korei has completed the assigned passage, the oleh marks the closing words in the same way, touching them with his tallit (or *gartel*/cloth) and kissing it, not the parchment.[^al36e]  He rolls the scroll closed (in Ashkenazic practice; Sephardim leave it open and spread a cloth over it) and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
+After the ba'al korei has completed the assigned passage, the oleh marks the closing words in the same way, touching them (or, if that is his custom, the [blank parchment](#looking-at-the-place-in-the-scroll) near them) with his tallit (or *gartel*/cloth) and kissing it, not the parchment.[^al36e]  He rolls the scroll closed (in Ashkenazic practice; Sephardim leave it open and spread a cloth over it) and recites the closing blessing.[^al35]  For covering the scroll between aliyot and during a pause, see [Covering the Scroll Between Readings](#covering-the-scroll).
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
@@ -184,7 +213,7 @@ After the reading he touches the scroll with his tallit at the end of the passag
 After his portion is read, the oleh does not leave the bimah until the next oleh has come up, so that the Torah is not left on its own.  He should stay until the next oleh's portion has been read and his closing blessing said, and go down between one aliyah and the next, so that he does not miss any of the reading while walking back.  Some wait only until the next oleh begins his opening blessing, but the scrupulous wait until the aliyah is complete.[^al34]  When he leaves, he walks back unhurriedly, not as if glad to be rid of a burden.
 
 ::: note-chabad
-Chabad custom follows the stricter practice: the oleh waits on the bimah until the next reading is finished, and steps down before the following oleh comes up.[^al34a]
+Chabad custom follows the stricter practice: the oleh waits on the bimah until the next reading is finished, and steps down before the following oleh comes up.  Before stepping down, he touches the outside of the closed scroll with his tallit and kisses the part of the tallit that touched it.[^al34a]
 :::
 
 ### When a Person Has Already Said the Torah Blessing

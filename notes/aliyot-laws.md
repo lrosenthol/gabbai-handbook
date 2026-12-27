@@ -72,7 +72,43 @@
 
     Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:11, citing Genesis 17:5 ("for I have made you the father of a multitude of nations"); *Taz*, *Orach Chayyim* 139:1. See Talmud Yerushalmi, *Bikkurim* 1:4 (the baraita of R. Yehuda that a convert recites "our fathers" at bikkurim, ruled as halachah by R. Yehoshua ben Levi, against the Mishnah there); Rambam, *Hilchot Bikkurim* 4:3.
 
-[^al21]: *Shulchan Aruch*, *Even HaEzer* 129:20.
+[^al20a]: *Peninei Halakhah*, *Giyur* 8:12.
+
+[^al20b]: *Peninei Halakhah*, *Giyur* 8:12, note 12.
+
+    *Peninei Halakhah*, *Giyur* 8:12, note 12 (*Avinu* is not added, so that the convert is not hurt by the mention of his conversion; many converts do not want it mentioned, especially those who converted young).
+
+[^al20c]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59; *Pri Megadim*, *Mishbetzot Zahav* 139:1; *Minchat Yitzchak* 1:136.
+
+    *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59 (in a responsum on the sons of a convert: the custom is to call a convert *ben Avraham Avinu*, which presents the conversion as praise and is not hurtful speech).  *Pri Megadim*, *Mishbetzot Zahav* 139:1, takes it that a convert is called *ben Avraham Avinu* or *ben Avraham ha-ger* ("the convert"), and suggests, with "perhaps", that a foundling or a person of unknown father is called to the Torah in the same way.  *Minchat Yitzchak* 1:136 holds that the call to the Torah follows the *get*, which says *ben Avraham Avinu*.
+
+[^al20e]: *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59.
+
+    *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59, calls this "our custom".
+
+[^al20d]: Exodus 22:20; Mishnah, *Bava Metzia* 4:10; Talmud Bavli, *Bava Metzia* 58b and 59b; Rambam, *Hilchot Mechirah* 14:13 and 14:15; *Shulchan Aruch*, *Choshen Mishpat* 228:2 and 228:4.
+
+    Exodus 22:20; Mishnah, *Bava Metzia* 4:10; Talmud Bavli, *Bava Metzia* 58b and 59b (one who wrongs a convert transgresses three prohibitions); Rambam, *Hilchot Mechirah* 14:13 and 14:15; *Shulchan Aruch*, *Choshen Mishpat* 228:2 (one must be especially careful not to wrong a convert) and 228:4.
+
+[^al21]: *Shulchan Aruch*, *Even HaEzer* 129:20; *Beit Shmuel* 129:39; *Aruch HaShulchan*, *Even HaEzer* 129:93.
+
+    *Shulchan Aruch*, *Even HaEzer* 129:20; *Beit Shmuel* 129:39 and *Aruch HaShulchan*, *Even HaEzer* 129:93 (*ben Avraham* alone would imply that his father was a man named Avraham, so the *get* must say either *Avinu* or that he is a convert).
+
+[^al21a]: *Peninei Halakhah*, *Giyur* 8:12 and note 12, citing *Igrot Moshe*, *Yoreh De'ah* 1:161, *Lev Aryeh* 1:55 and *Halichot Shlomo* 12:18; *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59.
+
+    *Peninei Halakhah*, *Giyur* 8:12 and note 12 (he should be called by that father's name where the usual form distresses him or his father), citing, among others, *Igrot Moshe*, *Yoreh De'ah* 1:161; *Lev Aryeh* 1:55; and R. Shlomo Zalman Auerbach, *Halichot Shlomo* 12:18.  *Mishpetei Uziel*, vol. 2, *Yoreh De'ah* 59, permits it for one whose father also converted.
+
+[^al21b]: *Minchat Yitzchak* 1:136; *Mishneh Halachot* 4:167 and *Tzur Yaakov* 1:33, as cited in *Peninei Halakhah*, *Giyur* 8:12, note 12.
+
+    *Minchat Yitzchak* 1:136, on a convert whose father was born a Jew and raised him as a Jew: he is called *ben Avraham Avinu*, although there is a case, from the responsa of the Chatam Sofer, for using the name of the man who raised a child.  So also *Mishneh Halachot* 4:167 and, for an adopted son, *Tzur Yaakov* 1:33, as cited in *Peninei Halakhah*, *Giyur* 8:12, note 12.
+
+<!-- Editors: Igrot Moshe YD 1:161, Lev Aryeh 1:55, Halichot Shlomo 12:18, Mishneh Halachot 4:167 and Tzur Yaakov 1:33 were not seen in the original. Check them before citing them directly. Minchat Yitzchak 1:136 was read in a scan: it requires ben Avraham Avinu (Peninei Halakhah's summary says only ben Avraham). -->
+
+[^al21c]: Numbers 1:2; Talmud Bavli, *Bava Batra* 109b; *Shulchan Aruch*, *Even HaEzer* 8:5.
+
+    Kehunah and Leviah pass only by descent from the father (Numbers 1:2; Talmud Bavli, *Bava Batra* 109b), so adoption does not confer them; and the child of a non-Jewish mother takes her status (*Shulchan Aruch*, *Even HaEzer* 8:5).
+
+[^al21d]: R. Moshe Findling, "Adoption of Children" (Hebrew), *Noam* 4 (5721), p. 77, as cited in *Sefer Puah*, vol. 4, chapter 96.
 
 [^al22]: Talmud Bavli, *Megillah* 23a; *Shulchan Aruch*, *Orach Chayyim* 282:4.
 
@@ -108,27 +144,43 @@
 
     Rema, *Orach Chayyim* 139:4, citing the *Kol Bo* (turn the face to the left, so that he not appear to be blessing from the Torah); *Mishnah Berurah* 139:19 (some later authorities hold that turning away is not right, and it is better to close the eyes); *Biur Halacha* 139:4 (some hold it is better to roll the scroll closed and then bless, and some places do so; "each river follows its course").  *Sefer HaMinhagim* (Chabad) has the oleh turn slightly to the right; see the Chabad note under [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
 
-[^al31d]: *Shulchan Aruch*, *Orach Chayyim* 139:4 and 147:1.
+[^al31d]: *Shulchan Aruch*, *Orach Chayyim* 139:4 and 147:1; *Aruch HaShulchan*, *Orach Chayyim* 139:15.
 
-    Custom rather than a ruling of the *Shulchan Aruch*, which says only that he opens the scroll and finds the place (139:4); on not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
+    Custom rather than a ruling of the *Shulchan Aruch*, which says only that he opens the scroll and finds the place (139:4); on kissing the scroll by means of a tallit or a cloth, before the blessing and after the reading, see *Aruch HaShulchan*, *Orach Chayyim* 139:15; on not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
-[^al31e]: *Kitzur Shulchan Aruch* 23:3, citing *Sha'arei Ephraim* 4:3.
+[^al31e]: For the custom: *Sha'arei Ephraim* 4:3.  Against touching the script: *Kitzur Shulchan Aruch* 23:3, translator's footnote (Metsudah edition); *Nimukei Orach Chayyim* 139, as cited in R. Moishe Dovid Lebovits, "Kissing Mitzvah Objects", *Halachically Speaking* vol. 16 no. 4.
 
-    *Kitzur Shulchan Aruch* 23:3, with the footnote citing *Sha'arei Ephraim* 4:3 (touching the place with the tallit and kissing it; others prohibit this lest letters be erased).
+    *Sha'arei Ephraim* 4:3 (the oleh passes the tallit or the scroll's mantle over part of the column where he is to read, and kisses it; an old and respected custom).  That others prohibit this lest letters be erased: the translator's footnote to *Kitzur Shulchan Aruch* 23:3 (Metsudah edition); *Nimukei Orach Chayyim* 139, as cited in R. Moishe Dovid Lebovits, "Kissing Mitzvah Objects", *Halachically Speaking* vol. 16 no. 4.
 
-<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Feldheim footnote, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy. -->
+<!-- Editors: *Kitzur Shulchan Aruch* 23:3 (Metsudah translator's footnote, on Sefaria, citing *Sha'arei Ephraim* 4:3) permits touching with the tallit and kissing, and notes that others prohibit it lest letters be erased.  Paragraph number not yet checked against a printed copy; no Feldheim copy has been seen.
+     Checked on Sefaria (#260): Sha'arei Ephraim 4:3 and 4:17 describe the custom of touching the place; neither mentions the prohibition or the margin.  Nimukei Orach Chayyim 139 has not been seen; it is cited for the prohibition by R. Shlomo Aviner (SMS responsa, kipa.co.il), R. Yaakov Goldstein (shulchanaruchharav.com, "The Seder of getting an Aliyah", n. 36) and Halachically Speaking vol. 16 no. 4, n. 53 (read in the PDF: Nemukei 139:1, with Shulchan HaTahor 139:8 and Sha'arei Rachamim 4:4, neither seen).
+     As quoted by R. Goldstein, Nimukei objects to putting the gartel or tzitzit on the scroll at all, not only on the letters. -->
+
+[^al31f]: On touching only blank parchment: R. Moishe Dovid Lebovits, "Kissing Mitzvah Objects", *Halachically Speaking* vol. 16 no. 4; compare *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition, note 103).
+
+    On touching only blank parchment: R. Moishe Dovid Lebovits, "Kissing Mitzvah Objects", *Halachically Speaking* vol. 16 no. 4, reports in the name of R. Yisroel Belsky that some touch the parchment near the letters and not any letter.  *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition, note 103), reports the opinion of those who touch only the margin, naming *Sha'arei Tamim* and *Sha'arei Chayyim* on *Sha'arei Ephraim* 4:3 and 4:17; Chabad custom does not follow it.  No halachic source was found that specifies the space between the columns; it is recorded here as a reported custom.
+
+[^al31g]: Compare *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition, note 103).
+
+    A reported custom; no source was found that specifies the top or bottom margin.  The opinion reported in *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition, note 103), speaks of "the margin" without saying which.
+
+<!-- Editors (#260): SOURCES STILL TO BE FOUND for the exact spot in al31f and al31g.
+     - Not seen, so not cited as read: Sha'arei Tamim and Sha'arei Chayyim on Sha'arei Ephraim 4:3, 4:17.  R. Aviner cites Sha'arei Chayyim, gate 4, no. 20, that some kiss a place with no writing.  "Sha'arei Tamim" is the spelling of the English Sefer HaMinhagim (note 103, checked in print); it may be a slip for Sha'arei Rachamim, which Halachically Speaking cites at 4:4 on erasing letters.
+     - R. Goldstein (n. 36) cites Makor Chesed on Sefer Chassidim 255 for touching only the blank parchment at the side.  Not seen; Sefer Chassidim 255 itself speaks only of kissing the scroll after the reading.
+     - Synagogue guides, not authorities: Congregation Agudas Achim, "Receiving an Aliyah to the Torah" (the white space between columns, next to the place); R. Paul Drazen, "Taking an Aliyah", on adath.org ("in the margin by the place").
+     - Not printed: Shulchan Aruch HaMekutzar, Orach Chayyim 22:8 (maharitz.co.il), has one who kisses the scroll choose a place without writing; its concern is saliva from the lips, not rubbing with the tallit. -->
 
 [^al31a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104); *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
-    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the older custom of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 29 and notes 102–104; note 104 records the custom of recent years of touching the beginning, the end and the beginning again).  On not touching a bare scroll, see *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
 [^al31b]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30); *Mishnah Berurah* 139:35.
 
     *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).  For the general custom of kissing the scroll after the reading, see *Mishnah Berurah* 139:35.
 
-[^al36e]: *Mishnah Berurah* 139:35; *Shulchan Aruch*, *Orach Chayyim* 147:1.
+[^al36e]: *Mishnah Berurah* 139:35; *Aruch HaShulchan*, *Orach Chayyim* 139:15; *Shulchan Aruch*, *Orach Chayyim* 147:1.
 
-    *Mishnah Berurah* 139:35 (kissing the scroll after the reading); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not touch a bare scroll).
+    *Mishnah Berurah* 139:35 (kissing the scroll after the reading); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (by means of a tallit or a cloth, before the blessing and after the reading); *Shulchan Aruch*, *Orach Chayyim* 147:1 (one may not touch a bare scroll).  For touching the blank parchment instead, see the sources under [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
 
 [^al32]: *Shulchan Aruch*, *Orach Chayyim* 139:6–7.
 
@@ -140,7 +192,9 @@
 
     Rema, *Orach Chayyim* 141:7, citing the Mordechai (he does not go down until the next reader has come up); *Mishnah Berurah* 141:26 (the custom of waiting until the next oleh begins the blessing, the scrupulous who wait until he has finished his reading, and walking back slowly).
 
-[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 30).
+[^al34a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8).
+
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 30–31 and note 113, citing *Magen Avraham*, *Orach Chayyim* 141:8, on waiting until the next reading finishes).
 
 [^al35]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17; *Kitzur Shulchan Aruch* 23:3.
 
