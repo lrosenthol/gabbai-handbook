@@ -305,6 +305,10 @@
 
     Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27 (the second scroll is placed before the Kaddish).
 
+[^tr36b]: *Mishnah Berurah* 282:26, 490:10 and 684:16.
+
+    *Mishnah Berurah* 282:26 and 490:10 (on Chol HaMoed Kaddish is said only after the fourth aliyah, which completes the number); 684:16 (Rosh Chodesh Tevet: Kaddish after the fourth).
+
 [^tr37]: *Shulchan Aruch*, *Orach Chayyim* 147:8.
 
 [^tr37a]: Rema, *Orach Chayyim* 147:8; *Kaf HaChaim* 147:43.

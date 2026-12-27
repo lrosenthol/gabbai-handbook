@@ -38,7 +38,7 @@ sephardic-opening.md
 - **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^kd15]
 - **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^kd10]
 
-Customs differ on the exact order, so follow the practice of your congregation.  See [Calling the Maftir](#maftir) (the Kaddish step) and [Order with Two Scrolls](#order-two-scrolls) in the *Torah Reading* chapter.
+Customs differ on the exact order, so follow the practice of your congregation.  See [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls), [Order with Two Scrolls](#order-two-scrolls) and [Order with Three Scrolls](#order-three-scrolls) in the *Torah Reading* chapter.
 
 ::: note-sephardic
 In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְזִמְרָה).[^kd16]

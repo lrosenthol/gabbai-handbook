@@ -1,6 +1,6 @@
 <!--
-Editors: the texts on this sheet are copied from "Calling an Oleh" in
-content/torah-reading.md, which has the sources.  Keep the two in step.
+Editors: the texts on this sheet are copied from "Calling an Oleh" and
+"Calling the Maftir" in content/torah-reading.md, which has the sources.  Keep the two in step.
 -->
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
