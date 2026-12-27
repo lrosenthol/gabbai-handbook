@@ -6,6 +6,8 @@ NOTE: For the detailed halachot of taking an aliyah (approaching, locating and h
 
 Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen* (אָמֵן); after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
+On Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and on Yom Kippur (יוֹם כִּפּוּר) morning, Ashkenazic congregations customarily expect the olim to chant the Torah blessings to the High Holiday *nusach* (נוּסָח, melody), and the gabbai should remind them beforehand so that they are not caught off guard.  At Yom Kippur Mincha, where the Torah is widely read to the regular year-round melody rather than the High Holiday tune, the blessings are likewise commonly recited to the regular melody.[^tgb23]  Practices vary; follow the congregation's custom.
+
 The transliterations below follow a common Israeli pronunciation.  Pronunciation varies among communities; follow the congregation's siddur and custom.
 
 ### Before the Reading
@@ -92,12 +94,12 @@ The gabbai should call him ahead of others where he can, but he does not displac
 The congregation answers:
 
 ::: prayer
-מִי שֶׁגְּמָלְךָ טוֹב הוּא יִגְמָלְךָ טוֹב סֶלָה.
+אָמֵן. מִי שֶׁגְּמָלְךָ כָּל טוֹב הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה.
 :::
 
-*Mi she-gemalcha tov, hu yigmalcha kol tov sela.*
+*Amen. Mi she-gemalcha kol tov, hu yigmalcha kol tov sela.*
 
-The wording above is that of the *Kitzur Shulchan Aruch*; the *Shulchan Aruch* has *kol tov* (כָּל טוֹב) in both places, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
+The wording above is that of the *Shulchan Aruch*; the *Kitzur Shulchan Aruch* has *tov* (טוֹב) in the first half, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
 
 ::: note-sephardic
 Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]
