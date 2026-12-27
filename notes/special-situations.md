@@ -92,6 +92,8 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7 (on Shabbat morning, even if a single verse was skipped, it is read together with two adjacent verses, even after the scroll was returned and Kaddish said, and even after the haftarah and Musaf); *Mishnah Berurah* 137:8 and 282:35, *Aruch HaShulchan*, *Orach Chayyim* 282:18, and *Sha'arei Ephraim* 7:7 (even a single skipped word, starting from the beginning of that verse); *Mishnah Berurah* 137:9 and 282:36, *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18, and *Sha'arei Ephraim* 7:6 (even if seven olim were already called, with opening and closing blessings).
 
+<!-- Editors: that half-Kaddish is not repeated after a skipped passage is made up is the author's ruling; no source was found that says so for this case.  Mishnah Berurah 282:34 says it for a missing oleh.  Sha'arei Ephraim 8:39 does repeat Kaddish in a different case: on Sukkot, when the festival's own passage was omitted and the scroll is reopened. -->
+
 [^ssa41e]: *Mishnah Berurah* 137:10.
 
     *Mishnah Berurah* 137:10 (if the omission was in the seventh aliyah, or an added aliyah, and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion).  It does not mention a Shabbat with two scrolls.  Its reason, that the maftir is called to this reading in any case, does not apply when he reads from the second scroll, so the general rule that an oleh is called for the skipped verse remains.
