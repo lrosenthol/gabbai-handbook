@@ -639,7 +639,7 @@
 
 [^tr55]: *Kaf HaChaim*, *Orach Chayyim* 143:46.
 
-<!-- Half Kaddish.  The bimah sheet has the same text, with its own copy of these notes under sheets/notes/. -->
+<!-- Half Kaddish.  The bimah sheet repeats this section, with its own copy of these sources under sheets/notes/. -->
 
 [^trhk1]: *Shulchan Aruch*, *Orach Chayyim* 55:1; *Mishnah Berurah* 55:2.
 
@@ -661,11 +661,11 @@
 
 [^trhk7]: *Mishnah Berurah* 582:16 and 56:2; *Aruch HaShulchan*, *Orach Chayyim* 582:8.
 
-    *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan*, *Orach Chayyim* 582:8 (also gives *oseh ha-shalom* at the end of the Kaddish; Ashkenazic custom).
+    *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan*, *Orach Chayyim* 582:8 (the same doubling).
 
 [^trhk8]: *Siddur Tehilat Hashem* (Nusach Chabad); *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1.
 
-    *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
+    *Siddur Tehilat Hashem* (Nusach Chabad), the opening of the Kaddish; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
 
 [^trhk9]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit.
 

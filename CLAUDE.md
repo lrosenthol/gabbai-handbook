@@ -47,7 +47,8 @@ that has their sources; keep the two in step.  The exception is the Full,
 Rabbis' and Mourner's Kaddish (`sheets/kaddishim/`), which are only in the
 sheets, with their sources in `sheets/notes/kaddishim.md`.  The half-Kaddish is
 in both: at its place in `content/torah-reading.md` (`#half-kaddish`) and as a
-sheet.
+sheet; its prayer is one file, `content/half-kaddish-prayer.md`, which both
+include.
 
 ## Website
 

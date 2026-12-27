@@ -1,26 +1,25 @@
 <!--
-Editors: this text is also printed in "Half Kaddish" in
-content/torah-reading.md, which has the order at the Torah reading.  Keep the
-two in step, with sephardic-opening.md.
+Editors: this sheet repeats "Half Kaddish" in content/torah-reading.md.  The
+prayer is shared (content/half-kaddish-prayer.md); keep the order at the Torah
+reading and sephardic-opening.md in step with that section.
 -->
 
 # Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
 
-::: prayer
-יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
-
-בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
-
-קָהָל וְחַזָּן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
-
-יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא. (קָהָל: בְּרִיךְ הוּא)
-
-לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
-:::
+```{.include}
+../../content/half-kaddish-prayer.md
+```
 
 ## When It Is Said
 
-Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, before the *Amidah* of Musaf, and at weekday Shacharit after *Tachanun* (תַּחֲנוּן), before the Torah reading.[^kd6]  At the Torah reading it is said after the last required aliyah; on Shabbat and Yom Tov morning, before the maftir is called.[^kd7]  On Chanukah it is said after *Hallel* (הַלֵּל); on days with Musaf the Kaddish after *Hallel* is the Full Kaddish.[^kd20]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
+Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, before the *Amidah* of Musaf, and at weekday Shacharit after *Tachanun* (תַּחֲנוּן), before the Torah reading.[^kd6]  It is also said after *Hallel* (הַלֵּל) on a weekday of Chanukah other than Rosh Chodesh; on days with Musaf the Kaddish after *Hallel* is the Full Kaddish.[^kd20]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
+
+**At the Torah reading**, the order depends on the day (customs differ):
+
+- **Shabbat and Yom Tov morning:** after the last required aliyah, *before* the maftir is called.[^kd7]
+- **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): directly after the last aliyah.[^kd9]
+- **Weekdays when the maftir is one of the counted aliyot:** after the maftir, once the scroll has been returned to the ark.[^kd15]
+- **Shabbat and fast-day Mincha:** no Kaddish on the bimah; it is said at the *amud* (עַמּוּד), just before the *Amidah*.[^kd10]
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
@@ -34,8 +33,6 @@ Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a trans
 ```{.include}
 sephardic-opening.md
 ```
-:::
 
-::: note-sephardic
 In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְזִמְרָה).[^kd16]
 :::

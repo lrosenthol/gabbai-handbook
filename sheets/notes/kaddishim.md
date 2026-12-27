@@ -32,6 +32,16 @@
 
 [^kd7]: *Shulchan Aruch*, *Orach Chayyim* 282:4 and Rema; *Mishnah Berurah* 282:19, 282:20, 282:26.
 
+[^kd9]: *Mishnah Berurah* 282:26 and 139:21; *The Metsudah Siddur* (Ashkenaz), weekday Shacharit.
+
+    *Mishnah Berurah* 282:26 (on Chol HaMoed Kaddish is said after the fourth aliyah, which completes the number); *The Metsudah Siddur* (Ashkenaz), weekday Shacharit (half-Kaddish before hagbah).  *Mishnah Berurah* 139:21 notes that the scroll is covered while the Kaddish is said.
+
+[^kd15]: *Mishnah Berurah* 282:26.
+
+    *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
+
+[^kd10]: *Mishnah Berurah* 292:4.
+
 [^kd16]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
     *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
@@ -47,3 +57,7 @@
 [^kd20]: *Shulchan Aruch*, *Orach Chayyim* 423:1; *Mishnah Berurah* 423:1 and 683:1.
 
     *Shulchan Aruch*, *Orach Chayyim* 423:1 (on Rosh Chodesh, *Kaddish Titkabel* is said before the Torah is taken out); *Mishnah Berurah* 423:1 (the rule: on every day that has Musaf, *Kaddish Titkabel* is said after *Hallel*, because that ends the morning prayer); *Mishnah Berurah* 683:1 (on Chanukah, half-Kaddish after *Hallel*).
+
+[^kd21]: *Piskei HaSiddur*, Rosh Chodesh; Rema, *Orach Chayyim* 131:1; *Mishnah Berurah* 683:1.
+
+    *Piskei HaSiddur* (the laws printed with the Alter Rebbe's siddur), Rosh Chodesh (after *Uva Letziyon* a half-Kaddish, then Musaf); Rema, *Orach Chayyim* 131:1 (after *Tachanun*); *Mishnah Berurah* 683:1 (on Chanukah, after *Hallel*).
