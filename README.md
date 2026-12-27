@@ -8,7 +8,7 @@ Markdown → Pandoc → Typst → PDF pipeline.
 
 - **Introduction** and table of contents
 - **Torah Reading** — the number of aliyot, adding aliyot, calling an oleh,
-  and what to do when no Kohen or Levi is present
+  the half-Kaddish, maftir, hagbah and gelilah, and correcting errors
 - **Torah and Gomel Blessings**
 - **Haftarah Blessings**
 - **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
@@ -16,12 +16,11 @@ Markdown → Pandoc → Typst → PDF pipeline.
   grandparents), bar mitzvah, groom, new members, soldiers and the va'ad
 - **Communal Prayers** — for the government (US, UK, other countries), the
   State of Israel, the IDF and captives
-- **Kaddishim** — Mourner's, Full, Rabbis' and Half Kaddish
 - **El Malei Rachamim**
 - **Hashkavah** — the Sephardic memorial prayer
 - **Simchat Torah**
-- **Annex A: Laws of Aliyot**, **Annex B: Laws of the Gabbai** and
-  **Annex C: Glossary** (transliteration, Hebrew and meaning)
+- **Annex A: Laws of Aliyot**, **Annex B: Special Situations**,
+  **Annex C: Laws of the Gabbai** and **Annex D: Glossary** (transliteration, Hebrew and meaning)
 
 ## Gabbai Bimah Sheets
 
@@ -33,6 +32,9 @@ contents and these sheets:
 - **Call to the Torah** — the opening for weekdays, Shabbat and festivals, the
   call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), and the
   response after the call
+- **Half, Full, Rabbis' and Mourner's Kaddish** — the text of each, when it is
+  said, and the Chabad and Sephardic wording (the handbook has only the
+  half-Kaddish, at its place in the Torah reading)
 
 ## Features
 
@@ -126,7 +128,7 @@ records are kept at Squarespace. The workflow asks GitHub for the address;
 
 ```
 content/          Markdown sources; subfolders become chapters
-                  (mishebairachs/, communal/, kaddishim/)
+                  (mishebairachs/, communal/)
 notes/            Citation text, one file per chapter ([^id]: …)
 images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro

@@ -43,7 +43,12 @@ Everything below about `project.yaml` and `content/` applies equally to
 `sheets.yaml` and `sheets/`.  The bimah sheets are large-type, single-sided
 reference pages: each sheet is a level-1 heading (so it starts a new page and
 is listed in the TOC).  A sheet's texts are copied from the handbook chapter
-that has their sources; keep the two in step.
+that has their sources; keep the two in step.  The exception is the Full,
+Rabbis' and Mourner's Kaddish (`sheets/kaddishim/`), which are only in the
+sheets, with their sources in `sheets/notes/kaddishim.md`.  The half-Kaddish is
+in both: at its place in `content/torah-reading.md` (`#half-kaddish`) and as a
+sheet; its prayer is one file, `content/half-kaddish-prayer.md`, which both
+include.
 
 ## Website
 
@@ -101,7 +106,7 @@ project.yaml  ──►  scripts/build.py
 **`scripts/check_maqaf.py`**, **`scripts/check_divine_name.py`** and **`scripts/check_style.py`** are content lints (`make lint`, run automatically by `make all`). The first two check the folders given on the command line (default `content/` and `notes/`; the Makefile also passes `sheets/`); the last checks `content/`, `notes/`, `sheets/`, `project.yaml`, `sheets.yaml`, `README.md` and `site/data/`, and flags a quotation in a note's short reference. The first flags Hebrew words joined with an ASCII hyphen instead of the maqaf; the second flags a spelled-out divine name or ה followed by an apostrophe instead of ה׳; the third flags spellings the style sheet below rules out.
 
 **`notes/`** holds the text of every citation, one file per chapter
-(`notes/torah-reading.md`, `notes/kaddishim.md` for the whole folder, …), as
+(`notes/torah-reading.md`, `notes/hashkavah.md`, …; one file for a whole folder), as
 ordinary Markdown note definitions: `[^id]: *Shulchan Aruch*, *Orach Chayyim* 135:1.`
 Content files only mark where a note goes, with `[^id]`. `build.py` loads all
 of `notes/` (so which file a note is in does not affect the build) and appends
@@ -304,10 +309,10 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 - Keep `content/00-introduction.md` up to date. Its "How to Use This Handbook" section describes every chapter and annex (with a link to each chapter's anchor), the colour coding of prayer blocks, the Chabad/Sephardic note boxes and where the notes are printed. When a change adds, removes, renames or reorders a chapter or a major section, adds a prayer colour or box style, or changes the `notes:` style or placement in `project.yaml`, update the introduction in the same change.
 - Keep practical chapters and the annexes separated ("each topic is covered in one place"):
   - Practical chapters (`content/torah-reading.md`, `content/torah-blessings.md`, `content/haftarah-blessings.md`, etc.) hold what is said and done at the bimah: prayer/blessing Hebrew text, transliterations, *nusach* notes that comment on that wording, and brief stage cues.
-  - The law annexes (`content/aliyot-laws.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it.
+  - The law annexes (`content/aliyot-laws.md`, `content/special-situations.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it. `special-situations.md` (Annex B) holds the cases that do not come up at every reading (no Kohen or Levi, mourners, a defect in the scroll, no scroll or reader); the wording of the *bimkom* calls stays with the other calls in `torah-reading.md`.
   - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
-- `content/glossary.md` (Annex C) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
-- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `gb`, `hb`, `tgb`, `kd`, `em`, `hk`). `make lint` checks `notes/` too.
+- `content/glossary.md` (Annex D) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `ss`, `gb`, `hb`, `tgb`, `em`, `hk`; `kd` is used in `sheets/notes/`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
 ## Style sheet

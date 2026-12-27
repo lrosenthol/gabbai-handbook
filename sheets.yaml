@@ -22,7 +22,7 @@ publication:
 # (The handbook uses the defaults: content/, notes/ and build/.)
 paths:
   content: sheets
-  notes: sheets/notes     # citation text, as in notes/; none are used yet
+  notes: sheets/notes     # citation text, as in notes/
   build: build/sheets
 
 typography:
@@ -57,3 +57,7 @@ content:
   - file: 00-cover.md
   - file: 01-toc.md
   - file: call-to-the-torah.md
+  - file: kaddishim/half.md
+  - file: kaddishim/full.md
+  - file: kaddishim/rabbis.md
+  - file: kaddishim/mourners.md

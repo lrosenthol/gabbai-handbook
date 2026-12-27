@@ -1,6 +1,6 @@
 # Annex A: Laws of Aliyot {#annex-a}
 
-This annex sets out the laws behind the practical chapter [Torah Reading](#torah-reading): who may be called, in what order, and how the oleh conducts himself.  The wording the gabbai uses to call each oleh is in [Calling an Oleh](#calling-an-oleh).
+This annex sets out the laws behind the practical chapter [Torah Reading](#torah-reading): who may be called, in what order, and how the oleh conducts himself.  The wording the gabbai uses to call each oleh is in [Calling an Oleh](#calling-an-oleh).  Particular cases, such as mourners and relatives called one after the other, are in [Annex B: Special Situations](#annex-b).
 
 ## Who Is Eligible for an Aliyah
 
@@ -14,13 +14,22 @@ A person who is deaf-mute (*cheresh*, חֵרֵשׁ) in both hearing and speech, 
 
 The first aliyah is given to a Kohen, the second to a Levi, and all remaining aliyot to Yisraelim.[^al5] This order maintains the honour of the Torah and reflects the biblical distinctions of the priestly and levitical classes.
 
-If no Kohen or no Levi is present, the order changes; see [When a Kohen or Levi Isn't Present](#no-kohen-or-levi).
+If no Kohen or no Levi is present, the order changes; see [When a Kohen or Levi Isn't Present](#no-kohen-or-levi) in Annex B.
 
 ::: note-chabad
 The Rebbeim insisted that the order of Kohen, Levi and Yisrael be kept at every reading, including Monday, Thursday and Shabbat Mincha.[^al5a]
 :::
 
 The Kohen's precedence applies even to an unlearned Kohen before a great scholar, and at the public Torah reading the rule is that it cannot be waived: the Sages fixed the order for the sake of peace.[^al6]  If someone else has a pressing claim to the first aliyah (for example, a bar mitzvah boy who is a Yisrael), ask the rabbi.
+
+#### Kohanim and Leviim in the Added Aliyot {#kohanim-leviim-added-aliyot}
+
+When aliyot are added (see [Adding Aliyot](#adding-aliyot)), the question is whether a Kohen or Levi may be called again later.
+
+- **Ashkenazic custom.** A Kohen or Levi is not called within the required number (seven on Shabbat, five on Yom Tov).  Once that number is complete, he may be called.[^al74]  In practice this means only the *acharon* (אַחֲרוֹן, the last of the added aliyot) or the maftir.  The *acharon* is not taken as a sign of doubt about his lineage, and the half-Kaddish separates it from the maftir.  For the same reason, one Kohen may be *acharon* and another maftir.[^al75]
+- ***Shulchan Aruch*.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal* [חָלָל]).[^al76]  The Rema allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.  A Kohen may then be called even for the fourth aliyah, but it is better that a Levi and a Yisrael follow him each time, in a new sequence.[^al77]
+- **If a Kohen or Levi is called by mistake** for one of the required aliyot, he waits at the bimah while a Yisrael is called in his place, and he takes the *acharon* or the maftir.  If he has already gone up, he does not come down; he says the blessings.[^al78]
+- **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah* (חֲתַן תּוֹרָה), one as *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית) and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim (שַׁבַּת שְׁקָלִים) or Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ) that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^al79]
 
 #### When a Kohen Wishes to Yield {#kohen-yielding}
 
@@ -73,7 +82,7 @@ A person observing a yahrzeit on that Shabbat or in the coming week is called fo
 
 The *Kitzur Shulchan Aruch* gives a longer order that also ranks claims on a weekday, such as the *sandak* and the father on the day of the brit and a yahrzeit on the day itself.[^al63]  These precedences rest on custom (*minhag*, מִנְהָג), and the gabbai may adjust them to keep the peace of the community (*shalom ha-tzibbur*, שְׁלוֹם הַצִּבּוּר).
 
-NOTE: Some congregations also give a mourner (*avel*, אָבֵל) a claim during the year of mourning.  The codes do not list a mourner among the claims; the established custom is that a mourner for a parent takes maftir (see [Who Typically Receives Maftir](#who-receives-maftir) and [Mourners](#mourners)).  Follow the congregation's custom.[^al10]
+NOTE: Some congregations also give a mourner (*avel*, אָבֵל) a claim during the year of mourning.  The codes do not list a mourner among the claims; the established custom is that a mourner for a parent takes maftir (see [Who Typically Receives Maftir](#who-receives-maftir) and [Mourners](#mourners) in Annex B).  Follow the congregation's custom.[^al10]
 
 ### Other Occasions for an Aliyah {#other-occasions}
 
@@ -82,7 +91,7 @@ Besides the claims above, it is customary to call:
 - A person who must say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), for example after recovering from a serious illness or surviving a dangerous journey.  He is called ahead of others, because the custom is to say the blessing at the Torah reading, but he does not displace a claim.  If he cannot be given an aliyah, he says *HaGomel* before the congregation without one, since the blessing needs only a minyan, not an aliyah (see [Birkat HaGomel](#birkat-hagomel)).[^al13]
 - The father of a newborn daughter, on the day she is named (the husband of a woman who has given birth already has a claim; see above).[^al71]
 - A person about to leave on a journey that will keep him away from the synagogue for more than a week, or one who has just returned from such a journey.  In some places a journey to the Land of Israel is considered a particularly fitting occasion; this is local custom, so follow the congregation and its rabbi.
-- A mourner who has finished *shiva* (שִׁבְעָה).  Many have the custom of calling him once shiva is over, but some congregations wait until the end of *shloshim* (שְׁלֹשִׁים) or longer; follow the congregation's custom (see [Mourners](#mourners)).[^al73]
+- A mourner who has finished *shiva* (שִׁבְעָה).  Many have the custom of calling him once shiva is over, but some congregations wait until the end of *shloshim* (שְׁלֹשִׁים) or longer; follow the congregation's custom (see [Mourners](#mourners) in Annex B).[^al73]
 - A distinguished guest.
 
 None of these displaces a claim.[^al64]
@@ -221,53 +230,3 @@ Chabad custom follows the stricter practice: the oleh waits on the bimah until t
 Someone who said the Torah blessing before coming to the bimah, for example during personal prayer, does not use that blessing to avoid the public blessing.  When he is called to the Torah, he says *Asher bachar banu* (אֲשֶׁר בָּחַר־בָּנוּ) again, because it is recited for the public reading.[^al72]
 
 Conversely, a person who was called to the Torah is excused from saying the personal morning Torah blessing that he would ordinarily have said first.  The public reading serves that purpose.[^al72]
-
-
-## Special Situations
-
-### A Person Who Cannot Read Hebrew {#cannot-read-hebrew}
-
-The *Shulchan Aruch* rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^al37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the ba'al korei reads on his behalf; he should repeat the words after the reader if he can.[^al38]  For a congregation with only one person who can read, or none, see [When There Is No Scroll or No Reader](#no-scroll-or-reader).
-
-### Two Brothers or a Father and Son in Succession
-
-Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (עַיִן הָרָע, evil eye).  On Shabbat this applies even to the seventh oleh and the maftir.[^al39]  Some are strict even with a grandfather and grandson, though where there is a need this may be permitted.  When the two are the seventh oleh and the maftir, the second need not be called by name.  One who has already been called and gone up does not come down.[^al40]  Where the maftir reads from a second scroll, as on Yom Tov, a relative may be called as maftir after the last oleh.[^al70]
-
-### Skipping an Aliyah {#skipping-an-aliyah}
-
-The gabbai may not reduce the required number of aliyot for the day (see [The Number of Aliyot](#number-of-aliyot)), nor may any part of the Shabbat morning portion be left unread.[^al41]  What must be done after a mistake depends on what was actually skipped:
-
-**Only the number was misspoken.**  If the gabbai simply called the wrong ordinal — for instance, announcing "fifth" after "third" and leaving out "fourth" — while the full required number of olim were still called and the whole portion was read, nothing has been missed and nothing needs to be made up.  The law fixes the number of olim and the text to be read, not the spoken label.[^al41a]
-
-**Too few olim were called, though the whole portion was read.**  The readings already performed are not invalidated, so the congregation does not start over, but the missing aliyah must be supplied.[^al41b]  On Shabbat morning, if the reader finished the weekly portion with the sixth oleh instead of the seventh:
-
-- **Noticed before half-Kaddish:** call a seventh oleh to reread at least three verses from the end of the portion, then say half-Kaddish, and then call the maftir as usual.[^al41b]
-- **Noticed after half-Kaddish, before the maftir:** do not call a separate seventh oleh.  Call the maftir as usual to reread from what the sixth oleh read; because by basic law the maftir counts toward the required seven, he completes the count, and half-Kaddish is not repeated.[^al41b]
-- **Noticed after the maftir:** on an ordinary Shabbat, the maftir has already completed the count of seven, so nothing further is needed.[^al41b]
-- **Finished with the fifth oleh (two short):** call two more olim, both rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir.  On a Shabbat with two scrolls, the missing count is completed with the second scroll, where the maftir counts as the seventh.[^al41c]
-- **Noticed after the scroll has been returned, or on a weekday, Rosh Chodesh or Yom Tov:** ask the rabbi.
-
-**Part of the portion was left unread.**  If the reader jumped ahead — for example, from the third aliyah to the fifth, leaving the fourth aliyah's passage unread — or omitted even a single verse or word, the readings already performed are not invalidated, so the congregation does not repeat the whole portion.[^al41d]  The remedy depends on the day and on when the omission is noticed (for a misread or omitted word noticed during the reading itself, see [Where the Reader Resumes](#where-the-reader-resumes)):
-
-- **On Shabbat morning:** every verse of the weekly portion is obligatory, so even a single skipped verse (or a single skipped word) must be made up, even if seven olim were already called.  An oleh is called, with opening and closing blessings, to read the skipped passage; if fewer than three verses were omitted, he reads the skipped verse together with adjacent verses so that at least three verses are read.[^al41d]
-  - If the omission was in the seventh aliyah (or an added aliyah) and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion.[^al41e]
-  - If the omission was in an earlier aliyah, or is noticed only after the maftir, after the haftarah, or after the scroll has been returned to the ark (even after Musaf), the scroll is opened — or taken out of the ark again — and an oleh is called with opening and closing blessings to read the skipped passage (at least three verses).  If the scroll was already returned, ask the rabbi whether half-Kaddish is repeated and how to proceed.[^al41d]
-- **On Monday, Thursday, Shabbat Mincha, and festivals:** if a verse or passage was skipped, but the required minimum was still read (ten verses on Monday, Thursday and Shabbat Mincha; three verses for each of the five olim on Yom Tov), the congregation does not go back, because those passages are read in full on their regular Shabbat.  If the omission left fewer than the required minimum, or fewer than three verses for any oleh, or on a festival omitted the core passage of the day's obligation, it must be made up; ask the rabbi.[^al41f]
-
-### Mourners (Avelim) {#mourners}
-
-**During shiva on a weekday.**  A mourner (*avel*) is not called to the Torah during the seven days of shiva.  A mourner may not study Torah, because Torah study brings joy, and an aliyah is Torah reading.[^al42]  This holds even if he is the only Kohen or Levi present; a Yisrael is called in his place.  If he is called by mistake on a weekday, he does not go up.[^al43]  It applies at every weekday reading: Monday and Thursday, Rosh Chodesh and fast days.  There are two exceptions.  On Tisha B'Av (תִּשְׁעָה בְּאָב), when everyone is in mourning, a mourner may be called and may read the haftarah.[^al44]  And if the seventh day of shiva is a public fast day, he may be called at Mincha.[^al45]
-
-**On Shabbat during shiva.**  Shabbat counts as one of the seven days, but mourning is not shown in public on Shabbat.  Torah study counts as private (*devarim she-be-tzin'a*, דְּבָרִים שֶׁבְּצִנְעָא), so it remains forbidden, and the gabbai should not call a mourner.  If he is called anyway, he must go up, since refusing would be a public display of mourning.  Rabbeinu Tam, who was called for *shelishi* (שְׁלִישִׁי) every Shabbat, went up on his own when the chazzan skipped him during his mourning, because the congregation would have noticed.[^al46]  The Rema permits calling a mourner on purpose only when he is the only Kohen present; otherwise it is forbidden.  Even then, it is better that he leave the synagogue on his own before the Torah is taken out, where that would not draw attention.  The gabbai should not tell him to leave, since that itself makes the mourning public, and once the reading has begun he should not walk out; he is called.[^al47]
-
-Authorities disagree when a mourner has a claim (*chiyuv*) on that Shabbat, such as a yahrzeit, or a son's brit milah where the father is customarily called.  Some hold he should be called, since passing him over would itself be public mourning.  Others hold that simply not calling him is not public mourning, and the *Aruch HaShulchan* doubts that Rabbeinu Tam's case applies to an ordinary member of the congregation.[^al48]  The *Sha'arei Ephraim* rules that he is not called even for a son's brit milah, though he must go up if called.  Some are lenient for the town's sage (*chacham*, חָכָם) who is called every Shabbat, but others are strict even for him, "and so is the custom".  A mourner whose relative died on the festival and who is still an *onen* (אוֹנֵן) is not called at all.[^al48b]  The gabbai should ask the rabbi.
-
-::: note-chabad
-The Rebbe continued to take his customary aliyah during mourning, following Rabbeinu Tam: a man who is regularly called would be conspicuous by his absence.  The Previous Rebbe (Rabbi Yosef Yitzchak Schneersohn) also took aliyot during mourning that he did not usually receive; the Rebbe wrote that he had found no reason for this and did not do so.[^al48a]  This is the Rebbeim's own practice, not a separate ruling for ordinary mourners, who follow the general law above.
-:::
-
-**Yom Tov and Chol HaMoed.**  Shiva is not observed on a festival.  If the mourner began mourning before the festival, even for an hour, the festival cancels the rest of shiva.  Rosh Hashanah and Yom Kippur do the same.  After the festival he is no longer in shiva and is treated as described under *After shiva* below.[^al49]  If the burial was during the festival, shiva begins only after it, but he keeps the private observances during the festival, which include not studying Torah.  He should therefore not, *lechatchilah*, be counted among the required olim on Yom Tov or Chol HaMoed.[^al50]  On Shemini Atzeret (שְׁמִינִי עֲצֶרֶת) or Simchat Torah (שִׂמְחַת תּוֹרָה), where the custom is to call every man in the congregation, some permit him to go up, since being left out would be noticed.[^al51]
-
-**After shiva.**  Once shiva ends, no law of the *Shulchan Aruch* bars a mourner from an aliyah, and a mourner for a parent customarily takes maftir during the twelve months (see [Who Typically Receives Maftir](#who-receives-maftir)).  Some congregations have a local custom of not calling a mourner until the end of shloshim (or, for a parent, the twelve months).  This is observed local practice, not a ruling of the *Shulchan Aruch*; follow the congregation and its rabbi.[^al51a]
-
-**Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^al52]

@@ -4,7 +4,7 @@
 
 The public reading of the Torah (*keriat ha-Torah*, קְרִיאַת הַתּוֹרָה) is performed from a handwritten parchment scroll (*sefer Torah*, סֵפֶר תּוֹרָה).  The gabbai is responsible for coordinating every aspect of the reading, from removing the scroll from the ark to its return.
 
-This chapter follows the reading in the order of the service.  The laws behind it are collected in two annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) and [Annex B: Laws of the Gabbai](#annex-b).
+This chapter follows the reading in the order of the service: what to settle beforehand, then each step at the bimah with the words the gabbai says at that point.  The laws behind the reading are collected in annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) and [Annex C: Laws of the Gabbai](#annex-c).  Cases that come up only sometimes, such as when there is no Kohen, a mourner, or a defect in the scroll, are in [Annex B: Special Situations](#annex-b).
 
 ## The Number of Aliyot  {#number-of-aliyot}
 
@@ -46,7 +46,7 @@ The Maftir column marks the days when a *maftir* (מַפְטִיר) is called, a
 
 \* Sephardic practice differs; see the Sephardic note below.
 
-Where the Maftir column names a scroll, the maftir is an extra aliyah called in addition to the number shown (for the order of reading, see [When More Than One Torah Is Read](#multiple-scrolls)):
+Where the Maftir column names a scroll, the maftir is an extra aliyah called in addition to the number shown (for the order of reading, see [Order with Two Scrolls](#order-two-scrolls) and [Order with Three Scrolls](#order-three-scrolls)):
 
 - Same scroll: an ordinary Shabbat.
 - Second scroll: Yom Tov, Rosh Hashanah, Yom Kippur morning, Shabbat Rosh Chodesh, Shabbat Chol HaMoed, Shabbat Chanukah, Shabbat Zachor and Parah, and Shekalim or HaChodesh when not on Rosh Chodesh.
@@ -117,30 +117,49 @@ The *hosafot* come out of the same day's reading.  The total does not grow; the 
 
 When aliyot are added, the last aliyah before half-Kaddish and maftir is called *acharon* ("last").  It completes the portion and is regarded as an honour.  Some congregations treat it, like *shishi* (שִׁשִּׁי), as an aliyah to give to a person of distinction.[^tr0v]
 
-The aliyot before it are called by number as usual (see [The Aliyot](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]):[^tr0v1]
+The aliyot before it are called by number as usual (see [The Third Aliyah Onward](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]).[^tr0v1]
 
 <!-- Editors: the term acharon is attested in Sha'arei Ephraim 1:17; no printed source yet for the spoken formula itself.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
 
-#### Kohanim and Leviim in the Added Aliyot {#kohanim-leviim-added-aliyot}
+The first two aliyot always go to a Kohen and a Levi.  For whether a Kohen or Levi may be called again as *acharon* or for another added aliyah, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A.
 
-The first two aliyot always go to a Kohen and a Levi.  The question is whether a Kohen or Levi may be called again later.
+## When More Than One Torah Is Read {#multiple-scrolls}
 
-- **Ashkenazic custom.** A Kohen or Levi is not called within the required number (seven on Shabbat, five on Yom Tov).  Once that number is complete, he may be called.[^tr0w]  In practice this means only the *acharon* or the maftir.  The *acharon* is not taken as a sign of doubt about his lineage, and the half-Kaddish separates it from the maftir.  For the same reason, one Kohen may be *acharon* and another maftir.[^tr0x]
-- ***Shulchan Aruch*.** A Kohen may be called after a Kohen, or a Levi after a Levi, once a Yisrael has come between them.  When calling the second, the gabbai adds "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי), so that no one thinks the second is not a proper Kohen or Levi (for a Kohen, that he is a *chalal* [חָלָל]).[^tr0y]  The Rema allows Ashkenazim to rely on this in a case of real need, such as Simchat Torah.  A Kohen may then be called even for the fourth aliyah, but it is better that a Levi and a Yisrael follow him each time, in a new sequence.[^tr0z]
-- **If a Kohen or Levi is called by mistake** for one of the required aliyot, he waits at the bimah while a Yisrael is called in his place, and he takes the *acharon* or the maftir.  If he has already gone up, he does not come down; he says the blessings.[^tr0aa]
-- **With three scrolls** (Simchat Torah), a different Kohen may be called at the end of each scroll: one as *Chatan Torah* (חֲתַן תּוֹרָה), one as *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית) and one as maftir, because each reads from a different scroll.  On Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim (שַׁבַּת שְׁקָלִים) or Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ) that falls on Rosh Chodesh, the weekly portion in the first scroll does not complete the day's reading.  So even if aliyot are added there, a Kohen may not be called last in the first scroll.  He may be called at the end of the second scroll or as maftir.[^tr0bb]
+On some days the reading comes from two or three different places in the Torah.  The scroll is not rolled from one place to another in front of the congregation, out of respect for the congregation (*kevod ha-tzibbur*, כְּבוֹד הַצִּבּוּר).  So a separate scroll is prepared for each reading.  If the community has only one kosher scroll (for example, a small minyan, or a second scroll found to be *pasul* [פָּסוּל]; see [A Defect Found in the Scroll](#scroll-defect) in Annex B), the one scroll is rolled to the second reading in front of the congregation.[^tr34]  Each scroll gets its own hagbah and its own golel, so the gabbai needs to arrange **two or three pairs** of people before the service.
+
+| Number of Scrolls | Days                                                                                                                                                                                 |
+| :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 2                 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret); Rosh Hashanah; Yom Kippur morning; Shabbat Chol HaMoed; Chol HaMoed Pesach (weekdays); Shabbat Rosh Chodesh; Shabbat Chanukah; Rosh Chodesh Tevet (weekday, during Chanukah); Shabbat Zachor (שַׁבַּת זָכוֹר) and Shabbat Parah (שַׁבַּת פָּרָה); Shabbat Shekalim (שַׁבַּת שְׁקָלִים) and Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ), when not on Rosh Chodesh   |
+| 3                 | Simchat Torah; Shabbat Rosh Chodesh Tevet (Chanukah); Shekalim on Shabbat Rosh Chodesh Adar; HaChodesh on Shabbat Rosh Chodesh Nissan                                                |
+
+NOTE: Weekday Chol HaMoed **Sukkot** uses only one scroll, unlike Chol HaMoed Pesach.
+
+**Prepare every scroll before the service.**  Each scroll should be rolled to its reading ahead of time, and it should be clearly marked which scroll is first, second and third.  The gabbai should check this before the service, since a wrong scroll means rolling in front of the congregation.  He should also tell each magbi'ah and golel *before the service* which scroll is theirs.  This helps the reading go smoothly.
+
+### Taking the Scrolls Out {#taking-scrolls-out}
+
+All the scrolls for the day are taken out of the ark together, so that the congregation does not have to stand a second time.  The second scroll is held until the first reading is over.[^tr37a]  The person given the honour of taking out the first scroll hands it to the chazzan, who holds it in his right arm and carries it to the bimah.  Whoever takes out the second scroll (and the third, on a day with three) walks behind the chazzan to the bimah.[^tr37b]  There he hands it to someone who holds it until it is needed.  That person should be an adult who understands the honour, not a young boy.  He should stand a little to the side, so that he is not holding the scroll behind the readers.[^tr37c]
+
+Before the service, the gabbai (or someone else from the congregation whom he asks) should:
+
+1. Give the honour of taking out each scroll, and tell each person which scroll is his (first, second or third, as marked).
+2. Choose who will hold the second scroll at the bimah and, on a day with three scrolls, who will hold the third, and tell each where to stand.  With three scrolls, the second and third scrolls are held at the bimah by two different people, since the third is not needed until after the second has been read.
+
+If the second scroll was forgotten in the ark, it is not taken out in the middle of the first reading.  It is brought out once the first reading is finished.[^tr37d]
+
+For the order of Kaddish, hagbah, gelilah and maftir on these days, see [Order with Two Scrolls](#order-two-scrolls) and [Order with Three Scrolls](#order-three-scrolls).
 
 ## Calling an Oleh {#calling-an-oleh}
 
-When calling a person to the Torah, the gabbai announces him in Hebrew by his own Hebrew name and his father's Hebrew name, joined by *ben* (בֶּן, "son of").  Every call opens with *ya'amod* (יַעֲמֹד, "let him stand"); only the ending changes.  The calling formulas are collected in this section, and the sections that follow refer back to them.  The *bimkom Kohen* and *bimkom Levi* formulas are the one exception: they appear with the rules for when there is no Kohen or Levi, and are linked from here.  The magbi'ah and golel are not olim; the wording for calling them is under [Calling the Magbi'ah and Golel](#calling-hagbah-gelilah).  
+When calling a person to the Torah, the gabbai announces him in Hebrew by his own Hebrew name and his father's Hebrew name, joined by *ben* (בֶּן, "son of").  Every call opens with *ya'amod* (יַעֲמֹד, "let him stand"); only the ending changes.  The wording for each aliyah is given below, in the order of the calls.  The maftir, the magbi'ah and the golel are called later in the service, and the wording for them is given there.
 
 <!-- Editors: the numbered formula is ya'amod … [ordinal] (e.g. שְׁלִישִׁי), deliberately without la'aliyat / לַעֲלִיָּה, which an earlier draft used. -->
 
-Which name to use for someone whose father is unknown is covered under [Names Used When Calling an Oleh](#names-in-announcement) in Annex A, and for a convert under [Calling a Convert](#calling-a-convert).  Learning the names before the service is one of the gabbai's duties (see [Knowing the Names](#knowing-the-names) in Annex B).
+Which name to use for someone whose father is unknown is covered under [Names Used When Calling an Oleh](#names-in-announcement) in Annex A, and for a convert under [Calling a Convert](#calling-a-convert).  Learning the names before the service is one of the gabbai's duties (see [Knowing the Names](#knowing-the-names) in Annex C).  Where the olim chant the blessings to the High Holiday melody, on Rosh Hashanah and on Yom Kippur morning, he should remind them of that beforehand too (see [The Aliyah Blessings](#aliyah-blessings)).
 
 ### Introductory Readings {#introductory-torah-readings}
 
-Before the first call, the gabbai begins with the form customary for the day.  Congregations vary, and the following headings distinguish only the principal contexts; follow the congregation's established siddur and nusach.
+Before the first call, the gabbai begins with the form customary for the day.  Congregations vary, and the following headings distinguish only the principal contexts; follow the congregation's established siddur and nusach.  After the opening, he goes straight on to call [the first aliyah](#first-aliyah).
 
 #### Weekdays {#opening-weekdays}
 
@@ -160,8 +179,6 @@ The gabbai continues:
 
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 
-The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
-
 #### Shabbat Morning
 
 At Shabbat morning, begin with the Shabbat opening:[^tr39]
@@ -180,8 +197,6 @@ The gabbai continues:
 
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 
-The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
-
 #### Shabbat Afternoon
 
 At Shabbat Mincha, the gabbai begins:[^tr40]
@@ -195,8 +210,6 @@ At Shabbat Mincha, the gabbai begins:[^tr40]
 :::
 
 *Ve-tigaleh ve-teraeh malkhuto aleinu bi-zman karov. Ve-yachon pleitateinu u-fleitat amo Beit Yisrael le-chen u-le-chesed u-le-rachamim u-li-ratzon ve-nomar Amen. Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
-
-The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
 
 #### Festivals
 
@@ -218,11 +231,35 @@ On weekday Chol HaMoed, and at Yom Kippur Mincha, use the weekday opening, *ve-t
 Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו]) on weekdays and at Shabbat Mincha, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.[^tr41a]
 :::
 
-The gabbai then calls the Kohen according to the formulas [below](#calling-numbered-aliyot).
+### The First Aliyah {#first-aliyah}
 
-### After the Call
+The gabbai then calls the first aliyah.  A Kohen is announced by his status, with no number:
 
-After calling the oleh by name, the gabbai says:[^tr38a]
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
+:::
+
+If there is no Kohen, the first oleh is called *bimkom Kohen* (בִּמְקוֹם כֹּהֵן, "in place of a Kohen").  For who is called, and for a Kohen who is present but cannot go up, see [No Kohen Present](#no-kohen-present) in Annex B.  Many gabbaim first say *ein kan Kohen* (אֵין כָּאן כֹּהֵן, "there is no Kohen here"), unless a Kohen is in the room.  This is a common custom, not a requirement.[^tr7]
+
+A Yisrael is announced:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
+:::
+
+A Levi is announced with *ha-Levi* after his name, as usual, followed by *bimkom Kohen*:[^tr5]
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי בִּמְקוֹם כֹּהֵן
+:::
+
+::: note-sephardic
+The *Shulchan Aruch*, following the Rambam, does not call a Levi at all when there is no Kohen, not even for the first aliyah.  Calling a Levi first comes from the Rema's gloss.  Communities that follow the *Shulchan Aruch* therefore call a Yisrael *bimkom Kohen* and do not use the formula above for a Levi.  Follow the established custom of the congregation.[^tr6]
+:::
+
+### After the First Call {#after-the-call}
+
+After calling the first oleh by name, and only then (not after the later calls), the gabbai says:[^tr38a]
 
 ::: prayer
 בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
@@ -238,19 +275,31 @@ The congregation answers:
 
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
 
-### The Aliyot {#calling-numbered-aliyot}
+### After Each Call {#after-each-call}
 
-The first aliyah is announced by the oleh's status as a Kohen, with no number:
+The oleh then says the opening blessing, follows the reading, and says the closing blessing.  The text is in [The Aliyah Blessings](#aliyah-blessings), and how he conducts himself is in [The Aliyah Itself](#oleh-conduct) in Annex A.  If he has to say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Birkat HaGomel](#birkat-hagomel).  He stays at the bimah when he has finished (see [Remaining at the Bimah](#remaining-at-the-bimah)), and the gabbai calls the next oleh.
 
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
-:::
+### The Second Aliyah {#second-aliyah}
 
-The second is announced by his status as a Levi:
+A Levi is announced by his status, with no number:
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי
 :::
+
+If a Kohen was called first but there is no Levi, the same Kohen is called again, *bimkom Levi* (בִּמְקוֹם לֵוִי, "in place of a Levi"; see [No Levi Present](#no-levi-present) in Annex B):[^tr11]
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
+:::
+
+If the first oleh was called *bimkom Kohen*, a Levi is not called second.  The second aliyah goes to a Yisrael, who is announced with the number *sheni* (שֵׁנִי):[^tr8]
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
+:::
+
+### The Third Aliyah Onward {#calling-numbered-aliyot}
 
 From the third aliyah onward, the gabbai announces the number of the aliyah:
 
@@ -264,111 +313,29 @@ If calling an *acharon*, the gabbai announces:
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-If a Kohen or Levi is called for a later aliyah (for example, *acharon* or maftir), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.  For when this is allowed, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot); for the *acharon* itself, see [The *Acharon*](#acharon).
+If a Kohen or Levi is called for a later aliyah (for example, *acharon* or maftir), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.  For when this is allowed, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A; for the *acharon* itself, see [The *Acharon*](#acharon).
 
 <!-- Editors: a Sephardic note (call by name only, without the aliyah number; some add "v'yevarech") was removed: the source given, Ben Ish Chai, Toldot §9, is about the morning hand-washing water.  Restore it only with a real source. -->
 
-### In Place of a Kohen or Levi (*Bimkom*)
+## Mi Shebeirach During the Reading {#mi-shebeirach-at-the-reading}
 
-When there is no Kohen, the first oleh is announced *bimkom Kohen* (בִּמְקוֹם כֹּהֵן, "in place of a Kohen"); when there is no Levi, the Kohen is called again *bimkom Levi* (בִּמְקוֹם לֵוִי).  The wording is given with the rules for each case: see [No Kohen Present](#no-kohen-present) and [No Levi Present](#no-levi-present).
+*Mi Shebeirach* (מִי שֶׁבֵּרַךְ) is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
 
-### Maftir {#calling-maftir}
+### When to Say It
 
-The maftir is called with the word *maftir* in place of the aliyah number:
+Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tr56]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tr57]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a groom or bride, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and Mincha readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll Between Readings](#covering-the-scroll)).[^tr58]
 
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
-:::
+### Family and Special Requests
 
-If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.
+For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).
 
-### A Bar Mitzvah {#calling-bar-mitzvah}
+### Prayer for the Sick (Cholim) {#prayer-for-the-sick}
 
-For a bar mitzvah boy many congregations add *ha-bachur ha-bar mitzvah* before his name.  Called for maftir, he is announced:
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll Between Readings](#covering-the-scroll)).
 
-::: prayer
-יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] מַפְטִיר
-:::
+There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
 
-## When a Kohen or Levi Isn't Present {#no-kohen-or-levi}
-
-Normally the first aliyah goes to a Kohen and the second to a Levi (see [Kohen, Levi, and Yisrael](#kohen-levi-yisrael) in Annex A).  Before the Torah is taken out, the gabbai should look around the room to see who is there, so the first two aliyot can be planned before the reading starts.
-
-### No Kohen Present {#no-kohen-present}
-
-If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*).[^tr2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^tr3]  Some authorities prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^tr3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^tr4]
-
-A Yisrael is announced:
-
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
-:::
-
-A Levi is announced with *ha-Levi* after his name, as usual, followed by *bimkom Kohen*:[^tr5]
-
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי בִּמְקוֹם כֹּהֵן
-:::
-
-::: note-sephardic
-The *Shulchan Aruch*, following the Rambam, does not call a Levi at all when there is no Kohen, not even for the first aliyah.  Calling a Levi first comes from the Rema's gloss.  Communities that follow the *Shulchan Aruch* therefore call a Yisrael *bimkom Kohen* and do not use the Levi formula above.  Follow the established custom of the congregation.[^tr6]
-:::
-
-Many gabbaim first say *ein kan Kohen* (אֵין כָּאן כֹּהֵן, "there is no Kohen here").  This is a common custom, not a requirement.[^tr7]
-
-Once the first aliyah has gone to someone other than a Kohen, **a Levi is not called for the second aliyah**.  Otherwise people, especially anyone who arrived after the announcement, would assume the first oleh was a Kohen.  The second aliyah goes to a Yisrael and is announced with the number *sheni* (שֵׁנִי).[^tr8]  In the same way, if a Levi was called first, another Levi must not be called second.[^tr9]  Authorities disagree about calling a Levi for a later aliyah (third or fourth) after a Yisrael was called *bimkom Kohen*.  Where the custom is to call Kohanim and Leviim only for *acharon* or maftir, the question doesn't come up.[^tr3]
-
-### No Levi Present {#no-levi-present}
-
-If a Kohen is present but there is no Levi, **the Kohen who received the first aliyah is called again for the second**, *in place of a Levi* (*bimkom Levi*).  He recites both blessings again.[^tr10]  He is announced *bimkom Levi*:[^tr11]
-
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
-:::
-
-A different Kohen is never called for the second aliyah, and a Yisrael is not called in place of the Levi.  Either would suggest that the first Kohen is not a proper Kohen.[^tr12]  This applies even on a fast day when the Levi who is present is not fasting.  The Kohen repeats *bimkom Levi* rather than a Yisrael being called.[^tr13]  (On a Monday or Thursday morning, see [Fast days](#kohen-unavailable) below.)  The third aliyah onward goes to Yisraelim as usual.
-
-### A Kohen Who Is Present but Unavailable {#kohen-unavailable}
-
-If the only Kohen present is reciting *Keriat Shema* (קְרִיאַת שְׁמַע), its blessings, or the *Amidah* (עֲמִידָה), and may not interrupt, a Yisrael is called in his place.  The gabbai does not wait for him, and does not even delay taking out the Torah.[^tr14]  If the Kohen is between paragraphs (*bein ha-perakim*, בֵּין הַפְּרָקִים) and there is no other Kohen, he may be called.[^tr15]  When a Yisrael (or a Levi) is called in place of a Kohen who is in the room, the gabbai announces him *bimkom Kohen* as usual but does not say *ein kan Kohen*, since there is a Kohen here.[^tr16]
-
-**Fast days.**  On a fast day, a Kohen who is not fasting, or who does not intend to complete the fast, is generally not called, and a Yisrael is called in his place.[^tr17f]  What the Kohen should do depends on the fast:
-
-- **The fasts that follow Pesach and Sukkot** (the *Vayechal* fasts).  Ideally the Kohen leaves the room, so no one wonders why he was passed over.[^tr17]  These fasts always fall on a Monday or Thursday, so for the morning reading see also below.
-- **The other public fasts.**  Here the rule is firmer: the Kohen should leave the room, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^tr17a]
-- **Ta'anit Esther.**  Treat it like the public fasts above, since all healthy Jews keep it by universal custom.  A Kohen who is not fasting is not called (except perhaps on a Monday or Thursday morning; see below), and he should preferably leave the room.  The sources cited here do not say directly whether he must leave on this day, so ask the rabbi.[^tr17c]
-- **If another Kohen who is fasting is present,** the first Kohen need not leave, but he should tell the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) not to call him.[^tr17b]
-- **On a Monday or Thursday morning**, on a fast when *Vayechal* is read, the Torah would be read even without the fast.  Some authorities therefore allow a Kohen who is not fasting to be called at Shacharit if there is need, such as when there is no other Kohen; others question this.  Someone who is fasting is preferred, but if the Kohen was called, he goes up.  The same question arises whenever Ta'anit Esther falls on one of these days, as it always does when it is brought forward to Thursday.  The leniency does not apply at Mincha.[^tr17d]
-- **A Levi who is not fasting** is likewise not called, on Ta'anit Esther as on the other fasts, and the Kohen is called again *bimkom Levi* (see [No Levi Present](#no-levi-present)).  Some have him leave the room; others say that he is not called whether or not he leaves.  On a Monday or Thursday morning, the same leniency applies to him as to a Kohen.[^tr17e]
-- **Hagbah, gelilah and opening the ark** may be given to someone who is not fasting, though one authority would give him no honour at all.[^tr17g]
-
-<!-- Editors: needs a rabbi's review (issue 158).  No source found says explicitly whether a non-fasting Kohen should leave the room on Ta'anit Esther; the text infers it from the rule for the public fasts.  Also confirm the Monday and Thursday morning leniency: Sha'arei Ephraim 1:9 allows it "if there is need", and "no other Kohen" as an example of need is the handbook's own (1:11, on a sole Kohen who is not fasting, says without qualification that he leaves).  Decide too whether that leniency covers the fasts after Pesach and Sukkot: the Magen Avraham's wording and Aruch HaShulchan 566:11 fit them, but the Rema 135:5 and Mishnah Berurah 135:18, on those very fasts, do not mention it.  Its extension to a Levi is inferred from Sha'arei Ephraim 1:9, which speaks of anyone who is not fasting; 1:15, on the Levi, does not mention it. -->
-
-The gabbai may not give the first aliyah to someone else while a Kohen is in the room and able to go up: as a rule, the Kohen cannot waive his precedence at the public reading.  Some authorities allow it on a weekday, under conditions; see [When a Kohen Wishes to Yield](#kohen-yielding) in Annex A, and ask the rabbi.
-
-### A Kohen Who Arrives Late {#kohen-arrives-late}
-
-If a Kohen walks in after a Yisrael was called for the first aliyah:
-
-- **If the Yisrael has already begun the blessing** (he has said *Baruch atah Hashem* [בָּרוּךְ אַתָּה ה׳]), he continues.  His aliyah counts, and the Kohen is not called after him.[^tr18]
-- **If only *Barchu* (בָּרְכוּ) has been said**, the Yisrael steps aside and waits at the bimah while the Kohen and then a Levi are called.  The Yisrael then takes his aliyah.[^tr19]
-
-### A Kohen or Levi Called Who Isn't There
-
-If the gabbai calls a Kohen or Levi by name and he turns out not to be present, the gabbai does not call another Kohen (or Levi) by name, because that would suggest something is wrong with the first one.  The custom is for another Kohen or Levi to come up on his own.[^tr20]
-
-### A Congregation of Only Kohanim (or Leviim)
-
-If everyone present is a Kohen, Kohanim are called one after another.  No one draws any conclusion from it, since everyone knows only Kohanim are there.  If there is a single Yisrael among them, he is called first for the sake of peace (*darkhei shalom*, דַּרְכֵי שָׁלוֹם).  The same applies to a congregation made up entirely of Leviim.[^tr21]  The *Kitzur Shulchan Aruch* advises such a congregation to ask a rabbi how to proceed.[^tr22]
-
-### Summary
-
-| Who is present         | First aliyah                      | Second aliyah             |
-| ---------------------- | --------------------------------- | ------------------------- |
-| Kohen and Levi         | Kohen                             | Levi                      |
-| Kohen, no Levi         | Kohen                             | Same Kohen, *bimkom Levi* |
-| Levi, no Kohen         | Yisrael or Levi, *bimkom Kohen*   | Yisrael (not a Levi)      |
-| Neither Kohen nor Levi | Yisrael, *bimkom Kohen*           | Yisrael                   |
+NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* (אַשְׁרֵי) and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the Kaddish before the *Amidah* (עֲמִידָה) that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 
 ## Covering the Scroll Between Readings {#covering-the-scroll}
 
@@ -382,11 +349,11 @@ After his portion has been read, the oleh rolls the scroll closed and then says 
 The *Shulchan Aruch* records the custom of leaving the scroll open and covering the writing with a cloth between one oleh and the next.  Most Sephardic communities follow it: the *mappah* (מַפָּה, a cloth) is spread over the open scroll instead of rolling it closed.  The cloth is spread before the oleh says the closing blessing; some also spread it before the opening blessing.  Where the scroll stands in a wooden case (*tik*, תִּיק), the case is closed between the last aliyah and maftir.[^trcv4]
 :::
 
-### During a Pause in the Reading
+### During a Pause in the Reading {#pause-in-reading}
 
 Whenever the reading stops for some time, the scroll is covered (with its mappah or a cloth), even if it is already rolled closed.  This includes:[^trcv5]
 
-- the half-Kaddish before maftir (see [Before Calling the Maftir](#before-calling-maftir); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
+- the half-Kaddish before maftir (see [Half Kaddish](#half-kaddish); the scroll is covered here even if it is rolled closed, although it need not be covered between olim);
 - a long *Mi Shebeirach*, or a series of them (for the olim, for the sick, after a birth);
 - singing for a groom or a bar mitzvah;
 - any other long pause at the bimah.
@@ -397,13 +364,89 @@ The gabbai makes sure that:
 2. When a pause begins, the cover is laid over the writing (where the custom is to roll the scroll closed between aliyot, it is rolled closed first).
 3. When the reading resumes, the cover is removed so that the next oleh can open the scroll and find the place.
 
-## Prayer for the Sick (Cholim)
+## Half-Kaddish and the Order of the Scrolls {#kaddish-and-scrolls}
 
-At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* (מִי שֶׁבֵּרַךְ) prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll Between Readings](#covering-the-scroll)).
+The reader says half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ) once the obligatory reading is complete.[^tr24]  Customs differ on the exact order, so follow the practice of your congregation.  It depends on the day:
 
-There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
+- **Shabbat and Yom Tov morning:** half-Kaddish is said after the last aliyah of the day's reading (the *acharon*, if aliyot were added) and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^trhk2]  With one scroll, as on an ordinary Shabbat, the maftir is called straight after it and reads from the same scroll, and hagbah and gelilah follow the maftir.  With more, follow the [Order with Two Scrolls](#order-two-scrolls) or the [Order with Three Scrolls](#order-three-scrolls).
+- **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): half-Kaddish follows the last aliyah directly.  In the Ashkenaz siddur it comes before hagbah.[^trhk4]  When two scrolls are read, see [Two Scrolls Without a Maftir](#order-two-scrolls-no-maftir).
+- **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^trhk5]
+- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]
 
-NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* (אַשְׁרֵי) and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the Kaddish before the *Amidah* that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
+A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]
+
+**Which scroll the maftir reads from.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, see [When More Than One Torah Is Read](#multiple-scrolls).
+
+### Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
+
+<!--
+Editors: the bimah sheet sheets/kaddishim/half.md repeats this section and the
+list of days above it.  The prayer is shared (half-kaddish-prayer.md); keep the
+list of days and the Sephardic wording (sheets/kaddishim/sephardic-opening.md) in step.
+The prayer should stay whole on one page: if it splits when the text before it
+changes, put a page break before the heading.
+-->
+
+During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^trhk7]
+
+```{.include}
+half-kaddish-prayer.md
+```
+
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^trhk8]
+:::
+
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note trhk9). -->
+
+::: note-sephardic
+**Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
+
+In *Nusach Sefard* the opening paragraph adds the words also said by Chabad: וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ.  The word (קֵץ) in parentheses is optional in that siddur.[^trhk9]
+
+In *Edot HaMizrach* the opening paragraph reads:[^trhk10]
+
+בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
+
+This siddur marks an אָמֵן from the congregation after וִיקָרֵב מְשִׁיחֵהּ and after שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא, where other siddurim have the response בְּרִיךְ הוּא.  Some Sephardic communities answer בְּרִיךְ הוּא, so read the responses from the congregation's siddur.  Spelling and vocalization differ slightly elsewhere.
+:::
+
+The half-Kaddish said elsewhere in the service, and the Full, Rabbis' and Mourner's Kaddish, are in the companion *Gabbai Bimah Sheets*.
+
+### Order with Two Scrolls {#order-two-scrolls}
+
+When there is a maftir:
+
+1. The main aliyot are read from the first scroll.
+2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]  **With three scrolls**, the order from here on is different (Kaddish is not said yet); follow [Order with Three Scrolls](#order-three-scrolls) below instead of steps 3 to 6.
+3. Half-Kaddish is recited, with both scrolls on the bimah.[^tr36a]
+4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
+5. The maftir is called (for the wording, see [The Call](#calling-maftir) below) and reads from the second scroll.
+6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [The Haftarah](#after-maftir)).
+
+### Order with Three Scrolls {#order-three-scrolls}
+
+1. The main aliyot are read from the first scroll.
+2. The second scroll, held at the bimah since the scrolls were taken out, is placed on the bimah.  **No Kaddish is said yet.**
+3. Hagbah and gelilah of the first scroll.
+4. The next aliyah is read from the second scroll.
+5. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second, and half-Kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
+6. Hagbah and gelilah of the second scroll.
+7. The maftir is called and reads from the third scroll.
+8. Hagbah and gelilah of the third scroll.  Then the haftarah.
+
+On Simchat Torah, the order is often different, depending on local custom (many aliyot from the first scroll, *Chatan Torah* [חֲתַן תּוֹרָה], *Chatan Bereishit* [חֲתַן בְּרֵאשִׁית] and maftir).  The gabbai should agree the plan with the rabbi ahead of time.
+
+### Two Scrolls Without a Maftir {#order-two-scrolls-no-maftir}
+
+On weekday Chol HaMoed Pesach and on weekday Rosh Chodesh Tevet there is no maftir and no haftarah, and half-Kaddish comes later, after the fourth aliyah has completed the number:[^tr36b]
+
+1. Three olim are called to the first scroll.
+2. The second scroll is placed on the bimah.  **No Kaddish is said yet.**
+3. Hagbah and gelilah of the first scroll.
+4. The fourth oleh is called to the second scroll.
+5. Half-Kaddish is recited.
+6. Hagbah and gelilah of the second scroll.  The scrolls are then returned at their usual point in the service (see [Returning the Scrolls](#returning-scrolls)).
 
 ## Calling the Maftir (מַפְטִיר) {#maftir}
 
@@ -419,19 +462,25 @@ The haftarah at fast-day Mincha comes from the Rema's gloss.  The *Shulchan Aruc
 
 ### Before Calling the Maftir {#before-calling-maftir}
 
-1. **Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot [אַרְבַּע פָּרָשִׁיּוֹת], and other special Shabbatot) and that he is prepared to read it and say its blessings.
-2. **Half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ).**  After the last aliyah of the day's reading ends (the *acharon*, if aliyot were added), the reader says half-Kaddish, and only then is the maftir called.  Because the maftir is not one of the required aliyot, the Kaddish marks the end of the obligatory reading.[^tr24]  The text is in [Half Kaddish](#half-kaddish) in the [Kaddishim](#kaddishim) chapter.
-NOTE: Some congregations will have a mourner recite it instead, to give them an additional Kaddish.[^tr24a]
-3. **When a second scroll is used.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, and the order of Kaddish, hagbah and gelilah with each, see [When More Than One Torah Is Read](#multiple-scrolls) below.
-4. **Call the maftir.**  For the wording, see [Maftir](#calling-maftir) and [A Bar Mitzvah](#calling-bar-mitzvah) under Calling an Oleh.
+**Confirm the maftir before the service.**  Make sure he knows which haftarah is being read (watch for special haftarot on Rosh Chodesh, the Four Parshiyot [אַרְבַּע פָּרָשִׁיּוֹת], and other special Shabbatot) and that he is prepared to read it and say its blessings.
 
-### After the Maftir Reading {#after-maftir}
+### The Call {#calling-maftir}
 
-After the maftir reading, the second (or only) scroll is lifted and wrapped (see [Hagbah and Gelilah](#hagbah-gelilah) below).  The maftir does not begin the haftarah until the wrapping is finished, so that the golel can also listen.[^tr27]
+The maftir is called after half-Kaddish (with two or three scrolls, at the point given in the [order above](#kaddish-and-scrolls)).  He is called with the word *maftir* in place of the aliyah number:
 
-For the text of the blessings before and after the haftarah, and which form to use on each day, see the [Haftarah Blessings](#haftarah-blessings) chapter.
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
 
-For the full Torah blessings said by each oleh, and for the blessing of *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Torah and Gomel Blessings](#torah-and-gomel-blessings).
+If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.
+
+#### A Bar Mitzvah {#calling-bar-mitzvah}
+
+For a bar mitzvah boy many congregations add *ha-bachur ha-bar mitzvah* before his name.  Called for maftir, he is announced:
+
+::: prayer
+יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
 
 ## Hagbah and Gelilah {#hagbah-gelilah}
 
@@ -455,7 +504,7 @@ The gabbai usually calls both people together, so the golel is already at the bi
 
 If the congregation recites a *Mi Shebeirach* for them, the custom is to say it before the scroll is lifted.[^tr28a]  The text is under *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
 
-When more than one scroll is read, each scroll has its own magbi'ah and golel (see [When More Than One Torah Is Read](#multiple-scrolls)).  When calling hagbah and gelilah on such a day, some gabbaim name which scroll it is so there is no confusion.  
+When more than one scroll is read, each scroll has its own magbi'ah and golel (for when each is lifted, see [Order with Two Scrolls](#order-two-scrolls) and [Order with Three Scrolls](#order-three-scrolls)).  When calling hagbah and gelilah on such a day, some gabbaim name which scroll it is so there is no confusion.  
 
 For the first scroll:
 
@@ -534,51 +583,13 @@ NOTE: Today one person lifts and another rolls, so the magbi'ah is considered th
 
 In many communities gelilah is given to a boy under bar mitzvah, to train him in mitzvot (*chinuch*, חִנּוּךְ).  The boy should be old enough to understand that he is handling something holy.[^tr30]  An adult should stand nearby to help, especially with a heavy scroll.
 
-## When More Than One Torah Is Read {#multiple-scrolls}
+## The Haftarah and Returning the Scrolls {#haftarah-and-return}
 
-On some days the reading comes from two or three different places in the Torah.  The scroll is not rolled from one place to another in front of the congregation, out of respect for the congregation (*kevod ha-tzibbur*, כְּבוֹד הַצִּבּוּר).  So a separate scroll is prepared for each reading.  If the community has only one kosher scroll (for example, a small minyan, or a second scroll found to be *pasul* [פָּסוּל]; see [A Defect Found in the Scroll](#scroll-defect)), the one scroll is rolled to the second reading in front of the congregation.[^tr34]  Each scroll gets its own hagbah and its own golel, so the gabbai needs to arrange **two or three pairs** of people before the service.
+### The Haftarah {#after-maftir}
 
-| Number of Scrolls | Days                                                                                                                                                                                 |
-| :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 2                 | Yom Tov (Pesach, Shavuot, Sukkot, Shemini Atzeret); Rosh Hashanah; Yom Kippur morning; Shabbat Chol HaMoed; Chol HaMoed Pesach (weekdays); Shabbat Rosh Chodesh; Shabbat Chanukah; Rosh Chodesh Tevet (weekday, during Chanukah); Shabbat Zachor (שַׁבַּת זָכוֹר) and Shabbat Parah (שַׁבַּת פָּרָה); Shabbat Shekalim (שַׁבַּת שְׁקָלִים) and Shabbat HaChodesh (שַׁבַּת הַחֹדֶשׁ), when not on Rosh Chodesh   |
-| 3                 | Simchat Torah; Shabbat Rosh Chodesh Tevet (Chanukah); Shekalim on Shabbat Rosh Chodesh Adar; HaChodesh on Shabbat Rosh Chodesh Nissan                                                |
+After the maftir reading, the second (or only) scroll is lifted and wrapped (see [Hagbah and Gelilah](#hagbah-gelilah)).  The maftir does not begin the haftarah until the wrapping is finished, so that the golel can also listen.[^tr27]
 
-NOTE: Weekday Chol HaMoed **Sukkot** uses only one scroll, unlike Chol HaMoed Pesach.
-
-**Prepare every scroll before the service.**  Each scroll should be rolled to its reading ahead of time, and it should be clearly marked which scroll is first, second and third.  The gabbai should check this before the service, since a wrong scroll means rolling in front of the congregation.  He should also tell each magbi'ah and golel *before the service* which scroll is theirs.  This helps the reading go smoothly.
-
-### Taking the Scrolls Out {#taking-scrolls-out}
-
-All the scrolls for the day are taken out of the ark together, so that the congregation does not have to stand a second time.  The second scroll is held until the first reading is over.[^tr37a]  The person given the honour of taking out the first scroll hands it to the chazzan, who holds it in his right arm and carries it to the bimah.  Whoever takes out the second scroll (and the third, on a day with three) walks behind the chazzan to the bimah.[^tr37b]  There he hands it to someone who holds it until it is needed.  That person should be an adult who understands the honour, not a young boy.  He should stand a little to the side, so that he is not holding the scroll behind the readers.[^tr37c]
-
-Before the service, the gabbai (or someone else from the congregation whom he asks) should:
-
-1. Give the honour of taking out each scroll, and tell each person which scroll is his (first, second or third, as marked).
-2. Choose who will hold the second scroll at the bimah and, on a day with three scrolls, who will hold the third, and tell each where to stand.  With three scrolls, the second and third scrolls are held at the bimah by two different people, since the third is not needed until after the second has been read.
-
-If the second scroll was forgotten in the ark, it is not taken out in the middle of the first reading.  It is brought out once the first reading is finished.[^tr37d]
-
-### Order with two scrolls
-
-1. The main aliyot are read from the first scroll.
-2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first, already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]  **With three scrolls**, the order from here on is different (Kaddish is not said yet); follow [Order with three scrolls](#order-three-scrolls) below instead of steps 3 to 5.
-3. Half-Kaddish is recited, with both scrolls on the bimah.[^tr36a]
-4. Hagbah and gelilah of the **first** scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
-5. Maftir (or the extra reading) is read from the second scroll.
-6. Hagbah and gelilah of the **second** scroll.  Then the haftarah, once the golel has finished (see [After the Maftir Reading](#after-maftir)).
-
-### Order with three scrolls {#order-three-scrolls}
-
-1. The main aliyot are read from the first scroll.
-2. The second scroll, held at the bimah since the scrolls were taken out, is placed on the bimah.  **No Kaddish is said yet.**
-3. Hagbah and gelilah of the first scroll.
-4. The next aliyah is read from the second scroll.
-5. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second, and half-Kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
-6. Hagbah and gelilah of the second scroll.
-7. Maftir is read from the third scroll.
-8. Hagbah and gelilah of the third scroll.  Then the haftarah.
-
-On Simchat Torah, the order is often different, depending on local custom (many aliyot from the first scroll, *Chatan Torah*, *Chatan Bereishit* and maftir).  The gabbai should agree the plan with the rabbi ahead of time.
+For the text of the blessings before and after the haftarah, and which form to use on each day, see the [Haftarah Blessings](#haftarah-blessings) chapter.
 
 ### Returning the Scrolls {#returning-scrolls}
 
@@ -630,110 +641,4 @@ In a few places there are two traditions of how a word is read.  The common prac
 
 ::: note-chabad
 The columns above do not show the order of reading.  The Chabad custom in both verses of Esther is to read the words under "Also read" first: *laharog u-le'abed* (8:11) and *lo amad bifneihem* (9:2).[^tr45j]
-:::
-
-## A Defect Found in the Scroll {#scroll-defect}
-
-<!-- Editors: a rabbi should review this whole section, and the table above all, before publication (issue #176).  No Chabad source was found: Sefaria has no text of Shulchan Aruch HaRav for siman 143. -->
-
-This section is about a mistake in the scroll itself.  For a mistake made by the reader, see [Correcting Errors](#correcting-errors).
-
-A scroll known to be defective (*pasul*) is not taken out for the reading.[^trsd1]  If a defect is found once the reading has begun:
-
-1. Stop the reading, and note the verse and which oleh is at the bimah.  He does not say his closing blessing yet, and does not talk while the question is settled.
-2. Show the place to the rabbi, who decides whether it is a defect.
-3. If it is, continue as in [Continuing the Reading](#scroll-defect-continue) below.
-4. Afterwards, set the scroll apart so that it is not taken out again by mistake, and arrange for a scribe (*sofer*, סוֹפֵר) to correct it.  A scroll with mistakes may not be left uncorrected for more than thirty days.[^trsd2]  A scroll in which three mistakes have been found is not read from again until it has been checked through.[^trsd33]
-
-### What Counts as a Defect {#scroll-defect-what}
-
-**Another scroll is taken out** for a definite mistake, such as:[^trsd3]
-
-- a word or a letter that is missing, extra or replaced by another;
-- a word written the way it is read aloud (*keri*, קְרֵי) instead of the way it must be written in the scroll (*ketiv*, כְּתִיב);
-- an open paragraph written as a closed one or the reverse, or a paragraph break that is missing or in the wrong place;
-- two words so close that they look like one, or one word so spread out that it looks like two;
-- letters that touch along their whole length, or whose shape has changed because they touch.
-
-**Another scroll is not taken out** for a *vav* or *yod* (יוֹד) that is missing or extra, if neither the meaning nor the pronunciation of the word changes.  Our scrolls are not so exact that another could be assumed to be better.  If either the meaning or the pronunciation changes, it is a definite mistake.  So is leaving out a *yod* that belongs to the root of a word, as the one in תִּירָא does.[^trsd4]  Nor is another scroll taken out over the unusual letters handed down by tradition (large, small or inverted ones), or over missing dots.[^trsd32]
-
-**Letters that touch slightly** and keep their shape are a question for the rabbi, since the ruling depends on how they came to touch.  A scroll known to have such letters is not taken out until they have been separated.  If they are found during the reading:[^trsd5]
-
-- Where the contact is at the end of a letter, so that scraping it away is enough, someone who knows how separates them on a weekday.  Where that cannot easily be done, and on Shabbat or Yom Tov, when it may not be done, the reading may continue in this scroll.
-- Where the letters joined while the beginning or middle of a letter was being written, another scroll is taken out, though some are lenient if the shape is unchanged.
-
-**A doubtful letter** is shown to a child who knows the letters and is neither especially bright nor slow.  If he reads it correctly, it is valid; if not, it is not.  If several children disagree, the majority is followed.  It is customary, though not required, to cover the letters before the doubtful one.  The child is asked only where there is a doubt.  A letter that has plainly lost its proper form is invalid even if the child can read it.[^trsd6]
-
-**Damage to the scroll** can also make it unfit:
-
-- **Worn or faded ink.**  Letters partly rubbed away need no other scroll if such a child can still read them.  A letter whose ink has flaked off, so that it is no longer properly black, is invalid.  Ink that has turned reddish is a question for the rabbi, though the *Mishnah Berurah* is not strict about taking out another scroll for it.[^trsd29]
-- **Torn stitching** between two sheets.  Ask the rabbi, since rulings differ on how much stitching must remain.[^trsd30]
-- **Wax or tallow** on the letters is removed on a weekday.  On Shabbat or Yom Tov the scroll is read if the letters can still be seen.  If a word that must be read is hidden, and the wax cannot be made to fall off indirectly, as by bending the parchment once it has hardened, the scroll is not read.[^trsd31]
-
-::: pagebreak
-:::
-
-### Continuing the Reading {#scroll-defect-continue}
-
-The olim who have already said their closing blessing count, and the reading does not go back to the beginning.[^trsd7]  What happens next depends on when the defect is found and whether there is another scroll.  In the table, an "ordinary Shabbat" is one on which the maftir only repeats the end of the weekly portion.  Where the maftir has a reading of his own, as on Yom Tov, it is read from its own scroll as usual; if there is none, ask the rabbi.
-
-::: keep-widths
-| When it is found | Another scroll is available | No other scroll |
-| ------------------ | ------------------------------------------- | -------------------- |
-| Between aliyot | Call the next oleh in the new scroll, starting where the last one stopped.  On Shabbat, call seven more olim in it if the reading allows.[^trsd8] | The rest is read without blessings.[^trsd9]  Ask the rabbi. |
-| After the opening blessing, before the reading | The same oleh reads in the new scroll and does not repeat the blessing, if he has not talked in between.  Where the custom is to repeat it, there is support for that.[^trsd10] | Ask the rabbi. |
-| During an aliyah, before three verses have been read or where he cannot stop | The same oleh continues in the new scroll, for at least three verses, and says only the closing blessing.[^trsd11] | Opinions differ (see below).  Ask the rabbi. |
-| During an aliyah, after three verses, where he can stop | He stops and says the closing blessing.  The next oleh is called in the new scroll.[^trsd12] | Opinions differ (see below).  Ask the rabbi. |
-| After the last aliyah, before Kaddish | The reading stands, and no scroll is taken out to repeat it.  On an ordinary Shabbat no maftir is called: the last oleh reads the haftarah, and Kaddish is said after its blessings.[^trsd13] | The same. |
-| After Kaddish, before the maftir | On an ordinary Shabbat the maftir reads three verses in this scroll without blessings, and reads the haftarah with its blessings.  Kaddish is not repeated.[^trsd13] | The same. |
-| During the maftir | On an ordinary Shabbat he finishes in this scroll without a closing blessing, and reads the haftarah with its blessings.  On Yom Tov, the Four Parshiyot and other days with their own maftir reading, take out another scroll, as for any aliyah.[^trsd14] | On an ordinary Shabbat, the same.  Otherwise ask the rabbi. |
-:::
-
-- **Where to resume.**  If the reading stopped in the middle of a verse, start again in the new scroll from the beginning of that verse.[^trsd26]
-- **Where he can stop.**  He cannot stop with fewer than three verses left before the end of a paragraph.  He also cannot stop where the day's number of olim is fixed and his portion must be completed, such as the fourth aliyah on Rosh Chodesh.[^trsd15]
-- **During an aliyah, customs differ.**  The table follows the Rema, whose ruling the *Biur Halacha* recommends where there is no fixed custom.  The *Shulchan Aruch* has the oleh finish in the new scroll even after three verses.  Others follow the Rema where he can stop after three verses, but where he cannot, or has read fewer, have him finish the aliyah in the defective scroll, reading the mistaken word by heart, and only then take out another.  A congregation with an established custom keeps it.[^trsd16]
-- **During the seventh aliyah.**  Some have the oleh finish the portion in the same scroll, say the closing blessing and read the haftarah as the maftir.  Many disagree and treat it as any other aliyah.  The *Mishnah Berurah* inclines to the second view, unless the custom is otherwise.[^trsd17]
-- **Seven have been called but the portion is not finished.**  Another scroll must be taken out to complete it, with blessings, and olim may be added as on any Shabbat.[^trsd18]
-- **No other scroll, during an aliyah.**  One view is that the full number of olim is called with blessings, the seventh serving as maftir.  Another is that the oleh stays at the bimah while the rest is read for the other olim without blessings, and he says one closing blessing at the end.  A third is that the reading is completed without blessings.[^trsd19]  Whether the haftarah then has its blessings is also a question for the rabbi.[^trsd20]
-- **A defect in a different book.**  Where there is no other scroll and the defect cannot be corrected, some allow reading, with blessings, from one of the five books that has no mistake, even though there is a mistake in another.  Not everyone agrees, so ask the rabbi.[^trsd21]
-
-::: note-sephardic
-The Sephardic custom differs on these points:
-
-- Another scroll is taken out for any missing or extra letter, even a *vav* or *yod* that changes nothing, and for letters that touch.  On a weekday the scroll is corrected instead if that can be done.[^trsd22]
-- No closing blessing is said over the defective scroll, even after three verses.  The oleh reads at least three verses in the new scroll and then says it.[^trsd23]
-- In the seventh aliyah too, another scroll is taken out.[^trsd24]
-- On the view of the *Shulchan Aruch*, another scroll is taken out even for a defect found during the maftir on an ordinary Shabbat.  Other later authorities say not to, so ask the rabbi.[^trsd27]
-- Where the authorities disagree whether something is a defect, the *Kaf HaChaim* is strict: another scroll is taken out.[^trsd28]
-- Where there is no other scroll, the reading is completed without blessings.  A defect in a different book of the scroll is treated no more leniently.[^trsd25]
-:::
-
-## When There Is No Scroll or No Reader {#no-scroll-or-reader}
-
-A small or travelling minyan may find itself without a Torah scroll, or with a scroll but no one prepared to read from it.  The Torah blessings are said only over a reading from a scroll, so the gabbai should first settle which of the cases below applies.
-
-### No Torah Scroll {#no-torah-scroll}
-
-Where there is no scroll, the portion is still read, so that the practice of the Torah reading is not forgotten, but from a printed *Chumash* (חֻמָּשׁ) and **without the Torah blessings**.  The olim are not called by name.  The chazzan reads the whole portion aloud to the congregation.[^tr45]
-
-The haftarah may also be read, but without the blessings before and after it, since those are said only when the Torah has first been read from a scroll.[^tr46]
-
-If the only scroll is known beforehand to be *pasul*, it is not read with the blessings, even for the day's required reading.[^tr47]  If the fault is found during the reading, see [A Defect Found in the Scroll](#scroll-defect).
-
-### No One Who Can Read Unaided {#no-prepared-reader}
-
-If there is a kosher scroll but no one who knows the vowels and cantillation by heart, the congregation does not need to give up the reading from the scroll.  Someone stands beside the reader and prompts him quietly from a *Chumash*, and the reader repeats the words aloud **from the scroll**.[^tr48]  The reader must take every word from the scroll and not from the *Chumash*.[^tr49]  Because the reading is from a kosher scroll, the olim are called and say the blessings as usual.[^tr51]
-
-If no one can read correctly, with the vowels and cantillation, even with a prompter, the portion is still read from the scroll with its blessings, without the cantillation if need be.[^tr52]  If a mistake that changes the meaning might go uncorrected, ask the rabbi, since some authorities then omit the blessings.
-
-::: note-sephardic
-The *Kaf HaChaim* rules that where the reader makes mistakes that change the meaning and no one present can correct them, no blessing is said over the Torah or the haftarah.[^tr53]
-:::
-
-### Only One Person Who Can Read {#only-one-reader}
-
-The accepted practice is to call the day's full number of olim even if only one person present can read.  Each oleh says the blessings, and the reader reads for him (see [A Person Who Cannot Read Hebrew](#cannot-read-hebrew) in Annex A).[^tr50]
-
-::: note-sephardic
-The *Shulchan Aruch* itself has the one who can read take all the day's aliyot: he says the first blessing, reads some verses and says the closing blessing, and then begins again with the first blessing, until the number is complete.[^tr54]  The *Kaf HaChaim* explains that this was written for places where each oleh still reads for himself, as among the Yemenites, or where no one present can even repeat the words after the reader.  Even there it advises that the one who can read serve as reader and the full number of olim be called.[^tr55]  Follow the established custom of the congregation.
 :::
