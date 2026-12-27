@@ -68,6 +68,40 @@
 
 [^ss22]: *Kitzur Shulchan Aruch* 23:9.
 
+[^ssa41]: Mishnah *Megillah* 4:1–2; *Shulchan Aruch*, *Orach Chayyim* 135:1, 137:3, 282:1, 282:7, 423:1, 488:3 and 621:1; *Sha'arei Ephraim* 7:14–18.
+
+    Mishnah *Megillah* 4:1–2 ("one may not decrease them"); *Shulchan Aruch*, *Orach Chayyim* 135:1 (three on Monday, Thursday and Shabbat Mincha), 282:1 (seven on Shabbat), 423:1 (four on Rosh Chodesh), 488:3 (five on Yom Tov) and 621:1 (six on Yom Kippur); *Sha'arei Ephraim* 7:14–18 (the required count may not be reduced).  On not leaving any part of the Shabbat morning portion unread: *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7.
+
+[^ssa41a]: *Shulchan Aruch*, *Orach Chayyim* 135:1 and 282:1; *Sha'arei Ephraim* 7:14.
+
+    *Shulchan Aruch*, *Orach Chayyim* 135:1 and 282:1 set the obligation by the number of olim and the text read, not the ordinal called out.  *Sha'arei Ephraim* 7:14 notes that in congregations that add aliyot, even the seventh oleh is called without an ordinal number, only the final oleh being called *acharon*.
+
+[^ssa41b]: *Shulchan Aruch*, *Orach Chayyim* 282:6; *Mishnah Berurah* 282:33–34; *Biur Halacha* 282:6; *Aruch HaShulchan*, *Orach Chayyim* 282:18; *Sha'arei Ephraim* 9:7.
+
+    *Shulchan Aruch*, *Orach Chayyim* 282:6 (if the reader finished the portion with the sixth oleh and said Kaddish, no extra seventh oleh is called; the maftir rereads from what the sixth read, since by basic law the maftir counts toward the seven); *Mishnah Berurah* 282:33 (if noticed before Kaddish, a seventh oleh is called to reread and finish the portion, then Kaddish is said, and then maftir is called as usual) and 282:34 (when noticed after Kaddish, Kaddish is not repeated); *Biur Halacha* 282:6, s.v. *de-kayma lan* (rereading verses counts toward the seven here because no unread verses remain); *Aruch HaShulchan*, *Orach Chayyim* 282:18; *Sha'arei Ephraim* 9:7.
+
+[^ssa41c]: *Sha'arei Ephraim* 9:7; compare *Mishnah Berurah* 282:33.
+
+    *Sha'arei Ephraim* 9:7 (if the portion was finished with the fifth oleh and Kaddish was said, two more olim are called, rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir).  For a mistake noticed before Kaddish, compare *Mishnah Berurah* 282:33, which speaks of a portion finished with the sixth oleh: the missing seventh is called before Kaddish, and the maftir after it.  The same procedure is applied here to two missing olim.
+
+[^ssa41g]: *Sha'arei Ephraim* 9:7; *Kaf HaChaim*, *Orach Chayyim* 282:69.
+
+    *Sha'arei Ephraim* 9:7 (on a Shabbat with two scrolls, the count is completed in the second scroll, and the maftir counts as the seventh); *Kaf HaChaim*, *Orach Chayyim* 282:69 (on a Yom Tov that fell on Shabbat, when the portion was finished with the fifth oleh and Kaddish was said, two are called in the second scroll, and the second of them is the maftir; whether Kaddish is said again is disputed, and it is better not to, except in Sephardic communities that say a Kaddish after each scroll).
+
+[^ssa41d]: *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7; *Mishnah Berurah* 137:8–9 and 282:35–36; *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18; *Sha'arei Ephraim* 7:6–7.
+
+    *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7 (on Shabbat morning, even if a single verse was skipped, it is read together with two adjacent verses, even after the scroll was returned and Kaddish said, and even after the haftarah and Musaf); *Mishnah Berurah* 137:8 and 282:35, *Aruch HaShulchan*, *Orach Chayyim* 282:18, and *Sha'arei Ephraim* 7:7 (even a single skipped word, starting from the beginning of that verse); *Mishnah Berurah* 137:9 and 282:36, *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18, and *Sha'arei Ephraim* 7:6 (even if seven olim were already called, with opening and closing blessings).
+
+<!-- Editors: that half-Kaddish is not repeated after a skipped passage is made up is the author's ruling; no source was found that says so for this case.  Mishnah Berurah 282:34 says it for a missing oleh.  Sha'arei Ephraim 8:39 does repeat Kaddish in a different case: on Sukkot, when the festival's own passage was omitted and the scroll is reopened. -->
+
+[^ssa41e]: *Mishnah Berurah* 137:10.
+
+    *Mishnah Berurah* 137:10 (if the omission was in the seventh aliyah, or an added aliyah, and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion).  It does not mention a Shabbat with two scrolls.  Its reason, that the maftir is called to this reading in any case, does not apply when he reads from the second scroll, so the general rule that an oleh is called for the skipped verse remains.
+
+[^ssa41f]: *Shulchan Aruch*, *Orach Chayyim* 137:3–4; *Mishnah Berurah* 137:6–7 and 137:11–13; *Biur Halacha* 137:3; *Aruch HaShulchan*, *Orach Chayyim* 137:4–5; *Sha'arei Ephraim* 7:4 and 7:6.
+
+    *Shulchan Aruch*, *Orach Chayyim* 137:3, *Mishnah Berurah* 137:6 and 137:11, *Aruch HaShulchan*, *Orach Chayyim* 137:4, and *Sha'arei Ephraim* 7:6 (on Monday, Thursday, Shabbat Mincha and festivals, if the required minimum was still read — ten verses on weekdays and Shabbat Mincha, three verses for each oleh on festivals, which makes fifteen for the five olim of a weekday Yom Tov — they do not go back, because those passages are read on their regular Shabbat).  If fewer than the minimum remained, or an oleh read only two verses: *Shulchan Aruch*, *Orach Chayyim* 137:3–4; *Mishnah Berurah* 137:7 and 137:12–13; *Aruch HaShulchan*, *Orach Chayyim* 137:4–5; *Sha'arei Ephraim* 7:4 and 7:6.  On omitting the core passage of a festival's obligation: *Mishnah Berurah* 137:11 and *Biur Halacha* 137:3 (noting a disagreement on whether blessings are recited if noticed after the maftir has begun).
+
 [^ssa39]: *Shulchan Aruch*, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:18–19.
 
     *Shulchan Aruch*, *Orach Chayyim* 141:6 (even if one is the seventh and the other the maftir); *Mishnah Berurah* 141:18–19 (it is not forbidden by law, only avoided because of the evil eye; brothers from the same father or the same mother alike).  *Shulchan Aruch* 141:6 (Maharil): when they are the seventh and the maftir, the second is not called by name.
