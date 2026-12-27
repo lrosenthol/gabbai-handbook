@@ -94,7 +94,7 @@
 
 [^ssa41e]: *Mishnah Berurah* 137:10.
 
-    *Mishnah Berurah* 137:10 (if the omission was in the seventh aliyah, or an added aliyah, and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion).
+    *Mishnah Berurah* 137:10 (if the omission was in the seventh aliyah, or an added aliyah, and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion).  It does not mention a Shabbat with two scrolls.  Its reason, that the maftir is called to this reading in any case, does not apply when he reads from the second scroll, so the general rule that an oleh is called for the skipped verse remains.
 
 [^ssa41f]: *Shulchan Aruch*, *Orach Chayyim* 137:3–4; *Mishnah Berurah* 137:6–7 and 137:11–13; *Biur Halacha* 137:3; *Aruch HaShulchan*, *Orach Chayyim* 137:4–5; *Sha'arei Ephraim* 7:4 and 7:6.
 
