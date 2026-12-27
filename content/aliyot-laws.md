@@ -233,11 +233,26 @@ The *Shulchan Aruch* rules that one who cannot read should be stopped from going
 
 Two brothers, or a father and son, should not receive consecutive aliyot, to avoid the *ayin hara* (עַיִן הָרָע, evil eye).  On Shabbat this applies even to the seventh oleh and the maftir.[^al39]  Some are strict even with a grandfather and grandson, though where there is a need this may be permitted.  When the two are the seventh oleh and the maftir, the second need not be called by name.  One who has already been called and gone up does not come down.[^al40]  Where the maftir reads from a second scroll, as on Yom Tov, a relative may be called as maftir after the last oleh.[^al70]
 
-### Skipping an Aliyah
+### Skipping an Aliyah {#skipping-an-aliyah}
 
-The gabbai should not skip aliyot — for example, calling a third and fifth aliyah while omitting the fourth. If an aliyah was accidentally skipped and not noticed until later, the readings already performed are not invalidated, but the skipped aliyah must be made up if possible.
+The gabbai may not reduce the required number of aliyot for the day (see [The Number of Aliyot](#number-of-aliyot)), nor may any part of the Shabbat morning portion be left unread.[^al41]  What must be done after a mistake depends on what was actually skipped:
 
-<!-- Editors: needs a source for the rules on a skipped aliyah; Mishnah Berurah 137:1, formerly cited, is about reading fewer than ten verses. -->
+**Only the number was misspoken.**  If the gabbai simply called the wrong ordinal — for instance, announcing "fifth" after "third" and leaving out "fourth" — while the full required number of olim were still called and the whole portion was read, nothing has been missed and nothing needs to be made up.  The law fixes the number of olim and the text to be read, not the spoken label.[^al41a]
+
+**Too few olim were called, though the whole portion was read.**  The readings already performed are not invalidated, so the congregation does not start over, but the missing aliyah must be supplied.[^al41b]  On Shabbat morning, if the reader finished the weekly portion with the sixth oleh instead of the seventh:
+
+- **Noticed before half-Kaddish:** call a seventh oleh to reread at least three verses from the end of the portion, then say half-Kaddish, and then call the maftir as usual.[^al41b]
+- **Noticed after half-Kaddish, before the maftir:** do not call a separate seventh oleh.  Call the maftir as usual to reread from what the sixth oleh read; because by basic law the maftir counts toward the required seven, he completes the count, and half-Kaddish is not repeated.[^al41b]
+- **Noticed after the maftir:** on an ordinary Shabbat, the maftir has already completed the count of seven, so nothing further is needed.[^al41b]
+- **Finished with the fifth oleh (two short):** call two more olim, both rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir.  On a Shabbat with two scrolls, the missing count is completed with the second scroll, where the maftir counts as the seventh.[^al41c]
+- **Noticed after the scroll has been returned, or on a weekday, Rosh Chodesh or Yom Tov:** ask the rabbi.
+
+**Part of the portion was left unread.**  If the reader jumped ahead — for example, from the third aliyah to the fifth, leaving the fourth aliyah's passage unread — or omitted even a single verse or word, the readings already performed are not invalidated, so the congregation does not repeat the whole portion.[^al41d]  The remedy depends on the day and on when the omission is noticed (for a misread or omitted word noticed during the reading itself, see [Where the Reader Resumes](#where-the-reader-resumes)):
+
+- **On Shabbat morning:** every verse of the weekly portion is obligatory, so even a single skipped verse (or a single skipped word) must be made up, even if seven olim were already called.  An oleh is called, with opening and closing blessings, to read the skipped passage; if fewer than three verses were omitted, he reads the skipped verse together with adjacent verses so that at least three verses are read.[^al41d]
+  - If the omission was in the seventh aliyah (or an added aliyah) and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion.[^al41e]
+  - If the omission was in an earlier aliyah, or is noticed only after the maftir, after the haftarah, or after the scroll has been returned to the ark (even after Musaf), the scroll is opened — or taken out of the ark again — and an oleh is called with opening and closing blessings to read the skipped passage (at least three verses).  If the scroll was already returned, ask the rabbi whether half-Kaddish is repeated and how to proceed.[^al41d]
+- **On Monday, Thursday, Shabbat Mincha, and festivals:** if a verse or passage was skipped, but the required minimum was still read (ten verses on Monday, Thursday and Shabbat Mincha; three verses for each of the five olim on Yom Tov), the congregation does not go back, because those passages are read in full on their regular Shabbat.  If the omission left fewer than the required minimum, or fewer than three verses for any oleh, or on a festival omitted the core passage of the day's obligation, it must be made up; ask the rabbi.[^al41f]
 
 ### Mourners (Avelim) {#mourners}
 

@@ -234,6 +234,34 @@
 
     *Mishnah Berurah* 141:18 (if he has gone up, he does not come down) and 141:19 (some are strict with a grandfather and grandson; where needed, it may be permitted); see *Aruch HaShulchan*, *Orach Chayyim* 141:8.
 
+[^al41]: Mishnah *Megillah* 4:1–2; *Shulchan Aruch*, *Orach Chayyim* 135:1, 137:3, 282:1, 282:7, 423:1, 488:3 and 621:1; *Sha'arei Ephraim* 7:14–18.
+
+    Mishnah *Megillah* 4:1–2 ("one may not decrease them"); *Shulchan Aruch*, *Orach Chayyim* 135:1 (three on Monday, Thursday and Shabbat Mincha), 282:1 (seven on Shabbat), 423:1 (four on Rosh Chodesh), 488:3 (five on Yom Tov) and 621:1 (six on Yom Kippur); *Sha'arei Ephraim* 7:14–18 (the required count may not be reduced).  On not leaving any part of the Shabbat morning portion unread: *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7.
+
+[^al41a]: *Shulchan Aruch*, *Orach Chayyim* 135:1 and 282:1; *Sha'arei Ephraim* 7:14.
+
+    *Shulchan Aruch*, *Orach Chayyim* 135:1 and 282:1 set the obligation by the number of olim and the text read, not the ordinal called out.  *Sha'arei Ephraim* 7:14 notes that in congregations that add aliyot, even the seventh oleh is called without an ordinal number, only the final oleh being called *acharon*.
+
+[^al41b]: *Shulchan Aruch*, *Orach Chayyim* 282:6; *Mishnah Berurah* 282:33–34; *Biur Halacha* 282:6; *Aruch HaShulchan*, *Orach Chayyim* 282:18; *Sha'arei Ephraim* 9:7.
+
+    *Shulchan Aruch*, *Orach Chayyim* 282:6 (if the reader finished the portion with the sixth oleh and said Kaddish, no extra seventh oleh is called; the maftir rereads from what the sixth read, since by basic law the maftir counts toward the seven); *Mishnah Berurah* 282:33 (if noticed before Kaddish, a seventh oleh is called to reread and finish the portion, then Kaddish is said, and then maftir is called as usual) and 282:34 (when noticed after Kaddish, Kaddish is not repeated); *Biur Halacha* 282:6, s.v. *de-kayma lan* (rereading verses counts toward the seven here because no unread verses remain); *Aruch HaShulchan*, *Orach Chayyim* 282:18; *Sha'arei Ephraim* 9:7.
+
+[^al41c]: *Sha'arei Ephraim* 9:7.
+
+    *Sha'arei Ephraim* 9:7 (if the portion was finished with the fifth oleh, two more olim are called, rereading from what the fifth read — one as sixth, and the second as seventh who also serves as maftir; on a Shabbat with two scrolls, the count is completed with the second scroll and the maftir counts as the seventh).
+
+[^al41d]: *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7; *Mishnah Berurah* 137:8–9 and 282:35–36; *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18; *Sha'arei Ephraim* 7:6–7.
+
+    *Shulchan Aruch*, *Orach Chayyim* 137:3 and 282:7 (on Shabbat morning, even if a single verse was skipped, it is read together with two adjacent verses, even after the scroll was returned and Kaddish said, and even after the haftarah and Musaf); *Mishnah Berurah* 137:8 and 282:35, *Aruch HaShulchan*, *Orach Chayyim* 282:18, and *Sha'arei Ephraim* 7:7 (even a single skipped word, starting from the beginning of that verse); *Mishnah Berurah* 137:9 and 282:36, *Aruch HaShulchan*, *Orach Chayyim* 137:4 and 282:18, and *Sha'arei Ephraim* 7:6 (even if seven olim were already called, with opening and closing blessings).
+
+[^al41e]: *Mishnah Berurah* 137:10.
+
+    *Mishnah Berurah* 137:10 (if the omission was in the seventh aliyah, or an added aliyah, and half-Kaddish has already been said, no extra oleh is needed: the maftir begins from the skipped verse and reads to the end of the portion).
+
+[^al41f]: *Shulchan Aruch*, *Orach Chayyim* 137:3–4; *Mishnah Berurah* 137:6–7 and 137:11–13; *Biur Halacha* 137:3; *Aruch HaShulchan*, *Orach Chayyim* 137:4–5; *Sha'arei Ephraim* 7:4 and 7:6.
+
+    *Shulchan Aruch*, *Orach Chayyim* 137:3, *Mishnah Berurah* 137:6 and 137:11, *Aruch HaShulchan*, *Orach Chayyim* 137:4, and *Sha'arei Ephraim* 7:6 (on Monday, Thursday, Shabbat Mincha and festivals, if the required minimum was still read — ten verses on weekdays and Shabbat Mincha, three verses for each of the five olim on Yom Tov — they do not go back, because those passages are read on their regular Shabbat).  If fewer than the minimum remained, or an oleh read only two verses: *Shulchan Aruch*, *Orach Chayyim* 137:3–4; *Mishnah Berurah* 137:7 and 137:12–13; *Aruch HaShulchan*, *Orach Chayyim* 137:4–5; *Sha'arei Ephraim* 7:4 and 7:6.  On omitting the core passage of a festival's obligation: *Mishnah Berurah* 137:11 and *Biur Halacha* 137:3 (noting a disagreement on whether blessings are recited if noticed after the maftir has begun).
+
 [^al42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
 
     *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).
