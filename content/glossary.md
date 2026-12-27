@@ -1,4 +1,4 @@
-# Annex C: Glossary {#annex-c}
+# Annex D: Glossary {#annex-d}
 
 This glossary lists the Hebrew terms used in this handbook, in the alphabetical order of their transliterations, with a short meaning for each.  It gives no rulings: where a term has its own section, the entry refers to it.  Titles of books are in the [Bibliography](#bibliography).
 
@@ -54,7 +54,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *dikduk* | דִּקְדּוּק | Grammar; exactness in pronunciation. |
 | *Dirshu* | דִּרְשׁוּ | "Seek": the haftarah read at Mincha on a public fast day (Isaiah 55:6–56:8), named for its opening word; see [Haftarah Blessings](#haftarah-blessings). |
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
-| *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [No Kohen Present](#no-kohen-present). |
+| *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [The First Aliyah](#first-aliyah). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
 | *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll (see [Gelilah](#gelilah)), or one worn for prayer. |

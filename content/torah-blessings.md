@@ -2,7 +2,7 @@
 
 NOTE: For the detailed halachot of taking an aliyah (approaching, locating and holding the scroll, reading along, and leaving the bimah), see [The Aliyah Itself](#oleh-conduct).
 
-## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
+## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה {#aliyah-blessings}
 
 Every person called for an aliyah says a blessing before and after his assigned Torah reading.  The oleh says the blessing aloud while holding both handles of the scroll.  The congregation answers *Amen* (אָמֵן); after the opening formula, it answers the opening response and the oleh repeats it.[^tgb1]
 
@@ -63,19 +63,6 @@ After the aliyah, the congregation greets the oleh with חֲזַק וּבָרו�
 :::
 
 He does not leave the bimah right away; see [Remaining at the Bimah](#remaining-at-the-bimah).
-
-## Mi Shebeirach {#mi-shebeirach-at-the-reading}
-
-*Mi Shebeirach* (מִי שֶׁבֵּרַךְ) is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
-
-### When to Say It
-
-Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tgb8]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tgb9]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a groom or bride, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and Mincha readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll Between Readings](#covering-the-scroll)).[^tgb10]
-
-### Family and Special Requests
-
-For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  For specific occasions, use [Births](#mi-shebeirach-birth), [Bar and Bat Mitzvah](#mi-shebeirach-barmitzvah), [A Groom or Bride](#mi-shebeirach-chatan), [A New Member](#mi-shebeirach-new-member), [One Soldier](#mi-shebeirach-soldier) or [The Synagogue Board](#mi-shebeirach-vaad).
-
 
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל {#birkat-hagomel}
 

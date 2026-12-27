@@ -22,18 +22,6 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 219:6 (delay and the three-day reminder); *Mishnah Berurah* 219:19–20.
 
-[^tgb8]: Rema, *Orach Chayyim* 306:6; *Mishnah Berurah* 306:32.
-
-    Rema, *Orach Chayyim* 306:6 (the custom of a *Mi Shebeirach* for the one called to the Torah, who pledges to charity; the custom allows him to name the amount on Shabbat); *Mishnah Berurah* 306:32 (the stricter view: he asks for a *Mi Shebeirach* without naming a sum).
-
-[^tgb9]: Rema, *Orach Chayyim* 284:7 and 288:10; *Mishnah Berurah* 288:28.
-
-    Rema, *Orach Chayyim* 284:7 (blessing those who serve the community after the reading, "each place according to its custom"); Rema, *Orach Chayyim* 288:10 (a person who is dangerously ill may be blessed on Shabbat); *Mishnah Berurah* 288:28 (for one not in danger, the *Mi Shebeirach* adds *Shabbat hi mi-liz'ok*).
-
-[^tgb10]: *Mishnah Berurah* 139:21.
-
-    *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
-
 [^tgb11]: *Shulchan Aruch*, *Orach Chayyim* 219:2; *Aruch HaShulchan*, *Orach Chayyim* 219:5; *Kitzur Shulchan Aruch* 61:1; *Tur*, *Orach Chayyim* 219; *Mishnah Berurah* 219:5.
 
     *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Aruch HaShulchan*, *Orach Chayyim* 219:5 (the listeners answer *Amen* first); *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).

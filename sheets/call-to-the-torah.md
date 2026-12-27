@@ -1,6 +1,6 @@
 <!--
-Editors: the texts on this sheet are copied from "Calling an Oleh" in
-content/torah-reading.md, which has the sources.  Keep the two in step.
+Editors: the texts on this sheet are copied from "Calling an Oleh" and
+"Calling the Maftir" in content/torah-reading.md, which has the sources.  Keep the two in step.
 -->
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
@@ -84,7 +84,13 @@ No Levi present (the same Kohen is called again):
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
 :::
 
-## After the Call
+Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
+:::
+
+## After the First Call Only
 
 The gabbai:
 

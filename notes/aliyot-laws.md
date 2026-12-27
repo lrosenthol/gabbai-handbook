@@ -220,72 +220,6 @@
 
 [^al36d]: *Mishnah Berurah* 141:7.
 
-[^al37]: *Shulchan Aruch*, *Orach Chayyim* 139:2.
-
-[^al38]: *Aruch HaShulchan*, *Orach Chayyim* 139:3; *Mishnah Berurah* 135:15 and 139:13.
-
-    *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
-
-[^al39]: *Shulchan Aruch*, *Orach Chayyim* 141:6; *Mishnah Berurah* 141:18–19.
-
-    *Shulchan Aruch*, *Orach Chayyim* 141:6 (even if one is the seventh and the other the maftir); *Mishnah Berurah* 141:18–19 (it is not forbidden by law, only avoided because of the evil eye; brothers from the same father or the same mother alike).  *Shulchan Aruch* 141:6 (Maharil): when they are the seventh and the maftir, the second is not called by name.
-
-[^al40]: *Mishnah Berurah* 141:18 and 141:19; *Aruch HaShulchan*, *Orach Chayyim* 141:8.
-
-    *Mishnah Berurah* 141:18 (if he has gone up, he does not come down) and 141:19 (some are strict with a grandfather and grandson; where needed, it may be permitted); see *Aruch HaShulchan*, *Orach Chayyim* 141:8.
-
-[^al42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
-
-    *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).
-
-[^al43]: *Shulchan Aruch*, *Yoreh De'ah* 384:2; *Kitzur Shulchan Aruch* 210:3; *Aruch HaShulchan*, *Yoreh De'ah* 384:8 and 400:9.
-
-    *Shulchan Aruch*, *Yoreh De'ah* 384:2; *Kitzur Shulchan Aruch* 210:3; *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (even if he was called, and even if there is no other Kohen or Levi); *Aruch HaShulchan*, *Yoreh De'ah* 400:9 (on a weekday, even when there is no other Kohen, he is not called, and if called he does not go up; the same applies to a Levi).
-
-[^al44]: *Kitzur Shulchan Aruch* 124:4.
-
-[^al45]: *Sha'arei Ephraim* 8:109.
-
-    *Sha'arei Ephraim* 8:109 (at Mincha of a public fast day, when *Vayechal* is read, on the seventh day of shiva).
-
-[^al46]: *Shulchan Aruch*, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2.
-
-    *Shulchan Aruch*, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2.  Shabbat counting towards the seven days, with only private mourning observed, is in the same se'if.
-
-[^al47]: Rema, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2; *Aruch HaShulchan*, *Yoreh De'ah* 400:9; Responsa *Tashbetz* 2:276; but see *Sha'arei Ephraim* 8:109.
-
-    Rema, *Yoreh De'ah* 400:1; *Kitzur Shulchan Aruch* 219:2 (better that he leave before the Torah is taken out); *Aruch HaShulchan*, *Yoreh De'ah* 400:9 (better not to tell him to leave, since that is public; he leaves on his own before the reading, but once it has begun he stays and is called).  *Sha'arei Ephraim* 8:109 differs and says it is good to tell him to leave.  Responsa *Tashbetz* 2:276, on a mourner who is the only Kohen: on a weekday he is not called but need not leave; on Shabbat he is called, and leaving after he has come in would be an even more public display of mourning.
-
-[^al48]: For calling him: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 6; *Kitzur Shulchan Aruch* 219:2.  Against: Responsa *Maharshal*, cited in *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
-
-    For calling him: *Pitchei Teshuva*, *Yoreh De'ah* 400:5, citing Responsa *Dat Esh* 6 (yahrzeit, or a wife who has given birth); *Kitzur Shulchan Aruch* 219:2 (a son's brit milah where the father's aliyah is a *chiyuv*, though it is better that he not be in the synagogue during the reading).  Against: Responsa *Maharshal*, cited by the *Taz* and by *Aruch HaShulchan*, *Yoreh De'ah* 400:8, which also questions extending Rabbeinu Tam's case.
-
-[^al48b]: *Sha'arei Ephraim* 8:111.
-
-[^al48a]: *Igrot Kodesh* vol. 6, p. 104; *Reshimot HaYoman* p. 413; *Shulchan Menachem* vol. 5, p. 270; *Shulchan Aruch*, *Yoreh De'ah* 400:1.
-
-    *Igrot Kodesh* (the Rebbe) vol. 6, p. 104; *Reshimot HaYoman* p. 413; both collected in *Shulchan Menachem* vol. 5, p. 270.  For the principle, see *Shulchan Aruch*, *Yoreh De'ah* 400:1 (Rabbeinu Tam).
-
-[^al49]: *Shulchan Aruch*, *Yoreh De'ah* 399:1; *Shulchan Aruch*, *Orach Chayyim* 548:7 and 548:11.
-
-    *Shulchan Aruch*, *Yoreh De'ah* 399:1; *Shulchan Aruch*, *Orach Chayyim* 548:7 and 548:11 (Rosh Hashanah and Yom Kippur).
-
-[^al50]: *Shulchan Aruch*, *Orach Chayyim* 548:1 and 548:4; *Mishnah Berurah* 548:16.
-
-    *Shulchan Aruch*, *Orach Chayyim* 548:1 and 548:4 (private observances apply during the festival); *Mishnah Berurah* 548:16 ("regarding going up to the Torah on the festival, to count him among the required number of olim, it seems that *lechatchilah* this is not advisable").
-
-[^al51]: *Pitchei Teshuva*, *Yoreh De'ah* 399:1, citing Responsa *Dat Esh* 7.
-
-[^al51a]: *Shulchan Aruch*, *Yoreh De'ah* 384 and 400.
-
-    *Shulchan Aruch*, *Yoreh De'ah* 384 and 400 restrict the aliyah only during shiva (and on Shabbat within it).  The longer custom is local practice.
-
-<!-- Editors: no written source for the longer local custom; it is reported from observed practice. -->
-
-[^al52]: *Taz*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 384:8; *Sha'arei Ephraim* 8:110.
-
-    *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.
-
 [^al53]: *Biur Halacha* 136:1, following the *Levush* and *Magen Avraham* 282:18; *Sha'arei Ephraim* 2:1.
 
 [^al54]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2; *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
@@ -358,10 +292,6 @@
 
 <!-- Editors: the Yemenite custom is stated from the other handbook (which cites Beis Yosef to Tur 141 and the Rosh); not yet checked in a printed source. -->
 
-[^al70]: *Ba'er Hetev*, *Orach Chayyim* 141:6, citing the *Knesset HaGedolah*.
-
-    *Ba'er Hetev*, *Orach Chayyim* 141:6, citing the *Knesset HaGedolah*: the concern is only when both read from the same scroll.
-
 [^al71]: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
     *Magen Avraham* 282:18 (the husband of a woman who gave birth to a daughter comes before the father of a boy); *Kitzur Shulchan Aruch* 78:11, item 5 (the translators' note limits this to a daughter who is named together with the father's aliyah, tracing it to *Sha'arei Ephraim* ch. 2).
@@ -373,3 +303,21 @@
 [^al73]: Rabbi Mordechai Eliyahu, *Ma'amar Mordechai*, *Hilchot Shabbat*, vol. 2, 39:45.
 
     Rabbi Mordechai Eliyahu, *Ma'amar Mordechai*, *Hilchot Shabbat*, vol. 2, 39:45 ("the custom is that a mourner goes up to the Torah after the end of shiva").
+
+[^al74]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35.
+
+    Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:35 (on Yom Tov, the fifth).  The Rema there adds that a Kohen called simply as maftir raises no concern about his lineage, since his name is not mentioned.
+
+[^al75]: *Mishnah Berurah* 135:36, citing the *Levush*, and 135:37; *Kitzur Shulchan Aruch* 78:1.
+
+    *Mishnah Berurah* 135:36, citing the *Levush*; *Kitzur Shulchan Aruch* 78:1.  *Mishnah Berurah* 135:37 notes that many early and later authorities would not call a Kohen or Levi even then without a new sequence (Kohen, Levi, Yisrael), but the custom is to be lenient for the *acharon* and maftir.
+
+[^al76]: *Shulchan Aruch*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
+
+[^al77]: Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37.
+
+    Rema, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:37 (in a case of need, such as Simchat Torah, a Kohen or Levi may be called as soon as the first three olim have been called; but many early and later authorities permit this only in a new sequence of Kohen, Levi and Yisrael, so it is right to be careful to call them in that order, even after the seventh aliyah).
+
+[^al78]: *Mishnah Berurah* 135:35; *Kitzur Shulchan Aruch* 78:2.
+
+[^al79]: *Kitzur Shulchan Aruch* 78:1; *Mishnah Berurah* 135:36.
