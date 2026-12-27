@@ -34,9 +34,9 @@
 
     *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
 
-[^tgb11]: *Kitzur Shulchan Aruch* 61:1; *Shulchan Aruch*, *Orach Chayyim* 219:2; *Tur*, *Orach Chayyim* 219; *Mishnah Berurah* 219:5.
+[^tgb11]: *Shulchan Aruch*, *Orach Chayyim* 219:2; *Aruch HaShulchan*, *Orach Chayyim* 219:5; *Kitzur Shulchan Aruch* 61:1; *Tur*, *Orach Chayyim* 219; *Mishnah Berurah* 219:5.
 
-    *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).
+    *Shulchan Aruch*, *Orach Chayyim* 219:2 (*kol tov* in both places); *Aruch HaShulchan*, *Orach Chayyim* 219:5 (the listeners answer *Amen* first); *Kitzur Shulchan Aruch* 61:1 (*mi she-gemalcha tov*); *Tur*, *Orach Chayyim* 219 (*asher gemalcha kol tov*); *Mishnah Berurah* 219:5 (the blessing is valid even if the listeners do not answer).
 
 [^tgb12]: *Sha'arei Ephraim* 2:11 and *Biur Halacha* 136:1; *Shulchan Aruch*, *Orach Chayyim* 219:3.
 
