@@ -47,7 +47,7 @@ Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a trans
 ::: pagebreak
 :::
 
-<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
 ::: note-sephardic
 **Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
