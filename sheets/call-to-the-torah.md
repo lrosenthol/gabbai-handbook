@@ -285,6 +285,12 @@ The father of a bar mitzvah, after his son's closing blessing:
 ../content/torah-blessings/baruch-shepetarani.md
 ```
 
+Some fathers add God's name and kingship; follow the rabbi:
+
+```{.include}
+../content/torah-blessings/baruch-shepetarani-full.md
+```
+
 :::: transliteration-page
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
 
@@ -308,7 +314,11 @@ The father of a bar mitzvah, after his son's closing blessing:
 *Baruch she-petarani me-onsho shel zeh.*
 :::
 
-Some fathers add God's name and kingship (*Baruch atah Adonai, Eloheinu melech ha-olam*); follow the rabbi.
+Some fathers add God's name and kingship; follow the rabbi:
+
+::: transliteration
+*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*
+:::
 
 ::: note-chabad
 **Gomel:** the blessing ends שֶׁגְּמָלַנִי טוֹב (*she-gemalani tov*); the answer is אָמֵן. מִי שֶׁגְּמָלְךָ טוֹב, הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה (*Amen. Mi she-gemalcha tov, hu yigmalcha kol tov selah*).
@@ -317,6 +327,6 @@ Some fathers add God's name and kingship (*Baruch atah Adonai, Eloheinu melech h
 :::
 
 ::: note-sephardic
-*Baruch Shepetarani* is said without God's name and kingship.
+*Baruch Shepetarani* is said without God's name and kingship.  Some say it at the festive meal instead, on the day he becomes bar mitzvah.
 :::
 ::::

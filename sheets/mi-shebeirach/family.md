@@ -148,7 +148,7 @@ Girl: *Ve-yikare shemah be-Yisrael* [girl's name],
 
 ::::: transliteration-page
 :::: run-in
-## Bar / Bat Mitzvah / בַר מִצְוָה / בַּת מִצְוָה
+## Bar / Bat Mitzvah / בַּר מִצְוָה / בַּת מִצְוָה
 
 ### Bar Mitzvah / לְבַר מִצְוָה
 
@@ -193,7 +193,7 @@ shared/honour-high-holidays.md
 :::: run-in
 ## Groom / חָתָן
 
-### Groom Before His Wedding / לַחָתָן לִפְנֵי חֲתוּנָּתוֹ
+### Groom Before His Wedding / לַחָתָן לִפְנֵי חֲתֻנָּתוֹ
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et he-chatan* [name] *ben* [father's name] *ba'avur she-alah li-chvod ha-Makom ve-li-chvod ha-Torah*

@@ -734,7 +734,7 @@ def _join_paragraphs(blocks):
     """The paragraphs of a prayer block as one list of inlines."""
     joined = []
     for block in blocks:
-        if block["t"] == "RawBlock":       # an HTML comment
+        if block["t"] == "RawBlock" and block["c"][0] == "html":   # a comment
             continue
         if block["t"] == "Div":            # ::: prayer-shabbat etc.
             attrs, inner = block["c"]

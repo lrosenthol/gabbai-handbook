@@ -62,9 +62,9 @@
 
     *Sha'arei Ephraim* 4:25 (the father goes up after his son, stands there until the reading of the portion is finished, and says the blessing after the boy's closing blessing); *Mishnah Berurah* 225:6 (the custom is to wait until the boy leads the prayers or reads from the Torah on the first Shabbat, since it is then widely known that he is a bar mitzvah).
 
-[^tgb25]: Rema, *Orach Chayyim* 225:2; *Bereshit Rabbah* 63:10; *Mishnah Berurah* 225:7.
+[^tgb25]: Rema, *Orach Chayyim* 225:2; *Bereshit Rabbah* 63:10; *Mishnah Berurah* 225:7; *Magen Avraham* 225:5; *Aruch HaShulchan*, *Orach Chayyim* 225:4.
 
-    Rema, *Orach Chayyim* 225:2, from *Bereshit Rabbah* 63:10 ("a man must attend to his son until he is thirteen; from then on he must say, *Baruch she-petarani me-onsho shel zeh*"); *Mishnah Berurah* 225:7 (until now the father was punished when the son sinned, for not having trained him; he must still reprove him if he sees him misbehave).  The *Levush* explains it the other way round, that until now the son was punished for the father's sins (*Aruch HaShulchan*, *Orach Chayyim* 225:4, gives both reasons).
+    Rema, *Orach Chayyim* 225:2, from *Bereshit Rabbah* 63:10 ("a man must attend to his son until he is thirteen; from then on he must say, *Baruch she-petarani me-onsho shel zeh*"); *Mishnah Berurah* 225:7 (until now the father was punished when the son sinned, for not having trained him; he must still reprove him if he sees him misbehave).  The *Levush* explains it the other way round, that until now the son was punished for the father's sins (cited in *Magen Avraham* 225:5; *Aruch HaShulchan*, *Orach Chayyim* 225:4, gives both reasons).
 
 [^tgb26]: Rema, *Orach Chayyim* 225:2; *Mishnah Berurah* 225:8; *Aruch HaShulchan*, *Orach Chayyim* 225:4; *Sha'arei Ephraim* 4:25.
 
@@ -78,6 +78,10 @@
 [^tgb28]: *Kaf HaChaim*, *Orach Chayyim* 225:16.
 
     *Kaf HaChaim*, *Orach Chayyim* 225:16 (on a doubt about blessings, one follows the Rema and leaves out the Name and kingship; he cites the *Ben Ish Chai*, *Re'eh* 17).
+
+[^tgb30]: *Ben Ish Chai*, first year, *Re'eh* 17.
+
+    *Ben Ish Chai*, first year, *Re'eh* 17 (on the first day of the fourteenth year the father takes his son by the hand and says the blessing, thinking the Name and kingship in his heart; it is said during the meal he makes for the occasion).
 
 [^tgb29]: *Siddur Tehilat Hashem* (Nusach Chabad), *Birkat HaGomel*.
 <!-- Editors: checked against a photograph of the printed siddur. -->

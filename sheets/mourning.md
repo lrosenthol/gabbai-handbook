@@ -38,7 +38,7 @@ the days on which El Malei Rachamim is not said.
 :::
 
 ::: note
-In general, not said on a day without *Tachanun*, or on *Shabbat Mevarchim*, except at *Yizkor*.  Customs differ; ask the rabbi.
+In general, not said on a weekday without *Tachanun*, on a Shabbat that would have none if it were a weekday (Tisha B'Av apart), or on *Shabbat Mevarchim*; *Yizkor* is an exception.  Customs differ; ask the rabbi.
 :::
 
 ::: note-chabad

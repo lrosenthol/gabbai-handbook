@@ -51,7 +51,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Beit Yosef*.  Rabbi Yosef Karo; 16th century.  An extensive commentary on the *Tur* that collects the opinions of the earlier authorities on each law and decides between them.  The *Shulchan Aruch* is its summary.  The handbook cites it on the Sephardic custom for the fast-day haftarah.
 
-*Ben Ish Chai*.  Rabbi Yosef Chaim of Baghdad; late 19th century.  Laws arranged by the weekly Torah portion, with much Kabbalah, and widely followed in Sephardic communities.  It is cited, through the *Kaf HaChaim*, on *Baruch Shepetarani*.
+*Ben Ish Chai*.  Rabbi Yosef Chaim of Baghdad; late 19th century.  Laws arranged by the weekly Torah portion, with much Kabbalah, and widely followed in Sephardic communities.  It is cited, directly and through the *Kaf HaChaim*, on *Baruch Shepetarani*.
 
 *Bikkurei Yaakov*.  Rabbi Yaakov Ettlinger; first printed 1836.  A commentary on the laws of the Sukkah and the Lulav in the *Shulchan Aruch* (*Orach Chayyim* 625–669), by the author of *Aruch LaNer*.  It is cited, through the *Kaf HaChaim*, on a maftir who leaves the festival out of the haftarah blessing.
 
@@ -185,7 +185,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Shulchan Menachem*.  Compiled by Rabbi Levi Yitzchak Raskin; 21st century.  The Rebbe's rulings and guidance on questions of halacha and custom, collected from his letters and talks and arranged by the order of the *Shulchan Aruch*.  It is cited on a mourner's aliyah.
 
-*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish.
+*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.
 :::
 
 ## Siddurim, Machzorim and Guides

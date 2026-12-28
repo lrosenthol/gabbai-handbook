@@ -110,7 +110,15 @@ torah-blessings/baruch-shepetarani.md
 
 "Blessed is He who has released me from punishment for this one."
 
-The text above leaves out God's name and kingship (*shem u-malchut*, שֵׁם וּמַלְכוּת), as the Rema advises, because the Gemara does not mention this blessing.  Others say it in full, בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם שֶׁפְּטָרַנִי מֵעָנְשׁוֹ שֶׁל זֶה, and those who hear it then answer *Amen*.[^tgb26]  Ask the rabbi which form the congregation uses, and tell the father before the reading.
+The text above leaves out God's name and kingship (*shem u-malchut*, שֵׁם וּמַלְכוּת), as the Rema advises, because the Gemara does not mention this blessing.  Others say it in full, and those who hear it then answer *Amen*:[^tgb26]
+
+```{.include}
+torah-blessings/baruch-shepetarani-full.md
+```
+
+*Baruch atah Adonai, Eloheinu melech ha'olam, she-petarani me-onsho shel zeh.*
+
+Ask the rabbi which form the congregation uses, and tell the father before the reading.
 
 ::: note-chabad
 The Chabad custom is to say the blessing without God's name and kingship, in the wording בָּרוּךְ שֶׁפְּטָרַנִי מֵעֹנֶשׁ הַלָּזֶה (*Baruch she-petarani me-onesh ha-lazeh*).  *Siddur Tehilat Hashem* prints it with them, but adds in a footnote that the custom is to leave them out.[^tgb27]
@@ -118,4 +126,6 @@ The Chabad custom is to say the blessing without God's name and kingship, in the
 
 ::: note-sephardic
 The *Kaf HaChaim* rules that it is said only without God's name and kingship, because in a doubt about blessings one leaves them out.[^tgb28]
+
+The *Ben Ish Chai*, whom it cites, also has a different time for it: on the first day of the boy's fourteenth year the father takes hold of him and says it, keeping God's name and kingship in mind, during a festive meal rather than at the Torah.[^tgb30]
 :::
