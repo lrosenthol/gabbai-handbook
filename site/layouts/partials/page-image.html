@@ -14,5 +14,8 @@
          alt="A page of the book: {{ $label }}">
   </a>
 {{- else }}
+{{- /* Never publish the stand-in: a name that is in no list of
+       site/previews.yaml stops a production build. */ -}}
+{{- if hugo.IsProduction }}{{ errorf "page image %q not built: check its name in site/previews.yaml and run `make site`" .name }}{{ end }}
   <div class="page-missing">Page image not built: run <code>make site-serve</code></div>
 {{- end }}

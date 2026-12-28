@@ -35,6 +35,11 @@ def load_config(path: Path) -> tuple[int, dict[str, list[dict]]]:
     ppi = config.get("ppi", 150)
     pages = {key: config.get(key) or [] for key in DOCUMENTS}
     errors = []
+    # A misspelled list name would otherwise be skipped without a word.
+    for key in config:
+        if key != "ppi" and key not in DOCUMENTS:
+            errors.append(f"unknown key {key!r} (expected ppi, "
+                          f"{', '.join(DOCUMENTS)})")
     names = set()
     for key, entries in pages.items():
         for i, entry in enumerate(entries, 1):

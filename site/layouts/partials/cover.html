@@ -1,5 +1,6 @@
 {{- /* The cover of a publication, rendered by `make previews`.  Without
-       it (Hugo run on its own), a plain box stands in.
+       it, a plain box stands in under `hugo server`, and a production build
+       fails.
        name: from site/previews.yaml; publication: the `publication` block of
        its project file (`direction: rtl` puts the spine on the right). */ -}}
 {{- $pub := .publication -}}
@@ -14,6 +15,7 @@
      alt="The cover of {{ $pub.title }}">
 </div>
 {{- else }}
+{{- if hugo.IsProduction }}{{ errorf "cover image %q not built: check its name in site/previews.yaml and run `make site`" .name }}{{ end }}
 <div class="{{ $class }} page-missing">
   Cover image not built: run <code>make site-serve</code>
 </div>

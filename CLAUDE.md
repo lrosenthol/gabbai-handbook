@@ -105,8 +105,9 @@ into `site/`.
   (1 = the cover): `pages` for the handbook, `sheets` for the bimah sheets.
   `scripts/page_previews.py` renders them from `build/document.typ` and
   `build/sheets/document.typ` with `typst compile --format png --pages N`. Templates
-  get one with `resources.Get "images/pages/<name>.png"` and must cope with it
-  missing (see `layouts/partials/cover.html`).
+  get one with `resources.Get "images/pages/<name>.png"`. When it is missing they
+  show a stand-in under `hugo server` and stop a production build with
+  `errorf` (see `layouts/partials/cover.html`).
 - `site/previews.yaml` page numbers do not follow the text: when chapters or
   sheets grow or move, check that each still shows the page its caption (in
   `site/data/homepage.yaml`) names.
