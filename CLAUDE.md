@@ -75,9 +75,12 @@ from the sheet's own Hebrew, in the style of the Kaddish sheets: *ch* for ח and
 
 `site/` is a Hugo site *about* the book and its author (a marketing site),
 published to GitHub Pages by `.github/workflows/site.yml` when a change is
-merged into `main` (pull requests are built but not published). It is not
-an HTML edition of the book: show images of the book's pages, and never copy
-the book's text (prayers, laws, notes) into `site/`.
+merged into `main` (pull requests are built but not published). A merge that
+changes only the bimah sheets (`sheets/`, `sheets.yaml`) or `README.md` does
+not republish it: the workflow checks those on pull requests only, since the
+site uses none of them. It is not an HTML edition of the book: show images
+of the book's pages, and never copy the book's text (prayers, laws, notes)
+into `site/`.
 
 - `site/hugo.toml` mounts `../project.yaml` as `site.Data.project` (templates
   read `site.Data.project.publication.title`, `title_he`, `author`, …),
