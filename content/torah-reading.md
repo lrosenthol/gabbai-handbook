@@ -239,7 +239,7 @@ The gabbai then calls the first aliyah.  A Kohen is announced by his status, wit
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
 :::
 
-If there is no Kohen, the first oleh is called *bimkom Kohen* (בִּמְקוֹם כֹּהֵן, "in place of a Kohen").  For who is called, and for a Kohen who is present but cannot go up, see [No Kohen Present](#no-kohen-present) in Annex B.  Many gabbaim first say *ein kan Kohen* (אֵין כָּאן כֹּהֵן, "there is no Kohen here"), unless a Kohen is in the room.  This is a common custom, not a requirement.[^tr7]
+If there is no Kohen, the first oleh is called *bimkom Kohen* (בִּמְקוֹם כֹּהֵן, "in place of a Kohen").  Unless the rabbi has already settled the practice, ask before the reading whether a Levi may be called first.  For who is called, and for a Kohen who is present but cannot go up, see [No Kohen Present](#no-kohen-present) in Annex B.  Many gabbaim first say *ein kan Kohen* (אֵין כָּאן כֹּהֵן, "there is no Kohen here"), unless a Kohen is in the room.  This is a common custom, not a requirement.[^tr7]
 
 A Yisrael is announced:
 
