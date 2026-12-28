@@ -375,7 +375,7 @@ The reader says half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ) onc
 - **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^trhk5]
 - **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]
 
-A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]
+A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]  For who says it when mourners are present, including the Chabad custom and a mourner in shiva, see [Mourners](#mourners) in Annex B.
 
 **Which scroll the maftir reads from.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, see [When More Than One Torah Is Read](#multiple-scrolls).
 

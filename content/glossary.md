@@ -18,6 +18,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Ashrei* | אַשְׁרֵי | Psalm 145 with its opening verses. |
 | *asufi* | אֲסוּפִי | A foundling; see [When the Father's Name Is Not Used](#names-in-announcement). |
 | *atzei chayyim* | עֲצֵי חַיִּים | The wooden rollers of the scroll and their handles. |
+| *aufruf* | אויפֿרוף | "Calling up" (Yiddish; in Chabad, *aufrufenish*): the Ashkenazic custom of calling a groom to the Torah on the Shabbat before his wedding; see [The Groom's *Aufruf* Aliyah](#groom-aufruf). |
 | *avel* | אָבֵל | A mourner; see [Mourners](#mourners). |
 | *ayin hara* | עַיִן הָרָע | The evil eye. |
 | *ba'al korei* | בַּעַל קוֹרֵא | The person who reads the Torah aloud for the congregation. |
@@ -56,6 +57,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Dirshu* | דִּרְשׁוּ | "Seek": the haftarah read at Mincha on a public fast day (Isaiah 55:6–56:8), named for its opening word; see [Haftarah Blessings](#haftarah-blessings). |
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [The First Aliyah](#first-aliyah). |
+| *farbrengen* | פֿאַרברענגען | A Chassidic gathering for Torah study, song and fellowship (Yiddish). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
 | *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll (see [Gelilah](#gelilah)), or one worn for prayer. |
@@ -76,6 +78,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Keriat Shema* | קְרִיאַת שְׁמַע | The recitation of the Shema. |
 | *ketiv* | כְּתִיב | The way a word is written in the scroll, where this differs from the way it is read (*keri*). |
 | *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
+| *kiddush* | קִדּוּשׁ | The sanctification over wine on Shabbat and festivals, and the festive refreshments served after morning prayers. |
 | *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
 | *Lag BaOmer* | ל״ג בָּעֹמֶר | The thirty-third day of the Omer, between Pesach and Shavuot. |
 | *lechatchilah* | לְכַתְּחִלָּה | From the outset; what should be done where there is a choice. |
@@ -116,6 +119,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
 | *Shabbat* | שַׁבָּת | The Sabbath. |
+| *Shabbat Chatan* | שַׁבַּת חָתָן | The "Groom's Shabbat", celebrated on the Shabbat after the wedding in Sephardic custom (or before it in Ashkenazic custom); see [The Groom's *Aufruf* Aliyah](#groom-aufruf). |
 | *Shabbat HaChodesh* | שַׁבַּת הַחֹדֶשׁ | The Shabbat on or before Rosh Chodesh Nissan, when Exodus 12:1–20 is read for maftir. |
 | *Shabbat Mevarchim* | שַׁבַּת מְבָרְכִים | The Shabbat before Rosh Chodesh, when the coming month is blessed. |
 | *Shabbat Parah* | שַׁבַּת פָּרָה | The Shabbat before Shabbat HaChodesh, when the passage of the red heifer (Numbers 19:1–22) is read for maftir. |
@@ -131,6 +135,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Shemini Atzeret* | שְׁמִינִי עֲצֶרֶת | The festival that follows the seven days of Sukkot. |
 | *sheni* | שֵׁנִי | The second aliyah. |
 | *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |
+| *sheva berachot* | שֶׁבַע בְּרָכוֹת | "Seven blessings": the seven wedding blessings, and the seven days of feasting after a wedding. |
 | *shevi'i* | שְׁבִיעִי | The seventh aliyah. |
 | *shishi* | שִׁשִּׁי | The sixth aliyah. |
 | *shiva* | שִׁבְעָה | The seven days of mourning after a burial. |
@@ -138,6 +143,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *shloshim* | שְׁלֹשִׁים | The thirty days of mourning after a burial. |
 | *shoteh* | שׁוֹטֶה | A person who lacks mental capacity. |
 | *siddur* | סִדּוּר | The prayer book. |
+| *siman tov* | סִימָן טוֹב | A good omen or sign of blessing. |
 | *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
 | *sofer* | סוֹפֵר | A scribe, who writes and corrects Torah scrolls, tefillin and mezuzot. |
 | *Sukkot* | סֻכּוֹת | The Feast of Booths. |
