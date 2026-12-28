@@ -44,7 +44,7 @@
 
 [^kd16]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
-    *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+    *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit: half-Kaddish after *Pesukei de-Zimra*, *Kaddish Titkabal* after *Uva Letziyon*, *Kaddish Yehei Shelama* after the Psalm of the Day, and *Kaddish Al Yisrael* after the incense offering in *Korbanot* and after *Kaveh* at the end of the service.  Sephardic siddurim differ slightly among themselves; follow the congregation's.  The mappiq in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ is added here; that edition omits it.
 
 [^kd17]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit.
 
