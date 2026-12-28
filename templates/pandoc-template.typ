@@ -5,7 +5,7 @@
 // Variables set by build.py via YAML front matter:
 //   title, title-he, subtitle, author, date, issue-date, draft (bool)
 //   rtl (bool), hebrew-font, latin-font, code-font
-//   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
+//   body-size, prayer-size, prayer-hebrew-size, transliteration-size, heading-scale, paper
 //   top-margin, bottom-margin, inner-margin, outer-margin, two-sided
 //   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
 //   footnote-size, endnote-size
@@ -221,6 +221,7 @@ $endif$
 
 #let prayer-size = $prayer-size$
 #let prayer-hebrew-size = $prayer-hebrew-size$
+#let transliteration-size = $transliteration-size$
 #let heading-text = (weight: "bold", stretch: 112.5%)
 
 // Ink height (baseline to top of glyph) at 100pt.  Requires context.

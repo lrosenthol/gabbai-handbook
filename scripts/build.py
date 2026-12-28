@@ -88,6 +88,17 @@ def issue_date(pub: dict[str, Any]) -> str:
     return str(value)
 
 
+def chapters_start(layout: dict[str, Any]) -> str:
+    """layout.chapters_start: "right" starts every chapter on a right-hand
+    page, "any" (the default) on the next page."""
+    value = layout.get("chapters_start", "any")
+    if value not in ("any", "right"):
+        sys.exit(f'layout.chapters_start must be "any" or "right", not {value!r}')
+    if value == "right" and not layout.get("two_sided", True):
+        sys.exit("layout.chapters_start: right needs two_sided: true")
+    return value
+
+
 def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
     pub   = project.get("publication", {})
     typo  = project.get("typography",  {})
@@ -114,6 +125,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "body-size":     typo.get("body_size",   "12pt"),
         "prayer-size":   typo.get("prayer_size", "16pt"),
         "prayer-hebrew-size": typo.get("prayer_hebrew_size", "18pt"),
+        "transliteration-size": typo.get("transliteration_size",
+                                         typo.get("body_size", "12pt")),
         "heading-scale": typo.get("heading_scale", 1.3),
         "paper":         layout.get("paper",          "a4"),
         "top-margin":    layout.get("top_margin",    "2.5cm"),
@@ -121,6 +134,7 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "inner-margin":  layout.get("inner_margin",  "3cm"),
         "outer-margin":  layout.get("outer_margin",  "2cm"),
         "two-sided":     layout.get("two_sided",     True),
+        "chapters-start": chapters_start(layout),
     }
     fm.update(notes_settings(project))
     return fm

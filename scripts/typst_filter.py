@@ -36,7 +36,7 @@ block or inline syntax directly in the markdown:
 import io
 import json
 import sys
-from pandocfilters import walk, RawBlock, RawInline, stringify, Para, Str, Space
+from pandocfilters import walk, RawBlock, RawInline, stringify, Para, Plain, Str, Space
 
 
 # ── Prayer blocks ─────────────────────────────────────────────────────────────
@@ -110,6 +110,18 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#set align(center)\n"
         "#set par(leading: 0.35em, justify: false)\n"
         "#set text(size: heading-size(2), hyphenate: false, ..heading-text)\n",
+        "\n]\n",
+    ),
+    # The transliteration of a prayer, at `transliteration_size` so that it can
+    # be read from the bimah.  Write the words in *italics*, as elsewhere, and
+    # leave labels ("Congregation:") roman.  A word with a hyphenated prefix
+    # (ve-yitkadash) is kept on one line; every quote mark there is an
+    # apostrophe (ve-yit'aleh).
+    "transliteration": (
+        "#block(width: 100%)[\n#set text(size: transliteration-size, hyphenate: false)\n"
+        "#set par(justify: false)\n"
+        "#show smartquote: \"’\"\n"
+        "#show regex(\"[\\\\p{L}’']+(-[\\\\p{L}’']+)+\"): it => box(it)\n",
         "\n]\n",
     ),
     "typst-right": (
@@ -262,6 +274,32 @@ def _handle_toc(blocks, classes, kvs, meta):
     return [RawBlock("typst", typst)]
 
 
+def _page_side(meta, side):
+    """The Typst parity ("odd"/"even") of the pages on the `side` ("right" or
+    "left") of an open two-sided book.  Page 1 is on the right in a book bound
+    on the left, and on the left in one bound on the right (RTL)."""
+    return "even" if _meta_bool(meta, "rtl") == (side == "right") else "odd"
+
+
+def _handle_transliteration_page(blocks, classes, kvs, meta):
+    """Start a .transliteration-page div on the next left-hand page, facing the
+    Hebrew.  Its headings repeat those of the Hebrew page, so they look the
+    same but are left out of the table of contents and the running header."""
+    result = [RawBlock(
+        "typst", f'#pagebreak(weak: true, to: "{_page_side(meta, "left")}")')]
+    for block in blocks:
+        if block.get("t") == "Header":
+            level, _, inlines = block["c"]
+            result += [
+                RawBlock("typst", f"#heading(level: {level}, outlined: false)["),
+                Plain(inlines),
+                RawBlock("typst", "]"),
+            ]
+        else:
+            result.append(block)
+    return result
+
+
 def _meta_text(meta, key):
     """Return a metadata value as plain text ('' if missing).
 
@@ -356,6 +394,7 @@ def _handle_cover_page(blocks, classes, kvs, meta):
 DIV_HANDLERS = {
     "cover-page": _handle_cover_page,
     "toc":        _handle_toc,
+    "transliteration-page": _handle_transliteration_page,
 }
 
 
@@ -715,14 +754,20 @@ def _transform(key, value, fmt, meta):
     return None
 
 
-def _chapter_breaks(blocks):
+def _chapter_breaks(blocks, meta):
     """Start every chapter (level-1 heading) on a new page.  The break is
     weak, so it does nothing where the chapter already starts a page (e.g.
-    after an explicit ::: pagebreak or at the end of the TOC)."""
+    after an explicit ::: pagebreak or at the end of the TOC).  With
+    `layout.chapters_start: right` the chapter starts on a right-hand page; a
+    page left blank before it has no running header or footer."""
+    page_break = "#pagebreak(weak: true)"
+    if _meta_text(meta, "chapters-start") == "right":
+        page_break = ("#[\n#set page(numbering: none)\n"
+                      f'#pagebreak(weak: true, to: "{_page_side(meta, "right")}")\n]')
     result = []
     for block in blocks:
         if block.get("t") == "Header" and block["c"][0] == 1:
-            result.append(RawBlock("typst", "#pagebreak(weak: true)"))
+            result.append(RawBlock("typst", page_break))
         result.append(block)
     return result
 
@@ -735,7 +780,7 @@ def main():
     fmt = sys.argv[1] if len(sys.argv) > 1 else ""
     meta = doc.get("meta", {})
     if fmt == "typst":
-        doc["blocks"] = _chapter_breaks(_notes(doc["blocks"], meta))
+        doc["blocks"] = _chapter_breaks(_notes(doc["blocks"], meta), meta)
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)

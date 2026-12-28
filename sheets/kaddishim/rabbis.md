@@ -18,6 +18,28 @@
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 
+:::: transliteration-page
+# Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן
+
+::: transliteration
+*Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)
+
+*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.*
+
+Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
+
+*Yitbarach ve-yishtabach ve-yitpa'ar ve-yitromam ve-yitnase ve-yit'hadar ve-yit'aleh ve-yit'halal shemeh de-kudsha berich hu.* (Congregation: *Berich hu*)
+
+*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.*
+
+*Al Yisrael ve-al rabanan, ve-al talmideihon ve-al kol talmidei talmideihon, ve-al kol man de-askin be-oraita, di ve-atra hadein ve-di ve-chol atar va-atar, yehei lehon u-lechon shelama raba, china ve-chisda ve-rachamin, ve-chayin arichin, u-mezona revichei, u-furkana min kodam avuhon de-vi-shmaya (ve-ar'a), ve-imru Amen.*
+
+*Yehei shelama raba min shemaya, ve-chayim aleinu ve-al kol Yisrael, ve-imru Amen.*
+
+*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} [(Chabad: *oseh ha-shalom*)]{.nusach-chabad} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
+:::
+::::
+
 ::: pagebreak
 :::
 
@@ -27,6 +49,9 @@ Said after learning a passage of the Oral Law that includes some *aggadah* (אַ
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
+:::
+
+::: pagebreak
 :::
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->

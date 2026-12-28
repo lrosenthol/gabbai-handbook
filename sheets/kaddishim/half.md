@@ -10,6 +10,25 @@ reading and sephardic-opening.md in step with that section.
 ../../content/half-kaddish-prayer.md
 ```
 
+:::: transliteration-page
+# Half Kaddish / חֲצִי קַדִּישׁ
+
+::: transliteration
+*Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)
+
+*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.*
+
+Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
+
+*Yitbarach ve-yishtabach ve-yitpa'ar ve-yitromam ve-yitnase ve-yit'hadar ve-yit'aleh ve-yit'halal shemeh de-kudsha berich hu.* (Congregation: *Berich hu*)
+
+*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.*
+:::
+::::
+
+::: pagebreak
+:::
+
 ## When It Is Said
 
 Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, before the *Amidah* of Musaf, and at weekday Shacharit after *Tachanun* (תַּחֲנוּן), before the Torah reading.[^kd6]  It is also said after *Hallel* (הַלֵּל) on a weekday of Chanukah other than Rosh Chodesh; on days with Musaf the Kaddish after *Hallel* is the Full Kaddish.[^kd20]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
@@ -23,6 +42,9 @@ Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a trans
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^kd14]
+:::
+
+::: pagebreak
 :::
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->

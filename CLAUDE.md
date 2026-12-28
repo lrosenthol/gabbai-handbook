@@ -50,6 +50,24 @@ in both: at its place in `content/torah-reading.md` (`#half-kaddish`) and as a
 sheet; its prayer is one file, `content/half-kaddish-prayer.md`, which both
 include.
 
+**Facing pages in the sheets.** Every sheet is made of open spreads, in this order:
+
+1. The Hebrew on the right-hand page, its transliteration on the left-hand page
+   (`:::: transliteration-page`, which repeats the headings). No English
+   translation. Short cues (who says it, on which days) are on both pages, in
+   the same words, beside the text they belong to. Change both pages together.
+2. Longer explanations only after the text, never within it. A box of a few
+   lines goes at the foot of the transliteration page (Call to the Torah).
+   Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
+   the Chabad box on the right, the Sephardic box on the left.
+
+`chapters_start: right` (under `layout:` in `sheets.yaml`) starts each sheet on
+a right-hand page. Each page of a spread must fit on one page: after a change,
+check the PDF, since text that runs over moves the facing page. Transliterate
+from the sheet's own Hebrew, in the style of the Kaddish sheets: *ch* for ח and
+כ, hyphenated prefixes (*ve-yitkadash*), *t'h* where ת and ה meet
+(*ve-yit'hadar*).
+
 ## Website
 
 `site/` is a Hugo site *about* the book and its author (a marketing site),
@@ -197,6 +215,14 @@ Any markdown here is centred.
 A centred title at level-2 heading size, with no contents entry.  Use it to
 name a prayer whose text starts a new page, away from its heading.
 :::
+
+:::: transliteration-page
+Starts on the next left-hand page, facing the Hebrew.  Repeat the headings of
+the Hebrew page here: they look the same but are not in the contents.
+::: transliteration
+*Words* in italics, labels in roman, at `transliteration_size`.
+:::
+::::
 
 ::: typst-page-unnumbered
 Content on a page with no page number.

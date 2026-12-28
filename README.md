@@ -27,7 +27,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
 A second publication, *Ya'amod: Bimah Sheets*, is built by the same pipeline:
 large-type reference sheets for the gabbai to keep on the bimah.  Its settings
 are in `sheets.yaml` and its sources in `sheets/`.  It has a cover, a table of
-contents and these sheets:
+contents and these sheets, each with the Hebrew on the right-hand page and its
+transliteration on the facing left-hand page:
 
 - **Call to the Torah** — the opening for weekdays, Shabbat and festivals, the
   call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), and the
