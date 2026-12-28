@@ -71,6 +71,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
 
+*Gesher HaChaim*.  Rabbi Yechiel Michel Tucazinsky; Jerusalem, 20th century.  A work on the laws and customs of death, burial and mourning.  It is cited on moving the aliyah and *El Malei Rachamim* earlier when a yahrzeit falls on a day with no Torah reading.
+
 *Halachically Speaking*.  Rabbi Moishe Dovid Lebovits; 21st century.  A periodical whose issues each survey the halacha and custom on one subject, with sources.  It is cited on touching the scroll at an aliyah (vol. 16 no. 4, "Kissing Mitzvah Objects").
 
 *Halichot Shlomo*.  The rulings of Rabbi Shlomo Zalman Auerbach of Jerusalem (20th century), compiled by others.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
@@ -79,7 +81,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
 
-*Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
+*Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers and, through *Igrot Moshe*, on a Kohen who stays in the synagogue when another is called in his place.
 
 "Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, and on a Kohen who gives up his aliyah.
 
