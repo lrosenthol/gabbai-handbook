@@ -5,6 +5,10 @@
 # rebuilds the site.  Pull requests are built (to catch errors) but not
 # published; a merge to main publishes.
 #
+# The build also lints and builds the bimah sheets and lints README.md, so
+# pull requests that change only those are built too.  The site uses neither,
+# so they are left out of the push paths: merging them does not republish it.
+#
 # One-time setup: Settings → Pages → Build and deployment → Source:
 # "GitHub Actions".
 name: Website
@@ -29,11 +33,14 @@ on:
       - "site/**"
       - "content/**"
       - "notes/**"
+      - "sheets/**"
       - "templates/**"
       - "fonts/**"
       - "images/**"
       - "scripts/**"
       - "project.yaml"
+      - "sheets.yaml"
+      - "README.md"
       - "Makefile"
       - "requirements.txt"
       - ".github/workflows/site.yml"
