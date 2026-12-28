@@ -614,14 +614,18 @@ def open_with_cover(pdf_file: Path) -> None:
     Typst cannot set this, so append an incremental update to the PDF: a new
     copy of its catalog with the entry added."""
     data = pdf_file.read_bytes()
-    root = re.search(rb"/Root (\d+) 0 R", data[data.rindex(b"trailer"):])
-    trailer = data[data.rindex(b"trailer"):data.rindex(b"startxref")]
-    old_xref = int(data[data.rindex(b"startxref"):].split()[1])
+    # A PDF with a cross-reference stream has no "trailer" keyword: it must
+    # reach the message below, not fail in rindex().
+    start_of_trailer = data.rfind(b"trailer")
+    root = (re.search(rb"/Root (\d+) 0 R", data[start_of_trailer:])
+            if start_of_trailer >= 0 else None)
     number = int(root[1]) if root else -1
     catalog = re.search(rb"\n%d 0 obj\s*<<(.*?)\nendobj" % number, data, re.S)
     if not catalog or b"/PageLayout" in catalog[1]:
         sys.exit("Error: could not set the page layout of the PDF: its catalog "
                  "is not laid out as expected (has Typst changed?)")
+    trailer = data[start_of_trailer:data.rindex(b"startxref")]
+    old_xref = int(data[data.rindex(b"startxref"):].split()[1])
     start = len(data) + 1
     update = (b"\n%d 0 obj\n<<\n  /PageLayout /TwoPageRight" % number
               + catalog[1] + b"\nendobj\n")

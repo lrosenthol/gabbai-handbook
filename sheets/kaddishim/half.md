@@ -11,6 +11,10 @@ reading and sephardic-opening.md in step with that section.
 ```
 
 :::: transliteration-page
+```{=typst}
+#heading(level: 1, outlined: false)[Kaddish]
+```
+
 # Half Kaddish
 
 ::: transliteration

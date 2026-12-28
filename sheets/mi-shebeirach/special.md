@@ -67,7 +67,7 @@ The congregation stands.
 
 ## Captives / שְׁבוּיִים וְנֶעְדָּרִים
 
-The names are read after the opening line, each with the mother's name.
+The names are read after the opening line, each with the mother's name.[^sp2]
 
 ```{.include}
 ../../content/communal/captives-prayer.md
@@ -88,12 +88,16 @@ The names are read after the opening line, each with the mother's name.
 
 ## Prayer for the Government: United States / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: אַרְצוֹת הַבְּרִית
 
+Said for the government of the United States.[^sp1]
+
 ```{.include}
 ../../content/communal/government/us-prayer.md
 ```
 
 ::::: transliteration-page
 ## Prayer for the Government: United States
+
+Said for the government of the United States.
 
 ::: transliteration
 *Ha-noten teshu'ah la-melachim, u-memshalah la-nesichim, malchuto malchut kol olamim, ha-potzeh et David avdo me-cherev ra'ah, ha-noten ba-yam derech, u-ve-mayim azim netivah, hu yevarech ve-yishmor ve-yintzor, ve-ya'azor vi-romem vi-gadel vi-nase le-ma'lah et nesi Artzot ha-Berit u-mishnehu. Melech malchei ha-melachim be-rachamav yechayem ve-yishmerem, u-mi-kol tzarah ve-yagon va-nezek yatzilem. Melech malchei ha-melachim be-rachamav yiten be-libam rachamanut, la'asot tovot imanu ve-im kol Yisrael. Bi-meihem u-ve-yameinu tivasha Yehudah, ve-Yisrael yishkon la-vetach, u-va le-Tziyon go'el. Ve-chen yehi ratzon, ve-nomar Amen.*
