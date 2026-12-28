@@ -101,6 +101,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
+*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed.
+
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
 
 *Pri Megadim*.  Rabbi Yosef Teomim; 18th century.  A supercommentary on the *Magen Avraham* and the *Taz*, explaining their reasoning.  It is cited, through the *Mishnah Berurah*, on the closing portion of the reading and on recalling the dead on Shabbat Mevarchim, and directly on how a convert is named.
@@ -141,7 +143,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew.
 
-*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
+*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, and, through *Piskei Teshuvot*, on which side of the first scroll the second is placed.
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
@@ -172,6 +174,8 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 *HaMadrich* (*LeRosh HaShanah VeYom HaKippurim*).  Published by the conference of Chabad community rabbis in Israel and *Moked Halacha*; Tishrei 5784 (2023).  A yearly guide, in Hebrew, to the laws and Chabad customs of Rosh Hashanah and Yom Kippur.  The Chabad wording of the High Holidays line in the *Mi Shebeirach* prayers follows it.
 
 *Hayom Yom*.  Compiled by the Rebbe, Rabbi Menachem Mendel Schneerson; 1943.  A calendar with a short teaching or custom for each day of the year, drawn from the talks and letters of his father-in-law, the Rebbe Rayatz.  It is cited on the two phrases in Esther that are read both ways.
+
+*Hiskashrus*.  A Chabad weekly, in Hebrew, on the Rebbe's teachings and Chabad customs.  It is cited, at second hand, on which side of the first scroll the second is placed.
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 

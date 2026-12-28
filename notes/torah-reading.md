@@ -297,6 +297,34 @@
 
 [^tr35]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
 
+[^tr35a]: *Sha'arei Ephraim* 4:1; *Mishnah Berurah* 141:26.
+
+    *Sha'arei Ephraim* 4:1 (the oleh does not go down until the next one has come up, and those who are careful wait until his reading is finished and go down between one oleh and the next); *Mishnah Berurah* 141:26 (the same two customs).  For the rule itself, see [Remaining at the Bimah](#remaining-at-the-bimah).
+
+[^tr35b]: *Sha'arei Ephraim* 10:9.
+
+    *Sha'arei Ephraim* 10:9 (once the portion is completed the scroll is covered and half-Kaddish is said; then the maftir is called, and the chazzan says a *Mi Shebeirach* for the one who was called last).
+
+[^tr35c]: *Sha'arei Ephraim* 10:13.
+
+    *Sha'arei Ephraim* 10:13 (after the maftir's closing blessing the chazzan says a *Mi Shebeirach* for him, and then the scroll is lifted).
+
+<!-- Editors: the sources for the side of the second scroll were not seen in the original.  Mishneh Halachot 13:22 and Piskei Teshuvot 147:10 are cited through Rabbi Goldstein's "The order when two Torah scrolls are removed" (shulchanaruchharav.com, note 17), which also gives the right-hand view (Rav M. Harlig, Hiskashrus 1078, footnote 5).  Search excerpts from chabad.org.il give the reason (closer to the reader) and the Rebbe's practice; the pages themselves could not be opened.  Check all of these in print. -->
+
+[^tr35d]: For the left: *Mishneh Halachot* 13:22, cited in *Piskei Teshuvot* 147:10.  For the right: *Hiskashrus*, issue 1078.
+
+    For the left: *Mishneh Halachot* 13:22, cited in *Piskei Teshuvot* 147:10 (closer to the reader).  For the right: *Hiskashrus*, issue 1078, footnote 5, in the name of Rabbi M. Harlig.  *Shulchan Aruch* and Rema, *Orach Chayyim* 147:8, *Mishnah Berurah* 147:27 and *Sha'arei Ephraim* 10:12 say only that the second scroll is placed on the bimah, beside the first.
+
+[^tr35e]: *Aruch HaShulchan*, *Orach Chayyim* 139:13.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:13 ("the reader stands at his left, as is known", of the oleh).
+
+[^tr35f]: *Hiskashrus*, issue 1078, footnote 5.
+
+[^tr35g]: *Sha'arei Ephraim* 8:62 and 8:65.
+
+    *Sha'arei Ephraim* 8:62 and 8:65, on Simchat Torah, applied here to the other days with three scrolls.  After the *Chatan Torah* the second scroll is placed beside the first, no Kaddish is said, and his *Mi Shebeirach* is said before the first scroll is lifted (8:62).  After the *Chatan Bereishit* the third scroll is placed, Kaddish is said, the second scroll is lifted, the maftir is called, and only then is the *Mi Shebeirach* for the *Chatan Bereishit* said (8:65).
+
 [^tr36]: Rema, *Orach Chayyim* 282:4; *Mishnah Berurah* 147:27.
 
     Rema, *Orach Chayyim* 282:4 (the maftir is read from the last scroll); *Mishnah Berurah* 147:27.
