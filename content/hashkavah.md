@@ -32,9 +32,9 @@ In the texts below, [שֵׁם] is the name of the deceased, and, for a man, [ש�
 
 This is the form usually said for a man.
 
-::: prayer
-הַמְּרַחֵם עַל־כָּל־בְּרִיּוֹתָיו, הוּא יָחוּס וְיַחְמוֹל וִירַחֵם עַל נֶפֶשׁ רוּחַ וּנְשָׁמָה שֶׁל [שֵׁם] בֶּן [שֵׁם הָאָב / הָאֵם], רוּחַ ה׳ תְּנִיחֶנּוּ בְּגַן עֵדֶן:
-:::
+```{.include}
+hashkavah/man-short.md
+```
 
 **English translation**
 
@@ -44,17 +44,17 @@ May He who has compassion on all His creatures pity, spare and have compassion o
 
 The siddur gives this form for a man great in Torah and in the fear of Heaven.  Some congregations say it for every man, which goes beyond the siddur's rubric.  It is introduced by these verses:
 
-::: prayer
-וְהַחׇכְמָה מֵאַיִן תִּמָּצֵא וְאֵי זֶה מְקוֹם בִּינָה: אַשְׁרֵי אָדָם מָצָא חׇכְמָה וְאָדָם יָפִיק תְּבוּנָה: מָה רַב־טוּבְךָ אֲשֶׁר־צָפַנְתָּ לִּירֵאֶיךָ פָּעַלְתָּ לַחֹסִים בָּךְ נֶגֶד בְּנֵי אָדָם: מַה־יָּקָר חַסְדְּךָ אֱלֹהִים וּבְנֵי אָדָם בְּצֵל כְּנָפֶיךָ יֶחֱסָיוּן: יִרְוְיֻן מִדֶּשֶׁן בֵּיתֶךָ וְנַחַל עֲדָנֶיךָ תַשְׁקֵם: טוֹב שֵׁם מִשֶּׁמֶן טוֹב וְיוֹם הַמָּוֶת מִיּוֹם הִוָּלְדוֹ: סוֹף דָּבָר הַכֹּל נִשְׁמָע אֶת־הָאֱלֹהִים יְרָא וְאֶת־מִצְוֺתָיו שְׁמוֹר כִּי־זֶה כׇּל־הָאָדָם: יַעְלְזוּ חֲסִידִים בְּכָבוֹד יְרַנְּנוּ עַל־מִשְׁכְּבוֹתָם:
-:::
+```{.include}
+hashkavah/man-verses.md
+```
 
 **English translation**
 
 But where can wisdom be found, and where is the place of understanding? (Job 28:12)  Happy is the man who finds wisdom, the man who gains understanding. (Proverbs 3:13)  How great is Your goodness that You have stored up for those who fear You, that You have done for those who take refuge in You, before all people. (Psalms 31:20)  How precious is Your kindness, O God; people take shelter in the shadow of Your wings.  They are filled from the abundance of Your house, and You give them drink from the stream of Your delights. (Psalms 36:8–9)  A good name is better than fine oil, and the day of death than the day of birth. (Ecclesiastes 7:1)  The end of the matter, when all has been heard: fear God and keep His commandments, for that is the whole of man. (Ecclesiastes 12:13)  Let the pious exult in glory; let them sing for joy upon their beds. (Psalms 149:5)
 
-::: prayer
-מְנוּחָה נְכוֹנָה, בִּישִׁיבָה עֶלְיוֹנָה, בְּמַעֲלַת קְדוֹשִׁים וּטְהוֹרִים, כְּזוֹהַר הָרָקִיעַ מְאִירִים וּמַזְהִירִים, וְחִלּוּץ עֲצָמִים, וְכַפָּרַת אֲשָׁמִים, וְהַרְחָקַת פֶּשַׁע, וְהַקְרָבַת יֶשַׁע, וְחֶמְלָה וַחֲנִינָה, מִלִּפְנֵי שׁוֹכֵן מְעוֹנָה, וְחוּלָקָא טָבָא, לְחַיֵּי הָעוֹלָם הַבָּא, שָׁם תְּהֵא מְנַת וּמְחִיצַת וִישִׁיבַת נֶפֶשׁ הַשֵּׁם הַטּוֹב הַמְרוּחָם [שֵׁם] בֶּן [שֵׁם הָאָב / הָאֵם] רוּחַ ה׳ תְּנִיחֶנּוּ בְּגַן עֵדֶן, דְּאִתְפְּטָר מִן עַלְמָא הָדֵין כִּרְעוּת אֱלָהָא מָארֵי שְׁמַיָּא וְאַרְעָא. מֶלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו יְרַחֵם עָלָיו, וְיָחוֹס וְיַחְמוֹל עָלָיו. מֶלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו יַסְתִּירֵהוּ בְּצֵל כְּנָפָיו וּבְסֵתֶר אָהֳלוֹ לַחֲזוֹת בְּנוֹעַם ה׳ וּלְבַקֵּר בְּהֵיכָלוֹ, וּלְקֵץ הַיָּמִין יַעֲמִידֵהוּ, וּמִנַּחַל עֲדָנָיו יַשְׁקֵהוּ, וְיִצְרוֹר בִּצְרוֹר הַחַיִּים נִשְׁמָתוֹ, וְיָשִׂים כָּבוֹד מְנוּחָתוֹ. ה׳ הוּא נַחֲלָתוֹ, וְיִלָּוֶה אֵלָיו הַשָּׁלוֹם וְעַל מִשְׁכָּבוֹ יִהְיֶה שָׁלוֹם, כְּדִכְתִיב: יָבוֹא שָׁלוֹם יָנוּחוּ עַל־מִשְׁכְּבוֹתָם הֹלֵךְ נְכֹחוֹ: הוּא וְכָל־בְּנֵי יִשְׂרָאֵל הַשּׁוֹכְבִים עִמּוֹ בִּכְלַל הָרַחֲמִים וְהַסְּלִיחוֹת, וְכֵן יְהִי רָצוֹן וְנֹאמַר אָמֵן:
-:::
+```{.include}
+hashkavah/man-long.md
+```
 
 **English translation**
 
@@ -68,9 +68,9 @@ May there be fitting rest in the heavenly academy, in the rank of the holy and p
 
 Some have the custom to say these verses first:
 
-::: prayer
-אֵשֶׁת־חַיִל מִי יִמְצָא וְרָחֹק מִפְּנִינִים מִכְרָהּ: שֶׁקֶר הַחֵן וְהֶבֶל הַיֹּפִי אִשָּׁה יִרְאַת־ה׳ הִיא תִתְהַלָּל: תְּנוּ־לָהּ מִפְּרִי יָדֶיהָ וִיהַלְלוּהָ בַשְּׁעָרִים מַעֲשֶׂיהָ:
-:::
+```{.include}
+hashkavah/woman-verses.md
+```
 
 **English translation**
 
@@ -78,9 +78,9 @@ A woman of valour, who can find? Her worth is far beyond pearls. (Proverbs 31:10
 
 This is the form usually said for a woman.
 
-::: prayer
-הַמְּרַחֵם עַל־כָּל־בְּרִיּוֹתָיו, הוּא יָחוּס וְיַחְמוֹל וִירַחֵם עַל נֶפֶשׁ רוּחַ וּנְשָׁמָה שֶׁל [שֵׁם] בַּת [שֵׁם הָאֵם], רוּחַ ה׳ תְּנִיחֶנָּה בְּגַן עֵדֶן:
-:::
+```{.include}
+hashkavah/woman-short.md
+```
 
 **English translation**
 
@@ -90,9 +90,9 @@ May He who has compassion on all His creatures pity, spare and have compassion o
 
 Some say this form, in Aramaic, for a great and distinguished woman.  It too is introduced by *Eshet chayil*, the verses above.
 
-::: prayer
-רַחֲמָנָא דְּרַחֲמָנוּתָא דִי לֵיהּ הִיא וּבְמֵימְרֵיהּ אִתְבְּרִיאוּ עָלְמַיָּא עַלְמָא הָדֵין וְעַלְמָא דְּאָתֵי וּגְנַז בֵּיהּ צַדְקָנִיּוֹת וְחַסְדָּנִיּוֹת דְּעַבְדָן רְעוּתֵיהּ וּבְמֵימְרֵיהּ וּבִיקָרֵיהּ וּבְתוּקְפֵיהּ יֵאמַר לְמֵיעַל קֳדָמוֹהִי דּוּכְרָן נֶפֶשׁ הָאִשָּׁה הַכְּבֻדָּה וְהַצְּנוּעָה וְהַנִּכְבֶּדֶת מָרַת [שֵׁם] בַּת [שֵׁם הָאֵם] רוּחַ ה׳ תְּנִיחֶנָּה בְּגַן עֵדֶן, דְּאִתְפְּטָרַת מִן עַלְמָא הָדֵין כִּרְעוּת אֱלָהָא מָארֵי שְׁמַיָּא וְאַרְעָא. הַמֶּלֶךְ בְּרַחֲמָיו יָחוֹס וְיַחְמוֹל עָלֶיהָ, וְיִלָּוֶה אֵלֶיהָ הַשָּׁלוֹם וְעַל מִשְׁכָּבָה יִהְיֶה שָׁלוֹם, כְּדִכְתִיב: יָבוֹא שָׁלוֹם יָנוּחוּ עַל־מִשְׁכְּבוֹתָם הֹלֵךְ נְכֹחוֹ: הִיא וְכָל־בְּנוֹת יִשְׂרָאֵל הַשּׁוֹכְבוֹת עִמָּהּ בִּכְלַל הָרַחֲמִים וְהַסְּלִיחוֹת, וְכֵן יְהִי רָצוֹן וְנֹאמַר אָמֵן:
-:::
+```{.include}
+hashkavah/woman-long.md
+```
 
 **English translation**
 

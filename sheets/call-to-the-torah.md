@@ -1,6 +1,8 @@
 <!--
 Editors: the texts on this sheet are copied from "Calling an Oleh" and
 "Calling the Maftir" in content/torah-reading.md, which has the sources.  Keep the two in step.
+The blessings are included from content/torah-blessings/; their sources are in
+content/torah-blessings.md.
 -->
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
@@ -188,5 +190,143 @@ The congregation:
 
 ::: note-sephardic
 A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Follow the established custom of the congregation.
+:::
+::::
+
+::: pagebreak
+:::
+
+## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
+
+### Before the Reading
+
+The oleh:
+
+```{.include}
+../content/torah-blessings/barchu.md
+```
+
+The congregation:
+
+```{.include}
+../content/torah-blessings/barchu-response.md
+```
+
+The oleh repeats the response and continues:
+
+```{.include}
+../content/torah-blessings/before.md
+```
+
+### After the Reading
+
+```{.include}
+../content/torah-blessings/after.md
+```
+
+:::: transliteration-page
+## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
+
+### Before the Reading
+
+The oleh:
+
+::: transliteration
+*Barchu et Adonai ha-mevorach.*
+:::
+
+The congregation:
+
+::: transliteration
+*Baruch Adonai ha-mevorach le-olam va-ed.*
+:::
+
+The oleh repeats the response and continues:
+
+::: transliteration
+*Baruch Adonai ha-mevorach le-olam va-ed.*
+
+*Baruch atah Adonai, Eloheinu melech ha-olam, asher bachar banu mi-kol ha-amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
+:::
+
+### After the Reading
+
+::: transliteration
+*Baruch atah Adonai, Eloheinu melech ha-olam, asher natan lanu Torat emet, ve-chayei olam nata be-tochenu. Baruch atah Adonai, noten ha-Torah.*
+:::
+
+::: note-sephardic
+Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is answered יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*).  After the aliyah he is greeted חֲזַק וּבָרוּךְ (*chazak u-varuch*), and answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*).
+:::
+::::
+
+::: pagebreak
+:::
+
+## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
+
+Said with a minyan, after the closing blessing of the aliyah:
+
+```{.include}
+../content/torah-blessings/gomel.md
+```
+
+The congregation:
+
+```{.include}
+../content/torah-blessings/gomel-response.md
+```
+
+## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
+
+The father of a bar mitzvah, after his son's closing blessing:
+
+```{.include}
+../content/torah-blessings/baruch-shepetarani.md
+```
+
+Some fathers add God's name and kingship; follow the rabbi:
+
+```{.include}
+../content/torah-blessings/baruch-shepetarani-full.md
+```
+
+:::: transliteration-page
+## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
+
+Said with a minyan, after the closing blessing of the aliyah:
+
+::: transliteration
+*Baruch atah Adonai, Eloheinu melech ha-olam, ha-gomel le-chayavim tovot she-gemalani kol tov.*
+:::
+
+The congregation:
+
+::: transliteration
+*Amen. Mi she-gemalcha kol tov hu yigmalcha kol tov selah.*
+:::
+
+## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
+
+The father of a bar mitzvah, after his son's closing blessing:
+
+::: transliteration
+*Baruch she-petarani me-onsho shel zeh.*
+:::
+
+Some fathers add God's name and kingship; follow the rabbi:
+
+::: transliteration
+*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*
+:::
+
+::: note-chabad
+**Gomel:** the blessing ends שֶׁגְּמָלַנִי טוֹב (*she-gemalani tov*); the answer is אָמֵן. מִי שֶׁגְּמָלְךָ טוֹב, הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה (*Amen. Mi she-gemalcha tov, hu yigmalcha kol tov selah*).
+
+**Baruch Shepetarani:** בָּרוּךְ שֶׁפְּטָרַנִי מֵעֹנֶשׁ הַלָּזֶה (*Baruch she-petarani me-onesh ha-lazeh*), without God's name and kingship.
+:::
+
+::: note-sephardic
+*Baruch Shepetarani* is said without God's name and kingship.  Some say it at the festive meal instead, on the day he becomes bar mitzvah.
 :::
 ::::

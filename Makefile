@@ -17,8 +17,8 @@ SHEETS_TGT     := $(subst $(space),\ ,$(SHEETS_OUTPUT))
 
 # Source dependencies
 MD_FILES   := $(shell find content notes -name '*.md')
-# The sheets also include the half-Kaddish from content/.
-SHEETS_MD  := $(shell find sheets -name '*.md') content/half-kaddish-prayer.md
+# The sheets also include prayer texts from content/.
+SHEETS_MD  := $(shell find sheets content -name '*.md')
 TYP_FILES  := $(wildcard templates/*.typ)
 IMAGES     := $(wildcard images/*)
 FONTS      := $(wildcard fonts/*)

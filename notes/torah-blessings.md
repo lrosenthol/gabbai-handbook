@@ -57,3 +57,31 @@
 
     Custom rather than a fixed ruling of the *Shulchan Aruch*.  On keeping the congregation's melodies on the High Holidays, see Rema, *Orach Chayyim* 619:1 (stated for Yom Kippur eve / *Kol Nidrei* and applied broadly to High Holiday melodies), citing the *Sefer Maharil* ("one should not deviate from the custom of the town, even in the melodies or the piyyutim that are recited there"), and *Mishnah Berurah* 619:7 (changing the melody confuses the congregation).
 <!-- Editors: No specific Shulchan Aruch or Mishnah Berurah ruling was found mandating the High Holiday melody for the oleh's Torah blessings.  On Yom Kippur Mincha, widespread Ashkenazic custom (reported in responsa at din.org.il and yeshiva.org.il) reads the Torah to the regular year-round trope rather than the High Holiday melody, and accordingly recites the blessings to the regular melody as well.  Some secondary sources mention *Minhagei Worms*, *Minhagei Fürth*, and *Otzar Kol Minhagei Yeshurun* (giving the reason that one should not appear to weep over the *arayot* prohibitions); none of those printed texts has been checked directly, so they are not cited in the note.  Chabad practice on the Yom Kippur Mincha reading melody is discussed separately in some sources; *Shulchan Aruch HaRav* (siman 622) and *Sefer HaMinhagim* / *HaMadrich* have not been checked directly and should be verified if a `::: note-chabad` block is added. -->
+
+[^tgb24]: *Sha'arei Ephraim* 4:25; *Mishnah Berurah* 225:6.
+
+    *Sha'arei Ephraim* 4:25 (the father goes up after his son, stands there until the reading of the portion is finished, and says the blessing after the boy's closing blessing); *Mishnah Berurah* 225:6 (the custom is to wait until the boy leads the prayers or reads from the Torah on the first Shabbat, since it is then widely known that he is a bar mitzvah).
+
+[^tgb25]: Rema, *Orach Chayyim* 225:2; *Bereshit Rabbah* 63:10; *Mishnah Berurah* 225:7; *Magen Avraham* 225:5; *Aruch HaShulchan*, *Orach Chayyim* 225:4.
+
+    Rema, *Orach Chayyim* 225:2, from *Bereshit Rabbah* 63:10 ("a man must attend to his son until he is thirteen; from then on he must say, *Baruch she-petarani me-onsho shel zeh*"); *Mishnah Berurah* 225:7 (until now the father was punished when the son sinned, for not having trained him; he must still reprove him if he sees him misbehave).  The *Levush* explains it the other way round, that until now the son was punished for the father's sins (cited in *Magen Avraham* 225:5; *Aruch HaShulchan*, *Orach Chayyim* 225:4, gives both reasons).
+
+[^tgb26]: Rema, *Orach Chayyim* 225:2; *Mishnah Berurah* 225:8; *Aruch HaShulchan*, *Orach Chayyim* 225:4; *Sha'arei Ephraim* 4:25.
+
+    Rema, *Orach Chayyim* 225:2 ("it is good to bless without the Name and kingship"); *Mishnah Berurah* 225:8 (the blessing is not mentioned in the Gemara; but the Vilna Gaon holds that it is said with them, since it is in the Midrash and the Maharil did so in practice, and the *Chayyei Adam* writes that one who does so has not lost by it); *Aruch HaShulchan*, *Orach Chayyim* 225:4 (many say it with them); *Sha'arei Ephraim* 4:25 (the listeners then answer *Amen*).
+
+[^tgb27]: *Siddur Tehilat Hashem* (Nusach Chabad), after *Birkat HaGomel*, and the footnote there.
+
+    *Siddur Tehilat Hashem* (Nusach Chabad), after *Birkat HaGomel*, and the footnote there ("some say it without the Name and kingship, and this is our custom").
+<!-- Editors: text and footnotes checked against photographs of the printed siddur.  A second footnote there refers to Sha'ar HaKollel 24:11, in the name of Pitchei She'arim on Sha'arei Ephraim 4:25; neither was checked, so they are not cited. -->
+
+[^tgb28]: *Kaf HaChaim*, *Orach Chayyim* 225:16.
+
+    *Kaf HaChaim*, *Orach Chayyim* 225:16 (on a doubt about blessings, one follows the Rema and leaves out the Name and kingship; he cites the *Ben Ish Chai*, *Re'eh* 17).
+
+[^tgb30]: *Ben Ish Chai*, first year, *Re'eh* 17.
+
+    *Ben Ish Chai*, first year, *Re'eh* 17 (on the first day of the fourteenth year the father takes his son by the hand and says the blessing, thinking the Name and kingship in his heart; it is said during the meal he makes for the occasion).
+
+[^tgb29]: *Siddur Tehilat Hashem* (Nusach Chabad), *Birkat HaGomel*.
+<!-- Editors: checked against a photograph of the printed siddur. -->

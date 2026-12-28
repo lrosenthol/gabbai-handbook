@@ -20,27 +20,25 @@ Before *Barchu* (בָּרְכוּ), the oleh greets the congregation with ה׳ �
 
 The gabbai or congregation does not say *Barchu* instead of the opening formula; the oleh must invite the congregation:
 
-::: prayer
-בָּרְכוּ אֶת ה׳ הַמְבֹרָךְ.
-:::
+```{.include}
+torah-blessings/barchu.md
+```
 
 *Bar'chu et Adonai ha-mevorach.*
 
 The congregation answers:
 
-::: prayer
-בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
-:::
+```{.include}
+torah-blessings/barchu-response.md
+```
 
 *Baruch Adonai ha-mevorach le'olam va'ed.*
 
 The oleh repeats the congregation's response, then continues:
 
-::: prayer
-בָּרוּךְ ה׳ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
-
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר־בָּנוּ מִכָּל הָעַמִּים, וְנָתַן־לָנוּ אֶת־תּוֹרָתוֹ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
-:::
+```{.include}
+torah-blessings/before.md
+```
 
 *Baruch Adonai ha-mevorach le'olam va'ed.*
 
@@ -50,9 +48,9 @@ The oleh repeats the congregation's response, then continues:
 
 After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
 
-::: prayer
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן־לָנוּ תּוֹרַת אֶמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה ה׳, נוֹתֵן הַתּוֹרָה.
-:::
+```{.include}
+torah-blessings/after.md
+```
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
 
@@ -72,21 +70,25 @@ The blessing is recited publicly, preferably after the Torah reading, where a mi
 
 The gabbai should call him ahead of others where he can, but he does not displace anyone with a claim to an aliyah (see [Other Occasions for an Aliyah](#other-occasions)).  If he cannot be given an aliyah, he goes up before the congregation after the reading and says *Birkat HaGomel* without one: the blessing needs a minyan, not an aliyah.[^tgb12]
 
-::: prayer
-בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַגּוֹמֵל לְחַיָּבִים טוֹבוֹת שֶׁגְּמָלַנִי כָּל טוֹב.
-:::
+```{.include}
+torah-blessings/gomel.md
+```
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, ha-Gomel le-chayavim tovot, she-gemalani kol tov.*
 
 The congregation answers:
 
-::: prayer
-אָמֵן. מִי שֶׁגְּמָלְךָ כָּל טוֹב הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה.
-:::
+```{.include}
+torah-blessings/gomel-response.md
+```
 
 *Amen. Mi she-gemalcha kol tov, hu yigmalcha kol tov sela.*
 
 The wording above is that of the *Shulchan Aruch*; the *Kitzur Shulchan Aruch* has *tov* (טוֹב) in the first half, and the *Tur* begins *asher gemalcha* (אֲשֶׁר גְּמָלְךָ). Follow the congregation's siddur.[^tgb11]  The congregation should answer at an audible volume so that the person blessing can hear the response.
+
+::: note-chabad
+*Siddur Tehilat Hashem* leaves out the first כָּל (*kol*) in both texts.  The blessing ends שֶׁגְּמָלַנִי טוֹב (*she-gemalani tov*), and the congregation answers אָמֵן. מִי שֶׁגְּמָלְךָ טוֹב, הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה (*Amen. Mi she-gemalcha tov, hu yigmalcha kol tov selah*).[^tgb29]
+:::
 
 ::: note-sephardic
 Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading and follow the wording of their own siddur.  Sephardic custom also generally requires the blessing for intercity travel, while Ashkenazic practice may be narrower.  Follow the congregation's established custom and the rabbi's ruling in a doubtful case.[^tgb5]
@@ -95,3 +97,35 @@ Sephardic communities commonly recite *Birkat HaGomel* after the Torah reading a
 If several people are saying *Gomel*, each may say it after his own aliyah, or the congregation may arrange for them to be called together.  If one person recited *Gomel* and another heard and intended to discharge his obligation, the latter may be covered if he also answered *Amen* or, according to some authorities, without *Amen*; consult the rabbi for a mixed or unusual situation.[^tgb6]
 
 *Birkat HaGomel* should not be delayed unnecessarily.  Although authorities give it a period of three days for a reminder, or allow it throughout a person's life in some circumstances, the gabbai should encourage the person to do it at the next Torah reading while a minyan is present.[^tgb7]
+
+## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי {#baruch-shepetarani}
+
+When a boy is called to the Torah for the first time as a bar mitzvah, his father goes up after him, stands there until the portion has been read, and says this blessing once the boy has said his closing blessing.[^tgb24]  With it he gives thanks that he is no longer punished for his son's sins, now that the boy is obliged to keep the commandments himself.[^tgb25]
+
+```{.include}
+torah-blessings/baruch-shepetarani.md
+```
+
+*Baruch she-petarani me-onsho shel zeh.*
+
+"Blessed is He who has released me from punishment for this one."
+
+The text above leaves out God's name and kingship (*shem u-malchut*, שֵׁם וּמַלְכוּת), as the Rema advises, because the Gemara does not mention this blessing.  Others say it in full, and those who hear it then answer *Amen*:[^tgb26]
+
+```{.include}
+torah-blessings/baruch-shepetarani-full.md
+```
+
+*Baruch atah Adonai, Eloheinu melech ha'olam, she-petarani me-onsho shel zeh.*
+
+Ask the rabbi which form the congregation uses, and tell the father before the reading.
+
+::: note-chabad
+The Chabad custom is to say the blessing without God's name and kingship, in the wording בָּרוּךְ שֶׁפְּטָרַנִי מֵעֹנֶשׁ הַלָּזֶה (*Baruch she-petarani me-onesh ha-lazeh*).  *Siddur Tehilat Hashem* prints it with them, but adds in a footnote that the custom is to leave them out.[^tgb27]
+:::
+
+::: note-sephardic
+The *Kaf HaChaim* rules that it is said only without God's name and kingship, because in a doubt about blessings one leaves them out.[^tgb28]
+
+The *Ben Ish Chai*, whom it cites, also has a different time for it: on the first day of the boy's fourteenth year the father takes hold of him and says it, keeping God's name and kingship in mind, during a festive meal rather than at the Torah.[^tgb30]
+:::

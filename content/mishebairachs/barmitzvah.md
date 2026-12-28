@@ -1,4 +1,4 @@
-# Bar / Bat Mitzvah / בַר מִצְוָה / בַּת מִצְוָה {#mi-shebeirach-barmitzvah}
+# Bar / Bat Mitzvah / בַּר מִצְוָה / בַּת מִצְוָה {#mi-shebeirach-barmitzvah}
 
 ## Bar Mitzvah / לְבַר מִצְוָה
 
@@ -8,17 +8,11 @@
 שֶׁמָּלְאוּ לוֹ שְׁלֹשׁ עֶשְׂרֵה שָׁנָה וְהִגִּיעַ לְמִצְווֹת,
 וְעָלָה לַתּוֹרָה לִכְבוֹד הַמָּקוֹם וְלִכְבוֹד הַתּוֹרָה
 
-::: prayer-shabbat
-בְּשַׁבָּת: וְלִכְבוֹד הַשַּׁבָּת
-:::
-
-::: prayer-chaggim
-ביו״ט וחוה״מ: וְלִכְבוֹד הָרֶגֶל
-:::
-
-::: prayer-high-holidays
-בר״ה ויו״כ: וְלִכְבוֹד יוֹם הַדִּין
-:::
+```{.include}
+shared/honour-shabbat.md
+shared/honour-festival.md
+shared/honour-high-holidays.md
+```
 
 בִּשְׂכַר זֶה הַקָּדוֹשׁ בָּרוּךְ הוּא יְחַיֵּהוּ,
 וִיחַזֵּק אֶת לִבּוֹ לְעָבְדוֹ בְּלֵב שָׁלֵם עִם ה׳,

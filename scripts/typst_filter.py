@@ -718,6 +718,61 @@ def _notes(blocks, meta):
     return _footnotes(blocks, meta)
 
 
+# ── Run-in prayers ────────────────────────────────────────────────────────────
+# ::: run-in around ::: prayer or ::: transliteration blocks sets each of them
+# as one paragraph, so that a prayer put together from several files (with the
+# words for particular days between them) takes less room on a bimah sheet.
+# The words for a particular day keep their colour and get brackets, as when
+# they are written inside a line.
+
+def _is_day_span(inline):
+    return (inline.get("t") == "Span"
+            and any(c.startswith("prayer-") for c in inline["c"][0][1]))
+
+
+def _join_paragraphs(blocks):
+    """The paragraphs of a prayer block as one list of inlines."""
+    joined = []
+    for block in blocks:
+        if block["t"] == "RawBlock" and block["c"][0] == "html":   # a comment
+            continue
+        if block["t"] == "Div":            # ::: prayer-shabbat etc.
+            attrs, inner = block["c"]
+            piece = [{"t": "Span", "c": [attrs, _join_paragraphs(inner)]}]
+        elif block["t"] in ("Para", "Plain"):
+            piece = list(block["c"])
+        else:
+            sys.exit(f"Error: ::: run-in cannot hold a {block['t']} inside a "
+                     f"prayer")
+        if piece and _is_day_span(piece[0]):
+            # Inside the first and last spans, so that they take the colour.
+            spans = [i for i in piece if i["t"] == "Span"]
+            spans[0]["c"][1].insert(0, Str("("))
+            spans[-1]["c"][1].append(Str(")"))
+        joined += ([Space()] if joined else []) + piece
+    return joined
+
+
+def _run_in(blocks, active=False):
+    """Replace every ::: run-in div with its contents, joining the paragraphs
+    of each prayer and transliteration inside it."""
+    result = []
+    for block in blocks:
+        if block.get("t") == "Div":
+            attrs, inner = block["c"]
+            classes = attrs[1]
+            if "run-in" in classes:
+                result.extend(_run_in(inner, True))
+                continue
+            if active and ("prayer" in classes or "transliteration" in classes):
+                inner = [Para(_join_paragraphs(inner))]
+            else:
+                inner = _run_in(inner, active)
+            block = {"t": "Div", "c": [attrs, inner]}
+        result.append(block)
+    return result
+
+
 # ── Filter entry point ────────────────────────────────────────────────────────
 
 def _transform(key, value, fmt, meta):
@@ -780,7 +835,7 @@ def main():
     fmt = sys.argv[1] if len(sys.argv) > 1 else ""
     meta = doc.get("meta", {})
     if fmt == "typst":
-        doc["blocks"] = _chapter_breaks(_notes(doc["blocks"], meta), meta)
+        doc["blocks"] = _chapter_breaks(_notes(_run_in(doc["blocks"]), meta), meta)
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)

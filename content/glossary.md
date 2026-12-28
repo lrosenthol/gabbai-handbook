@@ -23,6 +23,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *ba'al korei* | בַּעַל קוֹרֵא | The person who reads the Torah aloud for the congregation. |
 | *bar mitzvah* | בַּר מִצְוָה | A boy who has reached the age of thirteen years and one day, and the occasion itself. |
 | *Barchu* | בָּרְכוּ | The oleh's call to the congregation to bless, said before the first blessing. |
+| *Baruch Shepetarani* | בָּרוּךְ שֶׁפְּטָרַנִי | The blessing the father says when his son becomes a bar mitzvah; see [Baruch Shepetarani](#baruch-shepetarani). |
 | *be-chavod* | בְּכָבוֹד | "With honour": a greeting to one going up to the Torah. |
 | *bein ha-perakim* | בֵּין הַפְּרָקִים | Between the paragraphs of *Keriat Shema* and its blessings. |
 | *ben* | בֶּן | "Son of", joining a man's name to his father's. |
@@ -126,6 +127,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *shalom ha-tzibbur* | שְׁלוֹם הַצִּבּוּר | The peace of the community. |
 | *Shavuot* | שָׁבוּעוֹת | The Feast of Weeks, marking the giving of the Torah. |
 | *shelishi* | שְׁלִישִׁי | The third aliyah. |
+| *shem u-malchut* | שֵׁם וּמַלְכוּת | God's name and kingship: the words "Lord our God, King of the universe" in a blessing. |
 | *Shemini Atzeret* | שְׁמִינִי עֲצֶרֶת | The festival that follows the seven days of Sukkot. |
 | *sheni* | שֵׁנִי | The second aliyah. |
 | *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |

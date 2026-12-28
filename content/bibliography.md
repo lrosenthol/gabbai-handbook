@@ -7,6 +7,8 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 ## Talmud and Early Works
 
 ::: bibliography
+*Bereshit Rabbah*.  Compiled in the Land of Israel, about the 5th century.  The classic Midrash on the Book of Genesis.  It is cited as the source of *Baruch Shepetarani*, the blessing said by the father of a bar mitzvah.
+
 *Kol Bo*.  Author unknown; 14th century.  A compendium of laws and customs from Provence, closely related to the *Orchot Chayim*.  The Rema cites it for the custom that the oleh turns his face aside while saying the blessings.
 
 *Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah.
@@ -48,6 +50,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 *Beit Shmuel*.  Rabbi Shmuel ben Uri Shraga Phoebus; 17th century.  A leading commentary on the *Even HaEzer* section of the *Shulchan Aruch*, printed beside its text.  It is cited on a convert's name in a *get* (גֵּט).
 
 *Beit Yosef*.  Rabbi Yosef Karo; 16th century.  An extensive commentary on the *Tur* that collects the opinions of the earlier authorities on each law and decides between them.  The *Shulchan Aruch* is its summary.  The handbook cites it on the Sephardic custom for the fast-day haftarah.
+
+*Ben Ish Chai*.  Rabbi Yosef Chaim of Baghdad; late 19th century.  Laws arranged by the weekly Torah portion, with much Kabbalah, and widely followed in Sephardic communities.  It is cited, directly and through the *Kaf HaChaim*, on *Baruch Shepetarani*.
 
 *Bikkurei Yaakov*.  Rabbi Yaakov Ettlinger; first printed 1836.  A commentary on the laws of the Sukkah and the Lulav in the *Shulchan Aruch* (*Orach Chayyim* 625–669), by the author of *Aruch LaNer*.  It is cited, through the *Kaf HaChaim*, on a maftir who leaves the festival out of the haftarah blessing.
 
@@ -181,7 +185,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Shulchan Menachem*.  Compiled by Rabbi Levi Yitzchak Raskin; 21st century.  The Rebbe's rulings and guidance on questions of halacha and custom, collected from his letters and talks and arranged by the order of the *Shulchan Aruch*.  It is cited on a mourner's aliyah.
 
-*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish.
+*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.
 :::
 
 ## Siddurim, Machzorim and Guides
