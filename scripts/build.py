@@ -622,6 +622,10 @@ def main() -> None:
     project_file = args.project
     project      = load_project(project_file)
     configure_paths(project)
+    # The Makefile's record of the last successful build.  It no longer holds
+    # once a build starts: a failed one may leave a PDF (e.g. when a page of a
+    # bimah sheet runs over), which make must not take as up to date.
+    (BUILD_DIR / ".build-state").unlink(missing_ok=True)
     if args.draft:
         project.setdefault("publication", {})["draft"] = True
     output_pdf   = ROOT / project.get("output", {}).get("filename", "Ya'amod.pdf")

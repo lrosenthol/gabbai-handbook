@@ -626,6 +626,9 @@ def _full_text(blocks):
     return _map_notes(blocks, on_note)
 
 
+_ENDNOTE_LIST = "#endnote-list["
+
+
 def _endnotes(blocks, meta, split=False):
     per_chapter = _meta_str(meta, "notes-placement", "chapter") == "chapter"
     book_title = _meta_str(meta, "notes-title", "Notes")
@@ -685,7 +688,7 @@ def _endnotes(blocks, meta, split=False):
         numbers.clear()
         section += 1
         return [RawBlock("typst", "#pagebreak(weak: true)"), heading,
-                RawBlock("typst", "#endnote-list["), *items,
+                RawBlock("typst", _ENDNOTE_LIST), *items,
                 RawBlock("typst", "]")]
 
     def end_chapter(title):
@@ -833,7 +836,8 @@ def _chapter_breaks(blocks, meta):
 # page breaks must fit on one page.  Marks at its start and end, and at the end
 # of each of its footnotes (a long footnote can run over by itself), record the
 # page they land on; check_page_fit() in build.py compares them.  They print
-# nothing.
+# nothing.  Lists of endnotes are not marked, and a page break inside another
+# block stops the build.
 
 def _breaks_page(block):
     """Whether a top-level block is a page break: ::: pagebreak, the break
@@ -846,6 +850,30 @@ def _breaks_page(block):
 def _is_transliteration_page(block):
     return (block.get("t") == "Div"
             and "transliteration-page" in block["c"][0][1])
+
+
+# The divs that start a new page of their own accord.
+OWN_PAGE_DIVS = {"typst-page", "typst-page-unnumbered"}
+
+
+def _is_own_page(block):
+    return (block.get("t") == "Div"
+            and bool(OWN_PAGE_DIVS.intersection(block["c"][0][1])))
+
+
+def _has_break(node):
+    """Whether anything in node starts a new page."""
+    if isinstance(node, list):
+        return any(_has_break(item) for item in node)
+    if not isinstance(node, dict):
+        return False
+    if (node.get("t") in ("RawBlock", "RawInline") and node["c"][0] == "typst"
+            and "#pagebreak(" in node["c"][1]):
+        return True
+    if (_is_pagebreak(node) or _is_transliteration_page(node)
+            or _is_own_page(node)):
+        return True
+    return _has_break(list(node.values()))
 
 
 def _headings(blocks):
@@ -875,6 +903,11 @@ def _page_marks(blocks, meta):
     def end_page():
         nonlocal page, number, sheet, section
         blocks, page = page, []
+        # A list of endnotes is meant to run over as many pages as it needs.
+        if any(b["t"] == "RawBlock" and b["c"] == ["typst", _ENDNOTE_LIST]
+               for b in blocks):
+            result.extend(blocks)
+            return
         headings = _headings(blocks)
         sheet = next((title for level, title in headings if level == 1), sheet)
         # A page with no heading of its own continues the section before it.
@@ -888,6 +921,14 @@ def _page_marks(blocks, meta):
         number += 1
         side = ("transliteration" if _is_transliteration_page(blocks[0])
                 else "text")
+        own_page = _is_own_page(blocks[0])
+        # The page is a div that breaks the page itself: marks go inside it.
+        wraps = own_page or side == "transliteration"
+        inside = blocks[0]["c"][1] + blocks[1:] if wraps else blocks
+        if _has_break(inside):
+            sys.exit(f"Error: {sheet}: a page break inside another block (on "
+                     f"the page \"{section}\") is not supported with "
+                     f"layout.check_page_fit; move it out of the block")
 
         def mark(at):
             return (f'#page-mark(id: {number}, at: "{at}", side: "{side}", '
@@ -905,18 +946,25 @@ def _page_marks(blocks, meta):
 
         blocks = _map_notes(blocks, mark_note)
         start = RawBlock("typst", mark("start"))
-        if side == "transliteration":
-            # Inside the div, whose handler puts its page break first.
+        end = RawBlock("typst", mark("end"))
+        if wraps:
+            # For a transliteration page, after the break its handler adds.
             attrs, inner = blocks[0]["c"]
-            blocks[0] = {"t": "Div", "c": [attrs, [start] + inner]}
+            inner = [start] + inner + ([end] if own_page else [])
+            blocks[0] = {"t": "Div", "c": [attrs, inner]}
         else:
             blocks.insert(0, start)
-        result.extend(blocks + [RawBlock("typst", mark("end"))])
+        result.extend(blocks if own_page else blocks + [end])
 
     for block in blocks:
         if _breaks_page(block):
             end_page()
             result.append(block)
+            continue
+        if _is_own_page(block):
+            end_page()
+            page.append(block)
+            end_page()
             continue
         if _is_transliteration_page(block):
             end_page()
