@@ -118,7 +118,9 @@ make site         # the same, built into build/site/
 
 The workflow `.github/workflows/site.yml` builds the site for every pull
 request that touches it or the book, and publishes it to GitHub Pages when the
-change is merged into `main`. (One-time setup: in the repository's Settings →
+change is merged into `main`. Pull requests that change only the bimah sheets or
+this README are built and linted too, but merging them does not republish the
+site, which uses neither. (One-time setup: in the repository's Settings →
 Pages, set the source to "GitHub Actions".)
 
 The site's address is <https://gabbai.info/>. The domain is set in the same
