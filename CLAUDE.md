@@ -88,9 +88,12 @@ from the sheet's own Hebrew, in the style of the Kaddish sheets: *ch* for ח and
 
 `site/` is a Hugo site *about* the book and its author (a marketing site),
 published to GitHub Pages by `.github/workflows/site.yml` when a change is
-merged into `main` (pull requests are built but not published). It is not
-an HTML edition of the book: show images of the book's pages, and never copy
-the book's text (prayers, laws, notes) into `site/`.
+merged into `main` (pull requests are built but not published). A merge that
+changes only the bimah sheets (`sheets/`, `sheets.yaml`) or `README.md` does
+not republish it: the workflow checks those on pull requests only, since the
+site uses none of them. It is not an HTML edition of the book: show images
+of the book's pages, and never copy the book's text (prayers, laws, notes)
+into `site/`.
 
 - `site/hugo.toml` mounts `../project.yaml` as `site.Data.project` (templates
   read `site.Data.project.publication.title`, `title_he`, `author`, …),
@@ -320,7 +323,8 @@ a few words, in the ArtScroll style: the other wording follows the words it
 replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 
 ```markdown
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו
+וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ
 ```
 
 **Extending the filter** — open `scripts/typst_filter.py` and add to:

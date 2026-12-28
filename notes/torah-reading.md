@@ -467,6 +467,6 @@
 
 [^trhk10]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
-    *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit.  Sephardic siddurim differ slightly among themselves; follow the congregation's.
+    *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit.  Sephardic siddurim differ slightly among themselves; follow the congregation's.  The mappiq in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ is added here; that edition omits it.
 
 <!-- Editors: Shulchan Aruch HaRav 132:1 (note trhk8) has not been checked. -->

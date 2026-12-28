@@ -116,6 +116,7 @@ content:
       - {file: government/us.md, level: 3}
       - {file: government/uk.md, level: 3}
       - {file: government/other.md, level: 3}
+      - us-armed-forces.md
       - israel.md
       - idf.md
       - captives.md
