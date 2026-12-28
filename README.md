@@ -41,7 +41,7 @@ transliteration on the facing left-hand page:
 - **Mi Shebeirach by occasion** — for the sick, for family occasions (births,
   bar and bat mitzvah, a groom) and for the community (a new member, a
   soldier, the board)
-- **Mi Shebeirach: Special** — the State of Israel, the IDF, captives, the prayers for the governments
+- **Communal Prayers** — the State of Israel, the IDF, captives, the prayers for the governments
   of the United States and the United Kingdom, and for the US Armed Forces
 - **Kaddish** — the Half, Full and Rabbis' Kaddish: the text of each, when it is
   said, and the Chabad and Sephardic wording (the handbook has only the

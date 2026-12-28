@@ -2,23 +2,9 @@
 
 This prayer was composed by Chief Rabbi Yitzchak Isaac HaLevi Herzog (edited by S. Y. Agnon) and published in *Haaretz* in September 1948, with the approval of the Chief Rabbinate.  It is said in most Religious Zionist congregations, but not in every congregation.  The congregation stands.
 
-::: prayer
 ```{.include}
-israel/opening.md
+israel-prayer.md
 ```
-
-וּמָל ה׳ אֱלֹהֶיךָ אֶת לְבָבְךָ וְאֶת לְבַב זַרְעֶךָ,
-לְאַהֲבָה אֶת ה׳ אֱלֹהֶיךָ בְּכׇל לְבָבְךָ וּבְכׇל נַפְשְׁךָ, לְמַעַן חַיֶּיךָ.
-
-```{.include}
-israel/unite.md
-```
-
-הוֹפַע בַּהֲדַר גְּאוֹן עֻזֶּךָ עַל כׇּל יוֹשְׁבֵי תֵּבֵל אַרְצֶךָ,
-וְיֹאמַר כֹּל אֲשֶׁר נְשָׁמָה בְּאַפּוֹ:
-ה׳ אֱלֹהֵי יִשְׂרָאֵל מֶלֶךְ, וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה.
-אָמֵן סֶלָה.
-:::
 
 NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption").  Follow the congregation's custom.
 

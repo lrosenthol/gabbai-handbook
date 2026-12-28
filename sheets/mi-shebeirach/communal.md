@@ -1,30 +1,20 @@
 <!--
 Editors: the Hebrew is included from content/communal/, which the handbook also
 prints with its sources.  Change it and the transliteration here together.
-The Prayer for the State of Israel follows a printed siddur supplied by the
-author: unlike the handbook's text it leaves out Deuteronomy 30:6 (וּמָל), and its last paragraph, written out here, opens וְהוֹפַע.
 -->
 
-# Mi Shebeirach: Special / מִי שֶׁבֵּרַךְ מְיֻחָד {#mi-shebeirach-special}
+# Communal Prayers / תְּפִלּוֹת הַצִּבּוּר {#communal-prayers}
 
-## Prayer for the State of Israel / תְּפִלָּה בְּעַד שְׁלוֹם מְדִינַת יִשְׂרָאֵל
+## Prayer for the State of Israel / תְּפִלָּה לִשְׁלוֹם הַמְּדִינָה
 
 The congregation stands.
 
-::: prayer
 ```{.include}
-../../content/communal/israel/opening.md
-../../content/communal/israel/unite.md
+../../content/communal/israel-prayer.md
 ```
 
-וְהוֹפַע בַּהֲדַר גְּאוֹן עֻזֶּךָ עַל כׇּל יוֹשְׁבֵי תֵּבֵל אַרְצֶךָ,
-וְיֹאמַר כֹּל אֲשֶׁר נְשָׁמָה בְּאַפּוֹ:
-ה׳ אֱלֹהֵי יִשְׂרָאֵל מֶלֶךְ, וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה.
-אָמֵן סֶלָה.
-:::
-
 ::::: transliteration-page
-# Mi Shebeirach: Special
+# Communal Prayers
 
 ## Prayer for the State of Israel
 
@@ -33,11 +23,11 @@ The congregation stands.
 ::: transliteration
 *Avinu she-ba-shamayim, tzur Yisrael ve-go'alo, barech et medinat Yisrael, reshit tzemichat ge'ulatenu. Hagen aleha be-evrat chasdecha, u-feros aleha sukkat shelomecha, u-shelach orcha va-amitcha le-rasheha, sareha ve-yo'atzeha, ve-takenem be-etzah tovah mi-lefanecha. Chazek et yedei meginei eretz kodshenu, ve-hanchilem Eloheinu yeshu'ah va-ateret nitzachon te'aterem, ve-natata shalom ba-aretz, ve-simchat olam le-yosheveha.*
 
-*Ve-et acheinu kol beit Yisrael, pekod na be-chol artzot pezureihem, ve-tolichem meherah komemiyut le-Tziyon irecha, ve-li-Yerushalayim mishkan shemecha, ka-katuv be-Torat Mosheh avdecha: im yihyeh nidachacha bi-ktzeh ha-shamayim, mi-sham yekabetzecha Adonai Elohecha u-mi-sham yikachecha. Ve-hevi'acha Adonai Elohecha el ha-aretz asher yareshu avotecha vi-rishtah, ve-hetivecha ve-hirbecha me-avotecha.*
+*Ve-et acheinu kol beit Yisrael, pekod na be-chol artzot pezureihem, ve-tolichem meherah komemiyut le-Tziyon irecha, ve-li-Yerushalayim mishkan shemecha, ka-katuv be-Torat Mosheh avdecha: im yihyeh nidachacha bi-ktzeh ha-shamayim, mi-sham yekabetzecha Adonai Elohecha u-mi-sham yikachecha. Ve-hevi'acha Adonai Elohecha el ha-aretz asher yareshu avotecha vi-rishtah, ve-hetivecha ve-hirbecha me-avotecha. U-mal Adonai Elohecha et levavecha ve-et levav zar'echa, le-ahavah et Adonai Elohecha be-chol levavecha u-ve-chol nafshecha, le-ma'an chayecha.*
 
 *Ve-yached levavenu le-ahavah u-le-yir'ah et shemecha, ve-li-shmor et kol divrei Toratecha, u-shelach lanu meherah ben David meshi'ach tzidkecha, lifdot mechakei ketz yeshu'atecha.*
 
-*Ve-hofa ba-hadar ge'on uzecha al kol yoshvei tevel artzecha, ve-yomar kol asher neshamah be-apo: Adonai Elohei Yisrael melech, u-malchuto ba-kol mashalah. Amen selah.*
+*Hofa ba-hadar ge'on uzecha al kol yoshvei tevel artzecha, ve-yomar kol asher neshamah be-apo: Adonai Elohei Yisrael melech, u-malchuto ba-kol mashalah. Amen selah.*
 :::
 :::::
 

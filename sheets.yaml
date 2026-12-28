@@ -82,7 +82,7 @@ content:
   - file: mi-shebeirach/sick.md
   - file: mi-shebeirach/family.md
   - file: mi-shebeirach/community.md
-  - file: mi-shebeirach/special.md
+  - file: mi-shebeirach/communal.md
   - folder: kaddishim/
     title: "Kaddish / קַדִּישׁ"
     id: kaddish

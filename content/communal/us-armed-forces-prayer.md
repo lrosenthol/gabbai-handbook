@@ -1,6 +1,6 @@
 <!--
 Editors: included by us-armed-forces.md (which has the source) and by the bimah sheet
-sheets/mi-shebeirach/special.md, which has the transliteration.  Change both together.
+sheets/mi-shebeirach/communal.md, which has the transliteration.  Change both together.
 -->
 
 ::: prayer

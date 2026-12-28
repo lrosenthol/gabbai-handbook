@@ -1,4 +1,4 @@
-<!-- Editors: credits for the freely licensed texts in sheets/mi-shebeirach/special.md.  The sources are recorded in content/communal/government/us.md and content/communal/captives.md; keep them in step. -->
+<!-- Editors: credits for the freely licensed texts in sheets/mi-shebeirach/communal.md.  The sources are recorded in content/communal/government/us.md and content/communal/captives.md; keep them in step. -->
 
 [^sp1]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981).
 

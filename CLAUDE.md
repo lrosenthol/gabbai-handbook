@@ -50,9 +50,7 @@ publications print is one file in `content/`, which the handbook chapter (with
 its sources) and the sheet both include; it takes no notes, since the two number
 their notes separately.  The files are `content/half-kaddish-prayer.md`,
 `content/torah-blessings/`, `content/el-malei-rachamim/`, `content/hashkavah/`,
-`content/mishebairachs/` and the `*-prayer.md` files in `content/communal/` (for the
-Prayer for the State of Israel, the parts in `content/communal/israel/`; the sheet
-follows another siddur in two places, noted in `sheets/mi-shebeirach/special.md`).
+`content/mishebairachs/` and the `*-prayer.md` files in `content/communal/`.
 Where a chapter's file also holds an introduction or a note that the sheet
 leaves out, the prayer is in its own file beside it (`soldier.md`,
 `soldier-prayer.md`).  `content/mishebairachs/shared/` has the parts of the
