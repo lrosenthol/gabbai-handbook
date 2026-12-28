@@ -54,10 +54,10 @@
 
     *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim, all of whom wish to say Kaddish, may do so even if fewer than ten; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.
 
-[^kd20]: *Shulchan Aruch*, *Orach Chayyim* 423:1; *Mishnah Berurah* 423:1 and 683:1.
+[^kd20]: *Shulchan Aruch*, *Orach Chayyim* 423:1; *Mishnah Berurah* 423:1 and 683:1; *Piskei HaSiddur*, Rosh Chodesh.
 
-    *Shulchan Aruch*, *Orach Chayyim* 423:1 (on Rosh Chodesh, *Kaddish Titkabel* is said before the Torah is taken out); *Mishnah Berurah* 423:1 (the rule: on every day that has Musaf, *Kaddish Titkabel* is said after *Hallel*, because that ends the morning prayer); *Mishnah Berurah* 683:1 (on Chanukah, half-Kaddish after *Hallel*).
+    *Shulchan Aruch*, *Orach Chayyim* 423:1 (on Rosh Chodesh, *Kaddish Titkabel* is said before the Torah is taken out); *Mishnah Berurah* 423:1 (the rule: on every day that has Musaf, *Kaddish Titkabel* is said after *Hallel*, because that ends the morning prayer); *Mishnah Berurah* 683:1 (on Chanukah, half-Kaddish after *Hallel*); *Piskei HaSiddur* (the laws printed with the Alter Rebbe's siddur), Rosh Chodesh (after *Hallel*, the Full Kaddish on Rosh Chodesh, Yom Tov and Chol HaMoed, and a half-Kaddish on Chanukah).
 
 [^kd21]: *Piskei HaSiddur*, Rosh Chodesh; *The Metsudah Siddur* (Nusach Sefard), weekday Shacharit; Rema, *Orach Chayyim* 131:1; *Mishnah Berurah* 683:1.
 
-    *Piskei HaSiddur* (the laws printed with the Alter Rebbe's siddur), Rosh Chodesh (after *Uva Letziyon* a half-Kaddish, then Musaf); *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit, rubric after *Uva Letziyon* (on every day with Musaf, including Chol HaMoed, only a half-Kaddish is said there, then Musaf); Rema, *Orach Chayyim* 131:1 (after *Tachanun*); *Mishnah Berurah* 683:1 (on Chanukah, after *Hallel*).
+    *Piskei HaSiddur* (the laws printed with the Alter Rebbe's siddur), Rosh Chodesh (on Rosh Chodesh and Chol HaMoed, after *Uva Letziyon* a half-Kaddish, then Musaf); *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit, rubric after *Uva Letziyon* (on every day with Musaf only a half-Kaddish is said there, then Musaf); Rema, *Orach Chayyim* 131:1 (after *Tachanun*); *Mishnah Berurah* 683:1 (on Chanukah, after *Hallel*).
