@@ -433,6 +433,10 @@
 
     Rema, *Orach Chayyim* 284:7 (blessing those who serve the community after the reading, "each place according to its custom"); Rema, *Orach Chayyim* 288:10 (a person who is dangerously ill may be blessed on Shabbat); *Mishnah Berurah* 288:28 (for one not in danger, the *Mi Shebeirach* adds *Shabbat hi mi-liz'ok*).
 
+[^tr57a]: *Aruch HaShulchan*, *Yoreh De'ah* 335:12; *Sha'arei Ephraim* 10:44.
+
+    *Aruch HaShulchan*, *Yoreh De'ah* 335:12 (the custom is to bless the sick in the synagogue at the time of the Torah reading, "for then mercy is aroused"; he does not say at which readings); *Sha'arei Ephraim* 10:44 (on Shabbat, a person who is dangerously ill is blessed at the bimah before the scroll is returned and Musaf begins, that is, in the morning; but see *Mishnah Berurah* 284:15, which objects to a *Mi Shebeirach* for the sick between *Ashrei* and the Kaddish).  Neither mentions Mincha: leaving the prayer out there is common practice, not a rule found in these sources.
+
 [^tr58]: *Mishnah Berurah* 139:21.
 
     *Mishnah Berurah* 139:21 (the scroll is covered while a long *Mi Shebeirach* is said).
