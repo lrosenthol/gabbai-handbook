@@ -13,9 +13,9 @@
 
 עַל יִשְׂרָאֵל וְעַל רַבָּנָן, וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן, וְעַל כָּל מָאן דְּעָסְקִין בְּאוֹרַיְתָא, דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר, יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא, חִנָּא וְחִסְדָּא וְרַחֲמִין, וְחַיִּין אֲרִיכִין, וּמְזוֹנָא רְוִיחֵי, וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא (וְאַרְעָא), וְאִמְרוּ אָמֵן.
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 
 :::: transliteration-page
@@ -34,9 +34,9 @@ Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.
 
 *Al Yisrael ve-al rabanan, ve-al talmideihon ve-al kol talmidei talmideihon, ve-al kol man de-askin be-oraita, di ve-atra hadein ve-di ve-chol atar va-atar, yehei lehon u-lechon shelama raba, china ve-chisda ve-rachamin, ve-chayin arichin, u-mezona revichei, u-furkana min kodam avuhon de-vi-shmaya (ve-ar'a), ve-imru Amen.*
 
-*Yehei shelama raba min shemaya, ve-chayim aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.*
 
-*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} [(Chabad: *oseh ha-shalom*)]{.nusach-chabad} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
 :::
 ::::
 
@@ -48,7 +48,7 @@ Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.
 Said after learning a passage of the Oral Law that includes some *aggadah* (אַגָּדָה, non-legal teaching): after *Korbanot* (קָרְבָּנוֹת) in the morning service, after *Bameh Madlikin* (בַּמֶּה מַדְלִיקִין) on Friday night, and after a *shiur* (שִׁעוּר) or the learning at a *siyum* (סִיּוּם) or shiva house.[^kd13]  Commonly said by mourners.  It adds a prayer for the welfare of the rabbis, their students, and all who study Torah.  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
 ::: note-chabad
-**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
 :::
 
 ::: pagebreak

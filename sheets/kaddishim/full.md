@@ -13,9 +13,9 @@
 
 תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא, וְאִמְרוּ אָמֵן.
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
 :::
 
 :::: transliteration-page
@@ -34,9 +34,9 @@ Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.
 
 *Titkabel tzlotehon u-va'utehon de-chol beit Yisrael kodam avuhon di vi-shmaya, ve-imru Amen.*
 
-*Yehei shelama raba min shemaya, ve-chayim aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.*
 
-*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} [(Chabad: *oseh ha-shalom*)]{.nusach-chabad} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
 :::
 ::::
 
@@ -58,7 +58,7 @@ At Shacharit a half-Kaddish, not the Full Kaddish, is said after *Tachanun*; aft
 The Full Kaddish adds *titkabel* (תִּתְקַבֵּל), the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabel*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah (רֹאשׁ הַשָּׁנָה) through Yom Kippur (יוֹם כִּפּוּר), say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
 ::: note-chabad
-**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ; at the close, עֹשֶׂה הַשָּׁלוֹם replaces עוֹשֶׂה שָׁלוֹם all year round, the Ten Days of Repentance included.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
 :::
 
 ::: pagebreak
