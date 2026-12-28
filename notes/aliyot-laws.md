@@ -126,7 +126,7 @@
 
 [^al25]: Rema, *Yoreh De'ah* 376:4; *Kitzur Shulchan Aruch* 26:1; *Kaf HaChaim*, *Orach Chayyim* 284:6; *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79); *Igrot Kodesh* vol. 3, p. 7, as cited in *Shulchan Menachem* vol. 5, p. 308.
 
-    Rema, *Yoreh De'ah* 376:4 (the custom of saying Kaddish for a parent and of taking the haftarah, *lehaftir ba-navi*); *Kitzur Shulchan Aruch* 26:1; *Kaf HaChaim*, *Orach Chayyim* 284:6 (citing Responsa of the *Rivash* 115 for taking the haftarah throughout the twelve months).  In Chabad custom the practice runs for eleven months, matching the period of Kaddish and counted from the day of death: *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79); *Igrot Kodesh* vol. 3, p. 7, as cited in *Shulchan Menachem* vol. 5, p. 308 (reported by R. Yaakov Goldstein).
+    Rema, *Yoreh De'ah* 376:4 (the custom of saying Kaddish for a parent and of taking the haftarah, *lehaftir ba-navi*; and that Kaddish and leading the prayers are customarily kept up for only eleven months); *Kitzur Shulchan Aruch* 26:1; *Kaf HaChaim*, *Orach Chayyim* 284:6 (citing Responsa of the *Rivash* 115 for taking the haftarah throughout the twelve months).  In Chabad custom the practice runs for eleven months, matching the period of Kaddish and counted from the day of death: *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79); *Igrot Kodesh* vol. 3, p. 7, as cited in *Shulchan Menachem* vol. 5, p. 308 (reported by R. Yaakov Goldstein).
 
 [^al25a]: *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11 and 26:1; *Kaf HaChaim*, *Orach Chayyim* 284:6.
 
@@ -134,7 +134,7 @@
 
 [^al25b]: *Magen Avraham* 282:18; *Biur Halacha* 136:1; *Ketzot HaShulchan* 88, note 4, and *Piskei Teshuvot* 284:1, as cited by R. Yaakov Goldstein.
 
-    *Magen Avraham* 282:18 and *Biur Halacha* 136:1 omit a mourner from the list of *chiyuvim*.  That the gabbai is not obligated to give maftir to a mourner and may sell it: *Ketzot HaShulchan* 88, note 4, and *Piskei Teshuvot* 284:1, as cited by R. Yaakov Goldstein (shulchanaruchharav.com).
+    *Magen Avraham* 282:18 and *Biur Halacha* 136:1 omit a mourner from the list of *chiyuvim*.  That the gabbai is not obligated to give maftir to a mourner and may sell it: *Ketzot HaShulchan* 88, note 4, and *Piskei Teshuvot* 284:1, as cited by R. Yaakov Goldstein.
 
 [^al25c]: Rema, *Yoreh De'ah* 376:4; *Az Nidbaru* 2:72 and *Piskei Teshuvot* 284, note 8, as cited by R. Yaakov Goldstein; but see *Ma'aseh Eliyahu* 294, as cited in *Pnei Baruch* 35, note 32.
 
@@ -258,9 +258,9 @@
 
 [^al57]: *Sha'arei Ephraim* 2:3; *Biur Halacha* 136:1; *Magen Avraham* 282:18; *Nitei Gavriel*, *Nisuin* vol. 1, 2:3.
 
-[^al57a]: *Levush*, *Orach Chayyim* 282; *Magen Avraham* 282:18; *Nitei Gavriel*, *Nisuin* vol. 1, 3:1.
+[^al57a]: *Nitei Gavriel*, *Nisuin* vol. 1, 3:1; *Kaf HaChaim*, *Orach Chayyim* 139:33.
 
-    *Levush*, *Orach Chayyim* 282, and *Magen Avraham* 282:18, as cited in *Nitei Gavriel*, *Nisuin* vol. 1, 3:1 (after the groom's closing blessing the congregation sings *Echad yachid u-meyuchad*).  On covering the scroll during singing for a groom, see *Kaf HaChaim*, *Orach Chayyim* 139:33, cited under [During a Pause in the Reading](#pause-in-reading).
+    *Nitei Gavriel*, *Nisuin* vol. 1, 3:1 (after the groom's closing blessing the congregation sings *Echad yachid u-meyuchad*).  On covering the scroll during singing for a groom, see *Kaf HaChaim*, *Orach Chayyim* 139:33, cited under [During a Pause in the Reading](#pause-in-reading).
 
 [^al57b]: Talmud Bavli, *Berachot* 50b; *Shulchan Aruch*, *Orach Chayyim* 171:1; *Mishnah Berurah* 171:10–11; *Nitei Gavriel*, *Nisuin* vol. 1, 3:2.
 
@@ -272,7 +272,9 @@
 
 [^al57d]: *Nitei Gavriel*, *Nisuin* vol. 1, 3:2, note 3.
 
-    *Nitei Gavriel*, *Nisuin* vol. 1, 3:2, note 3 ("and the Chabad custom is that men throw [sweets] at him").  *Sefer HaMinhagim* itself does not mention throwing sweets or a farbrengen; the custom of holding a Chassidic farbrengen at which the groom recites words of Chassidus is recorded on Chabadpedia ("Ufruf (Shabbos Chosson)") and in *Nitei Gavriel*, *Nisuin* vol. 1, p. 10 (as cited by Chabadpedia).
+    *Nitei Gavriel*, *Nisuin* vol. 1, 3:2, note 3 ("and the Chabad custom is that men throw [sweets] at him").  *Sefer HaMinhagim* itself does not mention throwing sweets or a farbrengen; for the custom of holding a Chassidic farbrengen at which the groom recites words of Chassidus, see *Nitei Gavriel*, *Nisuin* vol. 1, p. 10 (cited at second hand).
+
+<!-- Editors: the farbrengen custom comes from Chabadpedia, "Ufruf (Shabbos Chosson)", which cites Nitei Gavriel, Nisuin vol. 1, p. 10; that page has not been read in the original. -->
 
 [^al57e]: *Yalkut Yosef*, *Sova Semachot* vol. 1, *Chuppah VeKiddushin* 20:1 (p. 346).
 
@@ -283,6 +285,14 @@
     *Yalkut Yosef*, *Sova Semachot* vol. 1, *Chuppah VeKiddushin* 4:2 (p. 109: calling the groom on Mondays and Thursdays during the seven days of feasting) and 20:6 (p. 348: women throwing candies from the women's gallery, which must be tightly wrapped in paper so as not to disgrace food, following *Shulchan Aruch*, *Orach Chayyim* 171:1).
 
 <!-- Editors: Yalkut Yosef, Chuppah VeKiddushin ch. 4 and ch. 20 were read on yalkut.info; Sefer HaMinhagim p. 75 and Nitei Gavriel, Nisuin vol. 1, pp. 43–46 (2:3–3:2) were read in scans on hebrewbooks.org. -->
+
+<!-- Editors: Nitei Gavriel cites the Levush, Orach Chayyim 282, and Magen Avraham 282:18 for the singing.  Magen Avraham 282:18 (read on Sefaria) mentions singing for a groom, but not Echad yachid u-meyuchad or when it is sung; the Levush has not been seen. -->
+
+[^al57g]: *Magen Avraham* 282:18; *Biur Halacha* 136:1.
+
+    *Magen Avraham* 282:18 (a widower, for whom the congregation does not sing, has no claim on the Shabbat before his wedding); *Biur Halacha* 136:1 (the same, even if the bride has never been married; and, from the *Sha'arei Ephraim*, that where there are no claims he is called before others).
+
+<!-- Editors: these sources speak of a widower and of singing.  No source was found on throwing sweets for a widower, or on a divorced groom, so the text says nothing on either. -->
 
 [^al58]: *Sha'arei Ephraim* 2:10; *Mishnah Berurah* 282:12.
 

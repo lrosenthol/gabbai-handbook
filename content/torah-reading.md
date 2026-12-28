@@ -375,16 +375,9 @@ The reader says half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ) onc
 - **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^trhk5]
 - **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]
 
-A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]
-
-::: note-chabad
-A mourner (*avel*, אָבֵל) during the eleven months for a parent — or a person whose yahrzeit falls on the day of the Torah reading — endeavours to recite the half-Kaddish after the Torah reading, even on Shabbat and Yom Tov and even if he did not receive an aliyah or serve as ba'al korei.[^tr24b]  In Chabad custom, a mourner recites this half-Kaddish even during *shiva* (שִׁבְעָה), although he may not receive an aliyah or read from the Torah during those seven days; authorities disagree on this point, and other communities do not have a mourner say it during shiva.[^tr24d]  If no mourner or person observing a yahrzeit is present, or if a dispute arises or the congregation follows another custom, the ba'al korei recites it.  A minor below bar mitzvah does not recite this half-Kaddish.  When several are present, precedence follows the usual Kaddish order: a yahrzeit, then a mourner within *shloshim* (שְׁלֹשִׁים, the first thirty days), then a mourner within the year of mourning.[^tr24c]
-:::
+A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]  For who says it when mourners are present, including the Chabad custom and a mourner in shiva, see [Mourners](#mourners) in Annex B.
 
 **Which scroll the maftir reads from.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, see [When More Than One Torah Is Read](#multiple-scrolls).
-
-::: pagebreak
-:::
 
 ### Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
 

@@ -172,7 +172,7 @@
 
 [^ssa51b]: *Igrot Kodesh* vol. 3, p. 7, and *Igrot Kodesh* (Rebbe Rayatz) vol. 12, p. 394, as printed in *Shulchan Menachem* vol. 5, p. 308; *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
 
-    *Igrot Kodesh* vol. 3, p. 7, and *Igrot Kodesh* (Rebbe Rayatz) vol. 12, p. 394 (recording the custom of the Rebbe Rashab), as printed in *Shulchan Menachem* vol. 5, p. 308 (reported by R. Yaakov Goldstein, shulchanaruchharav.com).  That the eleven-month period of Kaddish is counted from the day of death: *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
+    *Igrot Kodesh* vol. 3, p. 7, and *Igrot Kodesh* (Rebbe Rayatz) vol. 12, p. 394 (recording the custom of the Rebbe Rashab), as printed in *Shulchan Menachem* vol. 5, p. 308 (reported by R. Yaakov Goldstein).  That the eleven-month period of Kaddish is counted from the day of death: *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
 
 [^ssa51c]: *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 178); *Igrot Kodesh* vol. 17, p. 271.
 
@@ -187,6 +187,21 @@
 [^ssa52]: *Taz*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 384:8; *Sha'arei Ephraim* 8:110.
 
     *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.
+
+[^ssa52a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (Hebrew edition p. 15; English edition p. 32); *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 179); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition p. 79).
+
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (Hebrew edition p. 15; English edition p. 32: a mourner, and likewise one whose yahrzeit falls on the day of the reading, endeavours to say the half-Kaddish after the Torah reading); *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 179: account from the Rebbe's diary of the Rebbe Rashab rising from his seat on a Monday or Thursday to go to the bimah to say the half-Kaddish after the Torah reading); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition p. 79: on a yahrzeit falling on a Torah-reading day).
+
+[^ssa52b]: Rema, *Yoreh De'ah* 376:4; *Shevet HaLevi* 8:163 and *Nitei Gavriel*, *Avelut* vol. 2, 45:3, note 7, as cited by R. Yaakov Goldstein.
+
+    For Kaddish precedence among mourners and yahrzeits: Rema, *Yoreh De'ah* 376:4 (mourners in shiva come first, and one observing a yahrzeit then has no Kaddish; within shloshim he has one Kaddish; after that, all the Kaddishim of the day are his).  That the ba'al korei recites the half-Kaddish when no mourner is present, in a dispute, or in a synagogue with a different custom (*Shevet HaLevi* 8:163), and that a minor below bar mitzvah does not recite this half-Kaddish (*Nitei Gavriel*, *Avelut* vol. 2, 45:3, note 7), as cited by R. Yaakov Goldstein.
+
+[^ssa52c]: *Nitei Gavriel*, *Avelut* vol. 1, 98:1, and *Meshiv Halacha* 2:220, as cited by R. Yaakov Goldstein; but see *Mili DeAvot* 1:2 and *Agudat Ezov* 7.
+
+    *Nitei Gavriel*, *Avelut* vol. 1, 98:1, and *Meshiv Halacha* 2:220, as cited by R. Yaakov Goldstein (permitting a mourner during shiva to recite the half-Kaddish after the Torah reading, since he is obligated to hear the reading and is barred only from an aliyah; Chabad custom follows this view).  Against this: *Mili DeAvot* 1:2 and *Agudat Ezov* 7 (cited via R. Goldstein: he does not recite it during shiva because he cannot receive an aliyah or read from the Torah).
+
+<!-- Editors: Sefer HaMinhagim Hebrew ed. pp. 15, 77 and 79 and Rema YD 376:4 were verified directly; Shevet HaLevi 8:163, Nitei Gavriel Avelut vol. 1 98:1 and vol. 2 45:3 n. 7, Meshiv Halacha 2:220, Mili DeAvot 1:2 and Agudat Ezov 7 are cited via R. Yaakov Goldstein (shulchanaruchharav.com) and have not been seen directly.
+     Precedence: R. Goldstein lists only yahrzeit, shloshim and the year for this Kaddish.  A mourner in shiva is placed first here from the Rema's general order for Kaddish; a rabbi should confirm that it applies to the half-Kaddish after the reading, and that a yahrzeit comes before a mourner within shloshim when there is only this one Kaddish to say. -->
 
 [^ssd1]: *Shulchan Aruch*, *Orach Chayyim* 143:3; Rema, *Orach Chayyim* 143:4; *Mishnah Berurah* 143:11 and 143:29.
 
