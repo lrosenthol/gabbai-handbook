@@ -33,6 +33,6 @@ Let all the inhabitants of the world know that Dominion is Yours, and Your Name 
 May this be Your will, and let us say, Amen.
 
 <!-- Editors: source of both texts: the two images on the Orthodox Union page "Prayer for the Safety of American Soldiers" (https://www.ou.org/life/inspiration/prayer-for-the-safety-of-american-soldiers/), https://www.ou.org/assets/prayerhebusa.gif and https://www.ou.org/assets/prayerengusa.gif, accessed 27 December 2026.
-Licence: the OU page reads "All Rights Reserved"; permission from the OU/RCA has not yet been obtained.
+Licence: the OU page reads "All Rights Reserved"; permission from the OU/RCA has not been obtained. The author decided on 27 December 2026 to print the prayer without it.
 Hebrew changed from the image: typos corrected (אַרְצוֹת, תְּגַדֵּעַ, הַנְחִילֵנוּ); מִשְׂגָּב given a qamats; qamats qatan marked in קׇדְשְׁךָ, יִשְׁמׇרְךָ and יִשְׁמׇר; the divine name written with a geresh; a maqaf in אַמִּיצֵי־כֹּחַ; quotation marks omitted; line breaks added.
 English adapted: "Your creation" capitalised, "fulfilment" in British spelling, and the two verse references added. -->
