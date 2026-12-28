@@ -54,7 +54,7 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 :::
 
 ::: note
-In general, not said on a weekday without *Tachanun*, on a Shabbat that would have none if it were a weekday (Tisha B'Av apart), or on *Shabbat Mevarchim*; *Yizkor* is an exception.  Many congregations also say it at Shabbat Mincha, within the same limits.  Customs differ; ask the rabbi.
+In general, not said on a weekday without *Tachanun*, on a Shabbat that would have none if it were a weekday (Tisha B'Av apart), or on *Shabbat Mevarchim*.  Many congregations also say it at Shabbat Mincha, within the same limits.  *Yizkor* is an exception to these limits.  Customs differ; ask the rabbi.
 :::
 
 ::: note-chabad
@@ -64,6 +64,8 @@ Not said on Shabbat or Yom Tov.
 
 <!-- Psalm 23 is left out for now: no source was found for saying it instead of
 El Malei Rachamim (issue 258). Kept here for the egalitarian version (issue 268).
+It has no transliteration: before restoring it, add a transliteration-page to
+face it, and check that the spread fits.
 
 ## Psalm 23 / מִזְמוֹר כ״ג
 
@@ -112,7 +114,7 @@ The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
 ```
 
 ::: translation
-May He who has compassion on all His creatures pity, spare and have compassion on the soul (*nefesh, ruach and neshamah*) of [name] son of [father's or mother's name].  May the spirit of the Lord give him rest in the Garden of Eden.
+May He who has compassion on all His creatures pity, spare and have compassion on the soul (*nefesh, ruach and neshamah*) of [name] son of [father's or mother's name].  May the spirit of the Lord give him rest in the Garden of Eden.[^mn1]
 :::
 
 ### Longer Form: Opening Verses / נֹסַח אָרֹךְ: פְּסוּקֵי פְתִיחָה

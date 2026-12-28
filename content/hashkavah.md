@@ -1,6 +1,6 @@
 # Hashkavah / הַשְׁכָּבָה {#hashkavah}
 
-Sephardic and Edot HaMizrach communities do not usually say *El Malei Rachamim*.  They say the **Hashkavah** ("laying to rest") instead, which is the Sephardic counterpart of [El Malei Rachamim](#el-malei-rachamim).  It has separate texts for a man and for a woman, and each has a short form and a longer form.  The texts below follow *Nusach Edot HaMizrach* (נוּסַח עֵדוֹת הַמִּזְרָח) as printed in *Siddur Edot HaMizrach*.[^hk1]  Spanish and Portuguese, Moroccan, Syrian and other congregations have their own wording, which differs in small details; where the congregation has its own siddur, read from it.
+Sephardic and Edot HaMizrach communities do not usually say *El Malei Rachamim*.  They say the **Hashkavah** ("laying to rest") instead, which is the Sephardic counterpart of [El Malei Rachamim](#el-malei-rachamim).  It has separate texts for a man and for a woman, and each has a short form and a longer form.  The texts below follow *Nusach Edot HaMizrach* (נוּסַח עֵדוֹת הַמִּזְרָח) as printed in *Siddur Edot HaMizrach*.[^hk1]  Spanish and Portuguese, Moroccan, Syrian and other congregations have their own wording, which differs in small details; where the congregation has its own siddur, read from it.  English translations are in the companion *Ya'amod: Bimah Sheets*.
 
 ## When the Gabbai Arranges It
 

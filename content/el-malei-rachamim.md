@@ -1,6 +1,6 @@
 # El Malei Rachamim / אֵל מָלֵא רַחֲמִים {#el-malei-rachamim}
 
-This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.
+This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.  An English translation is in the companion *Ya'amod: Bimah Sheets*.
 
 ::: note-sephardic
 The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
@@ -39,9 +39,9 @@ Tisha B'Av that falls on Shabbat is an exception to the first of these: the dead
 
 Even on an ordinary Shabbat, the custom recorded in *Sha'arei Ephraim* is to say *El Malei Rachamim* only for someone who died within the past year.[^em10]
 
-Many congregations also have the custom of saying *El Malei Rachamim* at Shabbat Mincha, after the afternoon Torah reading, within the same limits; ask the rabbi what the congregation does.[^em1]
-
 The Shabbat before Rosh Hashanah is not one of these, since the month of Tishrei is not blessed, and the dead are recalled on it.[^em8]  The *Aruch HaShulchan* adds that even on a Shabbat when the dead are not usually recalled, it may be done if there is a need.[^em6]  Ask the rabbi before relying on this.
+
+Many congregations also have the custom of saying *El Malei Rachamim* at Shabbat Mincha, after the afternoon Torah reading, within the same limits; ask the rabbi what the congregation does.
 
 ### Yizkor
 
