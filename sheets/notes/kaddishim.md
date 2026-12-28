@@ -26,9 +26,9 @@
 
     *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).
 
-[^kd6]: Rema, *Orach Chayyim* 54:3 and 131:1; *Shulchan Aruch*, *Orach Chayyim* 236:2; *Mishnah Berurah* 292:4.
+[^kd6]: Rema, *Orach Chayyim* 54:3 and 131:1; *Shulchan Aruch*, *Orach Chayyim* 236:2; *Mishnah Berurah* 292:4; *Aruch HaShulchan*, *Orach Chayyim* 286:1; *Sha'arei Ephraim* 10:44.
 
-    *Shulchan Aruch*, *Orach Chayyim* 54:3, Rema (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  For the half-Kaddish after *Tachanun*, see Rema, *Orach Chayyim* 131:1.
+    *Shulchan Aruch*, *Orach Chayyim* 54:3, Rema (Kaddish before *Barchu*; Kaddish is always preceded by verses or study); *OC* 236:2 (Kaddish before the evening *Amidah*); *Mishnah Berurah* 292:4 (Kaddish before the *Amidah*).  Before Musaf: *Aruch HaShulchan*, *Orach Chayyim* 286:1 (this Kaddish refers back to *Ashrei* and the other passages said before it, since Kaddish is not said without words before it); *Sha'arei Ephraim* 10:44 (on Shabbat, once the scroll is back in the ark, the *shaliach tzibbur* says half-Kaddish at the *amud*, and Musaf follows).  For the half-Kaddish after *Tachanun*, see Rema, *Orach Chayyim* 131:1.
 
 [^kd7]: *Shulchan Aruch*, *Orach Chayyim* 282:4 and Rema; *Mishnah Berurah* 282:19, 282:20, 282:26.
 
