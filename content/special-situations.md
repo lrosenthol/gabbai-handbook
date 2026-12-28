@@ -120,7 +120,7 @@ After shiva, during the first eleven months of mourning for a parent (counted fr
 In Chabad custom a mourner also endeavours to recite the half-Kaddish after the Torah reading; see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls).
 :::
 
-**Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^ssa52]
+**Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^ssa52]  On whether a mourner during shiva may recite the half-Kaddish after the Torah reading (permitted in Chabad custom, though disputed), see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls).
 
 ## A Defect Found in the Scroll {#scroll-defect}
 

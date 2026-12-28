@@ -224,7 +224,11 @@
 
     For Kaddish precedence among mourners and yahrzeits: Rema, *Yoreh De'ah* 376:4.  That the ba'al korei recites the half-Kaddish when no mourner is present, in a dispute, or in a synagogue with a different custom (*Shevet HaLevi* 8:163), and that a minor below bar mitzvah does not recite this half-Kaddish (*Nitei Gavriel*, *Avelut* vol. 2, 45:3, note 7), as cited by R. Yaakov Goldstein (shulchanaruchharav.com).
 
-<!-- Editors: Sefer HaMinhagim Hebrew ed. pp. 15, 77 and 79 and Rema YD 376:4 were verified directly; Shevet HaLevi 8:163 and Nitei Gavriel, Avelut vol. 2, 45:3 n. 7 are cited via R. Yaakov Goldstein and have not been seen directly. -->
+[^tr24d]: *Nitei Gavriel*, *Avelut* vol. 1, 98:1, and *Meshiv Halacha* 2:220, as cited by R. Yaakov Goldstein; but see *Mili DeAvot* 1:2 and *Agudat Ezov* 7.
+
+    *Nitei Gavriel*, *Avelut* vol. 1, 98:1, and *Meshiv Halacha* 2:220, as cited by R. Yaakov Goldstein (shulchanaruchharav.com: permitting a mourner during shiva to recite the half-Kaddish after the Torah reading, since he is obligated to hear the reading and is barred only from an aliyah; Chabad custom follows this view).  Against this: *Mili DeAvot* 1:2 and *Agudat Ezov* 7 (cited via R. Goldstein: he does not recite it during shiva because he cannot receive an aliyah or read from the Torah).
+
+<!-- Editors: Sefer HaMinhagim Hebrew ed. pp. 15, 77 and 79 and Rema YD 376:4 were verified directly; Shevet HaLevi 8:163, Nitei Gavriel Avelut vol. 1 98:1 and vol. 2 45:3 n. 7, Meshiv Halacha 2:220, Mili DeAvot 1:2 and Agudat Ezov 7 are cited via R. Yaakov Goldstein and have not been seen directly. -->
 
 [^tr25]: *Shulchan Aruch*, *Orach Chayyim* 425:1; 488:3; 684:2–3; 685:1–4.
 
