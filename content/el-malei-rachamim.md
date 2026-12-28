@@ -59,6 +59,8 @@ When a yahrzeit falls on or near one of these days, tell the family early and of
 - **Before Sivan.**  From Rosh Chodesh Sivan until after Shavuot, or until 13 Sivan where that is the custom, there is no weekday reading for this, and the Shabbat before Rosh Chodesh is *Shabbat Mevarchim*.  The last opportunity is usually a Monday or Thursday reading at the end of Iyar.  Yizkor is still said on Shavuot.
 - **Before Yom Kippur.**  From Erev Yom Kippur there is no suitable weekday or Shabbat reading until after Sukkot, or until Cheshvan where that is the custom.  Yizkor is still said on Yom Kippur and Shemini Atzeret.
 
+When a yahrzeit falls on a day with no Torah reading, the aliyah and *El Malei Rachamim* are moved to the preceding day on which the Torah is read.[^em12]  If *El Malei Rachamim* is not said on that day either, offer a still earlier reading.
+
 The family can still observe the yahrzeit on its own day with Kaddish.  For the aliyah, see [Precedence Among Yisraelim](#precedence) in Annex A.
 
 ## Male / לְזָכָר
