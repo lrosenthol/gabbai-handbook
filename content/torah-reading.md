@@ -397,7 +397,7 @@ half-kaddish-prayer.md
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording; they are added after וְיַמְלִיךְ מַלְכוּתֵהּ in the opening paragraph.[^trhk8]
 :::
 
-<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0; Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note trhk9). -->
+<!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note trhk9). -->
 
 ::: note-sephardic
 **Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
@@ -406,7 +406,7 @@ In *Nusach Sefard* the opening paragraph adds the words also said by Chabad: ו�
 
 In *Edot HaMizrach* the opening paragraph reads:[^trhk10]
 
-בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
+בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ, וְיַצְמַח פֻּרְקָנֵהּ, וִיקָרֵב מְשִׁיחֵהּ. (קָהָל: אָמֵן)
 
 This siddur marks an אָמֵן from the congregation after וִיקָרֵב מְשִׁיחֵהּ and after שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא, where other siddurim have the response בְּרִיךְ הוּא.  Some Sephardic communities answer בְּרִיךְ הוּא, so read the responses from the congregation's siddur.  Spelling and vocalization differ slightly elsewhere.
 :::
