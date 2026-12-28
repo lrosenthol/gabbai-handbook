@@ -71,6 +71,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
 
+*Gesher HaChaim*.  Rabbi Yechiel Michel Tucazinsky; Jerusalem, 20th century.  A work on the laws and customs of death, burial and mourning.  It is cited on moving the aliyah and *El Malei Rachamim* earlier when a yahrzeit falls on a day with no Torah reading.
+
 *Halachically Speaking*.  Rabbi Moishe Dovid Lebovits; 21st century.  A periodical whose issues each survey the halacha and custom on one subject, with sources.  It is cited on touching the scroll at an aliyah (vol. 16 no. 4, "Kissing Mitzvah Objects").
 
 *Halichot Shlomo*.  The rulings of Rabbi Shlomo Zalman Auerbach of Jerusalem (20th century), compiled by others.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
@@ -79,7 +81,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
 
-*Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
+*Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers and, through *Igrot Moshe*, on a Kohen who stays in the synagogue when another is called in his place.
 
 "Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, and on a Kohen who gives up his aliyah.
 
@@ -137,7 +139,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read; the Rashbatz and some later authorities dispute it.
 
-*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat, through R. Hershel Schachter, on a Kohen who gives up his aliyah on a weekday and, through *Peninei Halakhah*, on the name of an adopted convert.
+*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat, on a Kohen who gives up his aliyah on a weekday, on when *El Malei Rachamim* is said and, through *Peninei Halakhah*, on the name of an adopted convert.
 
 *Lev Aryeh*.  Rabbi Aryeh Leib Grossnass, of the London Beth Din; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
 
@@ -150,6 +152,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
 
 Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
+
+Responsa of the Maharik.  Rabbi Yosef Colon; Italy, 15th century.  Responsa of a leading Ashkenazic authority in northern Italy.  They are cited, through *Igrot Moshe*, on a Kohen leaving the synagogue when another is called in his place and on the custom of Shabbat Bereishit.
 
 Responsa of the Maharshal.  Rabbi Shlomo Luria; 16th century.  Responsa of one of the leading early Ashkenazic authorities in Poland.  It is cited, through the *Taz* and the *Aruch HaShulchan*, against calling a mourner to the Torah.
 
