@@ -20,8 +20,6 @@
 
     *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim.
 
-<!-- Editors: kd14 does not cite Shulchan Aruch HaRav 132:1: Sefaria has no text for siman 132, so it could not be checked. -->
-
 [^kd13]: *Mishnah Berurah* 54:9 and 55:2.
 
     *Mishnah Berurah* 54:9 (Rabbis' Kaddish may be said after learning Oral Law, but only if some *aggadah* was also said, since the Kaddish was instituted for *aggadah*; hence the custom after *Pirkei Avot* and *Bameh Madlikin*, and a concluding aggadic passage such as *R. Chanina ben Akashya* or *Amar R. Elazar* when learning *Mishnah*).  *Mishnah Berurah* 55:2 (Rabbis' Kaddish also requires a minyan).

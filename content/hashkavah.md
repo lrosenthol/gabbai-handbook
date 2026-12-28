@@ -1,6 +1,6 @@
 # Hashkavah / הַשְׁכָּבָה {#hashkavah}
 
-Sephardic and Edot HaMizrach communities do not usually say *El Malei Rachamim*.  They say the **Hashkavah** ("laying to rest") instead, which is the Sephardic counterpart of [El Malei Rachamim](#el-malei-rachamim).  It has separate texts for a man and for a woman, and each has a short form and a longer form.  The texts below follow *Nusach Edot HaMizrach* (נוּסַח עֵדוֹת הַמִּזְרָח) as printed in *Siddur Edot HaMizrach*.[^hk1]  Spanish and Portuguese, Moroccan, Syrian and other congregations have their own wording, which differs in small details; where the congregation has its own siddur, read from it.
+Sephardic and Edot HaMizrach communities do not usually say *El Malei Rachamim*.  They say the **Hashkavah** ("laying to rest") instead, which is the Sephardic counterpart of [El Malei Rachamim](#el-malei-rachamim).  It has separate texts for a man and for a woman, and each has a short form and a longer form.  The texts below follow *Nusach Edot HaMizrach* (נוּסַח עֵדוֹת הַמִּזְרָח) as printed in *Siddur Edot HaMizrach*.[^hk1]  Spanish and Portuguese, Moroccan, Syrian and other congregations have their own wording, which differs in small details; where the congregation has its own siddur, read from it.  English translations are in the companion *Ya'amod: Bimah Sheets*.
 
 ## When the Gabbai Arranges It
 
@@ -36,10 +36,6 @@ This is the form usually said for a man.
 hashkavah/man-short.md
 ```
 
-**English translation**
-
-May He who has compassion on all His creatures pity, spare and have compassion on the soul (*nefesh, ruach and neshamah*) of [name] son of [father's or mother's name].  May the spirit of the Lord give him rest in the Garden of Eden.
-
 ### Longer Form: *Menuchah Nechonah*
 
 The siddur gives this form for a man great in Torah and in the fear of Heaven.  Some congregations say it for every man, which goes beyond the siddur's rubric.  It is introduced by these verses:
@@ -48,17 +44,9 @@ The siddur gives this form for a man great in Torah and in the fear of Heaven.  
 hashkavah/man-verses.md
 ```
 
-**English translation**
-
-But where can wisdom be found, and where is the place of understanding? (Job 28:12)  Happy is the man who finds wisdom, the man who gains understanding. (Proverbs 3:13)  How great is Your goodness that You have stored up for those who fear You, that You have done for those who take refuge in You, before all people. (Psalms 31:20)  How precious is Your kindness, O God; people take shelter in the shadow of Your wings.  They are filled from the abundance of Your house, and You give them drink from the stream of Your delights. (Psalms 36:8–9)  A good name is better than fine oil, and the day of death than the day of birth. (Ecclesiastes 7:1)  The end of the matter, when all has been heard: fear God and keep His commandments, for that is the whole of man. (Ecclesiastes 12:13)  Let the pious exult in glory; let them sing for joy upon their beds. (Psalms 149:5)
-
 ```{.include}
 hashkavah/man-long.md
 ```
-
-**English translation**
-
-May there be fitting rest in the heavenly academy, in the rank of the holy and pure who shine and glow like the brightness of the sky; renewed strength, atonement for guilt, removal of sin, nearness of salvation, compassion and grace from the One who dwells on high, and a good portion in the life of the World to Come.  There may be the portion, the place and the dwelling of the soul of the good name, the one granted mercy, [name] son of [father's or mother's name].  May the spirit of the Lord give him rest in the Garden of Eden, he who has departed this world by the will of God, Master of heaven and earth.  May the King of kings, in His mercy, have compassion on him, and pity and spare him.  May the King of kings, in His mercy, shelter him in the shadow of His wings and in the hidden place of His tent, to behold the pleasantness of the Lord and to visit His sanctuary.  At the end of days may He raise him up; may He give him drink from the stream of His delights, bind his soul in the bond of life, and make his rest honoured.  The Lord is his portion.  May peace come to him, and may there be peace upon his resting place, as it is written: "He shall come in peace; they shall rest upon their beds, each who walks in his uprightness" (Isaiah 57:2).  He and all of Israel who lie with him, among those granted mercy and forgiveness.  May this be His will, and let us say: Amen.
 
 ---
 
@@ -72,19 +60,11 @@ Some have the custom to say these verses first:
 hashkavah/woman-verses.md
 ```
 
-**English translation**
-
-A woman of valour, who can find? Her worth is far beyond pearls. (Proverbs 31:10)  Grace is deceptive and beauty is vain; a woman who fears the Lord, she shall be praised.  Give her of the fruit of her hands, and let her deeds praise her in the gates. (Proverbs 31:30–31)
-
 This is the form usually said for a woman.
 
 ```{.include}
 hashkavah/woman-short.md
 ```
-
-**English translation**
-
-May He who has compassion on all His creatures pity, spare and have compassion on the soul (*nefesh, ruach and neshamah*) of [name] daughter of [mother's name].  May the spirit of the Lord give her rest in the Garden of Eden.
 
 ### Longer Form: *Rachamana*
 
@@ -93,7 +73,3 @@ Some say this form, in Aramaic, for a great and distinguished woman.  It too is 
 ```{.include}
 hashkavah/woman-long.md
 ```
-
-**English translation**
-
-The Merciful One, to whom mercy belongs, by whose word the worlds were created, this world and the World to Come, and who has stored away in it righteous and kind women who did His will: by His word, His honour and His might, may He command that the memory of the soul of the honoured, modest and esteemed woman, Marat [name] daughter of [mother's name], come before Him.  May the spirit of the Lord give her rest in the Garden of Eden, she who has departed this world by the will of God, Master of heaven and earth.  May the King, in His mercy, pity and spare her.  May peace come to her, and may there be peace upon her resting place, as it is written: "He shall come in peace; they shall rest upon their beds, each who walks in his uprightness" (Isaiah 57:2).  She and all the daughters of Israel who lie with her, among those granted mercy and forgiveness.  May this be His will, and let us say: Amen.

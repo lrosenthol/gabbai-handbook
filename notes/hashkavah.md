@@ -5,7 +5,7 @@
 
 [^hk1]: *Siddur Edot HaMizrach*, Fast Days and Mourning, Mourning.
 
-    *Siddur Edot HaMizrach* (Shaliehsaboo edition, CC0), Fast Days and Mourning, Mourning: *Hashkavah le-ish* and *Hashkavah le-ishah*.  Cantillation marks have been removed, two missing vowel points added, and the Divine Name printed as ה׳.  The English translations were made for this handbook.
+    *Siddur Edot HaMizrach* (Shaliehsaboo edition, CC0), Fast Days and Mourning, Mourning: *Hashkavah le-ish* and *Hashkavah le-ishah*.  Cantillation marks have been removed, two missing vowel points added, and the Divine Name printed as ה׳.
 
 [^hk2]: *Yalkut Yosef*, *Aveilut* 32:3 (2004 edition, p. 536); *Shabbat* 66b.
 
