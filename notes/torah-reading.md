@@ -491,9 +491,9 @@
 
     *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan*, *Orach Chayyim* 582:8 (the same doubling).
 
-[^trhk8]: *Siddur Tehilat Hashem* (Nusach Chabad); *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1.
+[^trhk8]: *Siddur Tehilat Hashem* (Nusach Chabad).
 
-    *Siddur Tehilat Hashem* (Nusach Chabad), the opening of the Kaddish; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
+    *Siddur Tehilat Hashem* (Nusach Chabad), the opening of the Kaddish.
 
 [^trhk9]: *The Metsudah Siddur* (Nusach Sefard; Metsudah Publications, 1981), weekday Shacharit.
 
@@ -502,5 +502,3 @@
 [^trhk10]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
     *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit.  Sephardic siddurim differ slightly among themselves; follow the congregation's.  The mappiq in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ is added here; that edition omits it.
-
-<!-- Editors: Shulchan Aruch HaRav 132:1 (note trhk8) has not been checked. -->
