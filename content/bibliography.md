@@ -77,6 +77,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Kaf HaChaim*.  Rabbi Yaakov Chaim Sofer; Jerusalem, early 20th century.  A commentary on *Orach Chayyim* and parts of *Yoreh De'ah* that gathers the earlier authorities, with special attention to the Kabbalah and to the customs of Jerusalem and the Sephardic communities.  It is the handbook's main source for Sephardic practice in the Torah reading.
 
+*Ketzot HaShulchan*.  Rabbi Avraham Chaim Naeh (1890–1954); Jerusalem, 1926–1949.  A digest of the laws of the *Shulchan Aruch HaRav* and Chabad practice, with notes (*Badei HaShulchan*).  It is cited, through R. Yaakov Goldstein, on whether a gabbai is obligated to give maftir to a mourner.
+
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers.
@@ -99,11 +101,15 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Nefesh HaRav*.  Rabbi Hershel Schachter; late 20th century.  A collection of the rulings and customs of his teacher, Rabbi Joseph B. Soloveitchik.  It is cited, through the author's "Lesser-Known Laws of Torah Reading", on not calling a Levi first when there is no Kohen.
 
+*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor reciting the half-Kaddish after the Torah reading.
+
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
-*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed.
+*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed and on a mourner's claim and precedence for maftir.
 
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
+
+*Pnei Baruch*.  Rabbi Chaim Binyamin Goldberg; late 20th century.  A widely used digest of the laws of mourning.  It is cited, through R. Yaakov Goldstein, for the view of *Ma'aseh Eliyahu* on maftir precedence.
 
 *Pri Megadim*.  Rabbi Yosef Teomim; 18th century.  A supercommentary on the *Magen Avraham* and the *Taz*, explaining their reasoning.  It is cited, through the *Mishnah Berurah*, on the closing portion of the reading and on recalling the dead on Shabbat Mevarchim, and directly on how a convert is named.
 
@@ -117,7 +123,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Shulchan Aruch HaRav*.  Rabbi Shneur Zalman of Liadi (the Alter Rebbe), founder of Chabad; written in the late 18th century, first printed 1814–1816.  A restatement of the laws of the *Shulchan Aruch* with their reasons, and the primary source for Chabad rulings.  Much of the work was lost in a fire, and in *Orach Chayyim* no text survives for simanim 132–154, which include most of the laws of the Torah reading.
 
-*Works known only through another book*: *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
+*Works known only through another book*: *Ma'aseh Eliyahu*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
@@ -127,15 +133,17 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Yafeh LaLev*.  Rabbi Rachamim Nissim Yitzchak Palache; Izmir, 19th century.  Notes on the *Shulchan Aruch* recording the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed and on greeting the oleh.
 
-*Yalkut Yosef*.  Rabbi Yitzchak Yosef; 20th and 21st centuries.  A many-volume code of Jewish law that follows the rulings of the author's father, Rabbi Ovadia Yosef, for Sephardic practice.  It is cited on the pledge and the naming of the deceased in the Hashkavah, and on who is called to the Torah on Ta'anit Esther.
+*Yalkut Yosef*.  Rabbi Yitzchak Yosef; 20th and 21st centuries.  A many-volume code of Jewish law that follows the rulings of the author's father, Rabbi Ovadia Yosef, for Sephardic practice.  It is cited on the pledge and the naming of the deceased in the Hashkavah, on who is called to the Torah on Ta'anit Esther, and (from *Sova Semachot*, *Chuppah VeKiddushin*) on the Sephardic *Shabbat Chatan* (שַׁבַּת חָתָן).
 :::
 
 ## Responsa
 
 ::: bibliography
+*Az Nidbaru*.  Rabbi Binyamin Yehoshua Zilber (1916–2008); Bnei Brak, 14 volumes, 1969–1994.  Responsa on halacha and custom.  It is cited, through R. Yaakov Goldstein, on the precedence of a yahrzeit over a mourner for maftir.
+
 *Dat Esh*.  See *Works known only through another book*, under Codes and Commentaries.
 
-*Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read; the Rashbatz and some later authorities dispute it.
+*Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read (the Rashbatz and some later authorities dispute it) and on a mourner taking the haftarah during the twelve months.
 
 *Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat, through R. Hershel Schachter, on a Kohen who gives up his aliyah on a weekday and, through *Peninei Halakhah*, on the name of an adopted convert.
 
@@ -156,6 +164,8 @@ Responsa of the Maharshal.  Rabbi Shlomo Luria; 16th century.  Responsa of one o
 Responsa of the Maharsham.  Rabbi Shalom Mordechai Schwadron of Berezhany; 19th and early 20th centuries.  Responsa of a leading halachic authority of Galicia.  They are cited on agreeing with the Kohanim to call a Yisrael first.
 
 Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lubavitcher Rebbe; 19th century.  Responsa on all areas of law by the grandson of the Alter Rebbe.  They are cited with the Rebbe's *Likkutei Sichot*.
+
+*Shevet HaLevi*.  Rabbi Shmuel HaLevi Wosner (1913–2015); Bnei Brak, 11 volumes, 1969–2015.  Responsa of a leading Ashkenazic authority of the late 20th century.  It is cited, through R. Yaakov Goldstein, on when the ba'al korei recites the half-Kaddish after the Torah reading.
 
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 
@@ -179,7 +189,9 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
-*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyah.
+*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir.
+
+*Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 
@@ -187,7 +199,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Reshimot HaYoman*.  The Rebbe, Rabbi Menachem Mendel Schneerson; published after his passing.  His diary from the years before he became Rebbe, recording customs he saw and heard from his father-in-law.  It is cited on a mourner's aliyah.
 
-*Sefer HaKuntreisim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz); 20th century.  A collection of his discourses and letters.  It is cited, through *Sefer HaMinhagim*, on a Chabad custom of the Torah reading.
+*Sefer HaKuntreisim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz); 20th century.  A collection of his discourses and letters.  It is cited, through *Sefer HaMinhagim*, on a Chabad custom of the Torah reading and (from *Derushei Chatunah* 5689) on the groom's *aufruf* aliyah.
 
 *Sefer HaMinhagim*.  Compiled by Rabbi Menachem Zeev Greenglass and Rabbi Yehudah Leib Groner; Kehot, 1966; English translation by Uri Kaploun, 1991.  The standard compilation of Chabad customs, arranged by the order of the day and the year, approved by the Rebbe.  It is the handbook's first reference for any Chabad custom; page numbers in the notes refer to the English edition unless stated otherwise.
 

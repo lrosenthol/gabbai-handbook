@@ -110,6 +110,16 @@ The Rebbe continued to take his customary aliyah during mourning, following Rabb
 
 **After shiva.**  Once shiva ends, no law of the *Shulchan Aruch* bars a mourner from an aliyah, and a mourner for a parent customarily takes maftir during the twelve months (see [Who Typically Receives Maftir](#who-receives-maftir) in Annex A).  Some congregations have a local custom of not calling a mourner until the end of shloshim (or, for a parent, the twelve months).  This is observed local practice, not a ruling of the *Shulchan Aruch*; follow the congregation and its rabbi.[^ssa51a]
 
+::: note-chabad
+After shiva, during the first eleven months of mourning for a parent (counted from the day of death, matching the period of Kaddish), Chabad custom encourages three separate practices at the Torah reading:
+
+- **Receiving aliyot.**  The mourner endeavours to receive an aliyah whenever the Torah is read — Monday and Thursday mornings, Shabbat Shacharit and Mincha, and public fast days — though without claiming an unconditional right to displace other congregants.[^ssa51b]
+- **Serving as ba'al korei.**  Following a directive of the Previous Rebbe (Rabbi Yosef Yitzchak Schneersohn), the mourner endeavours to serve as the ba'al korei during the mourning period, especially on Mondays, Thursdays and Shabbat Mincha (as the Rebbe himself did during his mourning).  Serving as ba'al korei is separate from receiving an aliyah.[^ssa51c]
+- **Taking maftir.**  The mourner endeavours to take maftir on Shabbat, Yom Tov and public fast days when a haftarah is read, for eleven months rather than twelve (see [Who Typically Receives Maftir](#who-receives-maftir) in Annex A on precedence and avoiding disputes).[^ssa51d]
+
+In Chabad custom a mourner also endeavours to recite the half-Kaddish after the Torah reading; see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls).
+:::
+
 **Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^ssa52]
 
 ## A Defect Found in the Scroll {#scroll-defect}

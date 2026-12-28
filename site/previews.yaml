@@ -19,11 +19,11 @@ pages:
   - name: mi-shebeirach
     page: 60
   - name: kaddish
-    page: 22
+    page: 23
   - name: aliyot-laws
     page: 87
   - name: glossary
-    page: 125
+    page: 132
 
 # The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
 # page (an even position in the PDF), its transliteration on the next one.

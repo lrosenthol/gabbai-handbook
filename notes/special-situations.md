@@ -170,6 +170,20 @@
 
 <!-- Editors: no written source for the longer local custom; it is reported from observed practice. -->
 
+[^ssa51b]: *Igrot Kodesh* vol. 3, p. 7, and *Igrot Kodesh* (Rebbe Rayatz) vol. 12, p. 394, as printed in *Shulchan Menachem* vol. 5, p. 308; *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
+
+    *Igrot Kodesh* vol. 3, p. 7, and *Igrot Kodesh* (Rebbe Rayatz) vol. 12, p. 394 (recording the custom of the Rebbe Rashab), as printed in *Shulchan Menachem* vol. 5, p. 308 (reported by R. Yaakov Goldstein, shulchanaruchharav.com).  That the eleven-month period of Kaddish is counted from the day of death: *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
+
+[^ssa51c]: *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 178); *Igrot Kodesh* vol. 17, p. 271.
+
+    *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 178, citing the directives of the Previous Rebbe, Rabbi Yosef Yitzchak Schneersohn: the mourner endeavours to serve as ba'al korei at the readings of Monday, Thursday and Shabbat Mincha).  *Igrot Kodesh* vol. 17, p. 271 (section 8: the Rebbe writes that he heard two directives from the Previous Rebbe on reading the Torah and taking maftir during mourning, and for a personal reason read only at Shabbat Mincha and on Mondays and Thursdays).
+
+[^ssa51d]: Rema, *Yoreh De'ah* 376:4; *Igrot Kodesh* vol. 3, p. 7, and vol. 17, p. 271; *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79).
+
+    Rema, *Yoreh De'ah* 376:4; *Igrot Kodesh* vol. 17, p. 271 (on the Previous Rebbe's directive regarding maftir) and vol. 3, p. 7 (as cited in *Shulchan Menachem* vol. 5, p. 308, via R. Yaakov Goldstein, limiting the custom to eleven months, matching Kaddish); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition pp. 78–79, on counting the eleven months from the day of death).
+
+<!-- Editors: Sefer HaMinhagim Hebrew ed. pp. 77–79 and Igrot Kodesh vol. 17 p. 271 were read in scans on hebrewbooks.org.  Igrot Kodesh vol. 3 p. 7, Igrot Kodesh Rayatz vol. 12 p. 394 and Shulchan Menachem vol. 5 p. 308 are cited via R. Yaakov Goldstein (shulchanaruchharav.com) and have not been seen directly. -->
+
 [^ssa52]: *Taz*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 384:8; *Sha'arei Ephraim* 8:110.
 
     *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.

@@ -216,6 +216,16 @@
 
     *Sha'arei Ephraim* 10:9 (the custom is that if the oleh who completes the reading has a yahrzeit that day, he says this Kaddish, and some do the same when he is a mourner within twelve months for a parent).
 
+[^tr24b]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (Hebrew edition p. 15; English edition p. 32); *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 179); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition p. 79).
+
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (Hebrew edition p. 15; English edition p. 32: a mourner, and likewise one whose yahrzeit falls on the day of the reading, endeavours to say the half-Kaddish after the Torah reading); *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 179: account from the Rebbe's diary of the Rebbe Rashab rising from his seat on a Monday or Thursday to go to the bimah to say the half-Kaddish after the Torah reading); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition p. 79: on a yahrzeit falling on a Torah-reading day).
+
+[^tr24c]: Rema, *Yoreh De'ah* 376:4; *Shevet HaLevi* 8:163 and *Nitei Gavriel*, *Avelut* vol. 2, 45:3, note 7, as cited by R. Yaakov Goldstein.
+
+    For Kaddish precedence among mourners and yahrzeits: Rema, *Yoreh De'ah* 376:4.  That the ba'al korei recites the half-Kaddish when no mourner is present, in a dispute, or in a synagogue with a different custom (*Shevet HaLevi* 8:163), and that a minor below bar mitzvah does not recite this half-Kaddish (*Nitei Gavriel*, *Avelut* vol. 2, 45:3, note 7), as cited by R. Yaakov Goldstein (shulchanaruchharav.com).
+
+<!-- Editors: Sefer HaMinhagim Hebrew ed. pp. 15, 77 and 79 and Rema YD 376:4 were verified directly; Shevet HaLevi 8:163 and Nitei Gavriel, Avelut vol. 2, 45:3 n. 7 are cited via R. Yaakov Goldstein and have not been seen directly. -->
+
 [^tr25]: *Shulchan Aruch*, *Orach Chayyim* 425:1; 488:3; 684:2–3; 685:1–4.
 
     *Shulchan Aruch*, *Orach Chayyim* 425:1 (Shabbat Rosh Chodesh); 488:3 (e.g., the first day of Pesach); 684:2–3 (Shabbat Chanukah); 685:1–4 (the Four Parshiyot).

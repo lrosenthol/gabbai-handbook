@@ -91,6 +91,22 @@ The *Kitzur Shulchan Aruch* gives a longer order that also ranks claims on a wee
 
 NOTE: Some congregations also give a mourner (*avel*, אָבֵל) a claim during the year of mourning.  The codes do not list a mourner among the claims; the established custom is that a mourner for a parent takes maftir (see [Who Typically Receives Maftir](#who-receives-maftir) and [Mourners](#mourners) in Annex B).  Follow the congregation's custom.[^al10]
 
+#### The Groom's *Aufruf* Aliyah {#groom-aufruf}
+
+In Ashkenazic custom, a groom is called to the Torah on the Shabbat before his wedding — an occasion known as an *aufruf* (אויפֿרוף, Yiddish for "calling up").  As listed under [Precedence Among Yisraelim](#precedence), he ranks equal to a bar mitzvah boy, ahead of all other Shabbat claims (and on his wedding day, when the wedding falls on a weekday, ahead of every other claim).  If he leaves town before that Shabbat to marry elsewhere, his claim moves to the Shabbat before his departure.[^al57]  Neither the codes nor Chabad custom require a specific aliyah such as maftir; many congregations customarily honour him with maftir or another prominent aliyah, so follow the congregation's custom.
+
+For a first marriage, when the congregation sings for him, the *Mi Shebeirach* for a groom before his wedding is said (see [Groom](#mi-shebeirach-chatan)).  After his closing blessing, the congregation sings — traditionally *Echad yachid u-meyuchad* (אֶחָד יָחִיד וּמְיֻחָד) — and the scroll is covered during the singing (see [During a Pause in the Reading](#pause-in-reading)).[^al57a]  It is customary to shower the groom with nuts, almonds, raisins or wrapped soft candies as a good omen (*siman tov*, סִימָן טוֹב) for a sweet and fruitful marriage, followed after services by a celebratory *kiddush* (קִדּוּשׁ).  Only items that will not be spoiled if they fall to the floor — such as nuts or tightly wrapped sweets — may be thrown, never soft fruit or unwrapped food that would be disgraced.[^al57b]  Where neither the groom nor the bride is marrying for the first time, the congregation does not sing or throw sweets, though he is still called ahead of others when no one has a claim.
+
+::: note-chabad
+In Chabad custom (often called *aufrufenish*, אויפֿרופֿעניש), the groom is called to the Torah on the Shabbat before his wedding so that he draws strength from the letters of the Torah for establishing a Jewish home.[^al57c]  No particular aliyah is singled out; any aliyah suffices.  Unlike communities where only women throw sweets from the women's gallery, Chabad custom is that men throw nuts and sweets at the groom.[^al57d]  After services, it is customary to hold a kiddush and a Chassidic *farbrengen* (פֿאַרברענגען), at which the groom customarily recites words of Chassidus.
+:::
+
+<!-- Editors: issue #88 mentioned a directive of the Rebbe that if the groom cannot be called on the Shabbat before his wedding, he should be called on the following Monday (or the nearest Torah reading) rather than skipping the aliyah.  No source for this was found in Sefer HaMinhagim (Hebrew ed. pp. 75–76) or Chabadpedia ("אויפרופעניש" / "חתונה"), and no primary letter in Igrot Kodesh was confirmed; calling on Monday, Thursday or Shabbat Mincha is the Chabad custom for a bar mitzvah boy's first aliyah (see above).  Confirm with a rabbi and primary source before adding. -->
+
+::: note-sephardic
+Sephardic and *Edot HaMizrach* (עֵדוֹת הַמִּזְרָח) communities honour the groom on the **Shabbat after the wedding** — *Shabbat Chatan* (שַׁבַּת חָתָן), during the seven days of wedding festivities (*sheva berachot*, שֶׁבַע בְּרָכוֹת) — rather than on the Shabbat before.[^al57e]  He is also customarily called to the Torah on Mondays and Thursdays during those seven days.  Where women throw candies from the women's gallery at his aliyah, the candies must be tightly wrapped in paper so as not to disgrace food.[^al57f]
+:::
+
 ### Other Occasions for an Aliyah {#other-occasions}
 
 Besides the claims above, it is customary to call:
@@ -163,7 +179,15 @@ For when a maftir is called and the order of the service around it, see [Calling
 
 ### Who Typically Receives Maftir {#who-receives-maftir}
 
-Maftir is customarily given to a bar mitzvah boy on the Shabbat of his bar mitzvah (see [Precedence Among Yisraelim](#precedence)).  A mourner for a parent customarily takes maftir during the twelve months of mourning.[^al25]  In practice the person observing a yahrzeit is often given maftir as well; follow the congregation's custom.[^al25a]
+Maftir is customarily given to a bar mitzvah boy on the Shabbat of his bar mitzvah, and in many Ashkenazic congregations to a groom on the Shabbat before his wedding (see [Precedence Among Yisraelim](#precedence) and [The Groom's *Aufruf* Aliyah](#groom-aufruf)).  A mourner for a parent customarily takes maftir on Shabbat, Yom Tov and public fast days when a haftarah is read — for twelve months in many communities, or for eleven months (matching the period of Kaddish) in Chabad and some other communities.[^al25]  In practice the person observing a yahrzeit is often given maftir as well; follow the congregation's custom.[^al25a]
+
+**Mourner's right and precedence for maftir.**  Although it is proper and respectful to accommodate a mourner for a parent, a mourner is not among the formal claims (*chiyuvim*) listed in the codes, and has no unconditional entitlement to maftir.  The gabbai is not obligated to give him maftir and may sell the aliyah even when a mourner is present; if the mourner cannot take maftir, he endeavours to receive another aliyah instead.[^al25b]  When more than one mourner or person observing a yahrzeit requests maftir, the customary order follows that of Kaddish:
+
+1. A person observing a yahrzeit (though some authorities give a mourner within the year precedence over a yahrzeit).[^al25c]
+2. A mourner within shloshim.
+3. A mourner within the year of mourning.
+
+Where two people have a yahrzeit in the coming week, the one whose yahrzeit falls earlier in the week comes first; if both fall on the same day, a father's yahrzeit comes before a mother's, then a Torah scholar comes first, and if equal they reach a compromise.[^al25d]  Above all, a mourner must never quarrel over maftir or any synagogue honour: the authorities teach that avoiding a dispute brings greater merit to the departed soul than taking maftir itself.[^al25e]  For a mourner's aliyot during and after shiva — including Chabad customs for regular aliyot, serving as ba'al korei, and taking maftir for eleven months — see [Mourners](#mourners) in Annex B.
 
 Because the maftir also reads the haftarah, the gabbai must not, *lechatchilah* (לְכַתְּחִלָּה), call someone who cannot say it.  If such a person was called, another may say the haftarah in his place.[^al26]
 
