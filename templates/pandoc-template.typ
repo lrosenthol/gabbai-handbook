@@ -5,8 +5,8 @@
 // Variables set by build.py via YAML front matter:
 //   title, title-he, subtitle, author, date, issue-date, draft (bool)
 //   rtl (bool), hebrew-font, latin-font, code-font
-//   body-size, prayer-size, prayer-hebrew-size, heading-scale, paper
-//   top-margin, bottom-margin, right-margin, left-margin, two-sided
+//   body-size, prayer-size, prayer-hebrew-size, transliteration-size, heading-scale, paper
+//   top-margin, bottom-margin, inner-margin, outer-margin, two-sided
 //   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
 //   footnote-size, endnote-size
 
@@ -127,8 +127,16 @@ $endif$
   margin: (
     top:    $top-margin$,
     bottom: $bottom-margin$,
-    right:  $right-margin$,
-    left:   $left-margin$,
+$if(two-sided)$
+    inside:  $inner-margin$,
+    outside: $outer-margin$,
+$elseif(rtl)$
+    right:  $inner-margin$,
+    left:   $outer-margin$,
+$else$
+    left:   $inner-margin$,
+    right:  $outer-margin$,
+$endif$
   ),
 $if(two-sided)$
   binding: $if(rtl)$right$else$left$endif$,
@@ -146,7 +154,10 @@ $endif$
     if here().page-numbering() != none [
       #set text(size: 0.85em)
       #let chapter = current-chapter()
-      #if calc.odd(counter(page).get().first()) [
+      // By the page's place in the PDF, as Typst does for the margins, so that
+      // the two agree however long the table of contents is.  The outer side
+      // of an odd page is the left when bound on the right, and vice versa.
+      #if calc.$if(rtl)$odd$else$even$endif$(here().page()) [
         #grid(columns: (auto, 1fr), column-gutter: 1em,
           align(left)[#counter(page).display()],
           align(right)[#chapter],
@@ -210,6 +221,7 @@ $endif$
 
 #let prayer-size = $prayer-size$
 #let prayer-hebrew-size = $prayer-hebrew-size$
+#let transliteration-size = $transliteration-size$
 #let heading-text = (weight: "bold", stretch: 112.5%)
 
 // Ink height (baseline to top of glyph) at 100pt.  Requires context.

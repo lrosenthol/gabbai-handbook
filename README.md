@@ -1,6 +1,6 @@
-# Gabbai Handbook / מַדְרִיךְ לְגַּבַּאי
+# Ya'amod
 
-*The Gabbai's Handbook: A How-To Manual for Gabbaim* — a bilingual
+*Ya'amod: A Gabbai's Guide to the Torah Service* — a bilingual
 Hebrew–English handbook for synagogue officers (gabbaim), built with a
 Markdown → Pandoc → Typst → PDF pipeline.
 
@@ -22,12 +22,13 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Annex A: Laws of Aliyot**, **Annex B: Special Situations**,
   **Annex C: Laws of the Gabbai** and **Annex D: Glossary** (transliteration, Hebrew and meaning)
 
-## Gabbai Bimah Sheets
+## Ya'amod: Bimah Sheets
 
-A second publication, *Gabbai Bimah Sheets*, is built by the same pipeline:
+A second publication, *Ya'amod: Bimah Sheets*, is built by the same pipeline:
 large-type reference sheets for the gabbai to keep on the bimah.  Its settings
 are in `sheets.yaml` and its sources in `sheets/`.  It has a cover, a table of
-contents and these sheets:
+contents and these sheets, each with the Hebrew on the right-hand page and its
+transliteration on the facing left-hand page:
 
 - **Call to the Torah** — the opening for weekdays, Shabbat and festivals, the
   call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), and the
@@ -55,7 +56,8 @@ contents and these sheets:
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
 - Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
   spellings
-- Print-ready, two-sided A4 PDF with RTL binding
+- Print-ready, two-sided A4 PDFs: the handbook is bound on the left, the bimah
+  sheets on the right (`direction` in the project file)
 
 ## Prerequisites
 
@@ -75,8 +77,8 @@ make check     # verify pandoc, typst, hugo, python and pyyaml are installed
 
 ```bash
 make all       # lint, then build both publications
-make handbook  # lint, then build "Gabbai's Handbook.pdf" only
-make sheets    # lint, then build "Gabbai Bimah Sheets.pdf" only
+make handbook  # lint, then build "Ya'amod.pdf" only
+make sheets    # lint, then build "Ya'amod - Bimah Sheets.pdf" only
 make draft     # build both marked as drafts (same as `make DRAFT=1`)
 make sheets-draft  # build the bimah sheets as a draft (`make sheets DRAFT=1`)
 make lint      # check maqaf, divine name and style-sheet spellings
@@ -102,8 +104,8 @@ make site-serve   # build the book, render the page images, serve the site
 make site         # the same, built into build/site/
 ```
 
-- The title, Hebrew title, subtitle and author come from `project.yaml`, and
-  the fonts from `fonts/`, so the site and the book stay in step.
+- The title, Hebrew title (if there is one), subtitle and author come from
+  `project.yaml`, and the fonts from `fonts/`, so the site and the book stay in step.
 - The pages shown are listed in `site/previews.yaml`;
   `scripts/page_previews.py` renders them from the current build with Typst.
 - The text is in `site/data/homepage.yaml`, one block per section. Sections
@@ -132,7 +134,7 @@ content/          Markdown sources; subfolders become chapters
 notes/            Citation text, one file per chapter ([^id]: …)
 images/           Images referenced in content
 fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
-sheets/           Markdown sources of the Gabbai Bimah Sheets
+sheets/           Markdown sources of the bimah sheets
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
 site/             The book's website (Hugo): content/, layouts/, assets/,
                   previews.yaml (pages of the book shown on the site)
@@ -145,7 +147,7 @@ scripts/
   check_style.py        lint: spellings from the style sheet in CLAUDE.md
   page_previews.py      page images of the book for the website
 project.yaml      Handbook metadata, typography, layout, content order
-sheets.yaml       The same for the Gabbai Bimah Sheets
+sheets.yaml       The same for the bimah sheets
 ```
 
 ## Customizing

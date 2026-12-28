@@ -3,16 +3,16 @@
 PYTHON     := python3
 BUILD_DIR  := build
 PROJECT    := project.yaml
-OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Gabbai's Handbook.pdf")
+OUTPUT     := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Ya'amod.pdf")
 # Make can't handle spaces in target names unless they're backslash-escaped.
 space      := $(subst ,, )
 OUTPUT_TGT := $(subst $(space),\ ,$(OUTPUT))
 
-# Second publication: the Gabbai Bimah Sheets (sheets.yaml, sources in
+# Second publication: Ya'amod: Bimah Sheets (sheets.yaml, sources in
 # sheets/, built in build/sheets/).
 SHEETS_PROJECT := sheets.yaml
 SHEETS_BUILD   := $(BUILD_DIR)/sheets
-SHEETS_OUTPUT  := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(SHEETS_PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Gabbai Bimah Sheets.pdf")
+SHEETS_OUTPUT  := $(shell $(PYTHON) -c "import yaml; p=yaml.safe_load(open('$(SHEETS_PROJECT)')); print(p['output']['filename'])" 2>/dev/null || echo "Ya'amod - Bimah Sheets.pdf")
 SHEETS_TGT     := $(subst $(space),\ ,$(SHEETS_OUTPUT))
 
 # Source dependencies

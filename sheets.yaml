@@ -1,11 +1,11 @@
-# Gabbai Bimah Sheets: loose reference pages for the gabbai to keep on the
-# bimah.  Built by the same pipeline as the handbook (scripts/build.py), with
+# Ya'amod: Bimah Sheets: large-type reference pages for the gabbai to keep on
+# the bimah.  Built by the same pipeline as the handbook (scripts/build.py), with
 # its own sources in sheets/ and its own build folder.
 publication:
   # Single source of truth for the cover page, running footer and PDF
   # document properties.  sheets/00-cover.md contains no literals.
-  title: "Gabbai Bimah Sheets"
-  title_he: "דַּפֵּי בִּימָה לְגַּבַּאי"
+  title: "Ya'amod: Bimah Sheets"
+  title_he: "דַּפֵּי בִּימָה לְגַבַּאי"
   subtitle: "Quick-Reference Sheets for the Bimah"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"
@@ -16,7 +16,7 @@ publication:
   # (`make sheets-draft` or `make DRAFT=1` does this for one build).
   draft: false
   language: he
-  direction: rtl
+  direction: rtl      # mainly Hebrew: bound on the right
 
 # Where this publication's files live, relative to the repository root.
 # (The handbook uses the defaults: content/, notes/ and build/.)
@@ -34,19 +34,24 @@ typography:
   body_size: "14pt"
   prayer_size: "20pt"
   prayer_hebrew_size: "24pt"
+  transliteration_size: "17pt"   # facing the Hebrew; must fit on one page
   heading_scale: 1.15   # smaller than the handbook: the prayer text is already large
 
 layout:
   paper: "a4"
-  # Loose single-sided sheets: no binding side.
+  # Two-sided and bound on the right (`direction: rtl`): the wider inner
+  # margin is at the binding, and changes sides on every page.
   top_margin: "2cm"
   bottom_margin: "2cm"
-  right_margin: "2cm"
-  left_margin: "2cm"
-  two_sided: false
+  inner_margin: "2.5cm"
+  outer_margin: "1.5cm"
+  two_sided: true
+  # Every sheet starts on a right-hand page, so that its Hebrew faces its
+  # transliteration (`::: transliteration-page`) in the open book.
+  chapters_start: right
 
 output:
-  filename: "Gabbai Bimah Sheets.pdf"
+  filename: "Ya'amod - Bimah Sheets.pdf"
 
 notes:
   style: footnotes

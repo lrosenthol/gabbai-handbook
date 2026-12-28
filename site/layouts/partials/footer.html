@@ -1,7 +1,7 @@
 {{- $pub := site.Data.project.publication -}}
 <footer class="site-footer">
   <div class="container">
-    <p><span lang="he" dir="rtl">{{ $pub.title_he }}</span></p>
+    <p>{{ with $pub.title_he }}<span lang="he" dir="rtl">{{ . }}</span>{{ else }}{{ $pub.title | markdownify }}{{ end }}</p>
     <p>© {{ now.Year }} {{ $pub.author }}</p>
   </div>
 </footer>

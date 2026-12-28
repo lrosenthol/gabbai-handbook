@@ -4,7 +4,7 @@
 # Set on GitHub by the workflow (HUGO_BASEURL); this value is the default.
 baseURL = "https://gabbai.info/"
 languageCode = "en"
-title = "The Gabbai's Handbook"
+title = "Ya'amod"
 theme = "influencer"   # site/themes/influencer (styles only)
 publishDir = "../build/site"
 disableKinds = ["taxonomy", "term", "RSS"]

@@ -12,7 +12,9 @@
           <span class="text-color font-weight-bold">{{ $pub.author }}</span>
           <h1>
             {{ $pub.title | markdownify }}
-            <span class="title-he" lang="he" dir="rtl">{{ $pub.title_he }}</span>
+            {{- with $pub.title_he }}
+            <span class="title-he" lang="he" dir="rtl">{{ . }}</span>
+            {{- end }}
           </h1>
           <p class="subtitle">{{ $pub.subtitle | markdownify }}</p>
           <p>{{ .content | markdownify }}</p>
