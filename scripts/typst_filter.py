@@ -35,6 +35,7 @@ block or inline syntax directly in the markdown:
 
 import io
 import json
+import re
 import sys
 from pandocfilters import walk, RawBlock, RawInline, stringify, Para, Plain, Str, Space
 
@@ -827,6 +828,103 @@ def _chapter_breaks(blocks, meta):
     return result
 
 
+# ── Page-fit marks ────────────────────────────────────────────────────────────
+# With `layout.check_page_fit: true` (the bimah sheets), the text between two
+# page breaks must fit on one page.  Marks at its start and end, and at the end
+# of each of its footnotes (a long footnote can run over by itself), record the
+# page they land on; check_page_fit() in build.py compares them.  They print
+# nothing.
+
+def _breaks_page(block):
+    """Whether a top-level block is a page break: ::: pagebreak, the break
+    before a chapter, or one written as native Typst."""
+    return _is_pagebreak(block) or (
+        block.get("t") == "RawBlock" and block["c"][0] == "typst"
+        and "#pagebreak(" in block["c"][1])
+
+
+def _is_transliteration_page(block):
+    return (block.get("t") == "Div"
+            and "transliteration-page" in block["c"][0][1])
+
+
+def _headings(blocks):
+    """(level, English title) of every heading in blocks, in order."""
+    found = []
+    for block in blocks:
+        if block.get("t") == "Header":
+            level, _, inlines = block["c"]
+            title = stringify(_map_notes(inlines, lambda note, in_header: []))
+            # Up to the Hebrew: "Bar / Bat Mitzvah / …" has two separators.
+            title = re.split(r" / (?=[\u0590-\u05ff])", title)[0]
+            found.append((level, title.strip()))
+        elif block.get("t") == "Div":
+            found += _headings(block["c"][1])
+    return found
+
+
+def _page_marks(blocks, meta):
+    """Mark the start and end of every intended page, from the first chapter
+    on (the cover and the contents before it are pages of their own)."""
+    if not _meta_bool(meta, "check-page-fit"):
+        return blocks
+    result, page = [], []
+    number = 0
+    sheet = section = ""
+
+    def end_page():
+        nonlocal page, number, sheet, section
+        blocks, page = page, []
+        headings = _headings(blocks)
+        sheet = next((title for level, title in headings if level == 1), sheet)
+        # A page with no heading of its own continues the section before it.
+        section = headings[0][1] if headings else section
+        # A mark on an empty page would keep a weak page break from merging
+        # with the break before it.
+        if not sheet or all(b["t"] in ("RawBlock", "Null")
+                            and b["c"][0] != "typst" for b in blocks):
+            result.extend(blocks)
+            return
+        number += 1
+        side = ("transliteration" if _is_transliteration_page(blocks[0])
+                else "text")
+
+        def mark(at):
+            return (f'#page-mark(id: {number}, at: "{at}", side: "{side}", '
+                    f"sheet: {_typst_str(sheet)}, "
+                    f"section: {_typst_str(section)})")
+
+        def mark_note(note, in_header):
+            body = list(note["c"])
+            end = RawInline("typst", mark("note"))
+            if body and body[-1].get("t") in ("Para", "Plain"):
+                body[-1] = {"t": body[-1]["t"], "c": body[-1]["c"] + [end]}
+            else:
+                body.append(Plain([end]))
+            return [{"t": "Note", "c": body}]
+
+        blocks = _map_notes(blocks, mark_note)
+        start = RawBlock("typst", mark("start"))
+        if side == "transliteration":
+            # Inside the div, whose handler puts its page break first.
+            attrs, inner = blocks[0]["c"]
+            blocks[0] = {"t": "Div", "c": [attrs, [start] + inner]}
+        else:
+            blocks.insert(0, start)
+        result.extend(blocks + [RawBlock("typst", mark("end"))])
+
+    for block in blocks:
+        if _breaks_page(block):
+            end_page()
+            result.append(block)
+            continue
+        if _is_transliteration_page(block):
+            end_page()
+        page.append(block)
+    end_page()
+    return result
+
+
 def main():
     """Like pandocfilters.toJSONFilter, but lays out the notes first: that
     needs the whole document (numbering, and endnotes at chapter ends), not
@@ -835,7 +933,8 @@ def main():
     fmt = sys.argv[1] if len(sys.argv) > 1 else ""
     meta = doc.get("meta", {})
     if fmt == "typst":
-        doc["blocks"] = _chapter_breaks(_notes(_run_in(doc["blocks"]), meta), meta)
+        blocks = _notes(_run_in(doc["blocks"]), meta)
+        doc["blocks"] = _page_marks(_chapter_breaks(blocks, meta), meta)
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)

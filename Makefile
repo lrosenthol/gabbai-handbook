@@ -34,6 +34,8 @@ DRAFT_FLAG := $(if $(filter 1 yes true,$(DRAFT)),--draft)
 # Each successful build records them in a state file; if they differ from the
 # last build, the PDF is rebuilt.  (The text is compared, not timestamps,
 # which macOS make only resolves to the second.)
+# It is removed before a build, so that a failed one (which may leave a PDF,
+# e.g. when a page of a bimah sheet runs over) is not taken as up to date.
 TODAY      := $(shell date +%Y-%m-%d)
 STATE      := $(BUILD_DIR)/.build-state
 SHEETS_STATE := $(SHEETS_BUILD)/.build-state
@@ -63,10 +65,12 @@ sheets-draft:
 BUILD_SCRIPTS := scripts/build.py scripts/preprocess.py scripts/typst_filter.py
 
 $(OUTPUT_TGT): $(PROJECT) $(MD_FILES) $(TYP_FILES) $(IMAGES) $(FONTS) $(BUILD_SCRIPTS)
+	@rm -f $(STATE)
 	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(PROJECT)
 	@echo "$(STATE_TEXT)" > $(STATE)
 
 $(SHEETS_TGT): $(SHEETS_PROJECT) $(SHEETS_MD) $(TYP_FILES) $(IMAGES) $(FONTS) $(BUILD_SCRIPTS)
+	@rm -f $(SHEETS_STATE)
 	$(PYTHON) scripts/build.py $(DRAFT_FLAG) $(SHEETS_PROJECT)
 	@echo "$(STATE_TEXT)" > $(SHEETS_STATE)
 

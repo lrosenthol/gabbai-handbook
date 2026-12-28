@@ -402,6 +402,14 @@ $endif$
   link(place)[#n, p.~#counter(page).at(place).first()]
 }
 
+// ── Page-fit marks ───────────────────────────────────────────────────────────
+// Prints nothing: records the page it lands on, for the check that each page
+// of a bimah sheet fits (`_page_marks` in the filter, `check_page_fit` in
+// build.py, which reads the marks with `typst query`).
+#let page-mark(..info) = context [#metadata(
+  (..info.named(), page: here().page()),
+)<page-mark>]
+
 // ── Body ──────────────────────────────────────────────────────────────────────
 
 $body$

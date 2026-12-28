@@ -49,6 +49,9 @@ layout:
   # Every sheet starts on a right-hand page, so that its Hebrew faces its
   # transliteration (`::: transliteration-page`) in the open book.
   chapters_start: right
+  # Stop the build when the text between two page breaks runs over its page,
+  # which would move the facing page.
+  check_page_fit: true
 
 output:
   filename: "Ya'amod - Bimah Sheets.pdf"
