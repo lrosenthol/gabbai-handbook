@@ -258,9 +258,7 @@
 
 [^al60]: *Sha'arei Ephraim* 2:7; *Biur Halacha* 136:1.
 
-[^al60a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah".
-
-<!-- Editors: add the English edition page number from the printed book; the section heading was aligned with the other Chabad notes. -->
+[^al60a]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (English edition p. 61 and note 248).
 
 [^al61]: *Sha'arei Ephraim* 2:1 and 2:8; *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
