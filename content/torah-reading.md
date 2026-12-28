@@ -420,10 +420,15 @@ The half-Kaddish said elsewhere in the service, and the Full, Rabbis' and Mourne
 The orders below give the calls and each *Mi Shebeirach* in their place.  These points apply to all of them:
 
 - **The calls.**  The wording is under [Calling an Oleh](#calling-an-oleh), [The Call](#calling-maftir) for the maftir, and [Calling the Magbi'ah and Golel](#calling-hagbah-gelilah).  Each person goes up when he is called.
-- **The last oleh before the maftir** (the *acharon*, if aliyot were added).  After his closing blessing he moves aside but stays at the bimah, as after any aliyah.  He goes back to his place once the maftir has come up or, better, once the maftir has said his closing blessing.[^tr35a]
-- **His *Mi Shebeirach*** is said after the maftir has been called, before the maftir begins his blessing, so that it does not come between the reading and the half-Kaddish.[^tr35b]  Many congregations say it straight after his aliyah instead, as for the other olim; follow the congregation's custom.  Where no *Mi Shebeirach* is said for each oleh, leave these steps out.
+- **The last oleh before the maftir** (the *acharon*, if aliyot were added).  After his closing blessing he moves aside but stays at the bimah, as after any aliyah.  He goes back to his place once the maftir has begun his blessing or, better, once the maftir has said his closing blessing.[^tr35a]
+- **His *Mi Shebeirach*** is said after the maftir has been called, before the maftir begins his blessing.[^tr35b]  Many congregations say it straight after his aliyah instead, as for the other olim; follow the congregation's custom.  Where no *Mi Shebeirach* is said for each oleh, leave these steps out.
 - **The maftir** stays at the bimah after his closing blessing, since he goes on to read the haftarah.
 - **The magbi'ah and golel.**  Their *Mi Shebeirach* is said before the scroll is lifted.[^tr28a]  The magbi'ah then sits holding the scroll, and the golel may return to his place once it is dressed.
+- **Other prayers.**  A *Mi Shebeirach* for the sick or for a family is not shown in these orders; say it where your congregation does (see [Prayer for the Sick](#prayer-for-the-sick)).
+
+::: note-sephardic
+The orders below are Ashkenazic.  Where hagbah is done before the reading (see [Hagbah and Gelilah](#hagbah-gelilah)), lift the scroll at that point instead.  On Shabbat and festival mornings when more than one scroll is read, Sephardim also say half-Kaddish twice: with two scrolls, after the reading from the first and again after the second; with three, after the second and again after the third.[^tr35h]
+:::
 
 <!-- Editors: Sha'arei Ephraim 10:9 has the last oleh's Mi Shebeirach after the maftir is called; 8:65 has the same for Chatan Bereishit.  That many say it straight after the aliyah, and that the golel returns to his place, are common practice: no printed source was found. -->
 
@@ -446,7 +451,7 @@ When there is a maftir:
 
 1. The main aliyot are read from the first scroll.  The last oleh says his closing blessing and moves aside.
 2. The second scroll, held at the bimah since the scrolls were taken out (see [Taking the Scrolls Out](#taking-scrolls-out)), is placed on the bimah next to the first (see [On Which Side](#second-scroll-side) below), already rolled to its reading.  The first scroll is not taken away until the second is on the bimah, so that no one's attention is taken off the mitzvah.[^tr35]  **With three scrolls**, the order from here on is different (Kaddish is not said yet); follow [Order with Three Scrolls](#order-three-scrolls) below instead.
-3. Half-Kaddish is recited, with both scrolls on the bimah.[^tr36a]
+3. The scrolls are covered and half-Kaddish is recited, with both on the bimah.[^tr36a]
 4. The magbi'ah and golel of the **first** scroll are called and go up.  *Mi Shebeirach* for them.
 5. Hagbah and gelilah of the first scroll.  The magbi'ah sits holding it.  The second scroll is not opened, and its cover is not removed, until the first has been rolled.[^tr37]
 6. The second scroll is opened to its place, and the maftir is called and goes up.
@@ -458,21 +463,21 @@ When there is a maftir:
 
 #### On Which Side {#second-scroll-side}
 
-The *Shulchan Aruch* and the *Mishnah Berurah* say when the second scroll is placed beside the first, but not on which side.  Later authorities differ.  One view places it on the **left** of the first scroll, so that it is closer to the reader; others place it on the **right**.[^tr35d]  Left and right here are those of someone standing at the bimah and facing the scrolls, as the oleh does: the reader customarily stands at the oleh's left.[^tr35e]  Follow the congregation's custom, or ask the rabbi if there is none, and tell the person holding the second scroll before the service.
+The Rema and the *Mishnah Berurah* say when the second scroll is placed on the bimah, and *Sha'arei Ephraim* that it is placed beside the first, but none says on which side.  Later authorities differ.  One view places it on the **left** of the first scroll, so that it is closer to the reader; others place it on the **right**.[^tr35d]  Left and right here are those of someone standing at the bimah and facing the scrolls, as the oleh does: the reader customarily stands at the oleh's left.[^tr35e]  Follow the congregation's custom, or ask the rabbi if there is none, and tell the person holding the second scroll before the service.
 
 ::: note-chabad
-The Rebbe is reported to have been particular that the second scroll be placed on the right of the first.[^tr35f]
+It is reported that in the Rebbe's presence the second scroll was placed on the right of the first.
 :::
 
 ### Order with Three Scrolls {#order-three-scrolls}
 
 1. The main aliyot are read from the first scroll.  The last of these olim says his closing blessing and moves aside.
 2. The second scroll, held at the bimah since the scrolls were taken out, is placed on the bimah next to the first.  **No Kaddish is said yet.**
-3. *Mi Shebeirach* for the last of these olim.  No Kaddish follows here, so it does not wait for the next call.[^tr35g]
+3. *Mi Shebeirach* for the last of these olim.[^tr35g]
 4. The magbi'ah and golel of the first scroll are called and go up.  *Mi Shebeirach* for them.
 5. Hagbah and gelilah of the first scroll.
 6. The next oleh is called and goes up, and his portion is read from the second scroll.  He says his closing blessing and moves aside.
-7. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second, and half-Kaddish is recited over these two.  The first scroll does not need to be brought back.[^tr36]
+7. The third scroll, which has been held at the bimah by its own holder until now, is placed on the bimah next to the second.  These two are covered, and half-Kaddish is recited over them.  The first scroll does not need to be brought back.[^tr36]
 8. The magbi'ah and golel of the second scroll are called and go up.  *Mi Shebeirach* for them.
 9. Hagbah and gelilah of the second scroll.
 10. The third scroll is opened to its place, and the maftir is called and goes up.
@@ -493,7 +498,7 @@ On weekday Chol HaMoed Pesach and on weekday Rosh Chodesh Tevet there is no maft
 3. The magbi'ah and golel of the first scroll are called and go up.
 4. Hagbah and gelilah of the first scroll.
 5. The fourth oleh is called and goes up, and his portion is read from the second scroll.
-6. Half-Kaddish is recited.
+6. The scrolls are covered and half-Kaddish is recited.
 7. The magbi'ah and golel of the second scroll are called and go up.
 8. Hagbah and gelilah of the second scroll.  The scrolls are then returned at their usual point in the service (see [Returning the Scrolls](#returning-scrolls)).
 
