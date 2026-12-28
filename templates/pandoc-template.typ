@@ -102,6 +102,25 @@ $endif$
 #let in-repeat = state("in-repeat", false)
 #let heading-note(body) = context if not in-repeat.get() { body }
 
+// Whether the current page is a right-hand page: the cover, page 1, stands
+// alone, on the left when bound on the right.  Requires context.
+#let on-right-page() = calc.$if(rtl)$even$else$odd$endif$(here().page())
+
+// With `layout.facing_titles`, the filter sets this state before each heading of
+// a Hebrew page to the two parts of its title, (he: "…", en: "…").  The heading
+// then prints only the Hebrew, and the running header the part for the side it
+// is on, while the table of contents and the PDF bookmarks keep both.
+#let facing-title = state("facing-title", none)
+#let heading-title(it) = {
+  context {
+    let facing = facing-title.get()
+    keep-hebrew(if facing == none { it.body } else { facing.he })
+  }
+$if(facing-titles)$
+  facing-title.update(none)
+$endif$
+}
+
 // The title of the chapter (level-1 heading listed in the TOC) the current
 // page belongs to: one that starts on this page, else the last one before it.
 #let current-chapter() = {
@@ -114,8 +133,10 @@ $endif$
   // Like the table of contents, the header repeats the heading without its
   // note: a second footnote mark would also advance the footnote counter.
   if chapter != none {
+    let facing = facing-title.at(chapter.location())
     in-repeat.update(true)
-    keep-hebrew(chapter.body)
+    keep-hebrew(if facing == none { chapter.body }
+      else if on-right-page() { facing.he } else { facing.en })
     in-repeat.update(false)
   }
 }
@@ -156,8 +177,8 @@ $endif$
       #let chapter = current-chapter()
       // By the page's place in the PDF, as Typst does for the margins, so that
       // the two agree however long the table of contents is.  The outer side
-      // of an odd page is the left when bound on the right, and vice versa.
-      #if calc.$if(rtl)$odd$else$even$endif$(here().page()) [
+      // of a left-hand page is the left, and of a right-hand page the right.
+      #if not on-right-page() [
         #grid(columns: (auto, 1fr), column-gutter: 1em,
           align(left)[#counter(page).display()],
           align(right)[#chapter],
@@ -246,41 +267,44 @@ $endif$
 #let heading-above(level) = heading-size(level) * 1.1
 #let heading-below(level) = heading-size(level) * 0.6
 
+$if(centre-headings)$
+#show heading: set align(center)
+$endif$
 #show heading.where(level: 1): it => context block(above: heading-above(1), below: heading-below(1))[
   #set text(size: heading-size(1), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 #show heading.where(level: 2): it => context block(above: heading-above(2), below: heading-below(2))[
   #set text(size: heading-size(2), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 #show heading.where(level: 3): it => context block(above: heading-above(3), below: heading-below(3))[
   #set text(size: heading-size(3), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 #show heading.where(level: 4): it => context block(above: heading-above(4), below: heading-below(4))[
   #set text(size: heading-size(4), ..heading-text)
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 #show heading.where(level: 5): it => block(above: heading-above(5), below: heading-below(5))[
   #set text(size: heading-size(5), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 #show heading.where(level: 6): it => block(above: heading-above(6), below: heading-below(6))[
   #set text(size: heading-size(6), weight: "semibold", style: "italic")
   #set par(leading: 0.35em, justify: false)
   #set text(hyphenate: false)
-  #keep-hebrew(it.body)
+  #heading-title(it)
 ]
 
 // ── Lists ─────────────────────────────────────────────────────────────────────

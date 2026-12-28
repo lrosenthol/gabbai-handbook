@@ -100,13 +100,18 @@ def chapters_start(layout: dict[str, Any]) -> str:
     return value
 
 
+def layout_flag(layout: dict[str, Any], key: str) -> bool:
+    """An optional true/false setting of the layout block (default false)."""
+    value = layout.get(key, False)
+    if not isinstance(value, bool):
+        sys.exit(f"layout.{key} must be true or false, not {value!r}")
+    return value
+
+
 def page_fit(layout: dict[str, Any]) -> bool:
     """layout.check_page_fit: true stops the build when the text between two
     page breaks runs over its page (default false)."""
-    value = layout.get("check_page_fit", False)
-    if not isinstance(value, bool):
-        sys.exit(f"layout.check_page_fit must be true or false, not {value!r}")
-    return value
+    return layout_flag(layout, "check_page_fit")
 
 
 def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
@@ -146,6 +151,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "two-sided":     layout.get("two_sided",     True),
         "chapters-start": chapters_start(layout),
         "check-page-fit": page_fit(layout),
+        "centre-headings": layout_flag(layout, "centre_headings"),
+        "facing-titles": layout_flag(layout, "facing_titles"),
     }
     fm.update(notes_settings(project))
     return fm
@@ -558,7 +565,8 @@ def run_typst(typ_file: Path, pdf_file: Path) -> None:
 
 
 def check_page_fit(typ_file: Path) -> None:
-    """Exit with an error if a page of a spread runs over, naming its sheet.
+    """Exit with an error if a page of a spread runs over or is on the wrong
+    side of the book, naming its sheet.
 
     typst_filter.py marks the start and end of each intended page and the end
     of each of its footnotes; all the marks of one must be on the same page of
@@ -578,9 +586,14 @@ def check_page_fit(typ_file: Path) -> None:
     for group in pages.values():
         first = min(m["page"] for m in group)
         last = max(m["page"] for m in group)
+        mark = group[0]
+        parity = mark["parity"]
+        if parity and first % 2 != (parity == "odd"):
+            errors.append(f"{mark['sheet']}: the {mark['side']} page "
+                          f"\"{mark['section']}\" is on page {first} of the PDF, "
+                          f"the wrong side of the spread")
         if first == last:
             continue
-        mark = group[0]
         kind = ("transliteration page" if mark["side"] == "transliteration"
                 else "page")
         what = ("text" if any(m["at"] == "end" and m["page"] > first
@@ -589,9 +602,36 @@ def check_page_fit(typ_file: Path) -> None:
                       f"\"{mark['section']}\" runs from page {first} to page "
                       f"{last} of the PDF")
     if errors:
-        sys.exit("Error: each page of a spread must fit on one page:\n  "
+        sys.exit("Error: each page of a spread must fit on one page, on its own side:\n  "
                  + "\n  ".join(errors))
     print(f"Page fit: OK ({len(pages)} pages)")
+
+
+def open_with_cover(pdf_file: Path) -> None:
+    """Ask PDF viewers to open the book as two-page spreads with the cover on
+    its own (/PageLayout /TwoPageRight), so that facing pages face each other.
+
+    Typst cannot set this, so append an incremental update to the PDF: a new
+    copy of its catalog with the entry added."""
+    data = pdf_file.read_bytes()
+    root = re.search(rb"/Root (\d+) 0 R", data[data.rindex(b"trailer"):])
+    trailer = data[data.rindex(b"trailer"):data.rindex(b"startxref")]
+    old_xref = int(data[data.rindex(b"startxref"):].split()[1])
+    number = int(root[1]) if root else -1
+    catalog = re.search(rb"\n%d 0 obj\s*<<(.*?)\nendobj" % number, data, re.S)
+    if not catalog or b"/PageLayout" in catalog[1]:
+        sys.exit("Error: could not set the page layout of the PDF: its catalog "
+                 "is not laid out as expected (has Typst changed?)")
+    start = len(data) + 1
+    update = (b"\n%d 0 obj\n<<\n  /PageLayout /TwoPageRight" % number
+              + catalog[1] + b"\nendobj\n")
+    xref = len(data) + len(update)
+    trailer = trailer.rstrip()
+    end = trailer.rindex(b">>")
+    update += (b"xref\n%d 1\n%010d 00000 n \n" % (number, start)
+               + trailer[:end] + b"  /Prev %d\n>>" % old_xref
+               + b"\nstartxref\n%d\n%%%%EOF\n" % xref)
+    pdf_file.write_bytes(data + update)
 
 
 # ── Low-level runner ──────────────────────────────────────────────────────────
@@ -642,6 +682,8 @@ def main() -> None:
 
     print("Compiling PDF via Typst...")
     run_typst(typst_file, output_pdf)
+    if layout_flag(project.get("layout", {}), "open_with_cover"):
+        open_with_cover(output_pdf)
 
     # After compiling, so that the PDF is there to look at if this fails.
     if page_fit(project.get("layout", {})):

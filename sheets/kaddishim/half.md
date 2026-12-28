@@ -11,7 +11,7 @@ reading and sephardic-opening.md in step with that section.
 ```
 
 :::: transliteration-page
-# Half Kaddish / חֲצִי קַדִּישׁ
+# Half Kaddish
 
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)

@@ -2,25 +2,9 @@
 
 This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew ends its opening at הוּא יְבָרֵךְ; the King and the Royal Family are then named in English, and the Hebrew continues.  The names change, so check them against the current list issued by the Chief Rabbi's office.  In many congregations the congregation stands while it is said.
 
-::: prayer
-הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים וּמֶמְשָׁלָה לַנְּסִיכִים, מַלְכוּתוֹ מַלְכוּת כׇּל־עוֹלָמִים.
-הוּא יְבָרֵךְ
-:::
-
-::: typst-centered
-| [Our Sovereign Lord, King Charles,]{.typst-sc}
-| [Our Gracious Queen Camilla,]{.typst-sc}
-| [The Prince and Princess of Wales,]{.typst-sc}
-| [and all the Royal Family.]{.typst-sc}
-:::
-
-::: prayer
-מֶֽלֶךְ מַלְכֵי הַמְּלָכִים בְּרַחֲמָיו, יְחַיֵּֽהוּ, וְיִשְׁמְרֵֽהוּ, וּמִכׇּל־צָרָה וְיָגוֹן יַצִּילֵֽהוּ.
-וִיבָרֵךְ וְיִשְׁמֹר אֶת צְבָא הַמֶּֽלֶךְ.
-וְיִתֵּן בְּלִבּוֹ וּבְלֵב כׇּל־יוֹעֲצָיו, רֽוּחַ חָכְמָה וּבִינָה, לְהַחֲזִיק שְׁלוֹם הַמַּלְכוּת, וְשַׁלְוַת עַמּוֹ, וְלַעֲשׂוֹת חֶֽסֶד וֶאֱמֶת עִם־כׇּל־יִשְׂרָאֵל.
-בְּיָמָיו, וּבְיָמֵֽינוּ, יִפְרֹשׂ אָבִֽינוּ שֶׁבַּשָּׁמַֽיִם סֻכַּת שָׁלוֹם עַל־כׇּל־יוֹשְׁבֵי תֵבֵל, וּבָא לְצִיּוֹן גּוֹאֵל.
-וְנֹאמַר אָמֵן.
-:::
+```{.include}
+uk-prayer.md
+```
 
 **English translation**
 

@@ -35,15 +35,17 @@ transliteration on the facing left-hand page:
   call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), the
   response after the call, the blessings before and after the reading,
   *Birkat HaGomel* and *Baruch Shepetarani*
-- **Half, Full and Rabbis' Kaddish** — the text of each, when it is
+- **Mi Shebeirach by day** — one sheet each for weekdays, Shabbat, Yom Tov and
+  the High Holidays, with the prayers for the oleh and for his family
+- **Mi Shebeirach for hagbah and gelilah** — for both together and for one person
+- **Mi Shebeirach by occasion** — for the sick, for family occasions (births,
+  bar and bat mitzvah, a groom) and for the community (a new member, a
+  soldier, the board)
+- **Mi Shebeirach: Special** — the State of Israel, the IDF, captives, the prayers for the governments
+  of the United States and the United Kingdom, and for the US Armed Forces
+- **Kaddish** — the Half, Full and Rabbis' Kaddish: the text of each, when it is
   said, and the Chabad and Sephardic wording (the handbook has only the
   half-Kaddish, at its place in the Torah reading)
-- **Mi Shebeirach by day** — one sheet each for weekdays, Shabbat, Yom Tov and
-  the High Holidays, with the prayers for the oleh and for hagbah and gelilah,
-  and one for hagbah or gelilah alone
-- **Mi Shebeirach by occasion** — for the sick, for the family (births, bar and
-  bat mitzvah, a groom, the family) and for the community (a new member, a
-  soldier, the board, the IDF, captives)
 - **Mourning** — *El Malei Rachamim*, the Hashkavah and the Mourner's Kaddish
 
 The prayers are the handbook's own: both publications include the same files

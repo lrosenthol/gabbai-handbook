@@ -50,7 +50,9 @@ publications print is one file in `content/`, which the handbook chapter (with
 its sources) and the sheet both include; it takes no notes, since the two number
 their notes separately.  The files are `content/half-kaddish-prayer.md`,
 `content/torah-blessings/`, `content/el-malei-rachamim/`, `content/hashkavah/`,
-`content/mishebairachs/` and the `*-prayer.md` files in `content/communal/`.
+`content/mishebairachs/` and the `*-prayer.md` files in `content/communal/` (for the
+Prayer for the State of Israel, the parts in `content/communal/israel/`; the sheet
+follows another siddur in two places, noted in `sheets/mi-shebeirach/special.md`).
 Where a chapter's file also holds an introduction or a note that the sheet
 leaves out, the prayer is in its own file beside it (`soldier.md`,
 `soldier-prayer.md`).  `content/mishebairachs/shared/` has the parts of the
@@ -61,7 +63,8 @@ of the same names; change the two together.  Two texts are exceptions: the calls
 in `sheets/call-to-the-torah.md` are copied from `content/torah-reading.md`, so
 keep them in step, and the Full, Rabbis' and Mourner's Kaddish
 (`sheets/kaddishim/`) are only in the sheets, with their sources in
-`sheets/notes/kaddishim.md`.  The Mourner's Kaddish is printed in the Mourning
+`sheets/notes/kaddishim.md`.  The first two are in the Kaddish section, with the
+Half Kaddish, just before Mourning.  The Mourner's Kaddish is printed in the Mourning
 sheet (`sheets/mourning.md`), which includes it.
 
 **Facing pages: the bimah sheets only.** The handbook does not use this layout,
@@ -71,17 +74,33 @@ every sheet is made of open spreads, in this order:
 
 1. The Hebrew on the right-hand page, its transliteration on the left-hand page
    (`:::: transliteration-page`, which repeats the headings). No English
-   translation. Short cues (who says it, on which days) are on both pages, in
-   the same words, beside the text they belong to. Change both pages together.
+   translation. Short cues (who says it, on which days) are on both pages, beside
+   the text they belong to: in English on both, in the same words (only the
+   titles differ). Change both pages together.
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
    the Chabad box on the right, the Sephardic box on the left.
 
-`chapters_start: right` (under `layout:` in `sheets.yaml`) starts each sheet on
-a right-hand page. Each page of a spread must fit on one page, since text that
+Titles are centred (`centre_headings: true`, under `layout:` in `sheets.yaml`) and
+in one language (`facing_titles: true`): write a heading on a Hebrew page as
+"English / Hebrew", of which the page prints the Hebrew and the table of contents
+both, and a heading on a transliteration page in English only. The build stops at
+a heading that breaks this. The Hebrew must make sense without the English
+(מִי שֶׁבֵּרַךְ לְשַׁבָּת, not לְשַׁבָּת).
+
+**The Hebrew is always on a right-hand page.** The cover, PDF page 1,
+stands alone, as in a printed book, so the spreads are PDF pages 2–3, 4–5, … and
+right-hand pages are the even ones. `open_with_cover: true` asks PDF viewers to
+open the file that way (`open_with_cover` in `build.py`). `chapters_start: right` starts each sheet on a
+right-hand page, and the filter (`_spread_breaks`) does the same for every other
+Hebrew page, adding a blank page where one is needed, e.g. after a table of
+contents of one page. Never add a blank page by hand.
+
+Each page of a spread must fit on one page, since text that
 runs over moves the facing page. `check_page_fit: true` (also under `layout:`)
-makes `make sheets`, and so CI, fail when one does not, naming the sheet, the
+makes `make sheets`, and so CI, fail when one does not, or when a page of a
+spread is on the wrong side, naming the sheet, the
 page and where it is in the PDF, which is still written so that you can look at
 it. It covers everything between two page breaks (the Hebrew, the
 transliteration, the explanations) and the footnotes: the filter

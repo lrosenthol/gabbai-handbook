@@ -39,10 +39,10 @@ sheets:
   - name: sheets-blessings-transliteration
     page: 9
   - name: sheets-full-hebrew
-    page: 16
+    page: 60
   - name: sheets-full-transliteration
-    page: 17
+    page: 61
   - name: sheets-shabbat-hebrew
-    page: 26
+    page: 14
   - name: sheets-shabbat-transliteration
-    page: 27
+    page: 15

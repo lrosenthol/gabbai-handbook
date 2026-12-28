@@ -46,11 +46,18 @@ layout:
   inner_margin: "2.5cm"
   outer_margin: "1.5cm"
   two_sided: true
+  # Page 1, the cover, stands alone; the open spreads are pages 2-3, 4-5, …, with
+  # the even page on the right.  PDF viewers are asked to open the file that way.
+  open_with_cover: true
   # Every sheet starts on a right-hand page, so that its Hebrew faces its
   # transliteration (`::: transliteration-page`) in the open book.
   chapters_start: right
+  # Titles are centred.  On a Hebrew page they are in Hebrew only, on the page
+  # facing it in English only; the table of contents has both.
+  centre_headings: true
+  facing_titles: true
   # Stop the build when the text between two page breaks runs over its page,
-  # which would move the facing page.
+  # which would move the facing page, or a page is on the wrong side.
   check_page_fit: true
 
 output:
@@ -65,19 +72,24 @@ content:
   - file: 00-cover.md
   - file: 01-toc.md
   - file: call-to-the-torah.md
-  - file: kaddishim/half.md
-  - file: kaddishim/full.md
-  - file: kaddishim/rabbis.md
-  # Mi Shebeirach: one sheet for each kind of day (oleh, hagbah and gelilah),
-  # then one for each group of occasions.
+  # Mi Shebeirach: one sheet for each kind of day (the oleh and his
+  # family), one for hagbah and gelilah, then one for each group of occasions.
   - file: mi-shebeirach/weekdays.md
   - file: mi-shebeirach/shabbat.md
   - file: mi-shebeirach/yom-tov.md
   - file: mi-shebeirach/high-holidays.md
-  - file: mi-shebeirach/hagbah-or-gelilah.md
+  - file: mi-shebeirach/hagbah-and-gelilah.md
   - file: mi-shebeirach/sick.md
   - file: mi-shebeirach/family.md
   - file: mi-shebeirach/community.md
+  - file: mi-shebeirach/special.md
+  - folder: kaddishim/
+    title: "Kaddish / קַדִּישׁ"
+    id: kaddish
+    files:
+      - half.md
+      - full.md
+      - rabbis.md
   # El Malei Rachamim, the Hashkavah and the Mourner's Kaddish (which it
   # includes from kaddishim/mourners.md).
   - file: mourning.md

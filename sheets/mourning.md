@@ -21,17 +21,17 @@ the days on which El Malei Rachamim is not said.
 ```
 
 ::::: transliteration-page
-# Mourning / אֲבֵלוּת
+# Mourning
 
-## El Malei Rachamim / אֵל מָלֵא רַחֲמִים
+## El Malei Rachamim
 
-### Male / לְזָכָר
+### Male
 
 ::: transliteration
 *El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo. Ba'avur she-natenu tzedakah be-ad hazkarat nishmato. Be-gan eden tehe menuchato. Ana ba'al ha-rachamim hastirehu be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.*
 :::
 
-### Female / לִנְקֵבָה
+### Female
 
 ::: transliteration
 *El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah. Ba'avur she-natenu tzedakah be-ad hazkarat nishmatah. Be-gan eden tehe menuchatah. Ana ba'al ha-rachamim hastireha be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
@@ -53,13 +53,13 @@ Not said on Shabbat or Yom Tov.
 
 The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
 
-### Short Form
+### Short Form / נֹסַח קָצָר
 
 ```{.include}
 ../content/hashkavah/man-short.md
 ```
 
-### Longer Form: Opening Verses
+### Longer Form: Opening Verses / נֹסַח אָרֹךְ: פְּסוּקֵי פְתִיחָה
 
 The longer form is for a man great in Torah and in the fear of Heaven; some say it for every man.  It continues overleaf.
 
@@ -68,7 +68,7 @@ The longer form is for a man great in Torah and in the fear of Heaven; some say 
 ```
 
 ::::: transliteration-page
-## Hashkavah for a Man / הַשְׁכָּבָה לְאִישׁ
+## Hashkavah for a Man
 
 The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
 
@@ -90,7 +90,7 @@ The longer form is for a man great in Torah and in the fear of Heaven; some say 
 ::: pagebreak
 :::
 
-### Longer Form: Menuchah Nechonah
+### Longer Form: Menuchah Nechonah / נֹסַח אָרֹךְ: מְנוּחָה נְכוֹנָה
 
 ```{.include}
 ../content/hashkavah/man-long.md
@@ -115,13 +115,13 @@ Some say these verses before the short form; they also open the longer form:
 ../content/hashkavah/woman-verses.md
 ```
 
-### Short Form
+### Short Form / נֹסַח קָצָר
 
 ```{.include}
 ../content/hashkavah/woman-short.md
 ```
 
-### Longer Form: Rachamana
+### Longer Form: Rachamana / נֹסַח אָרֹךְ: רַחֲמָנָא
 
 Some say this, after the verses, for a great and distinguished woman:
 
@@ -130,7 +130,7 @@ Some say this, after the verses, for a great and distinguished woman:
 ```
 
 ::::: transliteration-page
-## Hashkavah for a Woman / הַשְׁכָּבָה לְאִשָּׁה
+## Hashkavah for a Woman
 
 Some say these verses before the short form; they also open the longer form:
 
