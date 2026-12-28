@@ -13,9 +13,10 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = false
 
-# The site's own folders, plus three things from the book's repository:
+# The site's own folders, plus four things from the book's repository:
 #   project.yaml  → site.Data.project (title, Hebrew title, author, …), so the
 #                   site and the book share one source of truth
+#   sheets.yaml   → site.Data.sheets (the same for the bimah sheets)
 #   fonts/        → assets/fonts (only the fonts the CSS uses are published)
 #   build/previews → assets/images/pages (page images from `make previews`)
 [module]
@@ -37,6 +38,9 @@ enableRobotsTXT = true
   [[module.mounts]]
     source = "../project.yaml"
     target = "data/project.yaml"
+  [[module.mounts]]
+    source = "../sheets.yaml"
+    target = "data/sheets.yaml"
   [[module.mounts]]
     source = "../fonts"
     target = "assets/fonts"

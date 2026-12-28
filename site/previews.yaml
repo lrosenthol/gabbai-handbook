@@ -1,4 +1,4 @@
-# Pages of the book shown on the website, rendered from the current build by
+# Pages of the two books shown on the website, rendered from the current build by
 # scripts/page_previews.py (`make previews`).  Each page is saved as
 # build/previews/<name>.png and is available to the site's templates as
 # resources.Get "images/pages/<name>.png".
@@ -6,6 +6,9 @@
 # `page` is the page's position in the PDF (1 = the cover), not the number
 # printed on it.  Show images of pages only; never copy the book's text into
 # the site.
+#
+# `pages` are pages of the handbook, `sheets` pages of the bimah sheets.  A name
+# can be used only once in the whole file.
 ppi: 150
 pages:
   - name: cover
@@ -21,3 +24,25 @@ pages:
     page: 84
   - name: glossary
     page: 121
+
+# The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
+# page (an even position in the PDF), its transliteration on the next one.
+sheets:
+  - name: sheets-cover
+    page: 1
+  - name: sheets-calling-hebrew
+    page: 6
+  - name: sheets-calling-transliteration
+    page: 7
+  - name: sheets-blessings-hebrew
+    page: 8
+  - name: sheets-blessings-transliteration
+    page: 9
+  - name: sheets-full-hebrew
+    page: 16
+  - name: sheets-full-transliteration
+    page: 17
+  - name: sheets-shabbat-hebrew
+    page: 26
+  - name: sheets-shabbat-transliteration
+    page: 27

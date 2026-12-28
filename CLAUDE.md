@@ -15,7 +15,7 @@ make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
 make lint       # check content/, notes/ and sheets/: maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
-make previews   # build the book, then render the pages in site/previews.yaml as PNG
+make previews   # build both publications, then render the pages in site/previews.yaml as PNG
 make site       # build the website (Hugo) into build/site/
 make site-serve # serve the website with live reload (localhost:1313/)
 ```
@@ -86,33 +86,39 @@ from the sheet's own Hebrew, in the style of the Kaddish sheets: *ch* for ח and
 
 ## Website
 
-`site/` is a Hugo site *about* the book and its author (a marketing site),
+`site/` is a Hugo site *about* the handbook, its companion the bimah sheets, and
+their author (a marketing site),
 published to GitHub Pages by `.github/workflows/site.yml` when a change is
 merged into `main` (pull requests are built but not published). A merge that
-changes only the bimah sheets (`sheets/`, `sheets.yaml`) or `README.md` does
-not republish it: the workflow checks those on pull requests only, since the
-site uses none of them. It is not an HTML edition of the book: show images
+changes only `README.md` does not republish it: the workflow checks that on pull
+requests only, since the site does not use it. It is not an HTML edition of the book: show images
 of the book's pages, and never copy the book's text (prayers, laws, notes)
 into `site/`.
 
 - `site/hugo.toml` mounts `../project.yaml` as `site.Data.project` (templates
   read `site.Data.project.publication.title`, `title_he`, `author`, …),
+  `../sheets.yaml` as `site.Data.sheets` (the same for the bimah sheets),
   `../fonts` as `assets/fonts` (`layouts/partials/fonts.html` publishes only
   the files it lists; Shofar is licensed for web use) and `../build/previews`
   as `assets/images/pages`.
 - `site/previews.yaml` lists the pages shown, by their position in the PDF
-  (1 = the cover). `scripts/page_previews.py` renders them from
-  `build/document.typ` with `typst compile --format png --pages N`. Templates
-  get one with `resources.Get "images/pages/<name>.png"` and must cope with it
-  missing (see `layouts/partials/cover.html`).
-- `site/previews.yaml` page numbers do not follow the text: when chapters grow
-  or move, check that each still shows the page its caption (in
+  (1 = the cover): `pages` for the handbook, `sheets` for the bimah sheets.
+  `scripts/page_previews.py` renders them from `build/document.typ` and
+  `build/sheets/document.typ` with `typst compile --format png --pages N`. Templates
+  get one with `resources.Get "images/pages/<name>.png"`. When it is missing they
+  show a stand-in under `hugo server` and stop a production build with
+  `errorf` (see `layouts/partials/cover.html`).
+- `site/previews.yaml` page numbers do not follow the text: when chapters or
+  sheets grow or move, check that each still shows the page its caption (in
   `site/data/homepage.yaml`) names.
 - The site is one page. Its text is in `site/data/homepage.yaml`, one block per
   section; `enable: false` hides a section and `menu` names it in the
   navigation bar. Never publish placeholder text: keep an unwritten section
   disabled. When chapters are added, removed or renamed, update the
-  `chapters` block.
+  `chapters` block; when sheets are, update the `sheets` block.
+- The `sheets` section shows open spreads of the bimah sheets
+  (`book-spread.html`), the transliteration on the left and the Hebrew on the
+  right. List both pages of a spread in `site/previews.yaml`.
 - The design is the Influencer theme (MIT). `site/themes/influencer/` holds a
   trimmed copy of its styles; do not edit it. The site's colours, fonts and
   changes are in `site/assets/scss/`, its templates in `site/layouts/`. The site

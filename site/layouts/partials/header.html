@@ -4,7 +4,7 @@
   <div class="container">
     <a class="site-title" href="{{ "/" | relURL }}">{{ $pub.title | markdownify }}</a>
     <nav aria-label="Main">
-      {{- range slice "preview" "chapters" "author" "contact" }}
+      {{- range slice "preview" "chapters" "sheets" "author" "contact" }}
       {{- $id := . }}
       {{- with index $home $id }}
       {{- if and .enable .menu }}

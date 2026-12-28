@@ -1,13 +1,13 @@
 # Builds the book's website (site/) and publishes it to GitHub Pages.
 #
-# The site shows images of pages of the book (site/previews.yaml), so the
-# book is built first; a change to the book's sources therefore also
-# rebuilds the site.  Pull requests are built (to catch errors) but not
+# The site shows images of pages of the handbook and of the bimah sheets
+# (site/previews.yaml), so both are built first; a change to the sources of
+# either therefore also rebuilds the site.  Pull requests are built (to catch errors) but not
 # published; a merge to main publishes.
 #
-# The build also lints and builds the bimah sheets and lints README.md, so
-# pull requests that change only those are built too.  The site uses neither,
-# so they are left out of the push paths: merging them does not republish it.
+# The build also lints README.md, so pull requests that change only that are
+# built too.  The site does not use it, so it is left out of the push paths:
+# merging it does not republish the site.
 #
 # One-time setup: Settings → Pages → Build and deployment → Source:
 # "GitHub Actions".
@@ -20,11 +20,13 @@ on:
       - "site/**"
       - "content/**"
       - "notes/**"
+      - "sheets/**"
       - "templates/**"
       - "fonts/**"
       - "images/**"
       - "scripts/**"
       - "project.yaml"
+      - "sheets.yaml"
       - "Makefile"
       - "requirements.txt"
       - ".github/workflows/site.yml"
@@ -95,7 +97,7 @@ jobs:
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6
 
-      # Lints and builds the book, renders the page images, then builds the
+      # Lints and builds both publications, renders the page images, then builds the
       # site into build/site/.
       - name: Build
         env:

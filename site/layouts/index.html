@@ -32,7 +32,7 @@
           </div>
         </div>
       </div>
-      <div class="col-lg-4 col-md-5">{{ partial "cover.html" $ }}</div>
+      <div class="col-lg-4 col-md-5">{{ partial "cover.html" (dict "name" "cover" "publication" $pub) }}</div>
     </div>
   </div>
 </section>
@@ -43,7 +43,7 @@
   <div class="container">
     <div class="row align-items-center justify-content-between">
       <div class="col-lg-6 order-lg-1 order-2">
-        {{- with index .pages 0 }}{{ partial "book-page.html" (dict "page" . "width" 520) }}{{ end }}
+        {{- with index .pages 0 }}{{ partial "book-page.html" (dict "page" . "width" 520 "publication" $pub) }}{{ end }}
       </div>
       <div class="col-lg-5 order-lg-2 order-1">
         <div class="book-info">
@@ -59,7 +59,7 @@
     </div>
     <div class="row more-pages">
       {{- range after 1 .pages }}
-      <div class="col-sm-6 col-lg-3">{{ partial "book-page.html" (dict "page" . "width" 350) }}</div>
+      <div class="col-sm-6 col-lg-3">{{ partial "book-page.html" (dict "page" . "width" 350 "publication" $pub) }}</div>
       {{- end }}
     </div>
   </div>
@@ -91,6 +91,39 @@
         <h3>{{ .title }}</h3>
         <p>{{ .content | markdownify }}</p>
       </div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}{{ end }}
+
+{{- with $home.sheets }}{{ if .enable }}
+{{- $sheets := site.Data.sheets.publication }}
+<section class="section" id="sheets">
+  <div class="container">
+    <div class="row align-items-center justify-content-between">
+      <div class="col-lg-7">
+        <div class="book-info">
+          <span class="text-color font-weight-bold">{{ .label }}</span>
+          <h2 class="text-lg">
+            {{ $sheets.title | markdownify }}
+            {{- with $sheets.title_he }}
+            <span class="title-he" lang="he" dir="rtl">{{ . }}</span>
+            {{- end }}
+          </h2>
+          <p>{{ .content | markdownify }}</p>
+          <ul class="list-unstyled">
+            {{- range .points }}
+            <li>{{ . | markdownify }}</li>
+            {{- end }}
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4">{{ partial "cover.html" (dict "name" "sheets-cover" "publication" $sheets) }}</div>
+    </div>
+    <div class="row spreads">
+      {{- range .spreads }}
+      <div class="col-lg-6">{{ partial "book-spread.html" (dict "spread" . "publication" $sheets) }}</div>
       {{- end }}
     </div>
   </div>

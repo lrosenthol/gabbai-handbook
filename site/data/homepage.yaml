@@ -1,6 +1,6 @@
 # The text of the home page, one block per section, in the order shown.
 # Text is Markdown.  The title, Hebrew title, subtitle and author come from
-# project.yaml.  Never copy the book's own text here.
+# project.yaml (for the bimah sheets, sheets.yaml).  Never copy the book's own text here.
 #
 # `enable: false` hides a section.  `menu` is its name in the navigation bar;
 # leave it out to keep the section off the bar.
@@ -64,6 +64,38 @@ chapters:
       content: "What to do when there is no Kohen or Levi, for a mourner, when the scroll has a defect, and when there is no scroll or reader."
     - title: "Glossary"
       content: "The Hebrew terms a gabbai meets, with vocalized Hebrew and a short meaning."
+
+# The companion, Ya'amod: Bimah Sheets.  Its titles come from sheets.yaml.
+sheets:
+  enable: true
+  menu: "Bimah Sheets"
+  label: "The companion to the handbook"
+  content: >-
+    The handbook is for learning and looking things up. The Bimah Sheets are for
+    the service itself: a separate book of large-type pages to keep open on the
+    bimah, with the words to say and only short cues beside them.
+  points:
+    - "Hebrew on the right-hand page, with its transliteration facing it on the left"
+    - "Larger type than the handbook, to be read while standing"
+    - "The calls to the Torah, the aliyah blessings and *Birkat HaGomel*"
+    - "A *Mi Shebeirach* sheet for each kind of day, and others for the sick, the family and the community"
+    - "The Half, Full, Rabbis' and Mourner's Kaddish, with Chabad and Sephardic wording"
+    - "*El Malei Rachamim* and the Sephardic Hashkavah"
+  # Open spreads.  `left` and `right` are names from the `sheets` list of
+  # site/previews.yaml.
+  spreads:
+    - caption: "Calling the Oleh"
+      left: sheets-calling-transliteration
+      right: sheets-calling-hebrew
+    - caption: "The Aliyah Blessings"
+      left: sheets-blessings-transliteration
+      right: sheets-blessings-hebrew
+    - caption: "Mi Shebeirach for Shabbat"
+      left: sheets-shabbat-transliteration
+      right: sheets-shabbat-hebrew
+    - caption: "Full Kaddish"
+      left: sheets-full-transliteration
+      right: sheets-full-hebrew
 
 # A quotation from a reader or an endorsement.
 quote:

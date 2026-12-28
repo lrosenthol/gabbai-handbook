@@ -106,19 +106,20 @@ setting or the build date changes, since the cover shows the issue date.
 
 ## Website
 
-`site/` holds a small website about the book and its author, built with
-[Hugo](https://gohugo.io/). It is not the book: it shows images of pages of
-the book, never its text.
+`site/` holds a small website about the handbook, its companion
+the bimah sheets, and their author, built with [Hugo](https://gohugo.io/). It is
+not the book: it shows images of pages of the two publications, never their text.
 
 ```bash
-make site-serve   # build the book, render the page images, serve the site
+make site-serve   # build both publications, render the page images, serve the site
                   # with live reload at http://localhost:1313/
 make site         # the same, built into build/site/
 ```
 
 - The title, Hebrew title (if there is one), subtitle and author come from
-  `project.yaml`, and the fonts from `fonts/`, so the site and the book stay in step.
-- The pages shown are listed in `site/previews.yaml`;
+  `project.yaml` (for the bimah sheets, `sheets.yaml`), and the fonts from `fonts/`, so the site and the books stay in step.
+- The pages shown are listed in `site/previews.yaml` (`pages` for the handbook,
+  `sheets` for the bimah sheets);
   `scripts/page_previews.py` renders them from the current build with Typst.
 - The text is in `site/data/homepage.yaml`, one block per section. Sections
   still to be written (author, contact, a quotation) are there with
@@ -129,10 +130,10 @@ make site         # the same, built into build/site/
   templates are in `site/layouts/` and its styles in `site/assets/scss/`.
 
 The workflow `.github/workflows/site.yml` builds the site for every pull
-request that touches it or the book, and publishes it to GitHub Pages when the
-change is merged into `main`. Pull requests that change only the bimah sheets or
-this README are built and linted too, but merging them does not republish the
-site, which uses neither. (One-time setup: in the repository's Settings →
+request that touches it, the handbook or the bimah sheets, and publishes it to GitHub Pages when the
+change is merged into `main`. Pull requests that change only this README are
+built and linted too, but merging them does not republish the site, which does
+not use it. (One-time setup: in the repository's Settings →
 Pages, set the source to "GitHub Actions".)
 
 The site's address is <https://gabbai.info/>. The domain is set in the same
@@ -151,7 +152,7 @@ fonts/            Shofar, Source Sans 3, Source Serif 4, Source Code Pro
 sheets/           Markdown sources of the bimah sheets
 templates/        pandoc-template.typ (Pandoc template that renders to Typst)
 site/             The book's website (Hugo): content/, layouts/, assets/,
-                  previews.yaml (pages of the book shown on the site)
+                  previews.yaml (pages of the books shown on the site)
 scripts/
   build.py              build driver
   preprocess.py         image path rewriting
@@ -159,7 +160,7 @@ scripts/
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
   check_style.py        lint: spellings from the style sheet in CLAUDE.md
-  page_previews.py      page images of the book for the website
+  page_previews.py      page images of both publications for the website
 project.yaml      Handbook metadata, typography, layout, content order
 sheets.yaml       The same for the bimah sheets
 ```
