@@ -65,4 +65,16 @@ content:
   - file: kaddishim/half.md
   - file: kaddishim/full.md
   - file: kaddishim/rabbis.md
-  - file: kaddishim/mourners.md
+  # Mi Shebeirach: one sheet for each kind of day (oleh, hagbah and gelilah),
+  # then one for each group of occasions.
+  - file: mi-shebeirach/weekdays.md
+  - file: mi-shebeirach/shabbat.md
+  - file: mi-shebeirach/yom-tov.md
+  - file: mi-shebeirach/high-holidays.md
+  - file: mi-shebeirach/hagbah-or-gelilah.md
+  - file: mi-shebeirach/sick.md
+  - file: mi-shebeirach/family.md
+  - file: mi-shebeirach/community.md
+  # El Malei Rachamim, the Hashkavah and the Mourner's Kaddish (which it
+  # includes from kaddishim/mourners.md).
+  - file: mourning.md

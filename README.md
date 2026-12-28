@@ -9,7 +9,8 @@ Markdown → Pandoc → Typst → PDF pipeline.
 - **Introduction** and table of contents
 - **Torah Reading** — the number of aliyot, adding aliyot, calling an oleh,
   the half-Kaddish, maftir, hagbah and gelilah, and correcting errors
-- **Torah and Gomel Blessings**
+- **Torah and Gomel Blessings** — with *Baruch Shepetarani*, said by the father
+  of a bar mitzvah
 - **Haftarah Blessings**
 - **Mi Shebeirach** — for aliyot, hagbah and gelilah, family, the sick (one
   or many; male, female or mixed), births (a boy, a girl, or several children,
@@ -31,11 +32,22 @@ contents and these sheets, each with the Hebrew on the right-hand page and its
 transliteration on the facing left-hand page:
 
 - **Call to the Torah** — the opening for weekdays, Shabbat and festivals, the
-  call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), and the
-  response after the call
-- **Half, Full, Rabbis' and Mourner's Kaddish** — the text of each, when it is
+  call for each aliyah (including *bimkom Kohen* and *bimkom Levi*), the
+  response after the call, the blessings before and after the reading,
+  *Birkat HaGomel* and *Baruch Shepetarani*
+- **Half, Full and Rabbis' Kaddish** — the text of each, when it is
   said, and the Chabad and Sephardic wording (the handbook has only the
   half-Kaddish, at its place in the Torah reading)
+- **Mi Shebeirach by day** — one sheet each for weekdays, Shabbat, Yom Tov and
+  the High Holidays, with the prayers for the oleh and for hagbah and gelilah,
+  and one for hagbah or gelilah alone
+- **Mi Shebeirach by occasion** — for the sick, for the family (births, bar and
+  bat mitzvah, a groom, the family) and for the community (a new member, a
+  soldier, the board, the IDF, captives)
+- **Mourning** — *El Malei Rachamim*, the Hashkavah and the Mourner's Kaddish
+
+The prayers are the handbook's own: both publications include the same files
+from `content/`.
 
 ## Features
 

@@ -42,13 +42,26 @@ The folders come from the optional `paths:` block of the project file
 Everything below about `project.yaml` and `content/` applies equally to
 `sheets.yaml` and `sheets/`.  The bimah sheets are large-type reference
 pages, two-sided and bound on the right (the handbook is bound on the left): each sheet is a level-1 heading (so it starts a new page and
-is listed in the TOC).  A sheet's texts are copied from the handbook chapter
-that has their sources; keep the two in step.  The exception is the Full,
-Rabbis' and Mourner's Kaddish (`sheets/kaddishim/`), which are only in the
-sheets, with their sources in `sheets/notes/kaddishim.md`.  The half-Kaddish is
-in both: at its place in `content/torah-reading.md` (`#half-kaddish`) and as a
-sheet; its prayer is one file, `content/half-kaddish-prayer.md`, which both
-include.
+is listed in the TOC).
+
+**Prayer texts are shared, never copied.** A Hebrew prayer that both
+publications print is one file in `content/`, which the handbook chapter (with
+its sources) and the sheet both include; it takes no notes, since the two number
+their notes separately.  The files are `content/half-kaddish-prayer.md`,
+`content/torah-blessings/`, `content/el-malei-rachamim/`, `content/hashkavah/`,
+`content/mishebairachs/` and the `*-prayer.md` files in `content/communal/`.
+Where a chapter's file also holds an introduction or a note that the sheet
+leaves out, the prayer is in its own file beside it (`soldier.md`,
+`soldier-prayer.md`).  `content/mishebairachs/shared/` has the parts of the
+*Mi Shebeirach* that recur, including the words for each day
+(`honour-shabbat.md`, `ascend-one.md`, …): a sheet for one day includes only that
+day's words.  `sheets/mi-shebeirach/shared/` has their transliterations, in files
+of the same names; change the two together.  Two texts are exceptions: the calls
+in `sheets/call-to-the-torah.md` are copied from `content/torah-reading.md`, so
+keep them in step, and the Full, Rabbis' and Mourner's Kaddish
+(`sheets/kaddishim/`) are only in the sheets, with their sources in
+`sheets/notes/kaddishim.md`.  The Mourner's Kaddish is printed in the Mourning
+sheet (`sheets/mourning.md`), which includes it.
 
 **Facing pages: the bimah sheets only.** The handbook does not use this layout,
 by the author's decision: there the transliteration stays under its Hebrew, on
@@ -225,6 +238,12 @@ the Hebrew page here: they look the same but are not in the contents.
 ::: transliteration
 *Words* in italics, labels in roman, at `transliteration_size`.
 :::
+::::
+
+:::: run-in
+Around `::: prayer` or `::: transliteration` blocks: each is set as one running
+paragraph, and the words for particular days get brackets.  Used in the bimah
+sheets to fit a prayer made of several included parts on its page.
 ::::
 
 ::: typst-page-unnumbered

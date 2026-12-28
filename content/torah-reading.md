@@ -482,6 +482,8 @@ For a bar mitzvah boy many congregations add *ha-bachur ha-bar mitzvah* before h
 יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
+After the boy's closing blessing his father says [Baruch Shepetarani](#baruch-shepetarani).
+
 ## Hagbah and Gelilah {#hagbah-gelilah}
 
 After the final aliyah (including maftir), two more people are called to the bimah.  *Hagbah* (הַגְבָּהָה) is lifting the open scroll to show it to the congregation; the person given this honour is the *magbi'ah* (מַגְבִּיהַּ).  *Gelilah* (גְּלִילָה) is rolling the scroll closed, fastening the belt (*gartel*, גאַרטל), and putting the mantle and ornaments back on; the person given this honour is the *golel* (גּוֹלֵל).
