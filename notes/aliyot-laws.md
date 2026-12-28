@@ -68,9 +68,9 @@
 
     *Shulchan Aruch*, *Yoreh De'ah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
 
-[^al16]: Mishnah, *Rosh Hashanah* 3:8 (Talmud Bavli, *Rosh Hashanah* 29a); Talmud Bavli, *Sanhedrin* 59a and *Chagigah* 13a; Rambam, *Hilchot Melachim* 10:9 and *Hilchot Tefillah* 12:5; Rema, *Orach Chayyim* 282:3; *Mishnah Berurah* 282:15.
+[^al16]: See Rema, *Orach Chayyim* 282:3; *Mishnah Berurah* 282:15; Rambam, *Hilchot Tefillah* 12:5 and *Hilchot Melachim* 10:9; Talmud Bavli, *Sanhedrin* 59a and *Chagigah* 13a.
 
-    The codes do not state this in a separate rule, because public Torah reading assumes an oleh who is a Jew obligated in mitzvot.  Mishnah, *Rosh Hashanah* 3:8 (Talmud Bavli, *Rosh Hashanah* 29a) lays down the general rule that one who is not obligated in a mitzvah cannot discharge the public's obligation.  On who may be called to the Torah, Rema, *Orach Chayyim* 282:3 notes that even a Canaanite slave is allowed to be called only if his mother is Jewish, which *Mishnah Berurah* 282:15 explains is because he is then a full Jew obligated in all the commandments.  Moreover, a non-Jew may not engage in Torah study beyond the Seven Noahide Laws (Talmud Bavli, *Sanhedrin* 59a; *Chagigah* 13a; Rambam, *Hilchot Melachim* 10:9) and cannot recite the Torah blessing "Who chose us from all the peoples and gave us His Torah" (Rambam, *Hilchot Tefillah* 12:5).
+    This is inferred from the following sources; none was found that states it outright.  Rema, *Orach Chayyim* 282:3, treats a Canaanite slave like a woman with regard to aliyot, but allows him to be called if his mother is Jewish; *Mishnah Berurah* 282:15 explains that he is then a full Jew, obligated in all the mitzvot.  Moreover, the blessing over the Torah thanks God who "chose us from all the peoples and gave us His Torah" (the wording is in Rambam, *Hilchot Tefillah* 12:5), which a non-Jew cannot say of himself.  See also Talmud Bavli, *Sanhedrin* 59a, and Rambam, *Hilchot Melachim* 10:9 (a non-Jew's own study of Torah is limited to the Seven Noahide Laws), and Talmud Bavli, *Chagigah* 13a (words of Torah are not transmitted to a non-Jew).
 
 [^al17]: *Shulchan Aruch*, *Yoreh De'ah* 334:2.
 
