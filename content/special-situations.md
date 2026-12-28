@@ -8,9 +8,11 @@ Normally the first aliyah goes to a Kohen and the second to a Levi (see [Kohen, 
 
 ### No Kohen Present {#no-kohen-present}
 
-If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*, בִּמְקוֹם כֹּהֵן).[^ss2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^ss3]  Some authorities prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^ss3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^ss4]
+**Check for a Kohen before the reading.  If there is none, ask the rabbi at once whether a Levi may be called first,** since authorities and congregations differ.
 
-The wording is under [The First Aliyah](#first-aliyah) in the *Torah Reading* chapter, with the Sephardic custom, which does not call a Levi first.
+If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*, בִּמְקוֹם כֹּהֵן).[^ss2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^ss3]  This follows the Rema, but some Ashkenazic authorities also prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^ss3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^ss4]
+
+The wording is under [The First Aliyah](#first-aliyah) in the *Torah Reading* chapter, with the Sephardic custom, which likewise does not call a Levi first.
 
 Once the first aliyah has gone to someone other than a Kohen, **a Levi is not called for the second aliyah**.  Otherwise people, especially anyone who arrived after the announcement, would assume the first oleh was a Kohen.  The second aliyah goes to a Yisrael and is announced with the number *sheni* (שֵׁנִי).[^tr8]  In the same way, if a Levi was called first, another Levi must not be called second.[^ss9]  Authorities disagree about calling a Levi for a later aliyah (third or fourth) after a Yisrael was called *bimkom Kohen*.  Where the custom is to call Kohanim and Leviim only for *acharon* (אַחֲרוֹן) or maftir, the question doesn't come up.[^ss3]
 
@@ -59,7 +61,7 @@ If everyone present is a Kohen, Kohanim are called one after another.  No one dr
 | ---------------------- | --------------------------------- | ------------------------- |
 | Kohen and Levi         | Kohen                             | Levi                      |
 | Kohen, no Levi         | Kohen                             | Same Kohen, *bimkom Levi* |
-| Levi, no Kohen         | Yisrael or Levi, *bimkom Kohen*   | Yisrael (not a Levi)      |
+| Levi, no Kohen         | Yisrael or Levi (ask the rabbi), *bimkom Kohen* | Yisrael (not a Levi)      |
 | Neither Kohen nor Levi | Yisrael, *bimkom Kohen*           | Yisrael                   |
 
 ## Skipping an Aliyah {#skipping-an-aliyah}
