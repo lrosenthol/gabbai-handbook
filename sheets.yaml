@@ -5,7 +5,7 @@ publication:
   # Single source of truth for the cover page, running footer and PDF
   # document properties.  sheets/00-cover.md contains no literals.
   title: "Ya'amod: Bimah Sheets"
-  title_he: "דַּפֵּי בִּימָה לְגַּבַּאי"
+  title_he: "דַּפֵּי בִּימָה לְגַבַּאי"
   subtitle: "Quick-Reference Sheets for the Bimah"
   author: "Rabbi Leonard Rosenthol"
   date: "5786 / 2026"

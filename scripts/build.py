@@ -106,7 +106,7 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "draft":    bool(pub.get("draft", False)),
         "lang":     language,
         # Custom template variables
-        "title-he":      pub.get("title_he", pub.get("title", "")),
+        "title-he":      pub.get("title_he") or "",
         "rtl":           direction == "rtl",
         "hebrew-font":   typo.get("hebrew_font", "Frank Ruehl CLM"),
         "latin-font":    typo.get("latin_font",  "TeX Gyre Pagella"),

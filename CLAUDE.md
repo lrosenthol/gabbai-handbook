@@ -175,8 +175,8 @@ processed by pandoc; only the wrapper changes.
 The `cover-page` div is filled entirely from the `publication:` block of
 `project.yaml` (`title_he`, `title`, `subtitle`, `author`, `date`,
 `issue_date`); do not put title text in `content/00-cover.md`. For RTL
-publications the Hebrew title is shown first; an empty `title_he` (as in the
-handbook) leaves it out, on the cover and on the website. `issue_date` is a full date shown
+publications the Hebrew title is shown first; an empty or missing
+`title_he` (empty in the handbook) leaves it out, on the cover and on the website. `issue_date` is a full date shown
 under `date`; omit it or set it to `auto` to use the build date. Any paragraphs
 inside the div are rendered centred below the dates.
 
