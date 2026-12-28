@@ -50,7 +50,10 @@ in both: at its place in `content/torah-reading.md` (`#half-kaddish`) and as a
 sheet; its prayer is one file, `content/half-kaddish-prayer.md`, which both
 include.
 
-**Facing pages in the sheets.** Every sheet is made of open spreads, in this order:
+**Facing pages: the bimah sheets only.** The handbook does not use this layout,
+by the author's decision: there the transliteration stays under its Hebrew, on
+the same page. Do not convert its chapters to facing pages. In the bimah sheets,
+every sheet is made of open spreads, in this order:
 
 1. The Hebrew on the right-hand page, its transliteration on the left-hand page
    (`:::: transliteration-page`, which repeats the headings). No English
