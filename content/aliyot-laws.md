@@ -113,9 +113,7 @@ One who publicly desecrates the Shabbat (מְחַלֵּל שַׁבָּת בְּ�
 
 ### Apostates and Non-Jews
 
-An apostate (*meshumad*, מְשֻׁמָּד) who has converted to another religion is not called to the Torah.[^al15] A non-Jew may not receive an aliyah under any circumstances.
-
-<!-- Editors: no source for the statement that a non-Jew may not receive an aliyah; the one given (Gittin 45b-46a, SA 135:14) was about other matters. -->
+An apostate (*meshumad*, מְשֻׁמָּד) who has converted to another religion is not called to the Torah.[^al15] A non-Jew may not receive an aliyah under any circumstances.[^al16]
 
 ### A Person Under *Cherem*
 

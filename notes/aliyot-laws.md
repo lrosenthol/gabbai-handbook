@@ -68,6 +68,10 @@
 
     *Shulchan Aruch*, *Yoreh De'ah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
 
+[^al16]: Mishnah, *Rosh Hashanah* 3:8 (Talmud Bavli, *Rosh Hashanah* 29a); Talmud Bavli, *Sanhedrin* 59a and *Chagigah* 13a; Rambam, *Hilchot Melachim* 10:9 and *Hilchot Tefillah* 12:5; Rema, *Orach Chayyim* 282:3; *Mishnah Berurah* 282:15.
+
+    The codes do not state this in a separate rule, because public Torah reading assumes an oleh who is a Jew obligated in mitzvot.  Mishnah, *Rosh Hashanah* 3:8 (Talmud Bavli, *Rosh Hashanah* 29a) lays down the general rule that one who is not obligated in a mitzvah cannot discharge the public's obligation.  On who may be called to the Torah, Rema, *Orach Chayyim* 282:3 notes that even a Canaanite slave is allowed to be called only if his mother is Jewish, which *Mishnah Berurah* 282:15 explains is because he is then a full Jew obligated in all the commandments.  Moreover, a non-Jew may not engage in Torah study beyond the Seven Noahide Laws (Talmud Bavli, *Sanhedrin* 59a; *Chagigah* 13a; Rambam, *Hilchot Melachim* 10:9) and cannot recite the Torah blessing "Who chose us from all the peoples and gave us His Torah" (Rambam, *Hilchot Tefillah* 12:5).
+
 [^al17]: *Shulchan Aruch*, *Yoreh De'ah* 334:2.
 
 [^al18]: Rema, *Orach Chayyim* 139:3.

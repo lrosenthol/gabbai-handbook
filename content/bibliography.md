@@ -13,7 +13,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 *Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah.
 
-*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named, its *Hilchot De'ot* (Laws of Character) on not embarrassing others, and its *Hilchot Mechirah* (Laws of Sales) on not wronging a convert with words.
+*Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named, its *Hilchot De'ot* (Laws of Character) on not embarrassing others, its *Hilchot Mechirah* (Laws of Sales) on not wronging a convert with words, and its *Hilchot Melachim* (Laws of Kings) on non-Jews and Torah study.
 
 *Orchot Chayim*.  Rabbi Aharon HaKohen of Lunel; early 14th century.  A code of law and custom from Provence, covering prayer and the festivals in detail.  It is cited through the Rema and the *Beit Yosef*.
 
@@ -23,13 +23,13 @@ Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century,
 
 *Sefer Maharil*.  The customs of Rabbi Yaakov Moelin (the Maharil, c. 1365–1427), recorded by his student Rabbi Zalman of St. Goar; 15th century.  It is the main source of the Ashkenazic customs of the Rhineland, many of which the Rema adopted.  The handbook cites it, through the *Shulchan Aruch*, on calling two brothers one after the other.
 
-*Mishnah*.  Rabbi Yehudah HaNasi; edited about 200 CE.  The first written collection of the Oral Law, in six orders; the Gemara is its discussion.  The handbook cites it for the early rules of the Torah reading in *Megillah*, and on hurtful words in *Bava Metzia*.
+*Mishnah*.  Rabbi Yehudah HaNasi; edited about 200 CE.  The first written collection of the Oral Law, in six orders; the Gemara is its discussion.  The handbook cites it for the early rules of the Torah reading in *Megillah*, on who may discharge a communal obligation in *Rosh Hashanah*, and on hurtful words in *Bava Metzia*.
 
 *Pirkei Avot*.  Tractate of the *Mishnah*; compiled about 200 CE.  Sayings of the sages on conduct and character.  It is said or studied in the synagogue on Shabbat afternoons in summer, and the notes cite it on praying for the welfare of the government.
 
 *Piskei HaRosh*.  Rabbi Asher ben Yechiel (the Rosh); late 13th and early 14th centuries.  A digest of the Talmud's rulings with the views of the earlier authorities, one of the three main sources of the *Shulchan Aruch*.  It is cited on a Kohen who yields the first aliyah.
 
-Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma* and *Bava Metzia*.
+Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma*, *Rosh Hashanah*, *Chagigah*, *Bava Metzia* and *Sanhedrin*.
 
 Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; completed about 400 CE.  The Gemara of the academies of the Land of Israel, shorter and less studied than the Babylonian Talmud.  The handbook cites its tractate *Bikkurim* on the wording a convert uses.
 
