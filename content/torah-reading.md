@@ -323,7 +323,7 @@ If a Kohen or Levi is called for a later aliyah (for example, *acharon* or mafti
 
 ### When to Say It
 
-Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tr56]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tr57]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a groom or bride, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and Mincha readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll Between Aliyot](#covering-the-scroll)).[^tr58]
+Many congregations say a *Mi Shebeirach* for each oleh after his aliyah, often with a pledge to charity.[^tr56]  Other blessings after the reading, such as for those who serve the community or for a person who is ill, follow each congregation's custom; a *Mi Shebeirach* for the sick may be said on Shabbat.[^tr57]  Congregations that do not say one for every oleh still normally say one for a bar or bat mitzvah, a groom or bride, a birth, or someone who is seriously ill.  On Monday and Thursday, Rosh Chodesh, fast days and Mincha readings, use the congregation's established custom rather than introducing a new practice on the spot.  The *Mi Shebeirach* should not delay the Torah reading: arrange the name and wording before the reading begins, and if a long *Mi Shebeirach* is said, cover the scroll in the meantime (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).[^tr58]
 
 ### Family and Special Requests
 
@@ -331,13 +331,13 @@ For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  
 
 ### Prayer for the Sick (Cholim) {#prayer-for-the-sick}
 
-At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll Between Aliyot](#covering-the-scroll)).
+At some point during the reading, the gabbai (or sometimes the rabbi) will read the *Mi Shebeirach* prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
 
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
 
 NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* (אַשְׁרֵי) and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the Kaddish before the *Amidah* (עֲמִידָה) that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 
-## Covering the Scroll Between Aliyot {#covering-the-scroll}
+## Covering the Scroll: Aliyot and Pauses {#covering-the-scroll}
 
 A Torah scroll should not lie open while no one is reading from it: it is no honour to the Torah to lie open, waiting for the next oleh.[^trcv1]
 
