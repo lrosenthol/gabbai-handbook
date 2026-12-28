@@ -24,7 +24,8 @@ The build is driven by `scripts/build.py`, invoked as `python3 scripts/build.py 
 `--draft` overrides `publication.draft` for that build only. The Makefile
 records the draft setting and build date in `build/.build-state` (and
 `build/sheets/.build-state`) and rebuilds when either changes, even if no
-source file did.
+source file did. `build.py` removes the file when it starts, so `make` also
+rebuilds after a build that failed or was run without it.
 
 ## Publications
 
@@ -78,8 +79,17 @@ every sheet is made of open spreads, in this order:
    the Chabad box on the right, the Sephardic box on the left.
 
 `chapters_start: right` (under `layout:` in `sheets.yaml`) starts each sheet on
-a right-hand page. Each page of a spread must fit on one page: after a change,
-check the PDF, since text that runs over moves the facing page. Transliterate
+a right-hand page. Each page of a spread must fit on one page, since text that
+runs over moves the facing page. `check_page_fit: true` (also under `layout:`)
+makes `make sheets`, and so CI, fail when one does not, naming the sheet, the
+page and where it is in the PDF, which is still written so that you can look at
+it. It covers everything between two page breaks (the Hebrew, the
+transliteration, the explanations) and the footnotes: the filter
+(`_page_marks`) marks where each page starts and ends, and `check_page_fit` in
+`build.py` compares the marks with `typst query`. A `typst-page` or
+`typst-page-unnumbered` block is checked as a page of its own, lists of endnotes
+may run over, and the check rejects a page break inside another block (e.g.
+`::: pagebreak` inside `transliteration-page`). Transliterate
 from the sheet's own Hebrew, in the style of the Kaddish sheets: *ch* for ח and
 כ, hyphenated prefixes (*ve-yitkadash*), *t'h* where ת and ה meet
 (*ve-yit'hadar*).

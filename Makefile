@@ -34,6 +34,8 @@ DRAFT_FLAG := $(if $(filter 1 yes true,$(DRAFT)),--draft)
 # Each successful build records them in a state file; if they differ from the
 # last build, the PDF is rebuilt.  (The text is compared, not timestamps,
 # which macOS make only resolves to the second.)
+# build.py removes it when it starts, so that a failed build (which may leave
+# a PDF) is not taken as up to date, however it was run.
 TODAY      := $(shell date +%Y-%m-%d)
 STATE      := $(BUILD_DIR)/.build-state
 SHEETS_STATE := $(SHEETS_BUILD)/.build-state

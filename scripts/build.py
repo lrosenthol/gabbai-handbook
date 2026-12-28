@@ -2,6 +2,7 @@
 """Main build script: Markdown → Pandoc → Typst → PDF."""
 
 import datetime
+import json
 import re
 import subprocess
 import sys
@@ -99,6 +100,15 @@ def chapters_start(layout: dict[str, Any]) -> str:
     return value
 
 
+def page_fit(layout: dict[str, Any]) -> bool:
+    """layout.check_page_fit: true stops the build when the text between two
+    page breaks runs over its page (default false)."""
+    value = layout.get("check_page_fit", False)
+    if not isinstance(value, bool):
+        sys.exit(f"layout.check_page_fit must be true or false, not {value!r}")
+    return value
+
+
 def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
     pub   = project.get("publication", {})
     typo  = project.get("typography",  {})
@@ -135,6 +145,7 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "outer-margin":  layout.get("outer_margin",  "2cm"),
         "two-sided":     layout.get("two_sided",     True),
         "chapters-start": chapters_start(layout),
+        "check-page-fit": page_fit(layout),
     }
     fm.update(notes_settings(project))
     return fm
@@ -546,15 +557,54 @@ def run_typst(typ_file: Path, pdf_file: Path) -> None:
     _run(cmd, "Typst", cwd=BUILD_DIR)
 
 
+def check_page_fit(typ_file: Path) -> None:
+    """Exit with an error if a page of a spread runs over, naming its sheet.
+
+    typst_filter.py marks the start and end of each intended page and the end
+    of each of its footnotes; all the marks of one must be on the same page of
+    the PDF."""
+    cmd = ["typst", "query", str(typ_file), "<page-mark>", "--field", "value"]
+    if FONTS.exists():
+        cmd += ["--font-path", str(FONTS)]
+    marks = json.loads(_run(cmd, "Typst", cwd=BUILD_DIR))
+    if not marks:
+        sys.exit("Error: layout.check_page_fit is on, but the document has no "
+                 "page marks to check")
+
+    pages: dict[int, list[dict[str, Any]]] = {}
+    for mark in marks:
+        pages.setdefault(mark["id"], []).append(mark)
+    errors = []
+    for group in pages.values():
+        first = min(m["page"] for m in group)
+        last = max(m["page"] for m in group)
+        if first == last:
+            continue
+        mark = group[0]
+        kind = ("transliteration page" if mark["side"] == "transliteration"
+                else "page")
+        what = ("text" if any(m["at"] == "end" and m["page"] > first
+                              for m in group) else "footnotes")
+        errors.append(f"{mark['sheet']}: the {what} of the {kind} "
+                      f"\"{mark['section']}\" runs from page {first} to page "
+                      f"{last} of the PDF")
+    if errors:
+        sys.exit("Error: each page of a spread must fit on one page:\n  "
+                 + "\n  ".join(errors))
+    print(f"Page fit: OK ({len(pages)} pages)")
+
+
 # ── Low-level runner ──────────────────────────────────────────────────────────
 
-def _run(cmd: list[str], label: str, cwd: Optional[Path] = None) -> None:
+def _run(cmd: list[str], label: str, cwd: Optional[Path] = None) -> str:
+    """Run a command and return its standard output; exit if it fails."""
     print(f"[{label}] {' '.join(cmd)}")
     result = subprocess.run(cmd, capture_output=True, text=True, cwd=cwd)
     if result.stderr:
         print(f"[{label}] {result.stderr.rstrip()}", file=sys.stderr)
     if result.returncode != 0:
         sys.exit(result.returncode)
+    return result.stdout
 
 
 # ── Entry point ───────────────────────────────────────────────────────────────
@@ -572,6 +622,10 @@ def main() -> None:
     project_file = args.project
     project      = load_project(project_file)
     configure_paths(project)
+    # The Makefile's record of the last successful build.  It no longer holds
+    # once a build starts: a failed one may leave a PDF (e.g. when a page of a
+    # bimah sheet runs over), which make must not take as up to date.
+    (BUILD_DIR / ".build-state").unlink(missing_ok=True)
     if args.draft:
         project.setdefault("publication", {})["draft"] = True
     output_pdf   = ROOT / project.get("output", {}).get("filename", "Ya'amod.pdf")
@@ -588,6 +642,11 @@ def main() -> None:
 
     print("Compiling PDF via Typst...")
     run_typst(typst_file, output_pdf)
+
+    # After compiling, so that the PDF is there to look at if this fails.
+    if page_fit(project.get("layout", {})):
+        print("Checking that each page of a spread fits on one page...")
+        check_page_fit(typst_file)
 
     print(f"\nDone → {output_pdf.relative_to(ROOT)}")
 
