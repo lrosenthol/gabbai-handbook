@@ -4,7 +4,7 @@ also prints; its transliterations are in shared/ (one file for each file of
 content/mishebairachs/shared/).  Change both together.
 -->
 
-# Mi Shebeirach: Shabbat / לְשַׁבָּת {#mi-shebeirach-shabbat}
+# Mi Shebeirach: Shabbat / מִי שֶׁבֵּרַךְ לְשַׁבָּת {#mi-shebeirach-shabbat}
 
 When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
 
@@ -20,11 +20,11 @@ When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the 
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family / מִשְׁפָּחָה
 
 ::: prayer
 ```{.include}
-../../content/mishebairachs/shared/hagbah-both-opening.md
+../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
 ../../content/mishebairachs/shared/close-many.md
 ```
@@ -32,12 +32,12 @@ When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the 
 ::::
 
 ::::: transliteration-page
-# Mi Shebeirach: Shabbat / לְשַׁבָּת
+# Mi Shebeirach: Shabbat
 
 When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
 
 :::: run-in
-## Oleh / עוֹלֶה
+## Oleh
 
 ::: transliteration
 ```{.include}
@@ -48,11 +48,11 @@ shared/close-one.md
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family
 
 ::: transliteration
 ```{.include}
-shared/hagbah-both-opening.md
+shared/family-opening.md
 shared/protect-many.md
 shared/close-many.md
 ```

@@ -4,7 +4,7 @@ also prints; its transliterations are in shared/ (one file for each file of
 content/mishebairachs/shared/).  Change both together.
 -->
 
-# Mi Shebeirach: Weekdays / לִימוֹת הַחֹל {#mi-shebeirach-weekdays}
+# Mi Shebeirach: Weekdays / מִי שֶׁבֵּרַךְ לִימוֹת הַחֹל {#mi-shebeirach-weekdays}
 
 Also on Rosh Chodesh, Chanukah, Purim and fast days.
 
@@ -19,11 +19,11 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family / מִשְׁפָּחָה
 
 ::: prayer
 ```{.include}
-../../content/mishebairachs/shared/hagbah-both-opening.md
+../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
 ../../content/mishebairachs/shared/close-many.md
 ```
@@ -31,12 +31,12 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 ::::
 
 ::::: transliteration-page
-# Mi Shebeirach: Weekdays / לִימוֹת הַחֹל
+# Mi Shebeirach: Weekdays
 
 Also on Rosh Chodesh, Chanukah, Purim and fast days.
 
 :::: run-in
-## Oleh / עוֹלֶה
+## Oleh
 
 ::: transliteration
 ```{.include}
@@ -46,11 +46,11 @@ shared/close-one.md
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family
 
 ::: transliteration
 ```{.include}
-shared/hagbah-both-opening.md
+shared/family-opening.md
 shared/protect-many.md
 shared/close-many.md
 ```

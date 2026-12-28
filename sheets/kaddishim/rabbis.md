@@ -1,3 +1,6 @@
+::: pagebreak
+:::
+
 # Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן {#rabbis-kaddish}
 
 ::: prayer
@@ -19,7 +22,7 @@
 :::
 
 :::: transliteration-page
-# Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן
+# Rabbis' Kaddish
 
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)

@@ -1,3 +1,6 @@
+::: pagebreak
+:::
+
 # Full Kaddish / קַדִּישׁ שָׁלֵם {#full-kaddish}
 
 ::: prayer
@@ -19,7 +22,7 @@
 :::
 
 :::: transliteration-page
-# Full Kaddish / קַדִּישׁ שָׁלֵם
+# Full Kaddish
 
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)

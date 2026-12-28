@@ -4,7 +4,7 @@ also prints; its transliterations are in shared/ (one file for each file of
 content/mishebairachs/shared/).  Change both together.
 -->
 
-# Mi Shebeirach: High Holidays / לְיָמִים נוֹרָאִים {#mi-shebeirach-high-holidays}
+# Mi Shebeirach: High Holidays / מִי שֶׁבֵּרַךְ לְיָמִים נוֹרָאִים {#mi-shebeirach-high-holidays}
 
 Rosh Hashanah and Yom Kippur.
 
@@ -22,12 +22,11 @@ Rosh Hashanah and Yom Kippur.
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family / מִשְׁפָּחָה
 
 ::: prayer
 ```{.include}
-../../content/mishebairachs/shared/hagbah-both-opening.md
-../../content/mishebairachs/shared/honour-high-holidays.md
+../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
 ../../content/mishebairachs/shared/sealed-many.md
 ../../content/mishebairachs/shared/close-many.md
@@ -36,12 +35,12 @@ Rosh Hashanah and Yom Kippur.
 ::::
 
 ::::: transliteration-page
-# Mi Shebeirach: High Holidays / לְיָמִים נוֹרָאִים
+# Mi Shebeirach: High Holidays
 
 Rosh Hashanah and Yom Kippur.
 
 :::: run-in
-## Oleh / עוֹלֶה
+## Oleh
 
 ::: transliteration
 ```{.include}
@@ -54,12 +53,11 @@ shared/close-one.md
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family
 
 ::: transliteration
 ```{.include}
-shared/hagbah-both-opening.md
-shared/honour-high-holidays.md
+shared/family-opening.md
 shared/protect-many.md
 shared/sealed-many.md
 shared/close-many.md

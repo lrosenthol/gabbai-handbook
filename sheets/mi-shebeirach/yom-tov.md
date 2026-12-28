@@ -4,7 +4,7 @@ also prints; its transliterations are in shared/ (one file for each file of
 content/mishebairachs/shared/).  Change both together.
 -->
 
-# Mi Shebeirach: Yom Tov / לְיוֹם טוֹב {#mi-shebeirach-yom-tov}
+# Mi Shebeirach: Yom Tov / מִי שֶׁבֵּרַךְ לְיוֹם טוֹב {#mi-shebeirach-yom-tov}
 
 Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
@@ -22,11 +22,11 @@ Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family / מִשְׁפָּחָה
 
 ::: prayer
 ```{.include}
-../../content/mishebairachs/shared/hagbah-both-opening.md
+../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
 ../../content/mishebairachs/shared/ascend-many.md
 ../../content/mishebairachs/shared/close-many.md
@@ -35,12 +35,12 @@ Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 ::::
 
 ::::: transliteration-page
-# Mi Shebeirach: Yom Tov / לְיוֹם טוֹב
+# Mi Shebeirach: Yom Tov
 
 Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
 :::: run-in
-## Oleh / עוֹלֶה
+## Oleh
 
 ::: transliteration
 ```{.include}
@@ -53,11 +53,11 @@ shared/close-one.md
 ```
 :::
 
-## Hagbah & Gelilah / הַגְבָּהָה וּגְלִילָה
+## Family
 
 ::: transliteration
 ```{.include}
-shared/hagbah-both-opening.md
+shared/family-opening.md
 shared/protect-many.md
 shared/ascend-many.md
 shared/close-many.md

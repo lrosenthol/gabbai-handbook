@@ -7,9 +7,9 @@ content/torah-blessings.md.
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
 
-## Opening
+## Opening / פְּתִיחָה
 
-### Weekdays
+### Weekdays / לִימוֹת הַחֹל
 
 ::: prayer
 וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵינוּ בִּזְמַן קָרוֹב וְיָחוֹן פְּלֵיטָתֵנוּ וּפְלֵיטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְחֶסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן.
@@ -19,7 +19,7 @@ content/torah-blessings.md.
 
 Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 
-### Shabbat Morning and Festivals
+### Shabbat Morning and Festivals / לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
 
 ::: prayer-shabbat
 וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
@@ -30,7 +30,7 @@ Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
 
 :::: transliteration-page
-# Call to the Torah / קְרִיאָה לַתּוֹרָה
+# Call to the Torah
 
 ## Opening
 
@@ -63,7 +63,7 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 ::: pagebreak
 :::
 
-## Calling the Oleh
+## Calling the Oleh / קְרִיאַת הָעוֹלֶה
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
@@ -111,7 +111,7 @@ Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
 :::
 
-## After the First Call Only
+## After the First Call Only / אַחֲרֵי הַקְּרִיאָה הָרִאשׁוֹנָה בִּלְבַד
 
 The gabbai:
 
@@ -198,7 +198,7 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 
 ## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
 
-### Before the Reading
+### Before the Reading / לִפְנֵי הַקְּרִיאָה
 
 The oleh:
 
@@ -218,14 +218,14 @@ The oleh repeats the response and continues:
 ../content/torah-blessings/before.md
 ```
 
-### After the Reading
+### After the Reading / אַחֲרֵי הַקְּרִיאָה
 
 ```{.include}
 ../content/torah-blessings/after.md
 ```
 
 :::: transliteration-page
-## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
+## The Aliyah Blessings
 
 ### Before the Reading
 
@@ -292,7 +292,7 @@ Some fathers add God's name and kingship; follow the rabbi:
 ```
 
 :::: transliteration-page
-## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
+## Birkat HaGomel
 
 Said with a minyan, after the closing blessing of the aliyah:
 
@@ -306,7 +306,7 @@ The congregation:
 *Amen. Mi she-gemalcha kol tov hu yigmalcha kol tov selah.*
 :::
 
-## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
+## Baruch Shepetarani
 
 The father of a bar mitzvah, after his son's closing blessing:
 

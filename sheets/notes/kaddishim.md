@@ -16,11 +16,11 @@
 
     *Mishnah Berurah* 582:16 (*lamed-alef* is doubled, *le'ela le'ela*, in all Kaddishim during the Ten Days of Repentance); *Mishnah Berurah* 56:2 (the word *min* is then dropped from *min kol birchata*, to keep the number of words); *Aruch HaShulchan*, *Orach Chayyim* 582:8 (also gives *oseh ha-shalom* at the end of the Kaddish; Ashkenazic custom).
 
-[^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad); *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1.
+[^kd14]: *Siddur Tehilat Hashem* (Nusach Chabad).
 
-    *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim; *Shulchan Aruch HaRav*, *Orach Chayyim* 132:1 for the Chabad/Arizal forms.
+    *Siddur Tehilat Hashem* (Nusach Chabad), the opening and closing formulations of the Kaddishim.
 
-<!-- Editors: Shulchan Aruch HaRav 132:1 has not been checked.  582:1–2, formerly cited with it, is about ha-Melekh ha-Kadosh in the Amidah. -->
+<!-- Editors: kd14 does not cite Shulchan Aruch HaRav 132:1: Sefaria has no text for siman 132, so it could not be checked. -->
 
 [^kd13]: *Mishnah Berurah* 54:9 and 55:2.
 
@@ -52,7 +52,7 @@
 
 [^kd18]: *Kaf HaChaim*, *Orach Chayyim* 132:16 and 55:31–32.
 
-    *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim, all of whom wish to say Kaddish, may do so even if fewer than ten; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.
+    *Kaf HaChaim*, *Orach Chayyim* 132:16 (the Sephardic custom is for three or four to say Kaddish together, all as one, and anyone who wishes); see also *Kaf HaChaim* 55:31–32 (55:31: a group that has learned Oral Law or said Tehillim may all say Kaddish together; a minyan is still required; 55:32: the Beit El custom of saying it quietly with the others, finishing with them).  The Kaddish comment on 132 is the first of two numbered טז.
 
 [^kd20]: *Shulchan Aruch*, *Orach Chayyim* 423:1; *Mishnah Berurah* 423:1 and 683:1; *Piskei HaSiddur*, Rosh Chodesh.
 

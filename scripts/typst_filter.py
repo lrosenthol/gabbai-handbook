@@ -813,22 +813,121 @@ def _transform(key, value, fmt, meta):
     return None
 
 
+def _right_page_break(meta):
+    """A break to the next right-hand page.  A page left blank by it has no
+    running header or footer."""
+    return ("#[\n#set page(numbering: none)\n"
+            f'#pagebreak(weak: true, to: "{_page_side(meta, "right")}")\n]')
+
+
+def _first_page_break(meta):
+    """The same before the first chapter.  Chapter 1 starts on page 1: when a
+    blank page comes between it and the table of contents, that page's footer
+    sets the page counter back again."""
+    return ("#[\n#set page(numbering: none, "
+            "footer: { counter(page).update(0); footer-row(false) })\n"
+            f'#pagebreak(weak: true, to: "{_page_side(meta, "right")}")\n]')
+
+
 def _chapter_breaks(blocks, meta):
     """Start every chapter (level-1 heading) on a new page.  The break is
     weak, so it does nothing where the chapter already starts a page (e.g.
     after an explicit ::: pagebreak or at the end of the TOC).  With
-    `layout.chapters_start: right` the chapter starts on a right-hand page; a
-    page left blank before it has no running header or footer."""
-    page_break = "#pagebreak(weak: true)"
-    if _meta_text(meta, "chapters-start") == "right":
-        page_break = ("#[\n#set page(numbering: none)\n"
-                      f'#pagebreak(weak: true, to: "{_page_side(meta, "right")}")\n]')
+    `layout.chapters_start: right` the chapter starts on a right-hand page."""
+    right = _meta_text(meta, "chapters-start") == "right"
+    first = True
     result = []
     for block in blocks:
         if block.get("t") == "Header" and block["c"][0] == 1:
+            page_break = ("#pagebreak(weak: true)" if not right
+                          else _first_page_break(meta) if first
+                          else _right_page_break(meta))
+            first = False
             result.append(RawBlock("typst", page_break))
         result.append(block)
     return result
+
+
+# ── Facing pages ──────────────────────────────────────────────────────────────
+# A Hebrew page is the text between a page break and the .transliteration-page
+# that faces it.
+
+def _hebrew_pages(blocks):
+    """The (start, end) block ranges of the Hebrew pages, without the page
+    break before each."""
+    pages, start = [], 0
+    for i, block in enumerate(blocks):
+        if _is_transliteration_page(block):
+            pages.append((start, i))
+        if (_breaks_page(block) or _is_own_page(block)
+                or _is_transliteration_page(block)):
+            start = i + 1
+    return pages
+
+
+def _spread_breaks(blocks, meta):
+    """Start every Hebrew page on a right-hand page, whatever comes before it.
+    (Its transliteration goes to the next left-hand page.)"""
+    blocks = list(blocks)
+    for start, _ in _hebrew_pages(blocks):
+        if start and _is_pagebreak(blocks[start - 1]):
+            blocks[start - 1] = RawBlock("typst", _right_page_break(meta))
+    return blocks
+
+
+HEBREW = re.compile("[\u05d0-\u05ea]")
+
+
+def _split_title(inlines):
+    """The (English, Hebrew) parts of a heading, as plain text."""
+    text = stringify(_map_notes(inlines, lambda note, in_header: []))
+    parts = re.split(r"\s+/\s+(?=[\u0590-\u05ff])", text, maxsplit=1)
+    if len(parts) == 2:
+        return parts[0].strip(), parts[1].strip()
+    return ("", text.strip()) if HEBREW.search(text) else (text.strip(), "")
+
+
+def _facing_titles(blocks, meta):
+    """With `layout.facing_titles: true`, print only the Hebrew part of the
+    headings on a Hebrew page ("English / Hebrew" in the source), and allow
+    only English ones on the transliteration page.  The build stops at a
+    heading that lacks the part its page needs."""
+    if not _meta_bool(meta, "facing-titles"):
+        return blocks
+
+    def titled(page):
+        out = []
+        for block in page:
+            if block.get("t") == "Header":
+                english, hebrew = _split_title(block["c"][2])
+                if not english or not hebrew:
+                    sys.exit(f'Error: heading "{english or hebrew}" on a Hebrew '
+                             'page must be written "English / Hebrew" '
+                             "(layout.facing_titles)")
+                out.append(RawBlock(
+                    "typst", f"#facing-title.update((he: {_typst_str(hebrew)}, "
+                             f"en: {_typst_str(english)}))"))
+            elif block.get("t") == "Div":
+                block = {"t": "Div", "c": [block["c"][0], titled(block["c"][1])]}
+            out.append(block)
+        return out
+
+    def check_english(page):
+        for block in page:
+            if block.get("t") == "Header":
+                title = stringify(block["c"][2])
+                if HEBREW.search(title):
+                    sys.exit(f'Error: heading "{title}" on a transliteration '
+                             "page must be in English only (layout.facing_titles)")
+            elif block.get("t") == "Div":
+                check_english(block["c"][1])
+
+    result, done = [], 0
+    for start, end in _hebrew_pages(blocks):
+        result += blocks[done:start] + titled(blocks[start:end])
+        check_english(blocks[end]["c"][1])
+        done = end
+    return result + blocks[done:]
 
 
 # ── Page-fit marks ────────────────────────────────────────────────────────────
@@ -900,7 +999,7 @@ def _page_marks(blocks, meta):
     number = 0
     sheet = section = ""
 
-    def end_page():
+    def end_page(before_transliteration=False):
         nonlocal page, number, sheet, section
         blocks, page = page, []
         # A list of endnotes is meant to run over as many pages as it needs.
@@ -920,7 +1019,10 @@ def _page_marks(blocks, meta):
             return
         number += 1
         side = ("transliteration" if _is_transliteration_page(blocks[0])
-                else "text")
+                else "hebrew" if before_transliteration else "text")
+        # The pages of a spread must also be on their own sides of the book.
+        parity = (_page_side(meta, "left") if side == "transliteration"
+                  else _page_side(meta, "right") if side == "hebrew" else "")
         own_page = _is_own_page(blocks[0])
         # The page is a div that breaks the page itself: marks go inside it.
         wraps = own_page or side == "transliteration"
@@ -932,6 +1034,7 @@ def _page_marks(blocks, meta):
 
         def mark(at):
             return (f'#page-mark(id: {number}, at: "{at}", side: "{side}", '
+                    f'parity: "{parity}", '
                     f"sheet: {_typst_str(sheet)}, "
                     f"section: {_typst_str(section)})")
 
@@ -967,7 +1070,7 @@ def _page_marks(blocks, meta):
             end_page()
             continue
         if _is_transliteration_page(block):
-            end_page()
+            end_page(before_transliteration=True)
         page.append(block)
     end_page()
     return result
@@ -982,7 +1085,8 @@ def main():
     meta = doc.get("meta", {})
     if fmt == "typst":
         blocks = _notes(_run_in(doc["blocks"]), meta)
-        doc["blocks"] = _page_marks(_chapter_breaks(blocks, meta), meta)
+        blocks = _spread_breaks(_chapter_breaks(blocks, meta), meta)
+        doc["blocks"] = _page_marks(_facing_titles(blocks, meta), meta)
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)

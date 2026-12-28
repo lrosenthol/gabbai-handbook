@@ -17,7 +17,7 @@
 :::
 
 :::: transliteration-page
-# Mourner's Kaddish / קַדִּישׁ יָתוֹם
+# Mourner's Kaddish
 
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)

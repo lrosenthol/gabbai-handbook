@@ -61,7 +61,8 @@ of the same names; change the two together.  Two texts are exceptions: the calls
 in `sheets/call-to-the-torah.md` are copied from `content/torah-reading.md`, so
 keep them in step, and the Full, Rabbis' and Mourner's Kaddish
 (`sheets/kaddishim/`) are only in the sheets, with their sources in
-`sheets/notes/kaddishim.md`.  The Mourner's Kaddish is printed in the Mourning
+`sheets/notes/kaddishim.md`.  The first two are in the Kaddish section, with the
+Half Kaddish, just before Mourning.  The Mourner's Kaddish is printed in the Mourning
 sheet (`sheets/mourning.md`), which includes it.
 
 **Facing pages: the bimah sheets only.** The handbook does not use this layout,
@@ -71,17 +72,33 @@ every sheet is made of open spreads, in this order:
 
 1. The Hebrew on the right-hand page, its transliteration on the left-hand page
    (`:::: transliteration-page`, which repeats the headings). No English
-   translation. Short cues (who says it, on which days) are on both pages, in
-   the same words, beside the text they belong to. Change both pages together.
+   translation. Short cues (who says it, on which days) are on both pages, beside
+   the text they belong to: in English on both, in the same words (only the
+   titles differ). Change both pages together.
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
    the Chabad box on the right, the Sephardic box on the left.
 
-`chapters_start: right` (under `layout:` in `sheets.yaml`) starts each sheet on
-a right-hand page. Each page of a spread must fit on one page, since text that
+Titles are centred (`centre_headings: true`, under `layout:` in `sheets.yaml`) and
+in one language (`facing_titles: true`): write a heading on a Hebrew page as
+"English / Hebrew", of which the page prints the Hebrew and the table of contents
+both, and a heading on a transliteration page in English only. The build stops at
+a heading that breaks this. The Hebrew must make sense without the English
+(מִי שֶׁבֵּרַךְ לְשַׁבָּת, not לְשַׁבָּת).
+
+**The Hebrew is always on a right-hand page.** The cover, PDF page 1,
+stands alone, as in a printed book, so the spreads are PDF pages 2–3, 4–5, … and
+right-hand pages are the even ones. `open_with_cover: true` asks PDF viewers to
+open the file that way (`open_with_cover` in `build.py`). `chapters_start: right` starts each sheet on a
+right-hand page, and the filter (`_spread_breaks`) does the same for every other
+Hebrew page, adding a blank page where one is needed, e.g. after a table of
+contents of one page. Never add a blank page by hand.
+
+Each page of a spread must fit on one page, since text that
 runs over moves the facing page. `check_page_fit: true` (also under `layout:`)
-makes `make sheets`, and so CI, fail when one does not, naming the sheet, the
+makes `make sheets`, and so CI, fail when one does not, or when a page of a
+spread is on the wrong side, naming the sheet, the
 page and where it is in the PDF, which is still written so that you can look at
 it. It covers everything between two page breaks (the Hebrew, the
 transliteration, the explanations) and the footnotes: the filter
@@ -381,7 +398,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
   - The law annexes (`content/aliyot-laws.md`, `content/special-situations.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it. `special-situations.md` (Annex B) holds the cases that do not come up at every reading (no Kohen or Levi, mourners, a defect in the scroll, no scroll or reader); the wording of the *bimkom* calls stays with the other calls in `torah-reading.md`.
   - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
 - `content/glossary.md` (Annex D) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
-- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `ss`, `gb`, `hb`, `tgb`, `em`, `hk`; `kd` is used in `sheets/notes/`). `make lint` checks `notes/` too.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `ss`, `gb`, `hb`, `tgb`, `em`, `hk`; `kd` and `sp` are used in `sheets/notes/`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
 ## Style sheet
