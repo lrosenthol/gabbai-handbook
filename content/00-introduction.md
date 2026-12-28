@@ -14,7 +14,7 @@ The practical chapters come first, in roughly the order the gabbai needs them:
 - [Torah and Gomel Blessings](#torah-and-gomel-blessings) gives the blessings the oleh says before and after his aliyah, and *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל).
 - [Haftarah Blessings](#haftarah-blessings) gives the blessings the maftir says before and after the haftarah, and which form of the closing blessing to use on each day.
 - [Mi Shebeirach](#mi-shebeirach) gives the blessings said for the olim, for hagbah and gelilah, for a family, for the sick, after a birth, for a bar or bat mitzvah, for a groom, for a new member, for a soldier and for the synagogue board.  Where the wording changes for a man or a woman, or for one person or several, each form is printed separately.
-- [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the State of Israel, for the soldiers of the IDF and for captives.
+- [Communal Prayers](#communal-prayers) gives the prayers for the government (in the United States, the United Kingdom and other countries), for the US Armed Forces, for the State of Israel, for the soldiers of the IDF and for captives.
 - [El Malei Rachamim](#el-malei-rachamim) gives the memorial prayer for a man and for a woman, and the days on which it is not said.
 - [Hashkavah](#hashkavah) gives the Sephardic memorial prayer for a man and for a woman, in short and longer forms, with when the gabbai arranges it and how the deceased is named.
 
