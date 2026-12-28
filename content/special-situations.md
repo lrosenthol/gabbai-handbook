@@ -8,7 +8,7 @@ Normally the first aliyah goes to a Kohen and the second to a Levi (see [Kohen, 
 
 ### No Kohen Present {#no-kohen-present}
 
-**If there is no Kohen and the rabbi has not already settled the practice, ask at once, before the reading, whether a Levi may be called first,** since authorities and congregations differ.
+**If there is no Kohen and the rabbi has not already settled the practice, ask before the reading whether a Levi may be called first,** since authorities and congregations differ.
 
 If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*, בִּמְקוֹם כֹּהֵן).[^ss2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^ss3]  Calling a Levi first follows the Rema.  Some Ashkenazic authorities prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^ss3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^ss4]
 
