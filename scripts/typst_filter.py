@@ -125,6 +125,15 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#show regex(\"[\\\\p{L}’']+(-[\\\\p{L}’']+)+\"): it => box(it)\n",
         "\n]\n",
     ),
+    # A smaller English translation printed under the Hebrew on a bimah sheet
+    # (a special case used in Mourning so the Hebrew and English fit on one page).
+    "translation": (
+        "#block(width: 100%, above: 0.8em, below: 0.5em)[\n"
+        "#set align(left)\n"
+        "#set text(size: translation-size)\n"
+        "#set par(leading: 0.5em, justify: false)\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",

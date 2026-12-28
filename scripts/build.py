@@ -142,6 +142,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "prayer-hebrew-size": typo.get("prayer_hebrew_size", "18pt"),
         "transliteration-size": typo.get("transliteration_size",
                                          typo.get("body_size", "12pt")),
+        "translation-size": typo.get("translation_size",
+                                     typo.get("body_size", "12pt")),
         "heading-scale": typo.get("heading_scale", 1.3),
         "paper":         layout.get("paper",          "a4"),
         "top-margin":    layout.get("top_margin",    "2.5cm"),

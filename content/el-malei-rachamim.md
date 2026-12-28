@@ -1,6 +1,6 @@
 # El Malei Rachamim / אֵל מָלֵא רַחֲמִים {#el-malei-rachamim}
 
-This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.
+This memorial prayer may be said for an individual who has died.  The congregant is named by their given name and their mother's name.  An English translation is in the companion *Ya'amod: Bimah Sheets*.
 
 ::: note-sephardic
 The text below follows Ashkenazic custom.  Sephardic and Edot HaMizrach communities say the [Hashkavah](#hashkavah) instead, given in the next chapter.
@@ -41,6 +41,8 @@ Even on an ordinary Shabbat, the custom recorded in *Sha'arei Ephraim* is to say
 
 The Shabbat before Rosh Hashanah is not one of these, since the month of Tishrei is not blessed, and the dead are recalled on it.[^em8]  The *Aruch HaShulchan* adds that even on a Shabbat when the dead are not usually recalled, it may be done if there is a need.[^em6]  Ask the rabbi before relying on this.
 
+Many congregations also have the custom of saying *El Malei Rachamim* at Shabbat Mincha, after the afternoon Torah reading, within the same limits; ask the rabbi what the congregation does.
+
 ### Yizkor
 
 *Yizkor* (יִזְכּוֹר) is an exception.  Ashkenazic congregations say it on Yom Kippur, Shemini Atzeret (שְׁמִינִי עֲצֶרֶת), the last day of Pesach and Shavuot (the second day, outside Israel), although *Tachanun* is not said on those days, and *El Malei Rachamim* is said then.[^em9]
@@ -67,13 +69,6 @@ The family can still observe the yahrzeit on its own day with Kaddish.  For the 
 el-malei-rachamim/male.md
 ```
 
-**English translation**
-
-God, full of compassion, who dwells on high, grant fitting rest beneath the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] son of [mother's name], who has passed from this world.
-Because charity has been given in memory of his soul, may his rest be in the Garden of Eden.
-Please, Master of compassion, shelter him beneath the shelter of Your wings forever, and bind his soul in the bond of life.
-The Lord is his portion; may he rest in peace upon his resting place. And let us say: Amen.
-
 ---
 
 ## Female / לִנְקֵבָה
@@ -81,46 +76,3 @@ The Lord is his portion; may he rest in peace upon his resting place. And let us
 ```{.include}
 el-malei-rachamim/female.md
 ```
-
-**English translation**
-
-God, full of compassion, who dwells on high, grant fitting rest beneath the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] daughter of [mother's name], who has passed from this world.
-Because charity has been given in memory of her soul, may her rest be in the Garden of Eden.
-Please, Master of compassion, shelter her beneath the shelter of Your wings forever, and bind her soul in the bond of life.
-The Lord is her portion; may she rest in peace upon her resting place. And let us say: Amen.
-
-<!-- Psalm 23 is left out for now: no source was found for saying it instead of
-El Malei Rachamim (issue 258). Kept here for the egalitarian version (issue 268).
-
-## Psalm 23 / מִזְמוֹר כ״ג
-
-::: prayer
-מִזְמוֹר לְדָוִד ה׳ רֹעִי לֹא אֶחְסָר.
-
-בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי.
-
-נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ.
-
-גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע כִּי־אַתָּה עִמָּדִי
-שִׁבְטְךָ וּמִשְׁעַנְתֶּךָ הֵמָּה יְנַחֲמֻנִי.
-
-תַּעֲרֹךְ לְפָנַי שֻׁלְחָן נֶגֶד צֹרְרָי דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי כּוֹסִי רְוָיָה.
-
-אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל־יְמֵי חַיָּי
-וְשַׁבְתִּי בְּבֵית־ה׳ לְאֹרֶךְ יָמִים.
-:::
-
-**English translation**
-
-A psalm of David. The Lord is my shepherd; I shall not want.
-
-He makes me lie down in green pastures; He leads me beside still waters.
-
-He restores my soul; He guides me in paths of righteousness for His name's sake.
-
-Even though I walk through the valley of deepest darkness, I fear no harm, for You are with me; Your rod and Your staff, they comfort me.
-
-You prepare a table before me in the presence of my enemies; You anoint my head with oil; my cup overflows.
-
-Surely goodness and kindness will pursue me all the days of my life, and I will dwell in the house of the Lord for length of days.
--->

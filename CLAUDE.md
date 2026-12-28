@@ -72,9 +72,13 @@ every sheet is made of open spreads, in this order:
 
 1. The Hebrew on the right-hand page, its transliteration on the left-hand page
    (`:::: transliteration-page`, which repeats the headings). No English
-   translation. Short cues (who says it, on which days) are on both pages, beside
-   the text they belong to: in English on both, in the same words (only the
-   titles differ). Change both pages together.
+   translation — except in Mourning (`sheets/mourning.md`), where as a special
+   case the English translations of *El Malei Rachamim* and the *Hashkavah* are
+   printed in smaller type (`::: translation`, at `translation_size`) under the
+   Hebrew on the right-hand page, and omitted from the handbook. Short cues (who
+   says it, on which days) are on both pages, beside the text they belong to: in
+   English on both, in the same words (only the titles differ). Change both
+   pages together.
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
@@ -276,6 +280,12 @@ the Hebrew page here: they look the same but are not in the contents.
 :::
 ::::
 
+::: translation
+Smaller English translation printed under the Hebrew on a bimah sheet, at
+`translation_size` (used as a special case in `sheets/mourning.md` so the
+Hebrew and English fit on one page).
+:::
+
 :::: run-in
 Around `::: prayer` or `::: transliteration` blocks: each is set as one running
 paragraph, and the words for particular days get brackets.  Used in the bimah
@@ -398,7 +408,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
   - The law annexes (`content/aliyot-laws.md`, `content/special-situations.md` and `content/gabbai-laws.md`) hold the underlying *halachot*, detailed *minhagim* (including Chabad/Sephardic conduct variants), and edge cases — for example, how the oleh conducts himself belongs under `#oleh-conduct` in `aliyot-laws.md`; `torah-blessings.md` may give at most a one-line cue that links to it. `special-situations.md` (Annex B) holds the cases that do not come up at every reading (no Kohen or Levi, mourners, a defect in the scroll, no scroll or reader); the wording of the *bimkom* calls stays with the other calls in `torah-reading.md`.
   - Cross-reference between a practical chapter and its annex rather than duplicating rules or prayer texts in both places, and keep Chabad-only or Sephardic-only practices inside `::: note-chabad` or `::: note-sephardic` boxes rather than folding them into general Ashkenazic prose. When moving material between chapters, move its notes to the destination chapter's `notes/<chapter>.md`, re-id'd with that chapter's prefix, and keep any `::: note-chabad` / `::: note-sephardic` box with the text it comments on.
 - `content/glossary.md` (Annex D) lists the transliterated terms, including everyday ones printed in roman type (not book titles or the opening words of a blessing) with the Hebrew and a one-line meaning, alphabetically by transliteration. It states no rulings: link to the section instead. When a chapter introduces a new term, add it there, with the same Hebrew.
-- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `ss`, `gb`, `hb`, `tgb`, `em`, `hk`; `kd` and `sp` are used in `sheets/notes/`). `make lint` checks `notes/` too.
+- Citations: put `[^id]` in the text and `[^id]: …` in `notes/<chapter>.md`, never in the content file: the sources alone first, then any explanation as an indented second paragraph (see `notes/` above). Ids must be unique across the book; keep the chapter's prefix (`tr`, `al`, `ss`, `gb`, `hb`, `tgb`, `em`, `hk`; `kd`, `sp` and `mn` are used in `sheets/notes/`). `make lint` checks `notes/` too.
 - Italicize every book title, in notes and in running text: *Shulchan Aruch*, *Shulchan Aruch HaRav*, *Aruch HaShulchan*, *Mishnah Berurah*, *Kitzur Shulchan Aruch*, *Tur*, *Kaf HaChaim*, *Sefer HaMinhagim*, siddurim (*The Metsudah Siddur*), and the section (*Orach Chayyim*) and tractate (*Megillah*) names.  Authors (Rambam, Rema) and the corpora Tanakh, Talmud, Mishnah and Gemara stay roman.  Spell titles as above (*Aruch HaShulchan*, not *Arukh*; *Kaf HaChaim*; *Orach Chayyim*).  Never italicize Hebrew script.
 
 ## Style sheet
