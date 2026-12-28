@@ -1,0 +1,18 @@
+{{- /* An image of a page, linked to a larger copy.
+       name: from site/previews.yaml; label: what the page shows; width: in
+       pixels. */ -}}
+{{- $label := .label -}}
+{{- $width := .width -}}
+{{- with resources.Get (printf "images/pages/%s.png" .name) }}
+{{- $small := .Resize (printf "%dx webp q85" $width) }}
+{{- $large := .Resize (printf "%dx webp q85" (mul $width 2)) }}
+{{- $full := .Resize "1240x webp q90" }}
+  <a href="{{ $full.RelPermalink }}" aria-label="Enlarge the page: {{ $label }}">
+    <img src="{{ $small.RelPermalink }}"
+         srcset="{{ $small.RelPermalink }} 1x, {{ $large.RelPermalink }} 2x"
+         width="{{ $small.Width }}" height="{{ $small.Height }}" loading="lazy"
+         alt="A page of the book: {{ $label }}">
+  </a>
+{{- else }}
+  <div class="page-missing">Page image not built: run <code>make site-serve</code></div>
+{{- end }}

@@ -1,17 +1,20 @@
-{{- /* The cover of the current book, rendered by `make previews`.  Without
-       it (Hugo run on its own), a plain box stands in. */ -}}
-{{- $pub := site.Data.project.publication -}}
-{{- with resources.Get "images/pages/cover.png" }}
+{{- /* The cover of a publication, rendered by `make previews`.  Without
+       it (Hugo run on its own), a plain box stands in.
+       name: from site/previews.yaml; publication: the `publication` block of
+       its project file (`direction: rtl` puts the spine on the right). */ -}}
+{{- $pub := .publication -}}
+{{- $class := cond (eq $pub.direction "rtl") "book-cover bound-right" "book-cover" -}}
+{{- with resources.Get (printf "images/pages/%s.png" .name) }}
 {{- $small := .Resize "360x webp q85" }}
 {{- $large := .Resize "720x webp q85" }}
-<div class="book-cover">
+<div class="{{ $class }}">
 <img src="{{ $small.RelPermalink }}"
      srcset="{{ $small.RelPermalink }} 1x, {{ $large.RelPermalink }} 2x"
      width="{{ $small.Width }}" height="{{ $small.Height }}"
      alt="The cover of {{ $pub.title }}">
 </div>
 {{- else }}
-<div class="book-cover page-missing">
+<div class="{{ $class }} page-missing">
   Cover image not built: run <code>make site-serve</code>
 </div>
 {{- end }}

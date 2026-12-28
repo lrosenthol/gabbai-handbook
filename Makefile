@@ -73,8 +73,8 @@ $(SHEETS_TGT): $(SHEETS_PROJECT) $(SHEETS_MD) $(TYP_FILES) $(IMAGES) $(FONTS) $(
 FORCE:
 
 # ── Website ──────────────────────────────────────────────────────────────────
-# The book's website (site/, built with Hugo) shows images of pages of the
-# book, rendered from the current build; see site/previews.yaml.
+# The book's website (site/, built with Hugo) shows images of pages of
+# both publications, rendered from the current build; see site/previews.yaml.
 
 HUGO       := hugo
 
