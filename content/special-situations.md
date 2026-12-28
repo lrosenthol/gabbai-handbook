@@ -8,9 +8,9 @@ Normally the first aliyah goes to a Kohen and the second to a Levi (see [Kohen, 
 
 ### No Kohen Present {#no-kohen-present}
 
-**Check for a Kohen before the reading.  If there is none, ask the rabbi at once whether a Levi may be called first,** since authorities and congregations differ.
+**If there is no Kohen and the rabbi has not already settled the practice, ask at once, before the reading, whether a Levi may be called first,** since authorities and congregations differ.
 
-If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*, בִּמְקוֹם כֹּהֵן).[^ss2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^ss3]  This follows the Rema, but some Ashkenazic authorities also prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^ss3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^ss4]
+If there is no Kohen in the synagogue, the usual order no longer applies (*nitperdah ha-chavilah*, נִתְפָּרְדָה הַחֲבִילָה, "the bundle has come apart").  A Yisrael is called for the first aliyah *in place of a Kohen* (*bimkom Kohen*, בִּמְקוֹם כֹּהֵן).[^ss2]  A Levi may be called first instead, unless a Yisrael of greater standing is present, in which case the Yisrael is called.[^ss3]  Calling a Levi first follows the Rema.  Some Ashkenazic authorities prefer not to call a Levi first at all, and Rabbi Joseph B. Soloveitchik insisted on this.[^ss3a]  Whoever is called, the gabbai announces that he is coming up *bimkom Kohen*, so that no one mistakes him for a Kohen.[^ss4]
 
 The wording is under [The First Aliyah](#first-aliyah) in the *Torah Reading* chapter, with the Sephardic custom, which likewise does not call a Levi first.
 
@@ -61,7 +61,7 @@ If everyone present is a Kohen, Kohanim are called one after another.  No one dr
 | ---------------------- | --------------------------------- | ------------------------- |
 | Kohen and Levi         | Kohen                             | Levi                      |
 | Kohen, no Levi         | Kohen                             | Same Kohen, *bimkom Levi* |
-| Levi, no Kohen         | Yisrael or Levi (ask the rabbi), *bimkom Kohen* | Yisrael (not a Levi)      |
+| Levi, no Kohen         | Yisrael (or Levi, if the rabbi permits), *bimkom Kohen* | Yisrael (not a Levi)      |
 | Neither Kohen nor Levi | Yisrael, *bimkom Kohen*           | Yisrael                   |
 
 ## Skipping an Aliyah {#skipping-an-aliyah}

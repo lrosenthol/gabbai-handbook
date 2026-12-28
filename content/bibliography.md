@@ -41,11 +41,13 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 ## Codes and Commentaries
 
 ::: bibliography
+*Agur*.  Rabbi Yaakov Landau; late 15th century.  A compendium of law and custom, drawing on the practice of Ashkenaz.  It is cited, through the *Darkei Moshe*, on not calling a Levi when there is no Kohen.
+
 *Aruch HaShulchan*.  Rabbi Yechiel Michel Epstein; 1884–1907.  A restatement of the laws of the *Shulchan Aruch*, section by section, tracing each law from the Talmud to the later authorities.  It often explains and defends the custom of Lithuanian and Russian communities.  It is a different work from the *Shulchan Aruch* of Rabbi Yosef Karo.
 
 *Ba'er Hetev*.  On *Orach Chayyim*: Rabbi Yehudah Ashkenazi; 18th century.  A short digest of the commentaries and responsa on the *Shulchan Aruch*, printed in the margin of most editions.  It is cited for the view of the *Knesset HaGedolah* on two brothers called in turn.
 
-*Bach* (*Bayit Chadash*).  Rabbi Yoel Sirkis; early 17th century.  A commentary on the *Tur* that traces each law back to the Talmud and often disagrees with the *Beit Yosef*.  It is cited, through the *Kaf HaChaim*, on what to do with a Levi when a Kohen has taken his place.
+*Bach* (*Bayit Chadash*).  Rabbi Yoel Sirkis; early 17th century.  A commentary on the *Tur* that traces each law back to the Talmud and often disagrees with the *Beit Yosef*.  It is cited, directly and through the *Kaf HaChaim*, on not calling a Levi when there is no Kohen.
 
 *Beit Shmuel*.  Rabbi Shmuel ben Uri Shraga Phoebus; 17th century.  A leading commentary on the *Even HaEzer* section of the *Shulchan Aruch*, printed beside its text.  It is cited on a convert's name in a *get* (גֵּט).
 
@@ -64,6 +66,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 *Chazon Ovadia*.  Rabbi Ovadia Yosef; 20th and 21st centuries.  A series of volumes on the laws of the festivals and other subjects, following Sephardic practice.  Its volume on Purim is cited, through the *Yalkut Yosef*, on who is called to the Torah on Ta'anit Esther.
 
 *Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah, and, through the *Tzitz Eliezer*, on an error in a verse where the divine name occurs again.
+
+*Darkei Moshe*.  Rabbi Moshe Isserles (the Rema); 16th century.  A commentary on the *Tur*, setting out the Ashkenazic rulings and customs that the *Beit Yosef* does not follow.  It is cited on calling a Levi when there is no Kohen.
 
 *Eliyah Rabbah*.  Rabbi Eliyahu Shapiro of Prague; early 18th century.  A commentary on *Orach Chayyim*, often cited by the *Mishnah Berurah*.  It is cited on the number of olim that may be added and on covering the scroll during a long pause.
 

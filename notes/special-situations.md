@@ -1,10 +1,12 @@
 [^ss2]: Talmud Bavli, *Gittin* 59b; *Shulchan Aruch*, *Orach Chayyim* 135:6.
 
-[^ss3]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24.
+[^ss3]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24; *Aruch HaShulchan*, *Orach Chayyim* 135:13.
 
-[^ss3a]: *Kaf HaChaim*, *Orach Chayyim* 135:40, citing the *Bach*; R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
+    Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:24; *Aruch HaShulchan*, *Orach Chayyim* 135:13 (calling a Levi first is the widespread custom).
 
-    *Kaf HaChaim*, *Orach Chayyim* 135:40, citing the *Bach* (not calling the Levi satisfies every opinion).  For Rabbi Soloveitchik: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
+[^ss3a]: *Bach*, *Orach Chayyim* 135; *Darkei Moshe*, *Orach Chayyim* 135:6, citing the *Agur*; *Kaf HaChaim*, *Orach Chayyim* 135:40; R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
+
+    *Bach*, *Orach Chayyim* 135 (not calling the Levi satisfies every opinion); *Darkei Moshe*, *Orach Chayyim* 135:6, citing the *Agur* (the custom in Ashkenaz was not to call a Levi at all, though the *Darkei Moshe* itself allows him first); *Kaf HaChaim*, *Orach Chayyim* 135:40.  For Rabbi Soloveitchik: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E19 and note 13, citing *Nefesh HaRav*, p. 130.
 
 <!-- Editors: Nefesh HaRav p. 130 has not been seen (issue 165). -->
 

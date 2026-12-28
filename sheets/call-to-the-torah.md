@@ -93,7 +93,7 @@ No Kohen present:
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
 :::
 
-A Levi called first:
+A Levi called first (if the rabbi permits):
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי בִּמְקוֹם כֹּהֵן
@@ -156,7 +156,7 @@ No Kohen present:
 *Ya'amod* [name] *ben* [father's name] *bimkom Kohen*
 :::
 
-A Levi called first:
+A Levi called first (if the rabbi permits):
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *ha-Levi bimkom Kohen*
