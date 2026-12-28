@@ -301,7 +301,8 @@ a few words, in the ArtScroll style: the other wording follows the words it
 replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 
 ```markdown
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} [(חב״ד: עֹשֶׂה הַשָּׁלוֹם)]{.nusach-chabad} בִּמְרוֹמָיו
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו
+וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ
 ```
 
 **Extending the filter** — open `scripts/typst_filter.py` and add to:
