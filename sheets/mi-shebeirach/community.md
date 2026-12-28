@@ -30,11 +30,11 @@ content/mishebairachs/shared/).  Change both together.
 ## Soldier / חַיָּל
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et* [name] *ben* [father's name] *ha-yotze le-sharet be-tzava haganah le-Yisrael.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et* [name] *ben* [father's name] *asher yotze le-sherut bi-tzva ha-haganah le-Yisrael.*
 
-*Ha-Kadosh baruch hu yishmerehu ve-yatzilehu be-chol asher yifneh, ve-yiten lo chen va-sechel tov be-einei Elohim ve-adam.*
+*Ha-Kadosh baruch hu yishmerehu ve-yatzlichehu be-chol asher yifneh, ve-yimtza chen ve-sechel tov be-einei Elohim ve-adam.*
 
-*Ha-Kadosh baruch hu yizkeh et sheruto, ve-yashuv be-shalom u-vari, ve-yashuv el mishpachto be-simchah, ve-nomar Amen.*
+*Yiten ha-Kadosh baruch hu ve-yizkeh le-sayem et sheruto, ke-she-hu shalem u-vari, vi-kuyam bo ha-katuv ve-ish el mishpachto tashuvu, ve-nomar Amen.*
 :::
 :::::
 
