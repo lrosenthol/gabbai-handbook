@@ -35,6 +35,7 @@ typography:
   prayer_size: "20pt"
   prayer_hebrew_size: "24pt"
   transliteration_size: "17pt"   # facing the Hebrew; must fit on one page
+  translation_size: "10pt"       # smaller English under the Hebrew (mourning)
   heading_scale: 1.15   # smaller than the handbook: the prayer text is already large
 
 layout:

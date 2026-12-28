@@ -15,6 +15,7 @@
     *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (on the Shabbat before a yahrzeit, or on the yahrzeit itself if it is Shabbat, one is called up for maftir).
 
 <!-- em4: Igrot Moshe, Orach Chayyim 2:74, reportedly states this rule about El Malei Rachamim by name, and explains why the custom on Shabbat differs.  It has been seen only as quoted on a website; add it once the printed text is checked. -->
+<!-- Shabbat Mincha: Shulchan Aruch, Magen Avraham, Mishnah Berurah, Aruch HaShulchan (OC 284 and 292), Sha'arei Ephraim (ch. 10) and Kitzur Shulchan Aruch were checked on Sefaria; none specifically mentions saying El Malei Rachamim at Shabbat Mincha.  The note cites em1 (Rema OC 284:7, "each place according to its custom"); add a more specific primary source if one is found and verified in print. -->
 <!-- Planning Ahead: offering an earlier date is practical advice; no primary source has been found.  Gesher HaChaim ch. 32 was reported to have the custom but has not been checked. -->
 
 [^em4]: *Sha'arei Ephraim* 10:27; compare Rema, *Yoreh De'ah* 401:6, and *Mishnah Berurah* 420:3.

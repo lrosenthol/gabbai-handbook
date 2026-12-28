@@ -72,9 +72,13 @@ every sheet is made of open spreads, in this order:
 
 1. The Hebrew on the right-hand page, its transliteration on the left-hand page
    (`:::: transliteration-page`, which repeats the headings). No English
-   translation. Short cues (who says it, on which days) are on both pages, beside
-   the text they belong to: in English on both, in the same words (only the
-   titles differ). Change both pages together.
+   translation — except in Mourning (`sheets/mourning.md`), where as a special
+   case the English translations of *El Malei Rachamim* and the *Hashkavah* are
+   printed in smaller type (`::: translation`, at `translation_size`) under the
+   Hebrew on the right-hand page, and omitted from the handbook. Short cues (who
+   says it, on which days) are on both pages, beside the text they belong to: in
+   English on both, in the same words (only the titles differ). Change both
+   pages together.
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
@@ -275,6 +279,12 @@ the Hebrew page here: they look the same but are not in the contents.
 *Words* in italics, labels in roman, at `transliteration_size`.
 :::
 ::::
+
+::: translation
+Smaller English translation printed under the Hebrew on a bimah sheet, at
+`translation_size` (used as a special case in `sheets/mourning.md` so the
+Hebrew and English fit on one page).
+:::
 
 :::: run-in
 Around `::: prayer` or `::: transliteration` blocks: each is set as one running
