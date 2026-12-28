@@ -1,9 +1,13 @@
 {{- /* Two facing pages of the bimah sheets, side by side as in the open book.
-       {caption, left, right} from site/data/homepage.yaml. */ -}}
+       spread: {caption, left, right} from site/data/homepage.yaml;
+       publication: as in page-image.html. */ -}}
+{{- $publication := .publication -}}
+{{- with .spread }}
 <figure class="book-page book-spread">
   <div class="spread-pages">
-{{- partial "page-image.html" (dict "name" .left "label" (printf "%s, transliteration" .caption) "width" 350) }}
-{{- partial "page-image.html" (dict "name" .right "label" (printf "%s, Hebrew" .caption) "width" 350) }}
+{{- partial "page-image.html" (dict "name" .left "label" (printf "%s, transliteration" .caption) "width" 350 "publication" $publication) }}
+{{- partial "page-image.html" (dict "name" .right "label" (printf "%s, Hebrew" .caption) "width" 350 "publication" $publication) }}
   </div>
   <figcaption>{{ .caption }}</figcaption>
 </figure>
+{{- end }}

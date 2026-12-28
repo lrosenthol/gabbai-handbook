@@ -1,6 +1,7 @@
 {{- /* A page of the book with its caption.
-       page: {name, caption} from site/data/homepage.yaml; width: in pixels. */ -}}
+       page: {name, caption} from site/data/homepage.yaml; width: in pixels;
+       publication: as in page-image.html. */ -}}
 <figure class="book-page">
-{{- partial "page-image.html" (dict "name" .page.name "label" .page.caption "width" .width) }}
+{{- partial "page-image.html" (dict "name" .page.name "label" .page.caption "width" .width "publication" .publication) }}
   <figcaption>{{ .page.caption }}</figcaption>
 </figure>

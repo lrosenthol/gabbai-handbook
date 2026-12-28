@@ -1,8 +1,9 @@
 {{- /* An image of a page, linked to a larger copy.
        name: from site/previews.yaml; label: what the page shows; width: in
-       pixels. */ -}}
+       pixels; publication: the `publication` block of the book's project file. */ -}}
 {{- $label := .label -}}
 {{- $width := .width -}}
+{{- $title := .publication.title -}}
 {{- with resources.Get (printf "images/pages/%s.png" .name) }}
 {{- $small := .Resize (printf "%dx webp q85" $width) }}
 {{- $large := .Resize (printf "%dx webp q85" (mul $width 2)) }}
@@ -11,7 +12,7 @@
     <img src="{{ $small.RelPermalink }}"
          srcset="{{ $small.RelPermalink }} 1x, {{ $large.RelPermalink }} 2x"
          width="{{ $small.Width }}" height="{{ $small.Height }}" loading="lazy"
-         alt="A page of the book: {{ $label }}">
+         alt="A page of {{ $title }}: {{ $label }}">
   </a>
 {{- else }}
 {{- /* Never publish the stand-in: a name that is in no list of
