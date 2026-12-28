@@ -48,7 +48,7 @@ Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.
 Said after learning a passage of the Oral Law that includes some *aggadah* (אַגָּדָה, non-legal teaching): after *Korbanot* (קָרְבָּנוֹת) in the morning service, after *Bameh Madlikin* (בַּמֶּה מַדְלִיקִין) on Friday night, and after a *shiur* (שִׁעוּר) or the learning at a *siyum* (סִיּוּם) or shiva house.[^kd13]  Commonly said by mourners.  It adds a prayer for the welfare of the rabbis, their students, and all who study Torah.  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
 ::: note-chabad
-**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close טוֹבִים is added after וְחַיִּים.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
 :::
 
 ::: pagebreak

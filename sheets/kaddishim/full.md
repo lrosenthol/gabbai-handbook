@@ -58,7 +58,7 @@ At Shacharit a half-Kaddish, not the Full Kaddish, is said after *Tachanun*; aft
 The Full Kaddish adds *titkabel* (תִּתְקַבֵּל), the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabel*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah (רֹאשׁ הַשָּׁנָה) through Yom Kippur (יוֹם כִּפּוּר), say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
 
 ::: note-chabad
-**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close טוֹבִים is added after וְחַיִּים.[^kd14]
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
 :::
 
 ::: pagebreak
