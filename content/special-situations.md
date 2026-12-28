@@ -38,7 +38,7 @@ If the only Kohen present is reciting *Keriat Shema* (קְרִיאַת שְׁמ�
 
 <!-- Editors: needs a rabbi's review (issue 158).  No source found says explicitly whether a non-fasting Kohen should leave the room on Ta'anit Esther; the text infers it from the rule for the public fasts.  Also confirm the Monday and Thursday morning leniency: Sha'arei Ephraim 1:9 allows it "if there is need", and "no other Kohen" as an example of need is the handbook's own (1:11, on a sole Kohen who is not fasting, says without qualification that he leaves).  Decide too whether that leniency covers the fasts after Pesach and Sukkot: the Magen Avraham's wording and Aruch HaShulchan 566:11 fit them, but the Rema 135:5 and Mishnah Berurah 135:18, on those very fasts, do not mention it.  Its extension to a Levi is inferred from Sha'arei Ephraim 1:9, which speaks of anyone who is not fasting; 1:15, on the Levi, does not mention it. -->
 
-The gabbai may not give the first aliyah to someone else while a Kohen is in the room and able to go up: as a rule, the Kohen cannot waive his precedence at the public reading.  Some authorities allow it on a weekday, under conditions; see [When a Kohen Wishes to Yield](#kohen-yielding) in Annex A, and ask the rabbi.
+The gabbai may not give the first aliyah to someone else while a Kohen is in the room and able to go up: as a rule, the Kohen cannot waive his precedence at the public reading.  Some authorities allow it on a weekday, or by agreement with the Kohanim in a case of special need, under conditions; see [When a Kohen Wishes to Yield](#kohen-yielding) in Annex A, and ask the rabbi.
 
 ### A Kohen Who Arrives Late {#kohen-arrives-late}
 
