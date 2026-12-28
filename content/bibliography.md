@@ -137,7 +137,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read; the Rashbatz and some later authorities dispute it.
 
-*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat, through R. Hershel Schachter, on a Kohen who gives up his aliyah on a weekday and, through *Peninei Halakhah*, on the name of an adopted convert.
+*Igrot Moshe*.  Rabbi Moshe Feinstein; published from 1959.  The responsa of the leading American halachic authority of the 20th century, on every area of law and on questions raised by modern life.  The handbook cites it on calling a deaf person or a public Shabbat desecrator, on whether a gabbai must keep Shabbat, on a Kohen who gives up his aliyah on a weekday, on when *El Malei Rachamim* is said and, through *Peninei Halakhah*, on the name of an adopted convert.
 
 *Lev Aryeh*.  Rabbi Aryeh Leib Grossnass, of the London Beth Din; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
 
@@ -150,6 +150,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
 
 Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
+
+Responsa of the Maharik.  Rabbi Yosef Colon; Italy, 15th century.  Responsa of a leading Ashkenazic authority in northern Italy.  They are cited, through *Igrot Moshe*, on a Kohen leaving the synagogue when another is called in his place and on the custom of Shabbat Bereishit.
 
 Responsa of the Maharshal.  Rabbi Shlomo Luria; 16th century.  Responsa of one of the leading early Ashkenazic authorities in Poland.  It is cited, through the *Taz* and the *Aruch HaShulchan*, against calling a mourner to the Torah.
 

@@ -14,12 +14,12 @@
 
     *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (on the Shabbat before a yahrzeit, or on the yahrzeit itself if it is Shabbat, one is called up for maftir).
 
-<!-- em4: Igrot Moshe, Orach Chayyim 2:74, reportedly states this rule about El Malei Rachamim by name, and explains why the custom on Shabbat differs.  It has been seen only as quoted on a website; add it once the printed text is checked. -->
+<!-- em4: Igrot Moshe, Orach Chayyim 2:74, checked against the scan at hebrewbooks.org/918 (pp. 266–267 / רסו–רסז). -->
 <!-- Planning Ahead: offering an earlier date is practical advice; no primary source has been found.  Gesher HaChaim ch. 32 was reported to have the custom but has not been checked. -->
 
-[^em4]: *Sha'arei Ephraim* 10:27; compare Rema, *Yoreh De'ah* 401:6, and *Mishnah Berurah* 420:3.
+[^em4]: *Sha'arei Ephraim* 10:27; *Igrot Moshe*, *Orach Chayyim* 2:74; compare Rema, *Orach Chayyim* 420:2 and *Yoreh De'ah* 401:6, and *Mishnah Berurah* 420:3.
 
-    *Sha'arei Ephraim* 10:27.  Like most of the sources in these notes, it speaks of "recalling souls" (*hazkarat neshamot*) in general and does not name *El Malei Rachamim*.  The Rema gives the same rule for *Tzidduk HaDin*, the prayer said at a burial: *Yoreh De'ah* 401:6, with *Mishnah Berurah* 420:3 (it tends to lead to eulogy).
+    *Sha'arei Ephraim* 10:27 (like most earlier sources in these notes, it speaks of "recalling souls", *hazkarat neshamot*, in general and does not name *El Malei Rachamim*).  *Igrot Moshe*, *Orach Chayyim* 2:74, states the custom for *El Malei Rachamim* by name — omitted on every day when *Tachanun* is not said (including when there is a groom or a brit, when such a day falls on Shabbat, and on *Shabbat Mevarchim*) — tracing the weekday omission to the same reason as *Tzidduk HaDin* (it tends to lead to eulogy) and explaining why Shabbat differs (the dead need atonement, and everyone is in the synagogue to take it to heart, citing the *Beit Yosef* and the Vilna Gaon at the end of *Orach Chayyim* 284).  For *Tzidduk HaDin*, the prayer said at a burial, see Rema, *Orach Chayyim* 420:2 and *Yoreh De'ah* 401:6, with *Mishnah Berurah* 420:3 (it tends to lead to eulogy).
 
 [^em5]: *Sha'arei Ephraim* 10:27 and 10:31; *Mishnah Berurah* 429:8; *Shulchan Aruch*, *Orach Chayyim* 559:4; compare *Shulchan Aruch* and Rema, *Orach Chayyim* 131:6–7, and *Mishnah Berurah* 131:33.
 
