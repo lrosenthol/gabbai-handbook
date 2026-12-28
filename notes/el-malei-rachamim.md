@@ -1,21 +1,21 @@
 <!-- Editors: notes for content/el-malei-rachamim.md; ids use the prefix "em". -->
-<!-- em2: page and se'if checked against the scan at hebrewbooks.org/16002 (p. 69). The chapter number is not visible in the scan; add it if known. -->
-<!-- em3: add the page of Sefer HaMinhagim (a page near 31 was reported but not verified). -->
+<!-- em2: ch. 26, se'if 6 (printed p. 69 / סט; ch. 26 starts on p. 67 / סז), checked against the scan at hebrewbooks.org/16002 (PDF pp. 84 and 86). -->
+<!-- em3: add the page of Sefer HaMinhagim (English edition, Kehot 1991; a page near 31 was reported but not verified against the printed book). -->
 
 [^em1]: Rema, *Orach Chayyim* 284:7.
 
     Rema, *Orach Chayyim* 284:7 (the custom is to recall the souls of the dead after the Torah reading, each place according to its custom).
 
-[^em2]: *Sha'ar HaKollel* (R. Avraham Dovid Lavut), p. 69, se'if 6.
+[^em2]: *Sha'ar HaKollel* (R. Avraham Dovid Lavut), ch. 26, se'if 6 (p. 69).
 
-    *Sha'ar HaKollel* (R. Avraham Dovid Lavut), p. 69, se'if 6 (on Yizkor on the festivals: El Malei Rachamim is a shortened *Tefillat HaShkava*, said at burial and grave visits and not on days when *Tachanun* is omitted, certainly not on the three festivals; Yizkor is only a request that the soul be bound in the bond of life).
+    *Sha'ar HaKollel* (R. Avraham Dovid Lavut), ch. 26, se'if 6 (p. 69, on Yizkor on the festivals: El Malei Rachamim is a shortened *Tefillat HaShkava*, said at burial and grave visits and not on days when *Tachanun* is omitted, certainly not on the three festivals; Yizkor is only a request that the soul be bound in the bond of life).
 
 [^em3]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals".
 
     *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (on the Shabbat before a yahrzeit, or on the yahrzeit itself if it is Shabbat, one is called up for maftir).
 
 <!-- em4: Igrot Moshe, Orach Chayyim 2:74, checked against the scan at hebrewbooks.org/918 (pp. 266–267 / רסו–רסז). -->
-<!-- Planning Ahead: offering an earlier date is practical advice; no primary source has been found.  Gesher HaChaim ch. 32 was reported to have the custom but has not been checked. -->
+<!-- Planning Ahead: offering an earlier date is practical advice; no primary source has been found for advancing El Malei Rachamim specifically because of a non-Tachanun day.  Gesher HaChaim (vol. 1, checked at hebrewbooks.org/31174) ch. 32, §2 (p. 292 / רצב, PDF p. 307) states that when a yahrzeit falls on a day with no Torah reading, the aliyah and El Malei Rachamim are moved to the preceding Torah-reading day; ch. 31, §3 (pp. 290–291 / רצ–רצא, PDF pp. 305–306) lists the non-Tachanun days when El Malei Rachamim is omitted (including Nissan, Rosh Chodesh–13 Sivan, and Yom Kippur–Rosh Chodesh Cheshvan), without mentioning an earlier date. -->
 
 [^em4]: *Sha'arei Ephraim* 10:27; *Igrot Moshe*, *Orach Chayyim* 2:74; compare Rema, *Orach Chayyim* 420:2 and *Yoreh De'ah* 401:6, and *Mishnah Berurah* 420:3.
 
