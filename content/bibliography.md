@@ -141,15 +141,19 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
-Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited, through *Minchat Yitzchak*, on using the name of the man who raised a child.
+Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
 
 Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
 
 Responsa of the Maharshal.  Rabbi Shlomo Luria; 16th century.  Responsa of one of the leading early Ashkenazic authorities in Poland.  It is cited, through the *Taz* and the *Aruch HaShulchan*, against calling a mourner to the Torah.
 
+Responsa of the Maharsham.  Rabbi Shalom Mordechai Schwadron of Berezhany; 19th and early 20th centuries.  Responsa of a leading halachic authority of Galicia.  They are cited on agreeing with the Kohanim to call a Yisrael first.
+
 Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lubavitcher Rebbe; 19th century.  Responsa on all areas of law by the grandson of the Alter Rebbe.  They are cited with the Rebbe's *Likkutei Sichot*.
 
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
+
+*Teshuvah MeAhavah*.  Rabbi Elazar Fleckeles; Prague, first volume printed 1809.  Responsa of a student of the *Noda BiYehudah*.  It is cited against making a Kohen leave so that aliyot can be sold.
 
 *Tzitz Eliezer*.  Rabbi Eliezer Yehuda Waldenberg; 1945–1998.  The responsa of a judge of the Jerusalem rabbinical court, in twenty-two volumes, known for its rulings on medicine and modern questions.  The handbook cites it on calling a public Shabbat desecrator, on whether a gabbai must keep Shabbat and on an error in a verse containing the divine name.
 
