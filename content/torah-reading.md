@@ -499,7 +499,7 @@ At the point where hagbah is done (see the Sephardic custom below), the gabbai c
 The gabbai usually calls both people together, so the golel is already at the bimah when the scroll is lifted:
 
 ::: prayer
-יַעַמְדוּ הַמַּגְבִּיהַ וְהַגּוֹלֵל
+יַעַמְדוּ הַמַּגְבִּיהַּ וְהַגּוֹלֵל
 :::
 
 If the congregation recites a *Mi Shebeirach* for them, the custom is to say it before the scroll is lifted.[^tr28a]  The text is under *Hagbah & Gelilah* in the [Mi Shebeirach](#mi-shebeirach) chapter.
@@ -515,7 +515,7 @@ For the first scroll:
 :::
 
 ::: prayer
-יַעַמְדוּ הַמַּגְבִּיהַ וְהַגּוֹלֵל סֵפֶר רִאשׁוֹן
+יַעַמְדוּ הַמַּגְבִּיהַּ וְהַגּוֹלֵל סֵפֶר רִאשׁוֹן
 :::
 
 For the second scroll:
@@ -527,7 +527,7 @@ For the second scroll:
 :::
 
 ::: prayer
-יַעַמְדוּ הַמַּגְבִּיהַ וְהַגּוֹלֵל סֵפֶר שֵׁנִי
+יַעַמְדוּ הַמַּגְבִּיהַּ וְהַגּוֹלֵל סֵפֶר שֵׁנִי
 :::
 
 For the third scroll, say שְׁלִישִׁי in place of שֵׁנִי.
