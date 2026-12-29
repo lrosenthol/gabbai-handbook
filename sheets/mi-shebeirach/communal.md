@@ -58,7 +58,7 @@ The congregation stands.
 ## Captives / שְׁבוּיִים וְנֶעְדָּרִים
 
 ::: instruction
-The names are read after the opening line, each with the mother's name.[^sp2]
+The names are read after the opening line, each with the mother's name.
 :::
 
 ```{.include}
@@ -79,7 +79,7 @@ The names are read after the opening line, each with the mother's name.[^sp2]
 ## Prayer for the Government: United States / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: אַרְצוֹת הַבְּרִית
 
 ::: instruction
-Said for the government of the United States.[^sp1]
+Said for the government of the United States.
 :::
 
 ```{.include}
