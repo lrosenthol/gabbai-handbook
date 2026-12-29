@@ -6,7 +6,9 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: Hagbah & Gelilah / מִי שֶׁבֵּרַךְ לְהַגְבָּהָה וְלִגְלִילָה {#mi-shebeirach-hagbah-and-gelilah}
 
+::: instruction
 On any day.  Use the form for one person when only one of the two is blessed, or each is blessed separately.
+:::
 
 ## Both Together / לִשְׁנֵיהֶם
 
@@ -45,8 +47,6 @@ On any day.  Use the form for one person when only one of the two is blessed, or
 
 ::::: transliteration-page
 # Mi Shebeirach: Hagbah & Gelilah
-
-On any day.  Use the form for one person when only one of the two is blessed, or each is blessed separately.
 
 ## Both Together
 

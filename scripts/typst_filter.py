@@ -134,6 +134,17 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#set par(leading: 0.5em, justify: false)\n",
         "\n]\n",
     ),
+    # A short instruction (when or how a text is said) above the text on the
+    # Hebrew page of a bimah sheet.  Kept on the same page as what follows it.
+    # Hebrew in it stays upright: Hebrew script is never italic.
+    "instruction": (
+        "#block(width: 100%, sticky: true)[\n"
+        "#set align(center)\n"
+        "#set par(justify: false)\n"
+        "#set text(style: \"italic\")\n"
+        "#show regex(\"\\p{Hebrew}+\"): set text(style: \"normal\")\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",
@@ -216,6 +227,30 @@ def _admonition_para(block):
         rest = rest[1:]
     before, after = DIV_WRAPPERS[cls]
     return [RawBlock("typst", before), Para(rest), RawBlock("typst", after)]
+
+
+def _label_para(block):
+    """If `block` is a whole paragraph in bold ending in a colon (who speaks,
+    or which call comes next), return it with more space above, so that it
+    groups with the text below it; otherwise return None."""
+    if block.get("t") != "Para":
+        return None
+    inlines = block["c"]
+    if len(inlines) != 1 or inlines[0].get("t") != "Strong":
+        return None
+    if not stringify(inlines).endswith(":"):
+        return None
+    return [RawBlock("typst", "#block(above: 1.8em, sticky: true)[\n"),
+            block, RawBlock("typst", "\n]\n")]
+
+
+def _special_para(block, meta):
+    """The layout of a paragraph that its wording marks out (an admonition or,
+    with `space_labels`, a label), or None for an ordinary one."""
+    converted = _admonition_para(block)
+    if converted is None and _meta_bool(meta, "space-labels"):
+        converted = _label_para(block)
+    return converted
 
 
 # ── Span styles ───────────────────────────────────────────────────────────────
@@ -468,7 +503,7 @@ def _process_blocks(blocks, meta):
             result.append(_auto_table_widths(block['c']))
         else:
             block = walk(block, _span, "typst", meta)
-            converted = _admonition_para(block)
+            converted = _special_para(block, meta)
             result.extend(converted if converted is not None else [block])
     return result
 
@@ -814,7 +849,7 @@ def _transform(key, value, fmt, meta):
         return _auto_table_widths(value)
 
     if key == "Para":
-        return _admonition_para({"t": key, "c": value})
+        return _special_para({"t": key, "c": value}, meta)
 
     if key == "Span":
         return _span(key, value, fmt, meta)

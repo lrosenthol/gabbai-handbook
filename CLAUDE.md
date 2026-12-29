@@ -75,10 +75,15 @@ every sheet is made of open spreads, in this order:
    translation — except in Mourning (`sheets/mourning.md`), where as a special
    case the English translations of *El Malei Rachamim* and the *Hashkavah* are
    printed in smaller type (`::: translation`, at `translation_size`) under the
-   Hebrew on the right-hand page, and omitted from the handbook. Short cues (who
-   says it, on which days) are on both pages, beside the text they belong to: in
-   English on both, in the same words (only the titles differ). Change both
-   pages together.
+   Hebrew on the right-hand page, and omitted from the handbook. Instructions
+   (when or how a text is said: "Also on Rosh Chodesh …") go above the text, in
+   `::: instruction` (centred italics), on the Hebrew page only: never repeat
+   them on the transliteration page. Labels that say whose words or which call
+   comes next ("The congregation:", "No Kohen present:") are in bold
+   (`**The congregation:**`) on both pages, in the same English words; so are
+   those that open a line of a transliteration ("Congregation and chazzan:").
+   Change both pages together.  A label on a line of its own gets more space
+   above it (`space_labels: true`, under `layout:` in `sheets.yaml`).
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
@@ -279,6 +284,11 @@ the Hebrew page here: they look the same but are not in the contents.
 *Words* in italics, labels in roman, at `transliteration_size`.
 :::
 ::::
+
+::: instruction
+When or how a text is said, in centred italics (Hebrew stays upright).  Used on
+the Hebrew pages of the bimah sheets, above the text it applies to.
+:::
 
 ::: translation
 Smaller English translation printed under the Hebrew on a bimah sheet, at
@@ -556,7 +566,7 @@ Guidelines:
 
 Boolean `rtl` (derived from `direction: rtl` in `project.yaml`) controls title-page order (Hebrew title first vs. English first), the binding side and the outer side of the running header. The handbook is `ltr` (bound on the left), the bimah sheets `rtl` (bound on the right). `inner_margin` is the margin at the binding; with `two_sided: true` it changes sides on every page.
 
-Heading sizes: H1–H3 must never *look* smaller than any running text (H4+ may). The template measures Hebrew vs. Latin glyph heights at render time and sizes H3 from `prayer_size` and `prayer_hebrew_size` (the Latin and Hebrew sizes in `::: prayer` blocks, which the filter uses as the Typst variables `prayer-size` and `prayer-hebrew-size`); `heading_scale` is the H1 : H3 ratio. Headings and Hebrew prayer text request `stretch: 112.5%` because Shofar's bold face is registered as expanded, and plain `weight: "bold"` otherwise picks the regular face. In headings, the running header and the table of contents, `keep-hebrew` in the template boxes each Hebrew phrase so that it is never broken across lines: all of it moves to the next line when it does not fit, so write long titles normally, with no manual line breaks. A phrase runs across spaces, punctuation and matched brackets, up to Latin letters or digits. Don't put bold, italic or other formatting on only part of the Hebrew in a title, and don't nest brackets in it: either splits the phrase, and the parts can print in the wrong order. All other typography and layout values (`hebrew-font`, `latin-font`, `body-size`, `paper`, margins, etc.) flow directly from `project.yaml` → front matter → pandoc template substitution.
+Heading sizes: H1–H3 must never *look* smaller than any running text (H4+ may). The template measures Hebrew vs. Latin glyph heights at render time and sizes H3 from `prayer_size` and `prayer_hebrew_size` (the Latin and Hebrew sizes in `::: prayer` blocks, which the filter uses as the Typst variables `prayer-size` and `prayer-hebrew-size`); `heading_scale` is the H1 : H3 ratio. The space above and below a heading is its size times `heading_above_scale` (default 1.1) and `heading_below_scale` (default 0.6), also under `typography:`. Headings and Hebrew prayer text request `stretch: 112.5%` because Shofar's bold face is registered as expanded, and plain `weight: "bold"` otherwise picks the regular face. In headings, the running header and the table of contents, `keep-hebrew` in the template boxes each Hebrew phrase so that it is never broken across lines: all of it moves to the next line when it does not fit, so write long titles normally, with no manual line breaks. A phrase runs across spaces, punctuation and matched brackets, up to Latin letters or digits. Don't put bold, italic or other formatting on only part of the Hebrew in a title, and don't nest brackets in it: either splits the phrase, and the parts can print in the wrong order. All other typography and layout values (`hebrew-font`, `latin-font`, `body-size`, `paper`, margins, etc.) flow directly from `project.yaml` → front matter → pandoc template substitution.
 
 ## Dependencies
 

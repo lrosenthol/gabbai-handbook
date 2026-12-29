@@ -6,7 +6,9 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: Shabbat / מִי שֶׁבֵּרַךְ לְשַׁבָּת {#mi-shebeirach-shabbat}
 
+::: instruction
 When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
+:::
 
 :::: run-in
 ## Oleh / עוֹלֶה
@@ -33,8 +35,6 @@ When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the 
 
 ::::: transliteration-page
 # Mi Shebeirach: Shabbat
-
-When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
 
 :::: run-in
 ## Oleh

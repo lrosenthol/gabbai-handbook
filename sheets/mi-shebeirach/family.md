@@ -104,13 +104,13 @@ content/mishebairachs/shared/).  Change both together.
 
 *ba'avur she-ba'lah va-avihem* [name] *ben* [father's name] *noder tzedakah ba'avuram. Bi-schar zeh ha-Kadosh baruch hu yishmerem ve-yatzilem mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahem refuah shelemah min ha-shamayim.*
 
-One boy: *Ve-yikanes ha-ben li-vrit Avraham avinu,*
+**One boy:** *Ve-yikanes ha-ben li-vrit Avraham avinu,*
 
-Boys: *Ve-yikanesu ha-banim li-vrit Avraham avinu,*
+**Boys:** *Ve-yikanesu ha-banim li-vrit Avraham avinu,*
 
-One girl: *Ve-yikare shemah shel ha-bat be-Yisrael* [girl's name],
+**One girl:** *Ve-yikare shemah shel ha-bat be-Yisrael* [girl's name],
 
-Girls: *Ve-yikare'u shemot ha-banot be-Yisrael* [girl's name], [girl's name]…,
+**Girls:** *Ve-yikare'u shemot ha-banot be-Yisrael* [girl's name], [girl's name]…,
 
 *Ve-yigdelu le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
@@ -129,15 +129,15 @@ Girls: *Ve-yikare'u shemot ha-banot be-Yisrael* [girl's name], [girl's name]…,
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-yoledet* [name] *bat* [father's name]
 
-Boy: *ve-et benah she-nolad lah le-mazal tov,*
+**Boy:** *ve-et benah she-nolad lah le-mazal tov,*
 
-Girl: *ve-et bitah she-noldah lah le-mazal tov,*
+**Girl:** *ve-et bitah she-noldah lah le-mazal tov,*
 
 *ba'avur she-ha-sava* [name] *ben* [father's name] *noder tzedakah li-shlomam. Bi-schar zeh ha-Kadosh baruch hu yishmerem.*
 
-Boy: *Ve-yikanes li-vrit Avraham avinu,*
+**Boy:** *Ve-yikanes li-vrit Avraham avinu,*
 
-Girl: *Ve-yikare shemah be-Yisrael* [girl's name],
+**Girl:** *Ve-yikare shemah be-Yisrael* [girl's name],
 
 *u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
