@@ -8,7 +8,7 @@ content/mishebairachs/shared/).  Change both together.
 
 Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
-:::: run-in
+:::: {.run-in .bare-prayer-chaggim}
 ## Oleh / עוֹלֶה
 
 ::: prayer
@@ -39,7 +39,7 @@ Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
 Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
-:::: run-in
+:::: {.run-in .bare-prayer-chaggim}
 ## Oleh
 
 ::: transliteration

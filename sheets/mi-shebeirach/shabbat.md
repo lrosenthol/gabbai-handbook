@@ -8,7 +8,7 @@ content/mishebairachs/shared/).  Change both together.
 
 When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
 
-:::: run-in
+:::: {.run-in .bare-prayer-shabbat}
 ## Oleh / עוֹלֶה
 
 ::: prayer
@@ -36,7 +36,7 @@ When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the 
 
 When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
 
-:::: run-in
+:::: {.run-in .bare-prayer-shabbat}
 ## Oleh
 
 ::: transliteration
