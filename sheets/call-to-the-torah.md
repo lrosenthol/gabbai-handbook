@@ -10,7 +10,7 @@ content/torah-blessings.md.
 ## Opening for Weekdays / פְּתִיחָה לִימוֹת הַחֹל
 
 ::: instruction
-Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
+Also on weekday Chol HaMoed, Shabbat Mincha and Yom Kippur Mincha.
 :::
 
 ::: prayer
@@ -19,17 +19,22 @@ Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
-## Opening for Shabbat Morning and Festivals / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
+## Opening for Shabbat and Festival Mornings / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
 
 ::: instruction
-Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
+Also on Rosh Hashanah and Yom Kippur morning. 
 :::
 
-::: prayer-shabbat
+::: prayer
 וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
 
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
+
+::: note-chabad
+Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו]) on weekdays and at Shabbat Mincha, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.
+:::
+
 
 :::: transliteration-page
 # Call to the Torah
@@ -42,16 +47,12 @@ Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, fo
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
-## Opening for Shabbat Morning and Festivals
+## Opening for Shabbat and Festival Mornings
 
 ::: transliteration
-[*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*]{.prayer-shabbat}
+*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*
 
-[*Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*]{.prayer-shabbat}
-:::
-
-::: note-chabad
-Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו]) on weekdays and at Shabbat Mincha, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.
+*Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
 ::::
@@ -62,7 +63,7 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 ## Calling the Oleh / קְרִיאַת הָעוֹלֶה
 
 ::: instruction
-A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or maftir: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
+A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maftir*: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
 :::
 
 ::: prayer
@@ -103,7 +104,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or mafti
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
 :::
 
-**Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):**
+**Second aliyah (a Yisrael), when the first oleh was called *bimkom Kohen*:**
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
@@ -122,6 +123,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or mafti
 ::: prayer
 וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
 :::
+
 
 :::: transliteration-page
 ## Calling the Oleh
@@ -184,9 +186,6 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or mafti
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
 :::
 
-::: note-sephardic
-A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Follow the established custom of the congregation.
-:::
 ::::
 
 ::: pagebreak
@@ -218,6 +217,10 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 ../content/torah-blessings/after.md
 ```
 
+::: note-sephardic
+Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is answered יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*).  After the aliyah he is greeted חֲזַק וּבָרוּךְ (*chazak u-varuch*), and answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*).
+:::
+
 :::: transliteration-page
 ## Blessing Before the Reading
 
@@ -247,9 +250,6 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 *Baruch atah Adonai, Eloheinu melech ha-olam, asher natan lanu Torat emet, ve-chayei olam nata be-tochenu. Baruch atah Adonai, noten ha-Torah.*
 :::
 
-::: note-sephardic
-Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is answered יְבָרֶכְךָ ה׳ (*yevarechecha Hashem*).  After the aliyah he is greeted חֲזַק וּבָרוּךְ (*chazak u-varuch*), and answers חִזְקוּ וְאִמְצוּ (*chizku ve-imtzu*).
-:::
 ::::
 
 ::: pagebreak
@@ -271,6 +271,10 @@ Said with a minyan, after the closing blessing of the aliyah.
 ../content/torah-blessings/gomel-response.md
 ```
 
+::: note-chabad
+*Gomel:* the blessing ends שֶׁגְּמָלַנִי טוֹב (*she-gemalani tov*); the answer is אָמֵן. מִי שֶׁגְּמָלְךָ טוֹב, הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה (*Amen. Mi she-gemalcha tov, hu yigmalcha kol tov selah*).
+:::
+
 ## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
 
 ::: instruction
@@ -290,6 +294,14 @@ Some fathers add God's name and kingship; follow the rabbi.
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani-full.md
 ```
+
+::: note-chabad
+A different form of the prayer is used. בָּרוּךְ שֶׁפְּטָרַנִי מֵעֹנֶשׁ הַלָּזֶה (*Baruch she-petarani me-onesh ha-lazeh*), without God's name and kingship.
+:::
+
+::: note-sephardic
+*Baruch Shepetarani* is said without God's name and kingship.  Some say it at the festive meal instead, on the day he becomes bar mitzvah.
+:::
 
 :::: transliteration-page
 ## Birkat HaGomel
@@ -316,13 +328,4 @@ Some fathers add God's name and kingship; follow the rabbi.
 *Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*
 :::
 
-::: note-chabad
-**Gomel:** the blessing ends שֶׁגְּמָלַנִי טוֹב (*she-gemalani tov*); the answer is אָמֵן. מִי שֶׁגְּמָלְךָ טוֹב, הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה (*Amen. Mi she-gemalcha tov, hu yigmalcha kol tov selah*).
-
-**Baruch Shepetarani:** בָּרוּךְ שֶׁפְּטָרַנִי מֵעֹנֶשׁ הַלָּזֶה (*Baruch she-petarani me-onesh ha-lazeh*), without God's name and kingship.
-:::
-
-::: note-sephardic
-*Baruch Shepetarani* is said without God's name and kingship.  Some say it at the festive meal instead, on the day he becomes bar mitzvah.
-:::
 ::::
