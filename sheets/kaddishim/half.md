@@ -22,7 +22,7 @@ reading and sephardic-opening.md in step with that section.
 
 *Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.*
 
-Congregation and chazzan: *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
+**Congregation and chazzan:** *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
 
 *Yitbarach ve-yishtabach ve-yitpa'ar ve-yitromam ve-yitnase ve-yit'hadar ve-yit'aleh ve-yit'halal shemeh de-kudsha berich hu.* (Congregation: *Berich hu*)
 

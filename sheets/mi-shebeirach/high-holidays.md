@@ -6,7 +6,9 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: High Holidays / מִי שֶׁבֵּרַךְ לְיָמִים נוֹרָאִים {#mi-shebeirach-high-holidays}
 
+::: instruction
 Rosh Hashanah and Yom Kippur.
+:::
 
 :::: {.run-in .bare-prayer-high-holidays}
 ## Oleh / עוֹלֶה
@@ -36,8 +38,6 @@ Rosh Hashanah and Yom Kippur.
 
 ::::: transliteration-page
 # Mi Shebeirach: High Holidays
-
-Rosh Hashanah and Yom Kippur.
 
 :::: {.run-in .bare-prayer-high-holidays}
 ## Oleh

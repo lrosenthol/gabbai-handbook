@@ -36,7 +36,9 @@ typography:
   prayer_hebrew_size: "24pt"
   transliteration_size: "17pt"   # facing the Hebrew; must fit on one page
   translation_size: "11pt"       # smaller English under the Hebrew (mourning)
-  heading_scale: 1.15   # smaller than the handbook: the prayer text is already large
+  heading_scale: 1.18
+  heading_above_scale: 0.9
+  heading_below_scale: 0.7
 
 layout:
   paper: "a4"
@@ -56,6 +58,8 @@ layout:
   # Titles are centred.  On a Hebrew page they are in Hebrew only, on the page
   # facing it in English only; the table of contents has both.
   centre_headings: true
+  # More space above a bold label on its own line ("The congregation:").
+  space_labels: true
   facing_titles: true
   # Stop the build when the text between two page breaks runs over its page,
   # which would move the facing page, or a page is on the wrong side.

@@ -145,6 +145,8 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "translation-size": typo.get("translation_size",
                                      typo.get("body_size", "12pt")),
         "heading-scale": typo.get("heading_scale", 1.3),
+        "heading-above-scale": typo.get("heading_above_scale", 1.1),
+        "heading-below-scale": typo.get("heading_below_scale", 0.6),
         "paper":         layout.get("paper",          "a4"),
         "top-margin":    layout.get("top_margin",    "2.5cm"),
         "bottom-margin": layout.get("bottom_margin", "2.5cm"),
@@ -155,6 +157,7 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "check-page-fit": page_fit(layout),
         "centre-headings": layout_flag(layout, "centre_headings"),
         "facing-titles": layout_flag(layout, "facing_titles"),
+        "space-labels": layout_flag(layout, "space_labels"),
     }
     fm.update(notes_settings(project))
     return fm

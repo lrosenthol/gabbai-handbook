@@ -6,7 +6,9 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: Yom Tov / מִי שֶׁבֵּרַךְ לְיוֹם טוֹב {#mi-shebeirach-yom-tov}
 
+::: instruction
 Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
+:::
 
 :::: {.run-in .bare-prayer-chaggim}
 ## Oleh / עוֹלֶה
@@ -36,8 +38,6 @@ Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
 ::::: transliteration-page
 # Mi Shebeirach: Yom Tov
-
-Pesach, Shavuot, Sukkot, Shemini Atzeret and Simchat Torah, and Chol HaMoed.
 
 :::: {.run-in .bare-prayer-chaggim}
 ## Oleh
