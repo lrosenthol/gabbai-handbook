@@ -34,6 +34,14 @@ Please, Master of compassion, shelter her beneath the shelter of Your wings fore
 The Lord is her portion; may she rest in peace upon her resting place. And let us say: Amen.
 :::
 
+::: note
+In general, not said on a weekday without *Tachanun*, on a Shabbat that would have none if it were a weekday (Tisha B'Av apart), or on *Shabbat Mevarchim*.  Many congregations also say it at Shabbat Mincha, within the same limits.  *Yizkor* is an exception to these limits.  Customs differ; ask the rabbi.
+:::
+
+::: note-chabad
+Not said on Shabbat or Yom Tov.
+:::
+
 ::::: transliteration-page
 # Mourning
 
@@ -49,13 +57,6 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 *El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah. Ba'avur she-natenu tzedakah be-ad hazkarat nishmatah. Be-gan eden tehe menuchatah. Ana ba'al ha-rachamim hastireha be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
 :::
 
-::: note
-In general, not said on a weekday without *Tachanun*, on a Shabbat that would have none if it were a weekday (Tisha B'Av apart), or on *Shabbat Mevarchim*.  Many congregations also say it at Shabbat Mincha, within the same limits.  *Yizkor* is an exception to these limits.  Customs differ; ask the rabbi.
-:::
-
-::: note-chabad
-Not said on Shabbat or Yom Tov.
-:::
 :::::
 
 <!-- Psalm 23 is left out for now: no source was found for saying it instead of
