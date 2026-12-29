@@ -19,7 +19,7 @@ Also on weekday Chol HaMoed, Shabbat Mincha and Yom Kippur Mincha.
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
-## Opening for Shabbat and Festivals Mornings / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
+## Opening for Shabbat and Festival Mornings / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
 
 ::: instruction
 Also on Rosh Hashanah and Yom Kippur morning. 
@@ -47,7 +47,7 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
-## Opening for Shabbat Morning and Festivals
+## Opening for Shabbat and Festival Mornings
 
 ::: transliteration
 *Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*
