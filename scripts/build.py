@@ -157,6 +157,7 @@ def build_front_matter(project: dict[str, Any]) -> dict[str, Any]:
         "check-page-fit": page_fit(layout),
         "centre-headings": layout_flag(layout, "centre_headings"),
         "facing-titles": layout_flag(layout, "facing_titles"),
+        "space-labels": layout_flag(layout, "space_labels"),
     }
     fm.update(notes_settings(project))
     return fm

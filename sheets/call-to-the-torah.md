@@ -293,6 +293,8 @@ The father of a bar mitzvah, after his son's closing blessing.
 Some fathers add God's name and kingship; follow the rabbi.
 :::
 
+**With God's name and kingship:**
+
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani-full.md
 ```
@@ -315,6 +317,8 @@ Some fathers add God's name and kingship; follow the rabbi.
 ::: transliteration
 *Baruch she-petarani me-onsho shel zeh.*
 :::
+
+**With God's name and kingship:**
 
 ::: transliteration
 *Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*

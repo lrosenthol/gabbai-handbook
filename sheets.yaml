@@ -58,6 +58,8 @@ layout:
   # Titles are centred.  On a Hebrew page they are in Hebrew only, on the page
   # facing it in English only; the table of contents has both.
   centre_headings: true
+  # More space above a bold label on its own line ("The congregation:").
+  space_labels: true
   facing_titles: true
   # Stop the build when the text between two page breaks runs over its page,
   # which would move the facing page, or a page is on the wrong side.
