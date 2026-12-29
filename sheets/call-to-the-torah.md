@@ -7,9 +7,7 @@ content/torah-blessings.md.
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
 
-## Opening / פְּתִיחָה
-
-### Weekdays / לִימוֹת הַחֹל
+## Opening for Weekdays / פְּתִיחָה לִימוֹת הַחֹל
 
 ::: instruction
 Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
@@ -21,7 +19,7 @@ Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
-### Shabbat Morning and Festivals / לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
+## Opening for Shabbat Morning and Festivals / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
 
 ::: instruction
 Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
@@ -36,9 +34,7 @@ Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, fo
 :::: transliteration-page
 # Call to the Torah
 
-## Opening
-
-### Weekdays
+## Opening for Weekdays
 
 ::: transliteration
 *Ve-tigaleh ve-teraeh malchuto aleinu bi-zman karov ve-yachon pleitateinu u-fleitat amo Beit Yisrael le-chen u-le-chesed u-le-rachamim u-li-ratzon ve-nomar Amen.*
@@ -46,7 +42,7 @@ Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, fo
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
-### Shabbat Morning and Festivals
+## Opening for Shabbat Morning and Festivals
 
 ::: transliteration
 [*Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*]{.prayer-shabbat}
@@ -196,9 +192,7 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 ::: pagebreak
 :::
 
-## The Aliyah Blessings / בִּרְכוֹת הַעֲלִיָּה
-
-### Before the Reading / לִפְנֵי הַקְּרִיאָה
+## Blessing Before the Reading / בְּרָכָה לִפְנֵי הַקְּרִיאָה
 
 **The oleh:**
 
@@ -218,16 +212,14 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 ../content/torah-blessings/before.md
 ```
 
-### After the Reading / אַחֲרֵי הַקְּרִיאָה
+## Blessing After the Reading / בְּרָכָה אַחֲרֵי הַקְּרִיאָה
 
 ```{.include}
 ../content/torah-blessings/after.md
 ```
 
 :::: transliteration-page
-## The Aliyah Blessings
-
-### Before the Reading
+## Blessing Before the Reading
 
 **The oleh:**
 
@@ -249,7 +241,7 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 *Baruch atah Adonai, Eloheinu melech ha-olam, asher bachar banu mi-kol ha-amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
 :::
 
-### After the Reading
+## Blessing After the Reading
 
 ::: transliteration
 *Baruch atah Adonai, Eloheinu melech ha-olam, asher natan lanu Torat emet, ve-chayei olam nata be-tochenu. Baruch atah Adonai, noten ha-Torah.*

@@ -41,14 +41,20 @@ content/mishebairachs/shared/).  Change both together.
 ::: pagebreak
 :::
 
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/vaad.md
+## Outgoing Synagogue Board / לְוַעַד בֵּית הַכְּנֶסֶת הַיּוֹצֵא
+
+```{.include}
+../../content/mishebairachs/vaad-outgoing-prayer.md
+```
+
+## Incoming Synagogue Board / לְוַעַד בֵּית הַכְּנֶסֶת הַנִּכְנָס
+
+```{.include}
+../../content/mishebairachs/vaad-incoming-prayer.md
 ```
 
 ::::: transliteration-page
-## Synagogue Board
-
-### Outgoing Board
+## Outgoing Synagogue Board
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et ha-gabba'im ve-chavrei va'ad beit ha-keneset ha-mesayemim she-natenu me-onam u-mi-zmanam le-sharet et ha-kahal.* <!-- style-ok -->
@@ -56,9 +62,7 @@ content/mishebairachs/shared/).  Change both together.
 *Bi-schar zeh ha-Kadosh baruch hu yishlach lahem berachah ve-yishmerem mi-kol tzarah u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem, im kol Yisrael acheihem, ve-nomar Amen.*
 :::
 
----
-
-### Incoming Board
+## Incoming Synagogue Board
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et ha-gabba'im ve-chavrei va'ad beit ha-keneset ha-nichnasim le-tafkideihem.* <!-- style-ok -->

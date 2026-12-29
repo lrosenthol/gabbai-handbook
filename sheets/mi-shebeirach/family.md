@@ -6,14 +6,17 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: Family Occasions / מִי שֶׁבֵּרַךְ לַמִּשְׁפָּחָה {#mi-shebeirach-family}
 
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/birth.md
+:::: run-in
+## Birth of a Boy / לְיוֹלֶדֶת בֵּן
+
+```{.include}
+../../content/mishebairachs/birth/boy-prayer.md
 ```
 
-:::: run-in
-```{.include shift-heading-level-by=2}
-../../content/mishebairachs/birth/boy.md
-../../content/mishebairachs/birth/girl.md
+## Birth of a Girl / לְיוֹלֶדֶת בַּת
+
+```{.include}
+../../content/mishebairachs/birth/girl-prayer.md
 ```
 ::::
 
@@ -21,9 +24,7 @@ content/mishebairachs/shared/).  Change both together.
 # Mi Shebeirach: Family Occasions
 
 :::: run-in
-## Birth
-
-### Birth of a Boy
+## Birth of a Boy
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
@@ -35,7 +36,7 @@ content/mishebairachs/shared/).  Change both together.
 *Ve-yikanes ha-tinok li-vrit Avraham avinu, u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 
-### Birth of a Girl
+## Birth of a Girl
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
@@ -53,15 +54,22 @@ content/mishebairachs/shared/).  Change both together.
 :::
 
 :::: run-in
-```{.include shift-heading-level-by=2}
-../../content/mishebairachs/birth/boys.md
-../../content/mishebairachs/birth/girls.md
+## Twin or Multiple Boys / לְיוֹלֶדֶת בָּנִים תְּאוֹמִים
+
+```{.include}
+../../content/mishebairachs/birth/boys-prayer.md
+```
+
+## Twin or Multiple Girls / לְיוֹלֶדֶת בָּנוֹת תְּאוֹמוֹת
+
+```{.include}
+../../content/mishebairachs/birth/girls-prayer.md
 ```
 ::::
 
 ::::: transliteration-page
 :::: run-in
-### Twin or Multiple Boys
+## Twin or Multiple Boys
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
@@ -73,7 +81,7 @@ content/mishebairachs/shared/).  Change both together.
 *Ve-yikanesu ha-tinokot li-vrit Avraham avinu, u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 
-### Twin or Multiple Girls
+## Twin or Multiple Girls
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
@@ -90,12 +98,14 @@ content/mishebairachs/shared/).  Change both together.
 ::: pagebreak
 :::
 
-```{.include shift-heading-level-by=2}
-../../content/mishebairachs/birth/boys-and-girls.md
+## Twin or Multiple Boys and Girls / לְיוֹלֶדֶת בֵּן וּבַת תְּאוֹמִים
+
+```{.include}
+../../content/mishebairachs/birth/boys-and-girls-prayer.md
 ```
 
 ::::: transliteration-page
-### Twin or Multiple Boys and Girls
+## Twin or Multiple Boys and Girls
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
@@ -119,12 +129,12 @@ content/mishebairachs/shared/).  Change both together.
 ::: pagebreak
 :::
 
-```{.include shift-heading-level-by=2}
+```{.include shift-heading-level-by=1}
 ../../content/mishebairachs/birth/grandparent.md
 ```
 
 ::::: transliteration-page
-### Grandfather — Birth of a Grandchild
+## Grandfather — Birth of a Grandchild
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-yoledet* [name] *bat* [father's name]
@@ -147,16 +157,22 @@ content/mishebairachs/shared/).  Change both together.
 :::
 
 :::: run-in
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/barmitzvah.md
+## Bar Mitzvah / לְבַר מִצְוָה
+
+```{.include}
+../../content/mishebairachs/bar-mitzvah-prayer.md
+```
+
+## Bat Mitzvah / לְבַת מִצְוָה
+
+```{.include}
+../../content/mishebairachs/bat-mitzvah-prayer.md
 ```
 ::::
 
 ::::: transliteration-page
 :::: run-in
-## Bar / Bat Mitzvah
-
-### Bar Mitzvah
+## Bar Mitzvah
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et ha-bachur* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah li-chvod ha-Makom ve-li-chvod ha-Torah*
@@ -170,9 +186,7 @@ shared/honour-high-holidays.md
 *bi-schar zeh ha-Kadosh baruch hu yechayehu, vi-chazek et libo le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
 :::
 
----
-
-### Bat Mitzvah
+## Bat Mitzvah
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et ha-na'arah* [name] *bat* [father's name] *she-higi'ah le-mitzvot, bi-schar zeh ha-Kadosh baruch hu yechayeha, vi-chazek et libah le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
@@ -184,16 +198,16 @@ shared/honour-high-holidays.md
 :::
 
 :::: run-in
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/chatan.md
+## Groom Before His Wedding / לַחָתָן לִפְנֵי חֲתֻנָּתוֹ
+
+```{.include}
+../../content/mishebairachs/chatan-prayer.md
 ```
 ::::
 
 ::::: transliteration-page
 :::: run-in
-## Groom
-
-### Groom Before His Wedding
+## Groom Before His Wedding
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et he-chatan* [name] *ben* [father's name] *ba'avur she-alah li-chvod ha-Makom ve-li-chvod ha-Torah*

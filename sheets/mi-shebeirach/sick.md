@@ -47,9 +47,16 @@ shared/sick-shabbat-yom-tov.md
 :::
 
 :::: run-in
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/ill-many/male.md
-../../content/mishebairachs/ill-many/female.md
+## Male Patients / לְחוֹלִים זְכָרִים
+
+```{.include}
+../../content/mishebairachs/ill-many/male-prayer.md
+```
+
+## Female Patients / לְחוֹלוֹת
+
+```{.include}
+../../content/mishebairachs/ill-many/female-prayer.md
 ```
 ::::
 
@@ -85,7 +92,7 @@ shared/sick-shabbat-yom-tov.md
 :::
 
 :::: run-in
-## Male and Female Patients Together / לִזְכָרִים וְלִנְקֵבוֹת
+## Male and Female Patients Together / לְחוֹלִים וּלְחוֹלוֹת
 
 ```{.include}
 ../../content/mishebairachs/ill-many/mixed-prayer.md
