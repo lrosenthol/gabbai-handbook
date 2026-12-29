@@ -6,6 +6,10 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: The Sick / מִי שֶׁבֵּרַךְ לְחוֹלִים {#mi-shebeirach-sick}
 
+::: instruction
+On any day, adding the appropriate additions.  
+:::
+
 :::: run-in
 ```{.include shift-heading-level-by=1}
 ../../content/mishebairachs/ill-one/male.md

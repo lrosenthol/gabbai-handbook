@@ -7,7 +7,8 @@ content/mishebairachs/shared/).  Change both together.
 # Mi Shebeirach: Shabbat / מִי שֶׁבֵּרַךְ לְשַׁבָּת {#mi-shebeirach-shabbat}
 
 ::: instruction
-When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur, use the sheet for that day.
+When Shabbat is also Yom Tov, Chol HaMoed, Rosh Hashanah or Yom Kippur \
+use the sheet for that day.
 :::
 
 :::: {.run-in .bare-prayer-shabbat}

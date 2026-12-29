@@ -159,6 +159,10 @@ content/mishebairachs/shared/).  Change both together.
 :::: run-in
 ## Bar Mitzvah / לְבַר מִצְוָה
 
+::: instruction
+On any day, adding the appropriate additions.  
+:::
+
 ```{.include}
 ../../content/mishebairachs/bar-mitzvah-prayer.md
 ```
@@ -199,6 +203,10 @@ shared/honour-high-holidays.md
 
 :::: run-in
 ## Groom Before His Wedding / לַחָתָן לִפְנֵי חֲתֻנָּתוֹ
+
+::: instruction
+On any day, adding the appropriate additions.  
+:::
 
 ```{.include}
 ../../content/mishebairachs/chatan-prayer.md

@@ -58,7 +58,9 @@ The congregation stands.
 ## Captives / שְׁבוּיִים וְנֶעְדָּרִים
 
 ::: instruction
-The names are read after the opening line, each with the mother's name.[^sp2]
+The congregation stands.
+
+The names are read after the opening line, each with the mother's name.
 :::
 
 ```{.include}
@@ -79,7 +81,9 @@ The names are read after the opening line, each with the mother's name.[^sp2]
 ## Prayer for the Government: United States / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: אַרְצוֹת הַבְּרִית
 
 ::: instruction
-Said for the government of the United States.[^sp1]
+Said for the government of the United States.
+
+The congregation stands.
 :::
 
 ```{.include}
@@ -100,7 +104,9 @@ Said for the government of the United States.[^sp1]
 ## Prayer for the Government: United Kingdom / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: בְּרִיטַנְיָה
 
 ::: instruction
-The names change; check them against the current list from the Chief Rabbi's office.
+The names may change; check them against the current list from the Chief Rabbi's office.
+
+The congregation stands.
 :::
 
 ```{.include}
@@ -130,6 +136,10 @@ The names change; check them against the current list from the Chief Rabbi's off
 :::
 
 ## Prayer for the US Armed Forces / תְּפִלָּה לְחֵיְילוֹת אַרְצוֹת הַבְּרִית
+
+::: instruction
+The congregation stands.
+:::
 
 ```{.include}
 ../../content/communal/us-armed-forces-prayer.md
