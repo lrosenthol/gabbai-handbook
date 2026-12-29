@@ -75,10 +75,14 @@ every sheet is made of open spreads, in this order:
    translation — except in Mourning (`sheets/mourning.md`), where as a special
    case the English translations of *El Malei Rachamim* and the *Hashkavah* are
    printed in smaller type (`::: translation`, at `translation_size`) under the
-   Hebrew on the right-hand page, and omitted from the handbook. Short cues (who
-   says it, on which days) are on both pages, beside the text they belong to: in
-   English on both, in the same words (only the titles differ). Change both
-   pages together.
+   Hebrew on the right-hand page, and omitted from the handbook. Instructions
+   (when or how a text is said: "Also on Rosh Chodesh …") go above the text, in
+   `::: instruction` (centred italics), on the Hebrew page only: never repeat
+   them on the transliteration page. Labels that say whose words or which call
+   comes next ("The congregation:", "No Kohen present:") are in bold
+   (`**The congregation:**`) on both pages, in the same English words; so are
+   those that open a line of a transliteration ("Congregation and chazzan:").
+   Change both pages together.
 2. Longer explanations only after the text, never within it. A box of a few
    lines goes at the foot of the transliteration page (Call to the Torah).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
@@ -279,6 +283,11 @@ the Hebrew page here: they look the same but are not in the contents.
 *Words* in italics, labels in roman, at `transliteration_size`.
 :::
 ::::
+
+::: instruction
+When or how a text is said, in centred italics (Hebrew stays upright).  Used on
+the Hebrew pages of the bimah sheets, above the text it applies to.
+:::
 
 ::: translation
 Smaller English translation printed under the Hebrew on a bimah sheet, at

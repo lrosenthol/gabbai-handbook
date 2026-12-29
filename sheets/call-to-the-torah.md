@@ -11,23 +11,27 @@ content/torah-blessings.md.
 
 ### Weekdays / לִימוֹת הַחֹל
 
+::: instruction
+Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
+:::
+
 ::: prayer
 וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵינוּ בִּזְמַן קָרוֹב וְיָחוֹן פְּלֵיטָתֵנוּ וּפְלֵיטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְחֶסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן.
 
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
-Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
-
 ### Shabbat Morning and Festivals / לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
+
+::: instruction
+Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
+:::
 
 ::: prayer-shabbat
 וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
 
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
-
-Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
 
 :::: transliteration-page
 # Call to the Torah
@@ -42,8 +46,6 @@ Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, fo
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
-Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
-
 ### Shabbat Morning and Festivals
 
 ::: transliteration
@@ -51,8 +53,6 @@ Also on weekday Chol HaMoed, at Shabbat Mincha and at Yom Kippur Mincha.
 
 [*Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*]{.prayer-shabbat}
 :::
-
-Also on Rosh Hashanah and Yom Kippur morning.  On Pesach, Shavuot and Sukkot, follow the congregation's machzor.
 
 ::: note-chabad
 Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו]) on weekdays and at Shabbat Mincha, and *ve-ya'azor* at the morning reading of every Shabbat and Yom Tov.
@@ -64,6 +64,10 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 :::
 
 ## Calling the Oleh / קְרִיאַת הָעוֹלֶה
+
+::: instruction
+A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or maftir: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
+:::
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן
@@ -85,27 +89,25 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
-A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or maftir: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
-
-No Kohen present:
+**No Kohen present:**
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] בִּמְקוֹם כֹּהֵן
 :::
 
-A Levi called first (if the rabbi permits):
+**A Levi called first (if the rabbi permits):**
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַלֵּוִי בִּמְקוֹם כֹּהֵן
 :::
 
-No Levi present (the same Kohen is called again):
+**No Levi present (the same Kohen is called again):**
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן בִּמְקוֹם לֵוִי
 :::
 
-Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):
+**Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):**
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] שֵׁנִי
@@ -113,13 +115,13 @@ Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a
 
 ## After the First Call Only / אַחֲרֵי הַקְּרִיאָה הָרִאשׁוֹנָה בִּלְבַד
 
-The gabbai:
+**The gabbai:**
 
 ::: prayer
 בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
 :::
 
-The congregation:
+**The congregation:**
 
 ::: prayer
 וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
@@ -148,27 +150,25 @@ The congregation:
 *Ya'amod* [name] *ben* [father's name] *ha-maftir*
 :::
 
-A Kohen or Levi called for a later aliyah, *acharon* or maftir: add *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.
-
-No Kohen present:
+**No Kohen present:**
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *bimkom Kohen*
 :::
 
-A Levi called first (if the rabbi permits):
+**A Levi called first (if the rabbi permits):**
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *ha-Levi bimkom Kohen*
 :::
 
-No Levi present (the same Kohen is called again):
+**No Levi present (the same Kohen is called again):**
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *ha-Kohen bimkom Levi*
 :::
 
-Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):
+**Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):**
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *sheni*
@@ -176,13 +176,13 @@ Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a
 
 ## After the First Call Only
 
-The gabbai:
+**The gabbai:**
 
 ::: transliteration
 *Baruch she-natan Torah le-amo Yisrael bi-kdushato.*
 :::
 
-The congregation:
+**The congregation:**
 
 ::: transliteration
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
@@ -200,19 +200,19 @@ A Levi is not called when there is no Kohen.  Call a Yisrael *bimkom Kohen*.  Fo
 
 ### Before the Reading / לִפְנֵי הַקְּרִיאָה
 
-The oleh:
+**The oleh:**
 
 ```{.include}
 ../content/torah-blessings/barchu.md
 ```
 
-The congregation:
+**The congregation:**
 
 ```{.include}
 ../content/torah-blessings/barchu-response.md
 ```
 
-The oleh repeats the response and continues:
+**The oleh repeats the response and continues:**
 
 ```{.include}
 ../content/torah-blessings/before.md
@@ -229,19 +229,19 @@ The oleh repeats the response and continues:
 
 ### Before the Reading
 
-The oleh:
+**The oleh:**
 
 ::: transliteration
 *Barchu et Adonai ha-mevorach.*
 :::
 
-The congregation:
+**The congregation:**
 
 ::: transliteration
 *Baruch Adonai ha-mevorach le-olam va-ed.*
 :::
 
-The oleh repeats the response and continues:
+**The oleh repeats the response and continues:**
 
 ::: transliteration
 *Baruch Adonai ha-mevorach le-olam va-ed.*
@@ -265,13 +265,15 @@ Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is a
 
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
 
-Said with a minyan, after the closing blessing of the aliyah:
+::: instruction
+Said with a minyan, after the closing blessing of the aliyah.
+:::
 
 ```{.include}
 ../content/torah-blessings/gomel.md
 ```
 
-The congregation:
+**The congregation:**
 
 ```{.include}
 ../content/torah-blessings/gomel-response.md
@@ -279,13 +281,17 @@ The congregation:
 
 ## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
 
-The father of a bar mitzvah, after his son's closing blessing:
+::: instruction
+The father of a bar mitzvah, after his son's closing blessing.
+:::
 
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani.md
 ```
 
-Some fathers add God's name and kingship; follow the rabbi:
+::: instruction
+Some fathers add God's name and kingship; follow the rabbi.
+:::
 
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani-full.md
@@ -294,13 +300,11 @@ Some fathers add God's name and kingship; follow the rabbi:
 :::: transliteration-page
 ## Birkat HaGomel
 
-Said with a minyan, after the closing blessing of the aliyah:
-
 ::: transliteration
 *Baruch atah Adonai, Eloheinu melech ha-olam, ha-gomel le-chayavim tovot she-gemalani kol tov.*
 :::
 
-The congregation:
+**The congregation:**
 
 ::: transliteration
 *Amen. Mi she-gemalcha kol tov hu yigmalcha kol tov selah.*
@@ -308,13 +312,9 @@ The congregation:
 
 ## Baruch Shepetarani
 
-The father of a bar mitzvah, after his son's closing blessing:
-
 ::: transliteration
 *Baruch she-petarani me-onsho shel zeh.*
 :::
-
-Some fathers add God's name and kingship; follow the rabbi:
 
 ::: transliteration
 *Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*

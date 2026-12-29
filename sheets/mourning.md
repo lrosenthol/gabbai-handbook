@@ -105,7 +105,9 @@ Surely goodness and kindness will pursue me all the days of my life, and I will 
 
 ## Hashkavah for a Man / הַשְׁכָּבָה לְאִישׁ
 
+::: instruction
 The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
+:::
 
 ### Short Form / נֹסַח קָצָר
 
@@ -119,7 +121,9 @@ May He who has compassion on all His creatures pity, spare and have compassion o
 
 ### Longer Form: Opening Verses / נֹסַח אָרֹךְ: פְּסוּקֵי פְתִיחָה
 
+::: instruction
 The longer form is for a man great in Torah and in the fear of Heaven; some say it for every man.  It continues overleaf.
+:::
 
 ```{.include}
 ../content/hashkavah/man-verses.md
@@ -132,8 +136,6 @@ But where can wisdom be found, and where is the place of understanding? (Job 28:
 ::::: transliteration-page
 ## Hashkavah for a Man
 
-The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
-
 ### Short Form
 
 ::: transliteration
@@ -141,8 +143,6 @@ The Sephardic memorial prayer, said instead of *El Malei Rachamim*.
 :::
 
 ### Longer Form: Opening Verses
-
-The longer form is for a man great in Torah and in the fear of Heaven; some say it for every man.  It continues overleaf.
 
 ::: transliteration
 *Ve-ha-chochmah me-ayin timatze ve-ei zeh mekom binah. Ashrei adam matza chochmah ve-adam yafik tevunah. Mah rav tuvecha asher tzafanta li-re'echa pa'alta la-chosim bach neged benei adam. Mah yakar chasdecha Elohim u-venei adam be-tzel kenafecha yechesayun. Yirveyun mi-deshen beitecha ve-nachal adanecha tashkem. Tov shem mi-shemen tov ve-yom ha-mavet mi-yom hivaldo. Sof davar ha-kol nishma, et ha-Elohim yera ve-et mitzvotav shemor, ki zeh kol ha-adam. Ya'lezu chasidim be-chavod, yeranenu al mishkevotam.*
@@ -175,7 +175,9 @@ May there be fitting rest in the heavenly academy, in the rank of the holy and p
 
 ## Hashkavah for a Woman / הַשְׁכָּבָה לְאִשָּׁה
 
-Some say these verses before the short form; they also open the longer form overleaf:
+::: instruction
+Some say these verses before the short form; they also open the longer form overleaf.
+:::
 
 ```{.include}
 ../content/hashkavah/woman-verses.md
@@ -198,8 +200,6 @@ May He who has compassion on all His creatures pity, spare and have compassion o
 ::::: transliteration-page
 ## Hashkavah for a Woman
 
-Some say these verses before the short form; they also open the longer form overleaf:
-
 ::: transliteration
 *Eshet chayil mi yimtza ve-rachok mi-peninim michrah. Sheker ha-chen ve-hevel ha-yofi, ishah yir'at Adonai hi tit'halal. Tenu lah mi-peri yadeha vi-haleluha va-she'arim ma'aseha.*
 :::
@@ -216,7 +216,9 @@ Some say these verses before the short form; they also open the longer form over
 
 ### Longer Form: Rachamana / נֹסַח אָרֹךְ: רַחֲמָנָא
 
-Some say this, after the verses on the previous spread, for a great and distinguished woman:
+::: instruction
+Some say this, after the verses on the previous spread, for a great and distinguished woman.
+:::
 
 ```{.include}
 ../content/hashkavah/woman-long.md
@@ -228,8 +230,6 @@ The Merciful One, to whom mercy belongs, by whose word the worlds were created, 
 
 ::::: transliteration-page
 ### Longer Form: Rachamana
-
-Some say this, after the verses on the previous spread, for a great and distinguished woman:
 
 ::: transliteration
 *Rachamana de-rachamanuta di leih hi u-ve-meimreih itberi'u almaya, alma hadein ve-alma de-atei, u-genaz beih tzadkaniyot ve-chasdaniyot de-avdan re'uteih, u-ve-meimreih u-vi-kareih u-ve-tukfeih yemar le-mei'al kodamohi duchran nefesh ha-ishah ha-kevudah ve-ha-tzenu'ah ve-ha-nichbedet marat* [name] *bat* [mother's name] *ruach Adonai tenichenah be-gan eden, de-itpetarat min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Ha-Melech be-rachamav yachos ve-yachmol aleha, ve-yilaveh eleha ha-shalom ve-al mishkavah yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hi ve-chol benot Yisrael ha-shochevot imah bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.*

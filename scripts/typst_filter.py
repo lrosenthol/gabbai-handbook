@@ -134,6 +134,17 @@ DIV_WRAPPERS: dict[str, tuple[str, str]] = {
         "#set par(leading: 0.5em, justify: false)\n",
         "\n]\n",
     ),
+    # A short instruction (when or how a text is said) above the text on the
+    # Hebrew page of a bimah sheet.  Kept on the same page as what follows it.
+    # Hebrew in it stays upright: Hebrew script is never italic.
+    "instruction": (
+        "#block(width: 100%, sticky: true)[\n"
+        "#set align(center)\n"
+        "#set par(justify: false)\n"
+        "#set text(style: \"italic\")\n"
+        "#show regex(\"\\p{Hebrew}+\"): set text(style: \"normal\")\n",
+        "\n]\n",
+    ),
     "typst-right": (
         "#align(right)[\n",
         "\n]\n",

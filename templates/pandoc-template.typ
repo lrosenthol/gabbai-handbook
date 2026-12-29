@@ -5,7 +5,8 @@
 // Variables set by build.py via YAML front matter:
 //   title, title-he, subtitle, author, date, issue-date, draft (bool)
 //   rtl (bool), hebrew-font, latin-font, code-font
-//   body-size, prayer-size, prayer-hebrew-size, transliteration-size, translation-size, heading-scale, paper
+//   body-size, prayer-size, prayer-hebrew-size, transliteration-size, translation-size, heading-scale
+//   heading-above-scale, heading-below-scale, paper
 //   top-margin, bottom-margin, inner-margin, outer-margin, two-sided
 //   notes-style, notes-placement, notes-title, notes-chapter-title, notes-see (read by the filter)
 //   footnote-size, endnote-size
@@ -265,8 +266,8 @@ $endif$
   h3 * calc.pow($heading-scale$, (3 - level) / 2)
 }
 
-#let heading-above(level) = heading-size(level) * 1.1
-#let heading-below(level) = heading-size(level) * 0.6
+#let heading-above(level) = heading-size(level) * $heading-above-scale$
+#let heading-below(level) = heading-size(level) * $heading-below-scale$
 
 $if(centre-headings)$
 #show heading: set align(center)
