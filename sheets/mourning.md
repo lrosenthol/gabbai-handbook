@@ -150,6 +150,8 @@ The longer form is for a man great in Torah and in the fear of Heaven; some say 
 
 ## Hashkavah for a Man: Menuchah Nechonah / הַשְׁכָּבָה לְאִישׁ: מְנוּחָה נְכוֹנָה
 
+The longer form, after the verses on the previous spread:
+
 ```{.include}
 ../content/hashkavah/man-long.md
 ```
@@ -160,6 +162,8 @@ May there be fitting rest in the heavenly academy, in the rank of the holy and p
 
 ::::: transliteration-page
 ## Hashkavah for a Man: Menuchah Nechonah
+
+The longer form, after the verses on the previous spread:
 
 ::: transliteration
 *Menuchah nechonah, bi-shivah elyonah, be-ma'alat kedoshim u-tehorim, ke-zohar ha-raki'a me'irim u-mazhirim, ve-chilutz atzamim, ve-chaparat ashamim, ve-harchakat pesha, ve-hakravat yesha, ve-chemlah va-chaninah, mi-lifnei shochen me'onah, ve-chulaka tava, le-chayei ha-olam ha-ba, sham tehe menat u-mechitzat vi-shivat nefesh ha-shem ha-tov ha-merucham* [name] *ben* [father's / mother's name] *ruach Adonai tenichenu be-gan eden, de-itpetar min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Melech malchei ha-melachim be-rachamav yerachem alav, ve-yachos ve-yachmol alav. Melech malchei ha-melachim be-rachamav yastirehu be-tzel kenafav u-ve-seter oholo la-chazot be-no'am Adonai u-le-vaker be-heichalo, u-le-ketz ha-yamin ya'amidehu, u-mi-nachal adanav yashkehu, ve-yitzror bi-tzror ha-chayim nishmato, ve-yasim kavod menuchato. Adonai hu nachalato, ve-yilaveh elav ha-shalom ve-al mishkavo yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hu ve-chol benei Yisrael ha-shochevim imo bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.*
