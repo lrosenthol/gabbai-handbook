@@ -6,7 +6,9 @@ content/mishebairachs/shared/).  Change both together.
 
 # Mi Shebeirach: Weekdays / מִי שֶׁבֵּרַךְ לִימוֹת הַחֹל {#mi-shebeirach-weekdays}
 
+::: instruction
 Also on Rosh Chodesh, Chanukah, Purim and fast days.
+:::
 
 :::: run-in
 ## Oleh / עוֹלֶה
@@ -32,8 +34,6 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 
 ::::: transliteration-page
 # Mi Shebeirach: Weekdays
-
-Also on Rosh Chodesh, Chanukah, Purim and fast days.
 
 :::: run-in
 ## Oleh

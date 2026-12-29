@@ -7,7 +7,9 @@ prints with its sources.  Change it and the transliteration here together.
 
 ## Prayer for the State of Israel / תְּפִלָּה לִשְׁלוֹם הַמְּדִינָה
 
+::: instruction
 The congregation stands.
+:::
 
 ```{.include}
 ../../content/communal/israel-prayer.md
@@ -17,8 +19,6 @@ The congregation stands.
 # Communal Prayers
 
 ## Prayer for the State of Israel
-
-The congregation stands.
 
 ::: transliteration
 *Avinu she-ba-shamayim, tzur Yisrael ve-go'alo, barech et medinat Yisrael, reshit tzemichat ge'ulatenu. Hagen aleha be-evrat chasdecha, u-feros aleha sukkat shelomecha, u-shelach orcha va-amitcha le-rasheha, sareha ve-yo'atzeha, ve-takenem be-etzah tovah mi-lefanecha. Chazek et yedei meginei eretz kodshenu, ve-hanchilem Eloheinu yeshu'ah va-ateret nitzachon te'aterem, ve-natata shalom ba-aretz, ve-simchat olam le-yosheveha.*
@@ -36,7 +36,9 @@ The congregation stands.
 
 ## Soldiers of the IDF / חַיָּלֵי צְבָא הֲגַנָּה לְיִשְׂרָאֵל
 
+::: instruction
 The congregation stands.
+:::
 
 ```{.include}
 ../../content/communal/idf-prayer.md
@@ -44,8 +46,6 @@ The congregation stands.
 
 ::::: transliteration-page
 ## Soldiers of the IDF
-
-The congregation stands.
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et chayalei Tzeva Haganah le-Yisrael, ha-omedim al mishmar artzenu ve-arei Eloheinu, mi-gevul ha-Levanon ve-ad midbar Mitzrayim, u-min ha-yam ha-gadol ad levo ha-Aravah, ba-yabashah ba-avir u-va-yam. Yiten Adonai et oyeveinu ha-kamim aleinu nigafim lifneihem. Ha-Kadosh baruch hu yishmor ve-yatzil et chayaleinu mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem. Yadber sone'einu tachteihem, vi-atrem be-cheter yeshu'ah u-va-ateret nitzachon. Vi-kuyam bahem ha-katuv: ki Adonai Eloheichem ha-holech imachem le-hilachem lachem im oyeveichem le-hoshi'a etchem, ve-nomar Amen.*
@@ -57,7 +57,9 @@ The congregation stands.
 
 ## Captives / שְׁבוּיִים וְנֶעְדָּרִים
 
+::: instruction
 The names are read after the opening line, each with the mother's name.[^sp2]
+:::
 
 ```{.include}
 ../../content/communal/captives-prayer.md
@@ -65,8 +67,6 @@ The names are read after the opening line, each with the mother's name.[^sp2]
 
 ::::: transliteration-page
 ## Captives
-
-The names are read after the opening line, each with the mother's name.
 
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Yosef, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech ve-yishmor ve-yintzor et ne'derei Tzeva ha-Haganah le-Yisrael ve-et ha-shevuyim* [name] *ben/bat* [mother's name]… *be-toch she'ar acheinu beit Yisrael ha-netunim be-tzarah u-ve-shivyah. Ba'avur she-ha-kahal mitpalel ba'avuram, ha-Kadosh baruch hu yimale rachamim aleihem, ve-yotzi'em me-choshech ve-tzalmavet, u-mosroteihem yenatek, u-mi-metzukoteihem yoshi'em, vi-shivem meherah le-cheik mishpechoteihem. Yodu la-Adonai chasdo ve-nifle'otav li-vnei adam. Vi-kuyam bahem mikra she-katuv: u-feduyei Adonai yeshuvun u-va'u Tziyon be-rinah, ve-simchat olam al rosham, sason ve-simchah yasigu, ve-nasu yagon va-anachah. Ve-nomar Amen.*
@@ -78,7 +78,9 @@ The names are read after the opening line, each with the mother's name.
 
 ## Prayer for the Government: United States / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: אַרְצוֹת הַבְּרִית
 
+::: instruction
 Said for the government of the United States.[^sp1]
+:::
 
 ```{.include}
 ../../content/communal/government/us-prayer.md
@@ -86,8 +88,6 @@ Said for the government of the United States.[^sp1]
 
 ::::: transliteration-page
 ## Prayer for the Government: United States
-
-Said for the government of the United States.
 
 ::: transliteration
 *Ha-noten teshu'ah la-melachim, u-memshalah la-nesichim, malchuto malchut kol olamim, ha-potzeh et David avdo me-cherev ra'ah, ha-noten ba-yam derech, u-ve-mayim azim netivah, hu yevarech ve-yishmor ve-yintzor, ve-ya'azor vi-romem vi-gadel vi-nase le-ma'lah et nesi Artzot ha-Berit u-mishnehu. Melech malchei ha-melachim be-rachamav yechayem ve-yishmerem, u-mi-kol tzarah ve-yagon va-nezek yatzilem. Melech malchei ha-melachim be-rachamav yiten be-libam rachamanut, la'asot tovot imanu ve-im kol Yisrael. Bi-meihem u-ve-yameinu tivasha Yehudah, ve-Yisrael yishkon la-vetach, u-va le-Tziyon go'el. Ve-chen yehi ratzon, ve-nomar Amen.*
@@ -99,7 +99,9 @@ Said for the government of the United States.
 
 ## Prayer for the Government: United Kingdom / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: בְּרִיטַנְיָה
 
+::: instruction
 The names change; check them against the current list from the Chief Rabbi's office.
+:::
 
 ```{.include}
 ../../content/communal/government/uk-prayer.md
@@ -107,8 +109,6 @@ The names change; check them against the current list from the Chief Rabbi's off
 
 ::::: transliteration-page
 ## Prayer for the Government: United Kingdom
-
-The names change; check them against the current list from the Chief Rabbi's office.
 
 ::: transliteration
 *Ha-noten teshu'ah la-melachim u-memshalah la-nesichim, malchuto malchut kol olamim. Hu yevarech*
