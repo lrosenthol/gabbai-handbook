@@ -8,9 +8,7 @@ smaller type under the Hebrew here, and omitted from the handbook.
 
 # Mourning / אֲבֵלוּת {#mourning}
 
-## El Malei Rachamim / אֵל מָלֵא רַחֲמִים
-
-### Male / לְזָכָר
+## El Malei Rachamim for a Man / אֵל מָלֵא רַחֲמִים לְזָכָר
 
 ```{.include}
 ../content/el-malei-rachamim/male.md
@@ -23,7 +21,7 @@ Please, Master of compassion, shelter him beneath the shelter of Your wings fore
 The Lord is his portion; may he rest in peace upon his resting place. And let us say: Amen.
 :::
 
-### Female / לִנְקֵבָה
+## El Malei Rachamim for a Woman / אֵל מָלֵא רַחֲמִים לִנְקֵבָה
 
 ```{.include}
 ../content/el-malei-rachamim/female.md
@@ -39,15 +37,13 @@ The Lord is her portion; may she rest in peace upon her resting place. And let u
 ::::: transliteration-page
 # Mourning
 
-## El Malei Rachamim
-
-### Male
+## El Malei Rachamim for a Man
 
 ::: transliteration
 *El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo. Ba'avur she-natenu tzedakah be-ad hazkarat nishmato. Be-gan eden tehe menuchato. Ana ba'al ha-rachamim hastirehu be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.*
 :::
 
-### Female
+## El Malei Rachamim for a Woman
 
 ::: transliteration
 *El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah. Ba'avur she-natenu tzedakah be-ad hazkarat nishmatah. Be-gan eden tehe menuchatah. Ana ba'al ha-rachamim hastireha be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
@@ -152,7 +148,7 @@ The longer form is for a man great in Torah and in the fear of Heaven; some say 
 ::: pagebreak
 :::
 
-### Longer Form: Menuchah Nechonah / נֹסַח אָרֹךְ: מְנוּחָה נְכוֹנָה
+## Hashkavah for a Man: Menuchah Nechonah / הַשְׁכָּבָה לְאִישׁ: מְנוּחָה נְכוֹנָה
 
 ```{.include}
 ../content/hashkavah/man-long.md
@@ -163,7 +159,7 @@ May there be fitting rest in the heavenly academy, in the rank of the holy and p
 :::
 
 ::::: transliteration-page
-### Longer Form: Menuchah Nechonah
+## Hashkavah for a Man: Menuchah Nechonah
 
 ::: transliteration
 *Menuchah nechonah, bi-shivah elyonah, be-ma'alat kedoshim u-tehorim, ke-zohar ha-raki'a me'irim u-mazhirim, ve-chilutz atzamim, ve-chaparat ashamim, ve-harchakat pesha, ve-hakravat yesha, ve-chemlah va-chaninah, mi-lifnei shochen me'onah, ve-chulaka tava, le-chayei ha-olam ha-ba, sham tehe menat u-mechitzat vi-shivat nefesh ha-shem ha-tov ha-merucham* [name] *ben* [father's / mother's name] *ruach Adonai tenichenu be-gan eden, de-itpetar min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Melech malchei ha-melachim be-rachamav yerachem alav, ve-yachos ve-yachmol alav. Melech malchei ha-melachim be-rachamav yastirehu be-tzel kenafav u-ve-seter oholo la-chazot be-no'am Adonai u-le-vaker be-heichalo, u-le-ketz ha-yamin ya'amidehu, u-mi-nachal adanav yashkehu, ve-yitzror bi-tzror ha-chayim nishmato, ve-yasim kavod menuchato. Adonai hu nachalato, ve-yilaveh elav ha-shalom ve-al mishkavo yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hu ve-chol benei Yisrael ha-shochevim imo bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.*
@@ -214,7 +210,7 @@ Some say these verses before the short form; they also open the longer form over
 ::: pagebreak
 :::
 
-### Longer Form: Rachamana / נֹסַח אָרֹךְ: רַחֲמָנָא
+## Hashkavah for a Woman: Rachamana / הַשְׁכָּבָה לְאִשָּׁה: רַחֲמָנָא
 
 Some say this, after the verses on the previous spread, for a great and distinguished woman:
 
@@ -227,7 +223,7 @@ The Merciful One, to whom mercy belongs, by whose word the worlds were created, 
 :::
 
 ::::: transliteration-page
-### Longer Form: Rachamana
+## Hashkavah for a Woman: Rachamana
 
 Some say this, after the verses on the previous spread, for a great and distinguished woman:
 

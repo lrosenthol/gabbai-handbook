@@ -53,7 +53,8 @@ their notes separately.  The files are `content/half-kaddish-prayer.md`,
 `content/mishebairachs/` and the `*-prayer.md` files in `content/communal/`.
 Where a chapter's file also holds an introduction or a note that the sheet
 leaves out, the prayer is in its own file beside it (`soldier.md`,
-`soldier-prayer.md`).  `content/mishebairachs/shared/` has the parts of the
+`soldier-prayer.md`).  The same is done where the sheet needs a different
+heading (`birth/boy.md`, `birth/boy-prayer.md`).  `content/mishebairachs/shared/` has the parts of the
 *Mi Shebeirach* that recur, including the words for each day
 (`honour-shabbat.md`, `ascend-one.md`, …): a sheet for one day includes only that
 day's words.  `sheets/mi-shebeirach/shared/` has their transliterations, in files
@@ -90,6 +91,13 @@ in one language (`facing_titles: true`): write a heading on a Hebrew page as
 both, and a heading on a transliteration page in English only. The build stops at
 a heading that breaks this. The Hebrew must make sense without the English
 (מִי שֶׁבֵּרַךְ לְשַׁבָּת, not לְשַׁבָּת).
+
+Do not put one heading directly under another, except under the sheet's title
+(level 1): a heading that only names a group says nothing at the bimah, so merge
+it into those below it ("Opening for Weekdays", not "Opening" over "Weekdays").
+Use a level-3 heading only where text stands between it and the level-2 heading
+(the *Hashkavah*).  A page that continues a prayer has a full title of its own,
+since it may be opened directly.
 
 **The Hebrew is always on a right-hand page.** The cover, PDF page 1,
 stands alone, as in a printed book, so the spreads are PDF pages 2–3, 4–5, … and
