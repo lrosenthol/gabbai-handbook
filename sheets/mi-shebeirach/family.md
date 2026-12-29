@@ -183,7 +183,13 @@ shared/honour-festival.md
 shared/honour-high-holidays.md
 ```
 
-*bi-schar zeh ha-Kadosh baruch hu yechayehu, vi-chazek et libo le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
+*bi-schar zeh ha-Kadosh baruch hu yechayehu, vi-chazek et libo le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim,*
+
+```{.include}
+shared/sealed-one.md
+```
+
+*ve-nomar Amen.*
 :::
 
 ## Bat Mitzvah
@@ -213,10 +219,18 @@ shared/honour-high-holidays.md
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et he-chatan* [name] *ben* [father's name] *ba'avur she-alah li-chvod ha-Makom ve-li-chvod ha-Torah*
 
 ```{.include}
+shared/honour-shabbat.md
+shared/honour-festival.md
 shared/honour-high-holidays.md
 ```
 
-*ve-et ha-kalah* [name] *bat* [father's name] *yechabed, yikanesu le-chupah be-sha'ah tovah u-ve-mazal tov ke-chol benot Yisrael ve-chayei ahavah ve-achvah ve-shalom ve-re'ut, bayit ne'eman be-Yisrael, banim bi-vri'ut u-ve-osher, be-ahavat Torah u-ma'asim tovim, ve-nomar Amen.*
+*ve-et ha-kalah* [name] *bat* [father's name] *yechabed, yikanesu le-chupah be-sha'ah tovah u-ve-mazal tov ke-chol benot Yisrael ve-chayei ahavah ve-achvah ve-shalom ve-re'ut, bayit ne'eman be-Yisrael, banim bi-vri'ut u-ve-osher, be-ahavat Torah u-ma'asim tovim,*
+
+```{.include}
+shared/sealed-many.md
+```
+
+*ve-nomar Amen.*
 :::
 ::::
 :::::
