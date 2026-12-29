@@ -1,3 +1,3 @@
 ::: prayer-high-holidays
-בר״ה ויו״כ: וְלִכְבוֹד יוֹם הַדִּין
+[בר״ה ויו״כ:]{.occasion-label-high-holidays} וְלִכְבוֹד יוֹם הַדִּין
 :::

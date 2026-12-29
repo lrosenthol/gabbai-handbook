@@ -319,7 +319,7 @@ Same as prayer, coloured green.
 :::
 
 ::: prayer-high-holidays
-Same as prayer, coloured blue.
+Same as prayer, coloured teal.
 :::
 
 ::: bibliography
@@ -379,6 +379,22 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו
 וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ
 ```
+
+On a bimah sheet whose occasion makes a prayer variant certain, add the
+matching `bare-prayer-*` class to its `run-in` div (for example,
+`:::: {.run-in .bare-prayer-high-holidays}`). Mark the occasion label in shared
+Hebrew with the matching `.occasion-label-*` class. In transliteration, give
+the label both the prayer-colour and occasion-label classes, then colour the
+words separately:
+
+```markdown
+[Rosh Hashanah and Yom Kippur:]{.prayer-high-holidays .occasion-label-high-holidays} [*ve-li-chvod yom ha-din*]{.prayer-high-holidays}
+```
+
+The filter then omits that label and its generated parentheses in that sheet
+while preserving the variant's colour. Keep labels on sheets that show
+multiple possible occasions; for example, keep the Shabbat wording labeled on
+a Yom Tov sheet that also covers weekdays.
 
 **Extending the filter** — open `scripts/typst_filter.py` and add to:
 - `DIV_WRAPPERS` for a simple before/after Typst wrapper around block content

@@ -79,9 +79,21 @@ def _prayer_wrapper(fill: str = "") -> tuple[str, str]:
 PRAYER_COLOURS: dict[str, str] = {
     "prayer-shabbat":         "red",
     "prayer-chaggim":         "green",
-    "prayer-high-holidays":   "navy",
+    "prayer-high-holidays":   "teal",
     "prayer-shabbat-chaggim": "purple",
     "nusach-chabad":          "blue",
+}
+
+PRAYER_OCCASION_LABELS: dict[str, str] = {
+    "prayer-shabbat":         "occasion-label-shabbat",
+    "prayer-chaggim":         "occasion-label-chaggim",
+    "prayer-high-holidays":   "occasion-label-high-holidays",
+    "prayer-shabbat-chaggim": "occasion-label-shabbat-chaggim",
+}
+
+BARE_PRAYER_CLASSES = {
+    f"bare-{prayer_class}": prayer_class
+    for prayer_class in PRAYER_OCCASION_LABELS
 }
 
 
@@ -770,15 +782,32 @@ def _notes(blocks, meta):
 # ::: run-in around ::: prayer or ::: transliteration blocks sets each of them
 # as one paragraph, so that a prayer put together from several files (with the
 # words for particular days between them) takes less room on a bimah sheet.
-# The words for a particular day keep their colour and get brackets, as when
-# they are written inside a line.
+# The words for a particular day keep their colour and get parentheses, as when
+# they are written inside a line. A `bare-prayer-*` class on the run-in div
+# suppresses that occasion's redundant label and generated parentheses.
 
 def _is_day_span(inline):
     return (inline.get("t") == "Span"
-            and any(c.startswith("prayer-") for c in inline["c"][0][1]))
+            and any(c in PRAYER_OCCASION_LABELS
+                    for c in inline["c"][0][1]))
 
 
-def _join_paragraphs(blocks):
+def _without_occasion_labels(inlines, labels):
+    def remove_label(key, value, fmt, meta):
+        if key == "Span" and any(
+                cls in labels for cls in value[0][1]):
+            return []
+        return None
+
+    filtered = walk(inlines, remove_label, "typst", {})
+    while filtered and filtered[0].get("t") == "Space":
+        filtered = filtered[1:]
+    while filtered and filtered[-1].get("t") == "Space":
+        filtered = filtered[:-1]
+    return filtered
+
+
+def _join_paragraphs(blocks, bare_prayers=frozenset()):
     """The paragraphs of a prayer block as one list of inlines."""
     joined = []
     for block in blocks:
@@ -786,22 +815,38 @@ def _join_paragraphs(blocks):
             continue
         if block["t"] == "Div":            # ::: prayer-shabbat etc.
             attrs, inner = block["c"]
-            piece = [{"t": "Span", "c": [attrs, _join_paragraphs(inner)]}]
+            inner = _join_paragraphs(inner, bare_prayers)
+            bare_div_classes = set(attrs[1]) & bare_prayers
+            if bare_div_classes:
+                labels = {
+                    PRAYER_OCCASION_LABELS[cls]
+                    for cls in bare_div_classes
+                }
+                inner = _without_occasion_labels(inner, labels)
+            piece = [{"t": "Span", "c": [
+                attrs, inner]}]
         elif block["t"] in ("Para", "Plain"):
             piece = list(block["c"])
         else:
             sys.exit(f"Error: ::: run-in cannot hold a {block['t']} inside a "
                      f"prayer")
         if piece and _is_day_span(piece[0]):
-            # Inside the first and last spans, so that they take the colour.
-            spans = [i for i in piece if i["t"] == "Span"]
-            spans[0]["c"][1].insert(0, Str("("))
-            spans[-1]["c"][1].append(Str(")"))
+            day_classes = set(piece[0]["c"][0][1]) & bare_prayers
+            if day_classes:
+                labels = {
+                    PRAYER_OCCASION_LABELS[cls] for cls in day_classes
+                }
+                piece = _without_occasion_labels(piece, labels)
+            else:
+                # Inside the first and last spans, so that they take the colour.
+                spans = [i for i in piece if i["t"] == "Span"]
+                spans[0]["c"][1].insert(0, Str("("))
+                spans[-1]["c"][1].append(Str(")"))
         joined += ([Space()] if joined else []) + piece
     return joined
 
 
-def _run_in(blocks, active=False):
+def _run_in(blocks, active=False, bare_prayers=frozenset()):
     """Replace every ::: run-in div with its contents, joining the paragraphs
     of each prayer and transliteration inside it."""
     result = []
@@ -810,12 +855,17 @@ def _run_in(blocks, active=False):
             attrs, inner = block["c"]
             classes = attrs[1]
             if "run-in" in classes:
-                result.extend(_run_in(inner, True))
+                scoped_bare_prayers = bare_prayers | {
+                    prayer_class
+                    for class_name, prayer_class in BARE_PRAYER_CLASSES.items()
+                    if class_name in classes
+                }
+                result.extend(_run_in(inner, True, scoped_bare_prayers))
                 continue
             if active and ("prayer" in classes or "transliteration" in classes):
-                inner = [Para(_join_paragraphs(inner))]
+                inner = [Para(_join_paragraphs(inner, bare_prayers))]
             else:
-                inner = _run_in(inner, active)
+                inner = _run_in(inner, active, bare_prayers)
             block = {"t": "Div", "c": [attrs, inner]}
         result.append(block)
     return result
