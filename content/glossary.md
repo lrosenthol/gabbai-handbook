@@ -38,12 +38,12 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *chacham* | חָכָם | A sage; the rabbi of a town. |
 | *chalal* | חָלָל | The son of a Kohen from a marriage forbidden to a Kohen, who does not have a Kohen's status. |
 | *Chanukah* | חֲנֻכָּה | The eight days marking the rededication of the Temple. |
-| *chatan* | חָתָן | A groom. |
+| *chatan* | חָתָן | A groom; he is called to the Torah as *he-chatan* (הֶחָתָן, "the groom"), see [A Groom](#calling-groom). |
 | *Chatan Bereishit* | חֲתַן בְּרֵאשִׁית | On Simchat Torah, the oleh called for the opening of the Torah, begun again. |
 | *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
 | *chatima* | חֲתִימָה | The closing words of a long blessing. |
 | *chatzi Kaddish* | חֲצִי קַדִּישׁ | Half Kaddish; see [Half Kaddish](#half-kaddish). |
-| *chazak* | חֲזַק | "Be strong": said to one who has finished reading. |
+| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and in many congregations added to the call of the oleh who completes a book of the Torah; see [The Oleh Who Completes a Book](#calling-chazak). |
 | *chazzan* | חַזָּן | The person who leads the prayers; also called the *shaliach tzibbur*. |
 | *cherem* | חֵרֶם | A communal ban. |
 | *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |
