@@ -1,4 +1,4 @@
-# United Kingdom / בְּרִיטַנְיָה {#prayer-for-the-government-uk}
+# United Kingdom / הַמַּמְלָכָה הַמְּאֻחֶדֶת {#prayer-for-the-government-uk}
 
 This is the form set by the Office of the Chief Rabbi for King Charles III.  The Hebrew ends its opening at הוּא יְבָרֵךְ; the King and the Royal Family are then named in English, and the Hebrew continues.  The names change, so check them against the current list issued by the Chief Rabbi's office.  In many congregations the congregation stands while it is said.
 
