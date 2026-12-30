@@ -85,8 +85,14 @@ every sheet is made of open spreads, in this order:
    those that open a line of a transliteration ("Congregation and chazzan:").
    Change both pages together.  A label on a line of its own gets more space
    above it (`space_labels: true`, under `layout:` in `sheets.yaml`).
-2. Longer explanations only after the text, never within it. A box of a few
-   lines goes at the foot of the transliteration page (Call to the Torah).
+2. Longer explanations only after the prayer they comment on, never within it. A
+   box of a few lines (`note`, `note-chabad`, `note-sephardic`) goes on the
+   Hebrew page, under that prayer (Call to the Torah). The transliteration page
+   holds only headings, labels and transliteration: never put a box or an
+   instruction there. If the box makes the Hebrew page overflow, do not move it
+   to the transliteration page: give each prayer its own spread, and repeat the
+   box under each prayer it applies to, since either page may be opened directly
+   (*El Malei Rachamim* in Mourning).
    Anything longer gets the next spread (the Kaddishim): "When It Is Said" and
    the Chabad box on the right, the Sephardic box on the left.
 
