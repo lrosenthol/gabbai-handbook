@@ -51,7 +51,7 @@ The [Bibliography](#bibliography) describes every book, article and other source
 - [Sefaria](https://www.sefaria.org/), for the Talmud, the codes and their commentaries, and for the siddurim from which many of the prayer texts and translations are taken.
 - [Chabad.org](https://www.chabad.org/), for its Knowledge Base on Jewish practice and for the English text of *Sefer HaMinhagim*.
 - [OpenSiddur](https://opensiddur.org/), for its freely licensed siddur texts and translations.
-- [Hebrew Wikisource](https://he.wikisource.org/), for the opening line of the prayer for captives and for vocalized siddur texts used to check the *Mi Shebeirach* prayers.
-- [eGabbai](https://www.egabbai.com/), for its *Mi Shebeirach* cards, consulted on the occasions for which the prayer is said.
+- [Hebrew Wikisource](https://he.wikisource.org/), for vocalized siddur texts used to check the *Mi Shebeirach* prayers.
+- [eGabbai](https://www.egabbai.com/), for its *Mi Shebeirach* cards, the source of the prayers for a groom, a new resident, a soldier and the synagogue board.
 - [Chabadpedia](https://chabadpedia.com/), for Chabad customs and the sources behind them.
 - [Shulchan Aruch HaRav](https://shulchanaruchharav.com/), Rabbi Yaakov Goldstein's English summaries of the halacha according to the Alter Rebbe.

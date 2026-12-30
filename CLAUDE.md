@@ -66,6 +66,14 @@ keep them in step, and the Full, Rabbis' and Mourner's Kaddish
 Half Kaddish, just before Mourning.  The Mourner's Kaddish is printed in the Mourning
 sheet (`sheets/mourning.md`), which includes it.
 
+**Sources of the prayer texts.** The *Mi Shebeirach* prayers follow *Siddur
+Avodat HaLev* (RCA/Koren), pp. 534–544, and *The Gabbai's Handbook* (ArtScroll),
+pp. 8–40, which also has *El Malei Rachamim* and the prayers for the government
+and the State of Israel.  *The Koren Talpiot Shabbat Humash*, pp. 558–560, has the communal
+prayers.  Where these differ, keep the wording already in the book if any of them
+has it.  All outrank the eGabbai cards: use a card only for a prayer that none of
+them has (groom, new resident, soldier, synagogue board).
+
 **Facing pages: the bimah sheets only.** The handbook does not use this layout,
 by the author's decision: there the transliteration stays under its Hebrew, on
 the same page. Do not convert its chapters to facing pages. In the bimah sheets,

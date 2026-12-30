@@ -19,6 +19,7 @@ Rosh Hashanah and Yom Kippur.
 ../../content/mishebairachs/shared/honour-shabbat.md
 ../../content/mishebairachs/shared/honour-high-holidays.md
 ../../content/mishebairachs/shared/protect-one.md
+../../content/mishebairachs/shared/success-one.md
 ../../content/mishebairachs/shared/sealed-one.md
 ../../content/mishebairachs/shared/close-one.md
 ```
@@ -30,6 +31,7 @@ Rosh Hashanah and Yom Kippur.
 ```{.include}
 ../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
+../../content/mishebairachs/shared/success-many.md
 ../../content/mishebairachs/shared/sealed-many.md
 ../../content/mishebairachs/shared/close-many.md
 ```
@@ -48,6 +50,7 @@ shared/oleh-opening.md
 shared/honour-shabbat.md
 shared/honour-high-holidays.md
 shared/protect-one.md
+shared/success-one.md
 shared/sealed-one.md
 shared/close-one.md
 ```
@@ -59,6 +62,7 @@ shared/close-one.md
 ```{.include}
 shared/family-opening.md
 shared/protect-many.md
+shared/success-many.md
 shared/sealed-many.md
 shared/close-many.md
 ```

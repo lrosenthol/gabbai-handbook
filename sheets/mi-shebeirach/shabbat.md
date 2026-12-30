@@ -19,6 +19,7 @@ use the sheet for that day.
 ../../content/mishebairachs/shared/oleh-opening.md
 ../../content/mishebairachs/shared/honour-shabbat.md
 ../../content/mishebairachs/shared/protect-one.md
+../../content/mishebairachs/shared/success-one.md
 ../../content/mishebairachs/shared/close-one.md
 ```
 :::
@@ -29,6 +30,7 @@ use the sheet for that day.
 ```{.include}
 ../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
+../../content/mishebairachs/shared/success-many.md
 ../../content/mishebairachs/shared/close-many.md
 ```
 :::
@@ -45,6 +47,7 @@ use the sheet for that day.
 shared/oleh-opening.md
 shared/honour-shabbat.md
 shared/protect-one.md
+shared/success-one.md
 shared/close-one.md
 ```
 :::
@@ -55,6 +58,7 @@ shared/close-one.md
 ```{.include}
 shared/family-opening.md
 shared/protect-many.md
+shared/success-many.md
 shared/close-many.md
 ```
 :::

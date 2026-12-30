@@ -106,7 +106,7 @@ When a boy is called to the Torah for the first time as a bar mitzvah, his fathe
 torah-blessings/baruch-shepetarani.md
 ```
 
-*Baruch she-petarani me-onsho shel zeh.*
+*Baruch she-petarani me-onsho she-la-zeh.*
 
 "Blessed is He who has released me from punishment for this one."
 
@@ -116,7 +116,7 @@ The text above leaves out God's name and kingship (*shem u-malchut*, שֵׁם ו
 torah-blessings/baruch-shepetarani-full.md
 ```
 
-*Baruch atah Adonai, Eloheinu melech ha'olam, she-petarani me-onsho shel zeh.*
+*Baruch atah Adonai, Eloheinu melech ha'olam, she-petarani me-onsho she-la-zeh.*
 
 Ask the rabbi which form the congregation uses, and tell the father before the reading.
 

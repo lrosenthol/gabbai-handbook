@@ -1,1 +1,1 @@
-[Yom Tov:]{.prayer-chaggim .occasion-label-chaggim} [*ve-yizkeh la'alot la-regel*]{.prayer-chaggim}
+[Yom Tov:]{.prayer-chaggim .occasion-label-chaggim} [*ve-yizkeh la'alot le-regel*]{.prayer-chaggim}

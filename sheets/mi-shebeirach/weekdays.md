@@ -17,6 +17,7 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 ```{.include}
 ../../content/mishebairachs/shared/oleh-opening.md
 ../../content/mishebairachs/shared/protect-one.md
+../../content/mishebairachs/shared/success-one.md
 ../../content/mishebairachs/shared/close-one.md
 ```
 :::
@@ -27,6 +28,7 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 ```{.include}
 ../../content/mishebairachs/shared/family-opening.md
 ../../content/mishebairachs/shared/protect-many.md
+../../content/mishebairachs/shared/success-many.md
 ../../content/mishebairachs/shared/close-many.md
 ```
 :::
@@ -42,6 +44,7 @@ Also on Rosh Chodesh, Chanukah, Purim and fast days.
 ```{.include}
 shared/oleh-opening.md
 shared/protect-one.md
+shared/success-one.md
 shared/close-one.md
 ```
 :::
@@ -52,6 +55,7 @@ shared/close-one.md
 ```{.include}
 shared/family-opening.md
 shared/protect-many.md
+shared/success-many.md
 shared/close-many.md
 ```
 :::

@@ -27,14 +27,14 @@ The congregation stands.
 
 *Ve-yached levavenu le-ahavah u-le-yir'ah et shemecha, ve-li-shmor et kol divrei Toratecha, u-shelach lanu meherah ben David meshi'ach tzidkecha, lifdot mechakei ketz yeshu'atecha.*
 
-*Hofa ba-hadar ge'on uzecha al kol yoshvei tevel artzecha, ve-yomar kol asher neshamah be-apo: Adonai Elohei Yisrael melech, u-malchuto ba-kol mashalah. Amen selah.*
+*Ve-hofa ba-hadar ge'on uzecha al kol yoshvei tevel artzecha, ve-yomar kol asher neshamah be-apo: Adonai Elohei Yisrael melech, u-malchuto ba-kol mashalah. Amen selah.*
 :::
 :::::
 
 ::: pagebreak
 :::
 
-## Soldiers of the IDF / חַיָּלֵי צְבָא הֲגַנָּה לְיִשְׂרָאֵל
+## Soldiers of the IDF / חַיָּלֵי צְבָא הַהֲגָנָה לְיִשְׂרָאֵל
 
 ::: instruction
 The congregation stands.
@@ -48,7 +48,7 @@ The congregation stands.
 ## Soldiers of the IDF
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et chayalei Tzeva Haganah le-Yisrael, ha-omedim al mishmar artzenu ve-arei Eloheinu, mi-gevul ha-Levanon ve-ad midbar Mitzrayim, u-min ha-yam ha-gadol ad levo ha-Aravah, ba-yabashah ba-avir u-va-yam. Yiten Adonai et oyeveinu ha-kamim aleinu nigafim lifneihem. Ha-Kadosh baruch hu yishmor ve-yatzil et chayaleinu mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem. Yadber sone'einu tachteihem, vi-atrem be-cheter yeshu'ah u-va-ateret nitzachon. Vi-kuyam bahem ha-katuv: ki Adonai Eloheichem ha-holech imachem le-hilachem lachem im oyeveichem le-hoshi'a etchem, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et chayalei Tzeva ha-Haganah le-Yisrael, ha-omedim al mishmar artzenu ve-arei Eloheinu, mi-gevul ha-Levanon ve-ad midbar Mitzrayim, u-min ha-yam ha-gadol ad levo ha-Aravah, ba-yabashah ba-avir u-va-yam. Yiten Adonai et oyeveinu ha-kamim aleinu nigafim lifneihem. Ha-Kadosh baruch hu yishmor ve-yatzil et chayaleinu mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem. Yadber sone'einu tachteihem, vi-atrem be-cheter yeshu'ah u-va-ateret nitzachon. Vi-kuyam bahem ha-katuv: ki Adonai Eloheichem ha-holech imachem le-hilachem lachem im oyeveichem le-hoshi'a etchem, ve-nomar Amen.*
 :::
 :::::
 
@@ -60,7 +60,7 @@ The congregation stands.
 ::: instruction
 The congregation stands.
 
-The names are read after the opening line, each with the mother's name.
+Where names are read, add them after וּשְׁבוּיָו, each with the mother's name.
 :::
 
 ```{.include}
@@ -71,7 +71,7 @@ The names are read after the opening line, each with the mother's name.
 ## Captives
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Yosef, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech ve-yishmor ve-yintzor et ne'derei Tzeva ha-Haganah le-Yisrael ve-et ha-shevuyim* [name] *ben/bat* [mother's name]… *be-toch she'ar acheinu beit Yisrael ha-netunim be-tzarah u-ve-shivyah. Ba'avur she-ha-kahal mitpalel ba'avuram, ha-Kadosh baruch hu yimale rachamim aleihem, ve-yotzi'em me-choshech ve-tzalmavet, u-mosroteihem yenatek, u-mi-metzukoteihem yoshi'em, vi-shivem meherah le-cheik mishpechoteihem. Yodu la-Adonai chasdo ve-nifle'otav li-vnei adam. Vi-kuyam bahem mikra she-katuv: u-feduyei Adonai yeshuvun u-va'u Tziyon be-rinah, ve-simchat olam al rosham, sason ve-simchah yasigu, ve-nasu yagon va-anachah. Ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Yosef, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech ve-yishmor ve-yintzor et ne'derei Tzeva ha-Haganah le-Yisrael u-shevuyav, ve-et kol acheinu ha-netunim be-tzarah u-ve-shivyah, ba'avur she-kol ha-kahal ha-kadosh ha-zeh mitpalel ba'avuram. Ha-Kadosh baruch hu yimale rachamim aleihem, ve-yotzi'em me-choshech ve-tzalmavet, u-mosroteihem yenatek, u-mi-metzukoteihem yoshi'em, vi-shivem meherah le-cheik mishpechoteihem. Yodu la-Adonai chasdo ve-nifle'otav li-vnei adam. Vi-kuyam bahem mikra she-katuv: u-feduyei Adonai yeshuvun u-va'u Tziyon be-rinah, ve-simchat olam al rosham, sason ve-simchah yasigu, ve-nasu yagon va-anachah. Ve-nomar Amen.*
 :::
 :::::
 
@@ -94,7 +94,7 @@ The congregation stands.
 ## Prayer for the Government: United States
 
 ::: transliteration
-*Ha-noten teshu'ah la-melachim, u-memshalah la-nesichim, malchuto malchut kol olamim, ha-potzeh et David avdo me-cherev ra'ah, ha-noten ba-yam derech, u-ve-mayim azim netivah, hu yevarech ve-yishmor ve-yintzor, ve-ya'azor vi-romem vi-gadel vi-nase le-ma'lah et nesi Artzot ha-Berit u-mishnehu. Melech malchei ha-melachim be-rachamav yechayem ve-yishmerem, u-mi-kol tzarah ve-yagon va-nezek yatzilem. Melech malchei ha-melachim be-rachamav yiten be-libam rachamanut, la'asot tovot imanu ve-im kol Yisrael. Bi-meihem u-ve-yameinu tivasha Yehudah, ve-Yisrael yishkon la-vetach, u-va le-Tziyon go'el. Ve-chen yehi ratzon, ve-nomar Amen.*
+*Ha-noten teshu'ah la-melachim, u-memshalah la-nesichim, malchuto malchut kol olamim, ha-potzeh et David avdo me-cherev ra'ah, ha-noten ba-yam derech, u-ve-mayim azim netivah, hu yevarech ve-yishmor ve-yintzor, ve-ya'azor vi-romem vi-gadel vi-nase le-ma'lah et nesi ha-aretz u-mishnehu ve-et kol sarei ha-aretz. Melech malchei ha-melachim be-rachamav yechayem ve-yishmerem, u-mi-kol tzarah ve-yagon va-nezek yatzilem. Melech malchei ha-melachim be-rachamav yiten be-libam, u-ve-lev kol yo'atzeihem ve-sareihem, rachamanut, la'asot tovot imanu ve-im kol Yisrael. Bi-meihem u-ve-yameinu tivasha Yehudah, ve-Yisrael yishkon la-vetach, u-va le-Tziyon go'el. Ve-chen yehi ratzon, ve-nomar Amen.*
 :::
 :::::
 

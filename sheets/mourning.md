@@ -15,9 +15,9 @@ smaller type under the Hebrew here, and omitted from the handbook.
 ```
 
 ::: translation
-God, full of compassion, who dwells on high, grant fitting rest beneath the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] son of [mother's name], who has passed from this world.
-Because charity has been given in memory of his soul, may his rest be in the Garden of Eden.
-Please, Master of compassion, shelter him beneath the shelter of Your wings forever, and bind his soul in the bond of life.
+God, full of compassion, who dwells on high, grant fitting rest upon the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] son of [mother's name], who has passed from this world.
+Because, without making a vow, I will give charity in memory of his soul, may his rest be in the Garden of Eden.
+Therefore may the Master of compassion shelter him in the shelter of His wings forever, and bind his soul in the bond of life.
 The Lord is his portion; may he rest in peace upon his resting place. And let us say: Amen.
 :::
 
@@ -35,7 +35,7 @@ Not said on Shabbat or Yom Tov.
 ## El Malei Rachamim for a Man
 
 ::: transliteration
-*El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo. Ba'avur she-natenu tzedakah be-ad hazkarat nishmato. Be-gan eden tehe menuchato. Ana ba'al ha-rachamim hastirehu be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.*
+*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmato, be-gan eden tehe menuchato, lachen ba'al ha-rachamim yastirehu be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.*
 :::
 :::::
 
@@ -49,9 +49,9 @@ Not said on Shabbat or Yom Tov.
 ```
 
 ::: translation
-God, full of compassion, who dwells on high, grant fitting rest beneath the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] daughter of [mother's name], who has passed from this world.
-Because charity has been given in memory of her soul, may her rest be in the Garden of Eden.
-Please, Master of compassion, shelter her beneath the shelter of Your wings forever, and bind her soul in the bond of life.
+God, full of compassion, who dwells on high, grant fitting rest upon the wings of the Divine Presence, among the holy and pure who shine like the brightness of the heavens, to the soul of [name] daughter of [mother's name], who has passed from this world.
+Because, without making a vow, I will give charity in memory of her soul, may her rest be in the Garden of Eden.
+Therefore may the Master of compassion shelter her in the shelter of His wings forever, and bind her soul in the bond of life.
 The Lord is her portion; may she rest in peace upon her resting place. And let us say: Amen.
 :::
 
@@ -67,7 +67,7 @@ Not said on Shabbat or Yom Tov.
 ## El Malei Rachamim for a Woman
 
 ::: transliteration
-*El male rachamim shochen ba-meromim, matze menuchah nechonah tachat kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah. Ba'avur she-natenu tzedakah be-ad hazkarat nishmatah. Be-gan eden tehe menuchatah. Ana ba'al ha-rachamim hastireha be-seter kenafecha le-olamim, u-tzeror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
+*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmatah, be-gan eden tehe menuchatah, lachen ba'al ha-rachamim yastireha be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
 :::
 :::::
 

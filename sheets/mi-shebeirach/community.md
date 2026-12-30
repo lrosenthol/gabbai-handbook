@@ -22,9 +22,9 @@ content/mishebairachs/shared/).  Change both together.
 ## New Resident / Member
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et* [name] *ben* [father's name] *ve-et ishto* [wife's name] *(ve-et kol benei veitam), she-ba lishkon be-*[place]
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *ve-et rayato* [wife's name] *(ve-et kol benei veitam), asher alu le-*[place] *le-hityashev kan.*
 
-*Ha-Kadosh baruch hu yishmerem ve-yatzilem ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem, im kol Yisrael acheihem, ve-nomar Amen.*
+*Yiten ha-Kadosh baruch hu ve-yizku livnot be-makom zeh bayit eitan le-tif'eret, be-achavah ve-re'ut, be-hashket va-vetach, chaverim kol Yisrael, ve-nomar Amen.*
 :::
 
 ## Soldier
@@ -57,9 +57,9 @@ content/mishebairachs/shared/).  Change both together.
 ## Outgoing Synagogue Board
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et ha-gabba'im ve-chavrei va'ad beit ha-keneset ha-mesayemim she-natenu me-onam u-mi-zmanam le-sharet et ha-kahal.* <!-- style-ok -->
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et ha-gabba'im ve-chavrei va'ad beit ha-keneset ha-mesayemim et tafkidam va-asher hikdishu me-onam u-mi-zmanam, va-asher aseku be-tzorchei tzibbur be-emunah.* <!-- style-ok -->
 
-*Bi-schar zeh ha-Kadosh baruch hu yishlach lahem berachah ve-yishmerem mi-kol tzarah u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem, im kol Yisrael acheihem, ve-nomar Amen.*
+*Ha-Kadosh baruch hu yeshalem secharam ve-yasir mehem kol machalah, ve-yirpa le-chol gufam ve-yislach le-chol avonam, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem, im kol Yisrael acheihem, ve-nomar Amen.*
 :::
 
 ## Incoming Synagogue Board
@@ -67,6 +67,6 @@ content/mishebairachs/shared/).  Change both together.
 ::: transliteration
 *Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et ha-gabba'im ve-chavrei va'ad beit ha-keneset ha-nichnasim le-tafkideihem.* <!-- style-ok -->
 
-*Ha-Makom yesaye'em be-mishmartam ve-al yechesar lahem ko'ach, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem, im kol Yisrael acheihem, ve-nomar Amen.*
+*Ha-Makom yemale rachamim aleihem, yechazek et rucham ve-yagbir et kocham, lema'an yed'u le-chalkel et ma'aseihem be-chochmah u-vi-tvunah, be-yosher u-ve-emunah, le-tovat ha-tzibbur kulo, u-lema'an yimtze'u chen ve-sechel tov be-einei Elohim ve-adam, ve-nomar Amen.*
 :::
 :::::

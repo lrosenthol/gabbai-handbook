@@ -319,13 +319,13 @@ A different form of the prayer is used. בָּרוּךְ שֶׁפְּטָרַנ�
 ## Baruch Shepetarani
 
 ::: transliteration
-*Baruch she-petarani me-onsho shel zeh.*
+*Baruch she-petarani me-onsho she-la-zeh.*
 :::
 
 **With God's name and kingship:**
 
 ::: transliteration
-*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*
+*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho she-la-zeh.*
 :::
 
 ::::
