@@ -43,7 +43,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
 | *chatima* | חֲתִימָה | The closing words of a long blessing. |
 | *chatzi Kaddish* | חֲצִי קַדִּישׁ | Half Kaddish; see [Half Kaddish](#half-kaddish). |
-| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and in many congregations added to the call of the oleh who completes a book of the Torah; see [The Oleh Who Completes a Book](#calling-chazak). |
+| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and added by some congregations at the end of certain calls; see [The Call](#calling-maftir) for the maftir and [The Oleh Who Completes a Book](#calling-chazak). |
 | *chazzan* | חַזָּן | The person who leads the prayers; also called the *shaliach tzibbur*. |
 | *cherem* | חֵרֶם | A communal ban. |
 | *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |
