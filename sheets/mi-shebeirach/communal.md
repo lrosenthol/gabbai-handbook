@@ -105,7 +105,7 @@ The congregation stands.
 ::: pagebreak
 :::
 
-## Prayer for the Government: United Kingdom / תְּפִלָּה לִשְׁלוֹם הַמַּלְכוּת: בְּרִיטַנְיָה
+## Prayer for the Government: United Kingdom / תְּפִלָּה לִשְׁלוֹם הַמַּמְלָכָה הַמְּאֻחֶדֶת
 
 ::: instruction
 The names may change; check them against the current list from the Chief Rabbi's office.
