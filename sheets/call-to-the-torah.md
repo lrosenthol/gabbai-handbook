@@ -301,13 +301,19 @@ Said with a minyan, after the closing blessing of the aliyah.
 
 ## Baruch Shepetarani / בָּרוּךְ שֶׁפְּטָרַנִי
 
-**The father of a bar mitzvah, after his son's closing blessing:**
+::: instruction
+The father of a bar mitzvah, after his son's closing blessing.
+:::
 
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani.md
 ```
 
-**Some fathers add God's name and kingship; follow the rabbi:**
+::: instruction
+Some fathers add God's name and kingship; follow the rabbi.
+:::
+
+**With God's name and kingship:**
 
 ```{.include}
 ../content/torah-blessings/baruch-shepetarani-full.md
@@ -336,13 +342,11 @@ A different form of the prayer is used. בָּרוּךְ שֶׁפְּטָרַנ�
 
 ## Baruch Shepetarani
 
-**The father of a bar mitzvah, after his son's closing blessing:**
-
 ::: transliteration
 *Baruch she-petarani me-onsho she-la-zeh.*
 :::
 
-**Some fathers add God's name and kingship; follow the rabbi:**
+**With God's name and kingship:**
 
 ::: transliteration
 *Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho she-la-zeh.*

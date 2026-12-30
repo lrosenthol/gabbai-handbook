@@ -36,9 +36,10 @@ transliteration on the facing left-hand page:
   response after the call, the blessings before and after the reading,
   *Birkat HaGomel* and *Baruch Shepetarani*
 - **Mi Shebeirach by day** — one sheet each for weekdays, Shabbat, Yom Tov and
-  the High Holidays, with the prayers for the oleh and for his family
+  the High Holidays, with the prayers for the oleh, for his family and for the
+  sick
 - **Mi Shebeirach for hagbah and gelilah** — for both together and for one person
-- **Mi Shebeirach by occasion** — for the sick, for family occasions (births,
+- **Mi Shebeirach by occasion** — for family occasions (births,
   bar and bat mitzvah, a groom) and for the community (a new member, a
   soldier, the board)
 - **Communal Prayers** — the State of Israel, the IDF, captives, the prayers for the governments
