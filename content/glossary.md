@@ -137,6 +137,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Shemini Atzeret* | שְׁמִינִי עֲצֶרֶת | The festival that follows the seven days of Sukkot. |
 | *sheni* | שֵׁנִי | The second aliyah. |
 | *shetuki* | שְׁתוּקִי | A person whose father is unknown; see [When the Father's Name Is Not Used](#names-in-announcement). |
+| *sheva* | שְׁוָא | The vowel sign of two dots, one above the other; either sounded briefly (*na*) or silent (*nach*). |
 | *sheva berachot* | שֶׁבַע בְּרָכוֹת | "Seven blessings": the seven wedding blessings, and the seven days of feasting after a wedding. |
 | *shevi'i* | שְׁבִיעִי | The seventh aliyah. |
 | *shishi* | שִׁשִּׁי | The sixth aliyah. |
@@ -149,6 +150,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Simchat Torah* | שִׂמְחַת תּוֹרָה | The festival on which the yearly Torah reading is completed and begun again. |
 | *sofer* | סוֹפֵר | A scribe, who writes and corrects Torah scrolls, tefillin and mezuzot. |
 | *Sukkot* | סֻכּוֹת | The Feast of Booths. |
+| *ta'amim* | טְעָמִים | The cantillation accents, which give the melody and show which words belong together. |
 | *Ta'anit Esther* | תַּעֲנִית אֶסְתֵּר | The Fast of Esther, kept on the day before Purim, or on the Thursday before when Purim falls on Sunday. |
 | *Tachanun* | תַּחֲנוּן | Prayers of supplication said on ordinary weekdays. |
 | *tallit* | טַלִּית | The prayer shawl. |

@@ -19,6 +19,8 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 Rashi's commentary on the Talmud.  Rabbi Shlomo Yitzchaki (Rashi); 11th century, France.  The basic running commentary on the Babylonian Talmud, printed beside the text in every edition.  The handbook cites it on *Gittin* 59b (the order of Kohen, Levi and Yisrael) and on *Megillah* 23a.
 
+Rashi's commentary on the Torah.  Rabbi Shlomo Yitzchaki (Rashi); 11th century, France.  The basic commentary on the Five Books of Moses, printed in most editions of the Chumash.  It is cited on how the accents and the stress of a word decide the meaning.
+
 *Sefer Abudarham*.  Rabbi David Abudarham; Seville, 1340.  A commentary on the prayers and the order of the service through the year, with their sources and the customs of Spain.  It is cited, through the *Beit Yosef*, for the Sephardic custom of reading no haftarah on fast days other than Tisha B'Av (תִּשְׁעָה בְּאָב).
 
 *Sefer Maharil*.  The customs of Rabbi Yaakov Moelin (the Maharil, c. 1365–1427), recorded by his student Rabbi Zalman of St. Goar; 15th century.  It is the main source of the Ashkenazic customs of the Rhineland, many of which the Rema adopted.  The handbook cites it, through the *Shulchan Aruch*, on calling two brothers one after the other.
@@ -58,6 +60,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 *Bikkurei Yaakov*.  Rabbi Yaakov Ettlinger; first printed 1836.  A commentary on the laws of the Sukkah and the Lulav in the *Shulchan Aruch* (*Orach Chayyim* 625–669), by the author of *Aruch LaNer*.  It is cited, through the *Kaf HaChaim*, on a maftir who leaves the festival out of the haftarah blessing.
 
 *Birkei Yosef*.  Rabbi Chaim Yosef David Azulai (the Chida); 18th century.  Notes on the *Shulchan Aruch* that collect the opinions of later authorities, much followed in Sephardic practice.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
+
+*Biur HaGra*.  Rabbi Eliyahu of Vilna (the Vilna Gaon); 18th century.  Notes on the *Shulchan Aruch* that trace its rulings to their sources and often decide between opinions.  It is cited, through the *Biur Halacha*, on errors in the reading that do not change the meaning.
 
 *Biur Halacha*.  See *Mishnah Berurah*.
 
@@ -115,6 +119,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Pnei Baruch*.  Rabbi Chaim Binyamin Goldberg; late 20th century.  A widely used digest of the laws of mourning.  It is cited, through R. Yaakov Goldstein, for the view of *Ma'aseh Eliyahu* on maftir precedence.
 
+*Pri Chadash*.  Rabbi Chizkiyah da Silva; late 17th century.  A commentary on parts of the *Shulchan Aruch*, known for its independent rulings.  It is cited, through the *Biur Halacha*, on errors in the reading that do not change the meaning.
+
 *Pri Megadim*.  Rabbi Yosef Teomim; 18th century.  A supercommentary on the *Magen Avraham* and the *Taz*, explaining their reasoning.  It is cited, through the *Mishnah Berurah*, on the closing portion of the reading and on recalling the dead on Shabbat Mevarchim, and directly on how a convert is named.
 
 *Sha'ar HaTziyun*.  See *Mishnah Berurah*.
@@ -126,6 +132,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 *Shulchan Aruch*.  Rabbi Yosef Karo; first printed 1565, with the glosses of the Rema (Rabbi Moshe Isserles) added shortly after.  The standard code of Jewish law, in four sections: *Orach Chayyim* (daily life, prayer, Shabbat and festivals), *Yoreh De'ah* (including mourning), *Even HaEzer* (marriage) and *Choshen Mishpat* (civil law).  Rabbi Karo's rulings generally follow Sephardic practice, and the Rema's glosses give Ashkenazic practice where it differs.  The laws of the Torah reading are in *Orach Chayyim* 135–149 and 282–284.
 
 *Shulchan Aruch HaRav*.  Rabbi Shneur Zalman of Liadi (the Alter Rebbe), founder of Chabad; written in the late 18th century, first printed 1814–1816.  A restatement of the laws of the *Shulchan Aruch* with their reasons, and the primary source for Chabad rulings.  Much of the work was lost in a fire, and in *Orach Chayyim* no text survives for simanim 132–154, which include most of the laws of the Torah reading.
+
+*Shulchan Atzei Shittim*.  Rabbi Shlomo of Chelm, author of *Mirkevet HaMishneh*; Berlin, 1762.  A work on the laws of Shabbat and the festivals.  It is cited, through the *Mishnah Berurah*, on an error in the cantillation that changes the meaning.
 
 *Works known only through another book*: *Agudat Ezov*, *HaMata'amim*, *Ma'aseh Eliyahu*, *Meshiv Halacha*, *Mili DeAvot*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Agudat Ezov*, *Meshiv Halacha* and *Mili DeAvot*, through R. Yaakov Goldstein, on whether a mourner during shiva recites the half-Kaddish after the Torah reading; *HaMata'amim*, through *Chukei Chaim*, on the wording of the call for a groom; *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
@@ -234,6 +242,8 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 *Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording of the half-Kaddish, and the text of the Hashkavah.
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
+
+*The Complete Torah Reading Handbook*.  Dr. Ely Simon; Judaica Press, 1996.  A short English guide for the ba'al korei to the cantillation, the grammar and the laws of the Torah reading.  It is recommended for its examples of errors that change the meaning.
 
 *The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws.  Its chapter on the laws of aliyot was compared with this handbook point by point.  The text of *El Malei Rachamim* and of the prayers for the government of the United States and for the State of Israel mainly follows it, as do the *Mi Shebeirach* prayers for the family and, in the main, for the oleh and for a sick person.
 

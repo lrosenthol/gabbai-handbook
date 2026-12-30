@@ -753,6 +753,23 @@ The gabbai must follow the reading carefully in a *tikkun* (תִּקּוּן, a 
 
 An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]  A word left out is always corrected, even if the meaning is unchanged.[^tr43b]  A stricter view, reported in the name of R. Chaim Soloveitchik, has the reader repeat even for a slight error in cantillation, but the accepted practice is to go back only when the meaning changes.[^tr43a]
 
+A single vowel, the stress or a *sheva* (שְׁוָא) can change the meaning.  In each of these examples, reading one word for the other is an error that must be corrected:[^tr43c]
+
+::: keep-widths
+| Error in | One reading | The other |
+|-------------|----------------------------------------|-------------------------------------|
+| A vowel | יַעֲשֶׂה (*ya'aseh*), "he will do" | יֵעָשֶׂה (*ye'aseh*), "it will be done" |
+| A vowel | חֲלֵב (*chalev*), "the milk of" | חֵלֶב (*chelev*), "fat" |
+| The stress | בָּאָה (*ba-AH*), "is coming" | בָּאָה (*BA-ah*), "came" |
+| A *sheva* | וַיִּירְאוּ (*va-yire'u*), "they feared" | וַיִּרְאוּ (*va-yir'u*), "they saw" |
+:::
+
+The cantillation (*ta'amim*, טְעָמִים) can change it too, when an accent that joins two words is read in place of one that separates them, or when a pause is missed.  In Genesis 18:21, the pause in עָשׂוּ ׀ כָּלָה gives "if they have done so, destruction"; without it, "they have done completely".[^tr43f]
+
+If a letter is dropped or added but the meaning stays the same, such as הַרֹן (*Haron*) for אַהֲרֹן (*Aharon*), the *Mishnah Berurah* does not send the reader back, but the *Pri Chadash* and the Vilna Gaon do.[^tr43d]  Follow the custom of the congregation.
+
+To learn to recognise errors that change the meaning, study *Mishnah Berurah* 142, *Sha'arei Ephraim*, chapter 3, and Dr. Ely Simon's *The Complete Torah Reading Handbook* (in English).[^tr43e]
+
 ::: note-sephardic
 The *Shulchan Aruch* itself sends the reader back even for an error in a single letter's *dikduk* (דִּקְדּוּק, grammatical detail); the leniency above is the Rema's.  Follow the established custom of the congregation.[^tr44]
 :::
@@ -786,3 +803,5 @@ In a few places there are two traditions of how a word is read.  The common prac
 ::: note-chabad
 The columns above do not show the order of reading.  The Chabad custom in both verses of Esther is to read the words under "Also read" first: *laharog u-le'abed* (8:11) and *lo amad bifneihem* (9:2).[^tr45j]
 :::
+
+In five verses the Talmud leaves open whether a word goes with what precedes or follows it: שְׂאֵת (Genesis 4:7), אָרוּר (Genesis 49:7), מָחָר (Exodus 17:9), מְשֻׁקָּדִים (Exodus 25:34) and וְקָם (Deuteronomy 31:16).  The *Sha'arei Ephraim* has the reader pause neither before nor after it, nor after עֹלֹת in Exodus 24:5; the gabbai should not correct him.[^tr45k]

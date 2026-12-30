@@ -445,6 +445,26 @@
 
     R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 48, reporting R. Joseph B. Soloveitchik in the name of R. Chaim, who derived it from Rambam, *Hilchot Tefillah* 12:6.  The Rambam's own words are that the reader is sent back "even for the precise reading of one letter"; *Aruch HaShulchan*, *Orach Chayyim* 142:3, takes him to mean a change to the word itself, not an error in cantillation.
 
+[^tr43c]: *Mishnah Berurah* 142:4; *Sha'arei Ephraim* 3:16; Rashi on Genesis 29:6; Dr. Ely Simon, *The Complete Torah Reading Handbook*, p. 71.
+
+    *Mishnah Berurah* 142:4 and *Sha'arei Ephraim* 3:16 (the two vowel examples; for חֲלֵב see Exodus 23:19).  Dr. Ely Simon, *The Complete Torah Reading Handbook*, p. 71 (the vowels, the stress and the *sheva*; for the stress he also gives שָׁבוּ, which means "they took captive" or "they returned").  Rashi on Genesis 29:6 explains the two meanings of בָּאָה, there and in 29:9, by the place of the stress.  For וַיִּירְאוּ see Exodus 14:31.
+
+[^tr43f]: *Mishnah Berurah* 142:4; Rashi on Genesis 18:21.
+
+    *Mishnah Berurah* 142:4, citing *Shulchan Atzei Shittim*, rules that a reader who reads a joining accent (*mesharet*, מְשָׁרֵת) in place of a separating one (*mafsik*, מַפְסִיק) is sent back when this changes the meaning.  He gives no example.  The one here is from Rashi on Genesis 18:21, who says that the *pesik* (פְּסִיק, the upright line) stands between עָשׂוּ and כָּלָה "to separate one word from the other".  The accent on עָשׂוּ is itself a joining one (a *munach*, מֻנַּח); it is the line after it that marks the pause.
+
+<!-- Editors: (issue 248) FOR THE REVIEWING RABBI: no source seen applies the rule of Mishnah Berurah 142:4 to Genesis 18:21 itself; the rule is his and the example is Rashi's.  Nor is the case quite the same: his is a joining accent read in place of a separating one, while here the written accent is already a joining one (munach) and what is missed is the pesik after it.  The text therefore gives it as a missed pause, not as an example of his rule.  "They have done completely" is our wording of the reading Rashi excludes.  Exodus 17:9 (machar) was considered and rejected as the example: it is one of the five undecided verses (Yoma 52a–b), and Sha'arei Ephraim 3:15 tells the reader not to pause there (see tr45k). -->
+
+[^tr43d]: *Mishnah Berurah* 142:4; but see *Biur Halacha* 142:1 and *Aruch HaShulchan*, *Orach Chayyim* 142:3.
+
+    *Mishnah Berurah* 142:4 (the reader is not sent back).  Against: *Biur Halacha* 142:1, citing the *Pri Chadash*, who sends the reader back for this very example, and the *Biur HaGra*, which questions the leniency for a similar one (מצריים for מצרים, "Egypt") and sends him back for confusing אִם ("if") with וְאִם ("and if"); *Aruch HaShulchan*, *Orach Chayyim* 142:3 (an error in the word itself is corrected even if the meaning is unchanged, such as כֶּשֶׂב for כֶּבֶשׂ, both meaning "lamb").
+
+[^tr43e]: *Mishnah Berurah* 142:4; *Sha'arei Ephraim* 3:14–16; Dr. Ely Simon, *The Complete Torah Reading Handbook*, p. 71.
+
+    *Mishnah Berurah* 142:4; *Sha'arei Ephraim* 3:14–16; Dr. Ely Simon, *The Complete Torah Reading Handbook*, p. 71.  Dr. Simon writes there that a reader who went on past the error and said the divine name must finish the verse and then reread it.  This is the custom of many congregations but not the main view given in this handbook; see [When the Divine Name Has Been Read](#error-after-divine-name).
+
+<!-- Editors: (issue 248) Only pp. 70–73 and the references of Dr. Simon's book have been seen, in a scan attached to the issue.  Two more works are approved but NOT NAMED IN PRINT until a copy has been checked: R. Mordechai Fishman, The Laws and Customs of Krias HaTorah (Israel Bookshop Publications), an English adaptation of Sha'arei Ephraim; and R. Moshe Rosenberg, "Correcting the Ba'al Koreh: Punctilious Performance vs. Public Embarrassment", Journal of Halacha and Contemporary Society 58 (2009), pp. 5–44 (pages as cited by R. David Golinkin).  When they are seen, name them in the text and add them to the bibliography. -->
+
 [^tr44]: *Shulchan Aruch*, *Orach Chayyim* 142:1.
 
 [^tr45a]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 49; *Shulchan Aruch HaRav*, *Orach Chayyim* 64:2.
@@ -490,6 +510,10 @@
     *Mishnah Berurah* 685:18 (on *zecher Amalek*: it is proper to read both ways, to satisfy both opinions); *Hayom Yom*, 14 Adar II (Chabad custom: the two phrases in Esther, each read both ways); R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E26 and note 50 (all three, repeating only the phrase).
 
 [^tr45j]: *Hayom Yom*, 14 Adar II.
+
+[^tr45k]: *Yoma* 52a–b; *Sha'arei Ephraim* 3:15.
+
+    *Yoma* 52a–b (Isi ben Yehudah's list of five verses that "have no decision"); *Sha'arei Ephraim* 3:15 (the reader does not change the written accents, even where there is an *etnachta*, אֶתְנַחְתָּא, but makes no pause, so as not to decide the question himself).  He says the same of the *etnachta* at עֹלֹת in Exodus 24:5, about which *Yoma* 52b records a doubt of Rav Chisda.
 
 [^tr56]: Rema, *Orach Chayyim* 306:6; *Mishnah Berurah* 306:32.
 

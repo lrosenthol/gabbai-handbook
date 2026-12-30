@@ -17,13 +17,13 @@ pages:
   - name: torah-reading
     page: 9
   - name: mi-shebeirach
-    page: 65
+    page: 67
   - name: kaddish
     page: 26
   - name: aliyot-laws
-    page: 90
+    page: 92
   - name: glossary
-    page: 140
+    page: 142
 
 # The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
 # page (an even position in the PDF), its transliteration on the next one.
