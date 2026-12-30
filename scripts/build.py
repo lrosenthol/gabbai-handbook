@@ -491,7 +491,9 @@ def assemble_markdown(project: dict[str, Any]) -> Path:
                 raw = read_content(md_path, stray_notes)
                 processed = demote_headings(preprocess(raw, project), level - 1)
                 # Separate consecutive variants (level 3+) with a rule.
-                if level >= 3 and prev_level is not None and prev_level >= 3:
+                # Not before a page break, which would strand the rule.
+                starts_page = processed.lstrip().startswith("::: pagebreak")
+                if level >= 3 and prev_level is not None and prev_level >= 3 and not starts_page:
                     parts.append("")
                     parts.append("---")
                 parts.append("")

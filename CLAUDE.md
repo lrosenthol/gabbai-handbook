@@ -72,7 +72,9 @@ pp. 8–40, which also has *El Malei Rachamim* and the prayers for the governmen
 and the State of Israel.  *The Koren Talpiot Shabbat Humash*, pp. 558–560, has the communal
 prayers.  Where these differ, keep the wording already in the book if any of them
 has it.  All outrank the eGabbai cards: use a card only for a prayer that none of
-them has (groom, new resident, soldier, synagogue board).
+them has (groom, new resident, soldier, synagogue board).  The Chabad forms of
+the oleh's *Mi Shebeirach* for Rosh Hashanah and Yom Kippur are not from these
+books: they follow the Chabad machzorim (Kehot).
 
 **Facing pages: the bimah sheets only.** The handbook does not use this layout,
 by the author's decision: there the transliteration stays under its Hebrew, on
@@ -429,7 +431,7 @@ a Yom Tov sheet that also covers weekdays.
 
 - Markdown files live in `content/`, listed in order under the `content:` key in `project.yaml`.
 - A `folder:` entry in `project.yaml` produces a level-1 chapter heading from its `title`; every heading in the folder's files is demoted one level at build time (`demote_headings` in `scripts/build.py`). Files inside a folder therefore still start with `#`, which becomes a sub-heading of the chapter.
-- A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators.
+- A folder's `files:` list can also hold `{file: name, level: 3}` to nest a file one level deeper (its `#` becomes `###`). Use this for the variants of one prayer (e.g. `mishebairachs/birth/boy.md` under `mishebairachs/birth.md`, which holds only the parent heading and any intro). Each variant lives in its own file so it can be edited or reused on its own; the build puts a rule (`---`) between consecutive variants of level 3 or deeper, so the files themselves have no separators (none goes before a variant that starts with `::: pagebreak`).
 - Any content file can include another with a fenced code block of class `include`, one path per line, relative to the including file (the syntax of pandoc's include-files Lua filter):
 
   ````markdown
