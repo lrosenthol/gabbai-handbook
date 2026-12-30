@@ -85,7 +85,7 @@ shared/close-many.md
 :::
 
 ```{.include}
-../../content/mishebairachs/shared/sick-female-note.md
+../../content/mishebairachs/shared/sick-matriarchs-note.md
 ```
 ::::
 
@@ -132,6 +132,10 @@ shared/sick-close.md
 ../../content/mishebairachs/shared/sick-close.md
 ```
 :::
+
+```{.include}
+../../content/mishebairachs/shared/sick-matriarchs-note.md
+```
 ::::
 
 ::::: transliteration-page

@@ -10,5 +10,5 @@
 :::
 
 ```{.include}
-../shared/sick-female-note.md
+../shared/sick-matriarchs-note.md
 ```

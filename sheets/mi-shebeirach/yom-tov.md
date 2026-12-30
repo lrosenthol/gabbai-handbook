@@ -99,7 +99,7 @@ On weekdays of Chol HaMoed, leave out the words in green.  On Shabbat Chol HaMoe
 :::
 
 ```{.include}
-../../content/mishebairachs/shared/sick-female-note.md
+../../content/mishebairachs/shared/sick-matriarchs-note.md
 ```
 ::::
 
@@ -150,6 +150,10 @@ shared/sick-close.md
 ../../content/mishebairachs/shared/sick-close.md
 ```
 :::
+
+```{.include}
+../../content/mishebairachs/shared/sick-matriarchs-note.md
+```
 ::::
 
 ::::: transliteration-page
