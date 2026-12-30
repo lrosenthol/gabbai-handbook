@@ -213,9 +213,9 @@ At Shabbat Mincha, the gabbai begins:[^tr40]
 
 #### Festivals
 
-On Rosh Hashanah and Yom Kippur morning, the Ashkenaz machzor uses the Shabbat opening, *ve-ya'azor ve-yagen*.[^tr41]  For Pesach (פֶּסַח), Shavuot (שָׁבוּעוֹת) and Sukkot (סֻכּוֹת), follow the congregation's machzor.
+On the morning of Yom Tov on Pesach (פֶּסַח), Shavuot (שָׁבוּעוֹת) and Sukkot (סֻכּוֹת), use the Shabbat opening, *ve-ya'azor ve-yagen*.  The Ashkenaz machzor uses it on Rosh Hashanah and Yom Kippur morning too.[^tr41]
 
-<!-- Editors: needs a rabbi's review.  The festival openings for Pesach, Shavuot and Sukkot (probably ve-ya'azor, as on Rosh Hashanah) and for weekday Chol HaMoed (probably the weekday ve-tigaleh) have not been checked against a printed machzor. -->
+<!-- Editors: the author checked the opening for Pesach, Shavuot and Sukkot against a machzor (December 2026); add a note citing it.  The opening for weekday Chol HaMoed (below) still needs a source. -->
 
 ::: prayer-chaggim
 וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
