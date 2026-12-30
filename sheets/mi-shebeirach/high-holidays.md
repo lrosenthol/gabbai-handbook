@@ -73,6 +73,43 @@ shared/close-many.md
 ::: pagebreak
 :::
 
+## Oleh on Rosh Hashanah: Chabad / עוֹלֶה בְּרֹאשׁ הַשָּׁנָה: נֻסַּח חַבַּ״ד
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/oleh-chabad-rosh-hashanah.md
+```
+:::
+
+## Oleh on Yom Kippur: Chabad / עוֹלֶה בְּיוֹם כִּפּוּר: נֻסַּח חַבַּ״ד
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/oleh-chabad-yom-kippur.md
+```
+:::
+
+::::: transliteration-page
+## Oleh on Rosh Hashanah: Chabad
+
+::: transliteration
+```{.include}
+shared/oleh-chabad-rosh-hashanah.md
+```
+:::
+
+## Oleh on Yom Kippur: Chabad
+
+::: transliteration
+```{.include}
+shared/oleh-chabad-yom-kippur.md
+```
+:::
+:::::
+
+::: pagebreak
+:::
+
 :::: {.run-in .bare-prayer-high-holidays}
 ## Male Patient / לְחוֹלֶה
 
@@ -166,41 +203,4 @@ shared/sick-close.md
 ```
 :::
 ::::
-:::::
-
-::: pagebreak
-:::
-
-## Oleh on Rosh Hashanah: Chabad / עוֹלֶה בְּרֹאשׁ הַשָּׁנָה: נֻסַּח חַבַּ״ד
-
-::: prayer
-```{.include}
-../../content/mishebairachs/shared/oleh-chabad-rosh-hashanah.md
-```
-:::
-
-## Oleh on Yom Kippur: Chabad / עוֹלֶה בְּיוֹם כִּפּוּר: נֻסַּח חַבַּ״ד
-
-::: prayer
-```{.include}
-../../content/mishebairachs/shared/oleh-chabad-yom-kippur.md
-```
-:::
-
-::::: transliteration-page
-## Oleh on Rosh Hashanah: Chabad
-
-::: transliteration
-```{.include}
-shared/oleh-chabad-rosh-hashanah.md
-```
-:::
-
-## Oleh on Yom Kippur: Chabad
-
-::: transliteration
-```{.include}
-shared/oleh-chabad-yom-kippur.md
-```
-:::
 :::::
