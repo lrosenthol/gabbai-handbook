@@ -6,7 +6,7 @@ This prayer was composed by Chief Rabbi Yitzchak Isaac HaLevi Herzog (edited by 
 israel-prayer.md
 ```
 
-NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption"), or leave out some of the messianic passages in the last paragraph.  Follow the congregation's custom.
+NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption"), or leave out some of the messianic passages in the last paragraph.  The request for "the son of David, Your righteous Messiah" was not in the text first published in 1948; it is in the standard text that Rabbi Shlomo Goren, then Chief Rabbi, set in 1973.  Follow the congregation's custom.
 
 **English translation**
 
