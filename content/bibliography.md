@@ -235,7 +235,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws.  Its chapter on the laws of aliyot was compared with this handbook point by point.  The text of *El Malei Rachamim* and of the prayers for the government of the United States and for the State of Israel mainly follows it, as do the *Mi Shebeirach* prayers for the family and, in the main, for the oleh and for a sick person.
 
-*The Koren Talpiot Shabbat Humash* (חֲמִשָּׁה חֻמְשֵׁי תוֹרָה וְסִדּוּר לְשַׁבָּת).  Koren Publishers Jerusalem; first edition, 2009.  A Chumash with a siddur for Shabbat, in Hebrew with English instructions.  The *Mi Shebeirach* for captives follows it, and the prayers for the government of the United States, for the State of Israel and for the soldiers of the IDF were compared with it.
+*The Koren Talpiot Shabbat Humash* (חֲמִשָּׁה חֻמְשֵׁי תוֹרָה וְסִדּוּר לְשַׁבָּת).  Koren Publishers Jerusalem; first edition, 2009.  A Chumash with a siddur for Shabbat, in Hebrew with English instructions.  The *Mi Shebeirach* for captives follows it, and the prayers for the government of the United States, for the State of Israel and for the soldiers of the IDF were compared with it.  The wording marked for Israel in the last two is taken from it.
 
 *The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 

@@ -9,6 +9,8 @@ prints with its sources.  Change it and the transliteration here together.
 
 ::: instruction
 The congregation stands.
+
+In Israel, say the words in brackets instead of the two words before them.
 :::
 
 ```{.include}
@@ -23,7 +25,7 @@ The congregation stands.
 ::: transliteration
 *Avinu she-ba-shamayim, tzur Yisrael ve-go'alo, barech et medinat Yisrael, reshit tzemichat ge'ulatenu. Hagen aleha be-evrat chasdecha, u-feros aleha sukkat shelomecha, u-shelach orcha va-amitcha le-rasheha, sareha ve-yo'atzeha, ve-takenem be-etzah tovah mi-lefanecha. Chazek et yedei meginei eretz kodshenu, ve-hanchilem Eloheinu yeshu'ah va-ateret nitzachon te'aterem, ve-natata shalom ba-aretz, ve-simchat olam le-yosheveha.*
 
-*Ve-et acheinu kol beit Yisrael, pekod na be-chol artzot pezureihem, ve-tolichem meherah komemiyut le-Tziyon irecha, ve-li-Yerushalayim mishkan shemecha, ka-katuv be-Torat Mosheh avdecha: im yihyeh nidachacha bi-ktzeh ha-shamayim, mi-sham yekabetzecha Adonai Elohecha u-mi-sham yikachecha. Ve-hevi'acha Adonai Elohecha el ha-aretz asher yareshu avotecha vi-rishtah, ve-hetivecha ve-hirbecha me-avotecha. U-mal Adonai Elohecha et levavecha ve-et levav zar'echa, le-ahavah et Adonai Elohecha be-chol levavecha u-ve-chol nafshecha, le-ma'an chayecha.*
+*Ve-et acheinu kol beit Yisrael, pekod na be-chol artzot pezureinu, ve-tolichenu* [(Israel: *pezureihem, ve-tolichem*)]{.nusach-israel} *meherah komemiyut le-Tziyon irecha, ve-li-Yerushalayim mishkan shemecha, ka-katuv be-Torat Mosheh avdecha: im yihyeh nidachacha bi-ktzeh ha-shamayim, mi-sham yekabetzecha Adonai Elohecha u-mi-sham yikachecha. Ve-hevi'acha Adonai Elohecha el ha-aretz asher yareshu avotecha vi-rishtah, ve-hetivecha ve-hirbecha me-avotecha. U-mal Adonai Elohecha et levavecha ve-et levav zar'echa, le-ahavah et Adonai Elohecha be-chol levavecha u-ve-chol nafshecha, le-ma'an chayecha.*
 
 *Ve-yached levavenu le-ahavah u-le-yir'ah et shemecha, ve-li-shmor et kol divrei Toratecha, u-shelach lanu meherah ben David meshi'ach tzidkecha, lifdot mechakei ketz yeshu'atecha.*
 
@@ -38,6 +40,8 @@ The congregation stands.
 
 ::: instruction
 The congregation stands.
+
+In Israel, and in some congregations elsewhere, add the words in brackets.
 :::
 
 ```{.include}
@@ -48,7 +52,7 @@ The congregation stands.
 ## Soldiers of the IDF
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et chayalei Tzeva ha-Haganah le-Yisrael, ha-omedim al mishmar artzenu ve-arei Eloheinu, mi-gevul ha-Levanon ve-ad midbar Mitzrayim, u-min ha-yam ha-gadol ad levo ha-Aravah, ba-yabashah ba-avir u-va-yam. Yiten Adonai et oyeveinu ha-kamim aleinu nigafim lifneihem. Ha-Kadosh baruch hu yishmor ve-yatzil et chayaleinu mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem. Yadber sone'einu tachteihem, vi-atrem be-cheter yeshu'ah u-va-ateret nitzachon. Vi-kuyam bahem ha-katuv: ki Adonai Eloheichem ha-holech imachem le-hilachem lachem im oyeveichem le-hoshi'a etchem, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et chayalei Tzeva ha-Haganah le-Yisrael* [(Israel, and some others add: *ve-anshei kochot ha-bitachon*)]{.nusach-israel}*, ha-omedim al mishmar artzenu ve-arei Eloheinu, mi-gevul ha-Levanon ve-ad midbar Mitzrayim, u-min ha-yam ha-gadol ad levo ha-Aravah* [(Israel, and some others add: *u-ve-chol makom she-hem*)]{.nusach-israel}*, ba-yabashah ba-avir u-va-yam. Yiten Adonai et oyeveinu ha-kamim aleinu nigafim lifneihem. Ha-Kadosh baruch hu yishmor ve-yatzil et chayaleinu mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach berachah ve-hatzlachah be-chol ma'aseh yedeihem. Yadber sone'einu tachteihem, vi-atrem be-cheter yeshu'ah u-va-ateret nitzachon. Vi-kuyam bahem ha-katuv: ki Adonai Eloheichem ha-holech imachem le-hilachem lachem im oyeveichem le-hoshi'a etchem, ve-nomar Amen.*
 :::
 :::::
 

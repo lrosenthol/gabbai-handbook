@@ -57,6 +57,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Dirshu* | דִּרְשׁוּ | "Seek": the haftarah read at Mincha on a public fast day (Isaiah 55:6–56:8), named for its opening word; see [Haftarah Blessings](#haftarah-blessings). |
 | *Edot HaMizrach* | עֵדוֹת הַמִּזְרָח | The communities of the East, and their form of the prayers. |
 | *ein kan Kohen* | אֵין כָּאן כֹּהֵן | "There is no Kohen here"; see [The First Aliyah](#first-aliyah). |
+| *Eretz Yisrael* | אֶרֶץ יִשְׂרָאֵל | The Land of Israel; abbreviated בא״י ("in the Land of Israel") in the prayer texts. |
 | *farbrengen* | פֿאַרברענגען | A Chassidic gathering for Torah study, song and fellowship (Yiddish). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |

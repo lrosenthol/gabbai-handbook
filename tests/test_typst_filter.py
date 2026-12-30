@@ -131,5 +131,29 @@ class RunInPrayerTests(unittest.TestCase):
         )
 
 
+
+class IsraelVariantTests(unittest.TestCase):
+    def test_colour_is_not_used_by_another_prayer_class(self):
+        colours = list(typst_filter.PRAYER_COLOURS.values())
+        self.assertEqual(
+            colours.count(typst_filter.PRAYER_COLOURS["nusach-israel"]), 1)
+
+    def test_run_in_keeps_the_label_inside_the_line(self):
+        variant = {
+            "t": "Span",
+            "c": [["", ["nusach-israel"], []],
+                  [{"t": "Str", "c": "(Israel: pezureihem)"}]],
+        }
+        prayer = {
+            "t": "Div",
+            "c": [["", ["prayer"], []], [{"t": "Para", "c": [
+                {"t": "Str", "c": "pezureinu"}, {"t": "Space"}, variant]}]],
+        }
+        run_in = {"t": "Div", "c": [["", ["run-in"], []], [prayer]]}
+
+        self.assertEqual(stringify(typst_filter._run_in([run_in])),
+                         "pezureinu (Israel: pezureihem)")
+
+
 if __name__ == "__main__":
     unittest.main()

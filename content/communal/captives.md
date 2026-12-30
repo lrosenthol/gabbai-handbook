@@ -1,3 +1,6 @@
+::: pagebreak
+:::
+
 # Mi Shebeirach for Captives / מִי שֶׁבֵּרַךְ לִשְׁבוּיִים וְלַנֶּעְדָּרִים {#mi-shebeirach-captives}
 
 This is the form of the *Mi Shebeirach* for missing soldiers and captives in *The Koren Talpiot Shabbat Humash*.  *Siddur Avodat HaLev* has the congregation give charity for them (יִתְּנוּ צְדָקָה) rather than pray for them, and leaves out the verse יוֹדוּ לַה׳.  Since 2023 many congregations open with הַחֲטוּפִים, הַשְּׁבוּיִים וְהַנֶּעֱדָרִים ("the hostages, the captives and the missing").  Where it is the custom, the names of the captives (each with his or her mother's name) are read after וּשְׁבוּיָו ("and its captives").
@@ -5,9 +8,6 @@ This is the form of the *Mi Shebeirach* for missing soldiers and captives in *Th
 ```{.include}
 captives-prayer.md
 ```
-
-::: pagebreak
-:::
 
 **English translation**
 

@@ -73,8 +73,10 @@ def _prayer_wrapper(fill: str = "") -> tuple[str, str]:
 # The colour of the words said only on particular days.  Each class works on a
 # whole block (::: prayer-shabbat) or on a few words inside a line
 # ([words]{.prayer-high-holidays}); the span keeps the surrounding prayer
-# block's size and weight and changes only the colour.  nusach-chabad is
-# span-only: it marks the Chabad wording, in the colour of the Chabad boxes.
+# block's size and weight and changes only the colour.  nusach-chabad and
+# nusach-israel are span-only: they mark the Chabad wording, in the colour of
+# the Chabad boxes, and the wording used in Israel, in a dark orange
+# (contrast with white 5.5 : 1).
 
 PRAYER_COLOURS: dict[str, str] = {
     "prayer-shabbat":         "red",
@@ -82,6 +84,7 @@ PRAYER_COLOURS: dict[str, str] = {
     "prayer-high-holidays":   "teal",
     "prayer-shabbat-chaggim": "purple",
     "nusach-chabad":          "blue",
+    "nusach-israel":          'rgb("#b34700")',
 }
 
 PRAYER_OCCASION_LABELS: dict[str, str] = {
