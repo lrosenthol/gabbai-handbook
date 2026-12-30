@@ -188,10 +188,6 @@
 
     *Sha'arei Ephraim* 7:14: where only seven are called, the seventh is announced "*ya'amod* so-and-so son of so-and-so, *shevi'i*"; where they add, "the seventh is called without specification, like the other olim".
 
-[^tr0v3]: *Ma'amar Mordechai*, *Hilchot Shabbat* 31:42 and 31:45.
-
-    *Ma'amar Mordechai*, *Hilchot Shabbat* 31:42 and 31:45, uses *mosif* as the name of an added aliyah.  It does not give the words of the call.
-
 [^tr0v4]: *Sha'arei Ephraim* 7:14 and 7:16.
 
     *Sha'arei Ephraim* 7:14 (Shabbat) and 7:16 (Yom Tov on Shabbat): the oleh who completes the reading is announced "*ya'amod* so-and-so son of so-and-so, *acharon*".

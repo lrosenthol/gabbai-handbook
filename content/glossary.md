@@ -100,7 +100,6 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *mitzvah* (plural *mitzvot*) | מִצְוָה (מִצְוֹת) | A commandment; also a good deed. |
 | *mo'ed* | מוֹעֵד | A festival or appointed time. |
 | *mohel* | מוֹהֵל | The person who performs a circumcision. |
-| *mosif* | מוֹסִיף | "Adding": a name some congregations use for an added aliyah; see [Calling the Added Aliyot](#calling-hosafot). |
 | *mosif acharon* | מוֹסִיף אַחֲרוֹן | A name some congregations use for the *acharon*. |
 | *Musaf* | מוּסָף | The additional service on Shabbat, Rosh Chodesh and festivals. |
 | *neder* | נֶדֶר | A vow; here, a pledge to charity. |

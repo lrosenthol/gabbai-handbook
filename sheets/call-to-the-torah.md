@@ -225,12 +225,6 @@ When aliyot are added.  Follow the custom of the congregation.  By number, start
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
 :::
 
-**With *mosif*:**
-
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] מוֹסִיף
-:::
-
 **The last added aliyah, before the maftir:**
 
 ::: prayer
@@ -254,12 +248,6 @@ The added olim are often called after *shishi* (שִׁשִּׁי), before *shevi
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name]
-:::
-
-**With *mosif*:**
-
-::: transliteration
-*Ya'amod* [name] *ben* [father's name] *mosif*
 :::
 
 **The last added aliyah, before the maftir:**
