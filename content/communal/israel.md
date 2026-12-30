@@ -6,7 +6,7 @@ This prayer was composed by Chief Rabbi Yitzchak Isaac HaLevi Herzog (edited by 
 israel-prayer.md
 ```
 
-NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption").  Follow the congregation's custom.
+NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption"), or leave out some of the messianic passages in the last paragraph.  Follow the congregation's custom.
 
 **English translation**
 
