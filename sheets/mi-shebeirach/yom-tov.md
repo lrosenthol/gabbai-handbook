@@ -97,6 +97,10 @@ On weekdays of Chol HaMoed, leave out the words in green.  On Shabbat Chol HaMoe
 ../../content/mishebairachs/shared/sick-close.md
 ```
 :::
+
+```{.include}
+../../content/mishebairachs/shared/sick-female-note.md
+```
 ::::
 
 ::::: transliteration-page

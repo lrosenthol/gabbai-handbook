@@ -88,6 +88,10 @@ shared/close-many.md
 ../../content/mishebairachs/shared/sick-close.md
 ```
 :::
+
+```{.include}
+../../content/mishebairachs/shared/sick-female-note.md
+```
 ::::
 
 ::::: transliteration-page

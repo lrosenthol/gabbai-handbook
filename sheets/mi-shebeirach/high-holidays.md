@@ -130,6 +130,10 @@ shared/oleh-chabad-yom-kippur.md
 ../../content/mishebairachs/shared/sick-close.md
 ```
 :::
+
+```{.include}
+../../content/mishebairachs/shared/sick-female-note.md
+```
 ::::
 
 ::::: transliteration-page

@@ -8,3 +8,7 @@
 ../shared/sick-close.md
 ```
 :::
+
+```{.include}
+../shared/sick-female-note.md
+```
