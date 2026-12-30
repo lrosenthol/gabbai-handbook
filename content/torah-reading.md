@@ -327,7 +327,7 @@ When aliyot are added (see [Adding Aliyot](#adding-aliyot)), congregations diffe
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁמִינִי / תְּשִׁיעִי / עֲשִׂירִי]
 :::
 
-**By name only.**  *Sha'arei Ephraim* gives this form: where aliyot are added, even the seventh oleh is called without a number, and only the last is given a title, *acharon*.[^tr0v2]  It also serves when there are more than ten olim, as on Simchat Torah:
+**By name only.**  *Sha'arei Ephraim* gives this form: where aliyot are added, even the seventh oleh is called without a number, and only the last is given a title, *acharon*:[^tr0v2]
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
@@ -345,15 +345,15 @@ In all of these, the last of the added olim, the *acharon*, is announced:[^tr0v4
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-On Yom Tov the required aliyot end with *chamishi*, and on Yom Kippur with *shishi*.  A congregation that adds on those days (see [When Aliyot May Be Added](#when-aliyot-added)) calls the added aliyot in the same ways, starting straight after that: by number, the first added aliyah is *shishi* on Yom Tov and *shevi'i* on Yom Kippur.  When Yom Tov falls on Shabbat, seven are required and the added aliyot start with the eighth, as on any Shabbat.  Where nothing is added, the last oleh before the maftir is called by his number, not as *acharon*.[^tr0v5]  On Simchat Torah the last olim before the maftir are called by their titles, *Chatan Torah* (חֲתַן תּוֹרָה) and *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית), and not as *acharon*.[^tr0v8]
+On Yom Tov the required aliyot end with *chamishi*, and on Yom Kippur with *shishi*.  A congregation that adds on those days (see [When Aliyot May Be Added](#when-aliyot-added)) calls the added aliyot in the same ways, starting straight after that: by number, the first added aliyah is *shishi* on Yom Tov and *shevi'i* on Yom Kippur.  When Yom Tov or Yom Kippur falls on Shabbat, seven are required and the added aliyot start with the eighth, as on any Shabbat.  Where nothing is added, the last oleh before the maftir is called by his number, not as *acharon*.[^tr0v5]  On Simchat Torah the last olim before the maftir are called by their titles, *Chatan Torah* (חֲתַן תּוֹרָה) and *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית), and not as *acharon*.[^tr0v8]
 
 On a Shabbat when the last oleh before the maftir reads from the second of three scrolls (for example, Shabbat Rosh Chodesh Tevet), he is the *acharon* if aliyot were added; the oleh who finishes the weekly portion in the first scroll is not.[^tr0v6]
 
 ::: note-sephardic
-Where the custom is to add, the added olim are often called after *shishi*, before *shevi'i*.[^tr0v7]  *Shevi'i* is then the last of the regular aliyot, and the added ones are not called by number.
+Where the custom is to add, the added olim are often called after *shishi*, before *shevi'i*.[^tr0v7]  *Shevi'i* is then the last one called before the maftir.
 :::
 
-<!-- Editors: no printed source was found for the spoken calls by number from the eighth on, or with מוֹסִיף: both are common practice.  Ma'amar Mordechai attests מוסיף only as the name of the aliyah.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article. -->
+<!-- Editors: no printed source was found for the spoken calls by number from the eighth on, or with מוֹסִיף: both are common practice.  Ma'amar Mordechai attests מוסיף only as the name of the aliyah.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article.  Also not established: how the added olim are called where they come before shevi'i (by number, by name only or with מוֹסִיף).  Ma'amar Mordechai 31:43 gives only their place. -->
 
 #### A Kohen or Levi in a Later Aliyah
 

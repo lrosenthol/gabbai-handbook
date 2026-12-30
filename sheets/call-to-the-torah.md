@@ -210,7 +210,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 ## Calling the Added Aliyot / הַקְּרִיאָה לַהוֹסָפוֹת
 
 ::: instruction
-When aliyot are added.  Follow the custom of the congregation.  By number, start after the last required aliyah: with the eighth on Shabbat, and, where aliyot are added then, with the sixth on Yom Tov and the seventh on Yom Kippur.
+When aliyot are added.  Follow the custom of the congregation.  By number, start after the last required aliyah: with the eighth on Shabbat, including a festival or Yom Kippur that falls on it; on a weekday, where aliyot are added, with the sixth on Yom Tov and the seventh on Yom Kippur.
 :::
 
 **By number:**
@@ -238,7 +238,7 @@ When aliyot are added.  Follow the custom of the congregation.  By number, start
 :::
 
 ::: note-sephardic
-The added olim are often called after *shishi* (שִׁשִּׁי), before *shevi'i* (שְׁבִיעִי), and not by number.
+The added olim are often called after *shishi* (שִׁשִּׁי), before *shevi'i* (שְׁבִיעִי), which is then called last, before the maftir.
 :::
 
 :::: transliteration-page
