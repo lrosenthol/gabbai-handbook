@@ -333,7 +333,19 @@ When aliyot are added (see [Adding Aliyot](#adding-aliyot)), congregations diffe
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
 :::
 
-With either form, the last of the added olim, the *acharon*, is announced:[^tr0v4]
+**As a *hosafah*** (הוֹסָפָה, "addition").  Some congregations call each one as an addition, counting from the first added aliyah, so the count is the same on Shabbat and Yom Tov.  Some count with ordinals:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [רִאשׁוֹנָה / שְׁנִיָּה / שְׁלִישִׁית]
+:::
+
+Others count with letters:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [אָלֶף / בֵּית / גִּימֶל]
+:::
+
+Whichever form is used, the last of the added olim, the *acharon*, is announced:[^tr0v4]
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
@@ -347,7 +359,7 @@ On a Shabbat when the last oleh before the maftir reads from the second of three
 Where the custom is to add, the added olim are often called after *shishi*, before *shevi'i*.[^tr0v7]  *Shevi'i* is then the last one called before the maftir.
 :::
 
-<!-- Editors: no printed source was found for the spoken call by number from the eighth on: it is common practice.  A call with מוֹסִיף in place of the number is left out by the author's decision.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article.  Also not established: how the added olim are called where they come before shevi'i (by number or by name only).  Ma'amar Mordechai 31:43 gives only their place. -->
+<!-- Editors: no printed source was found for the spoken call by number from the eighth on, or as a hosafah, numbered or lettered: these are congregational customs, the last as reported by the author (PR #335).  A call with מוֹסִיף in place of the number is left out by the author's decision.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article.  Also not established: how the added olim are called where they come before shevi'i (by number, by name only or as a hosafah).  Ma'amar Mordechai 31:43 gives only their place. -->
 
 #### A Kohen or Levi in a Later Aliyah
 
