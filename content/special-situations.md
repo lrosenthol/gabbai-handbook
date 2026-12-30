@@ -166,9 +166,6 @@ A scroll known to be defective (*pasul*, פָּסוּל) is not taken out for th
 - **Torn stitching** between two sheets.  Ask the rabbi, since rulings differ on how much stitching must remain.[^ssd30]
 - **Wax or tallow** on the letters is removed on a weekday.  On Shabbat or Yom Tov the scroll is read if the letters can still be seen.  If a word that must be read is hidden, and the wax cannot be made to fall off indirectly, as by bending the parchment once it has hardened, the scroll is not read.[^ssd31]
 
-::: pagebreak
-:::
-
 ### Continuing the Reading {#scroll-defect-continue}
 
 The olim who have already said their closing blessing count, and the reading does not go back to the beginning.[^ssd7]  What happens next depends on when the defect is found and whether there is another scroll.  In the table, an "ordinary Shabbat" is one on which the maftir only repeats the end of the weekly portion.  Where the maftir has a reading of his own, as on Yom Tov, it is read from its own scroll as usual; if there is none, ask the rabbi.

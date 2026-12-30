@@ -240,7 +240,8 @@ reused by later citations (the heading is repeated in the table of contents).
 The `notes:` block of `project.yaml` sets one style for the whole book; the
 filter (`_notes` in `scripts/typst_filter.py`) does the layout:
 
-- `style: split` (used by the handbook): the short reference is a footnote. If
+- `style: split` (used by both publications; the bimah sheets put the endnotes
+  in one list at the end of the book, `endnotes_placement: book`): the short reference is a footnote. If
   the note has a detailed part, that is an endnote with the same number, and the
   footnote ends "See note N, p. X", so the endnotes skip some numbers. A note
   cited again repeats its reference and points to the first endnote.

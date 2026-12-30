@@ -15,15 +15,15 @@ pages:
     page: 1
   # Check these when chapters grow or move: the page numbers do not follow.
   - name: torah-reading
-    page: 8
+    page: 9
   - name: mi-shebeirach
-    page: 60
+    page: 64
   - name: kaddish
-    page: 22
+    page: 24
   - name: aliyot-laws
-    page: 83
+    page: 89
   - name: glossary
-    page: 131
+    page: 139
 
 # The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
 # page (an even position in the PDF), its transliteration on the next one.

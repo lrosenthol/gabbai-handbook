@@ -6,7 +6,7 @@
 
 [^kd1]: Rema, *Orach Chayyim* 55:3; *Shulchan Aruch*, *Orach Chayyim* 236:2 and 132:2.
 
-    *Shulchan Aruch*, *Orach Chayyim* 55:3, Rema (the full Kaddish after the *Amidah* belongs to the prayer, "for it says *titkabel tzlotehon*"); *OC* 236:2 (Kaddish before the evening *Amidah*); *OC* 132:2 (after *Uva Letziyon*, *Aleinu* and Mourner's Kaddish follow).  The service-by-service order above follows standard Ashkenazic siddurim; check it against your congregation's siddur.
+    *Shulchan Aruch*, *Orach Chayyim* 55:3, Rema (the full Kaddish after the *Amidah* belongs to the prayer, "for it says *titkabel tzlotehon*"); *OC* 236:2 (Kaddish before the evening *Amidah*); *OC* 132:2 (after *Uva Letziyon*, *Aleinu* and Mourner's Kaddish follow).  The order given for each service follows standard Ashkenazic siddurim; check it against your congregation's siddur.
 
 [^kd2]: *Shulchan Aruch*, *Orach Chayyim* 55:3, Rema, as above.
 
