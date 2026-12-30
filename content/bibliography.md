@@ -219,7 +219,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Siddurim, Machzorim and Guides
 
 ::: bibliography
-*Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
+*Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  The Chabad form of the oleh's *Mi Shebeirach* on Yom Kippur follows it, and the form for Rosh Hashanah follows its companion for that festival.
 
 *Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It was consulted on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
 

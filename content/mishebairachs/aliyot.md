@@ -19,15 +19,18 @@ shared/close-one.md
 :::
 
 ::: note-chabad
-On Rosh Hashanah and Yom Kippur the Chabad machzor has a shorter form, without the words "in honour of the Day of Judgment":
+The Chabad machzorim have their own wording for the High Holidays.
+
+**Rosh Hashanah:**
 
 ```{.include}
-shared/oleh-opening.md
-shared/honour-shabbat-chabad.md
-shared/protect-one.md
-shared/success-one.md
-shared/sealed-one-chabad.md
-shared/close-one.md
+shared/oleh-chabad-rosh-hashanah.md
+```
+
+**Yom Kippur:**
+
+```{.include}
+shared/oleh-chabad-yom-kippur.md
 ```
 :::
 
