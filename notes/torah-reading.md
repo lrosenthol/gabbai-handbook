@@ -415,13 +415,13 @@
 
 [^tr43f]: *Mishnah Berurah* 142:4; Rashi on Genesis 18:21.
 
-    *Mishnah Berurah* 142:4, citing *Shulchan Atzei Shittim*, rules that a reader who reads a joining accent (*mesharet*, מְשָׁרֵת) in place of a separating one (*mafsik*, מַפְסִיק) is sent back when this changes the meaning.  He gives no example.  The one here is from Rashi on Genesis 18:21, who says that the *pesik* (פְּסִיק, the upright line) stands between עָשׂוּ and כָּלָה "to separate one word from the other".
+    *Mishnah Berurah* 142:4, citing *Shulchan Atzei Shittim*, rules that a reader who reads a joining accent (*mesharet*, מְשָׁרֵת) in place of a separating one (*mafsik*, מַפְסִיק) is sent back when this changes the meaning.  He gives no example.  The one here is from Rashi on Genesis 18:21, who says that the *pesik* (פְּסִיק, the upright line) stands between עָשׂוּ and כָּלָה "to separate one word from the other".  The accent on עָשׂוּ is itself a joining one (a *munach*, מֻנַּח); it is the line after it that marks the pause.
 
-<!-- Editors: (issue 248) FOR THE REVIEWING RABBI: no source seen applies the rule of Mishnah Berurah 142:4 to Genesis 18:21 itself; the rule is his and the example is Rashi's.  "They have done completely" is our wording of the reading Rashi excludes.  Exodus 17:9 (machar) was considered and rejected as the example: it is one of the five undecided verses (Yoma 52a–b), and Sha'arei Ephraim 3:15 tells the reader not to pause there (see tr45k). -->
+<!-- Editors: (issue 248) FOR THE REVIEWING RABBI: no source seen applies the rule of Mishnah Berurah 142:4 to Genesis 18:21 itself; the rule is his and the example is Rashi's.  Nor is the case quite the same: his is a joining accent read in place of a separating one, while here the written accent is already a joining one (munach) and what is missed is the pesik after it.  The text therefore gives it as a missed pause, not as an example of his rule.  "They have done completely" is our wording of the reading Rashi excludes.  Exodus 17:9 (machar) was considered and rejected as the example: it is one of the five undecided verses (Yoma 52a–b), and Sha'arei Ephraim 3:15 tells the reader not to pause there (see tr45k). -->
 
 [^tr43d]: *Mishnah Berurah* 142:4; but see *Biur Halacha* 142:1 and *Aruch HaShulchan*, *Orach Chayyim* 142:3.
 
-    *Mishnah Berurah* 142:4 (the reader is not sent back).  Against: the Vilna Gaon and the *Pri Chadash*, both cited in *Biur Halacha* 142:1; *Aruch HaShulchan*, *Orach Chayyim* 142:3 (an error in the word itself is corrected even if the meaning is unchanged, such as כֶּשֶׂב for כֶּבֶשׂ, both meaning "lamb").
+    *Mishnah Berurah* 142:4 (the reader is not sent back).  Against: *Biur Halacha* 142:1, citing the *Pri Chadash*, who sends the reader back for this very example, and the *Biur HaGra*, which questions the leniency for a similar one (מצריים for מצרים, "Egypt") and sends him back for confusing אִם ("if") with וְאִם ("and if"); *Aruch HaShulchan*, *Orach Chayyim* 142:3 (an error in the word itself is corrected even if the meaning is unchanged, such as כֶּשֶׂב for כֶּבֶשׂ, both meaning "lamb").
 
 [^tr43e]: *Mishnah Berurah* 142:4; *Sha'arei Ephraim* 3:14–16; Dr. Ely Simon, *The Complete Torah Reading Handbook*, p. 71.
 
