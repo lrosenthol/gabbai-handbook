@@ -38,12 +38,12 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *chacham* | חָכָם | A sage; the rabbi of a town. |
 | *chalal* | חָלָל | The son of a Kohen from a marriage forbidden to a Kohen, who does not have a Kohen's status. |
 | *Chanukah* | חֲנֻכָּה | The eight days marking the rededication of the Temple. |
-| *chatan* | חָתָן | A groom. |
+| *chatan* | חָתָן | A groom; he is called to the Torah as *he-chatan* (הֶחָתָן, "the groom"), see [A Groom](#calling-groom). |
 | *Chatan Bereishit* | חֲתַן בְּרֵאשִׁית | On Simchat Torah, the oleh called for the opening of the Torah, begun again. |
 | *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
 | *chatima* | חֲתִימָה | The closing words of a long blessing. |
 | *chatzi Kaddish* | חֲצִי קַדִּישׁ | Half Kaddish; see [Half Kaddish](#half-kaddish). |
-| *chazak* | חֲזַק | "Be strong": said to one who has finished reading. |
+| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and added by some congregations at the end of certain calls; see [A Groom](#calling-groom) (and a bar mitzvah), [The Call](#calling-maftir) for the maftir, and [The Oleh Who Completes a Book](#calling-chazak). |
 | *chazzan* | חַזָּן | The person who leads the prayers; also called the *shaliach tzibbur*. |
 | *cherem* | חֵרֶם | A communal ban. |
 | *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |
@@ -72,7 +72,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Hallel* | הַלֵּל | Psalms 113–118, said on festivals, Chanukah and Rosh Chodesh. |
 | *Hashkavah* | הַשְׁכָּבָה | "Laying to rest": the Sephardic memorial prayer; see [Hashkavah](#hashkavah). |
 | *hazkarat neshamot* | הַזְכָּרַת נְשָׁמוֹת | "Recalling the souls": prayers for the dead, said after the Torah reading; see [When It Is Said](#el-malei-when). |
-| *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
+| *hosafah*, *hosafot* | הוֹסָפָה, הוֹסָפוֹת | An added aliyah, added aliyot; see [Adding Aliyot](#adding-aliyot). |
 | *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners.  For the one said at the Torah reading, see [Half Kaddish](#half-kaddish). |
 | *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
 | *keriat ha-Torah* | קְרִיאַת הַתּוֹרָה | The public reading of the Torah. |

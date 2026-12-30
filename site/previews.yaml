@@ -17,13 +17,13 @@ pages:
   - name: torah-reading
     page: 9
   - name: mi-shebeirach
-    page: 64
+    page: 67
   - name: kaddish
-    page: 24
+    page: 26
   - name: aliyot-laws
-    page: 89
+    page: 92
   - name: glossary
-    page: 139
+    page: 142
 
 # The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
 # page (an even position in the PDF), its transliteration on the next one.
@@ -35,14 +35,14 @@ sheets:
   - name: sheets-calling-transliteration
     page: 9
   - name: sheets-blessings-hebrew
-    page: 10
+    page: 14
   - name: sheets-blessings-transliteration
-    page: 11
+    page: 15
   - name: sheets-full-hebrew
-    page: 74
+    page: 78
   - name: sheets-full-transliteration
-    page: 75
+    page: 79
   - name: sheets-shabbat-hebrew
-    page: 20
+    page: 24
   - name: sheets-shabbat-transliteration
-    page: 21
+    page: 25

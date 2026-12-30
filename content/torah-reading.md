@@ -76,7 +76,7 @@ Ta'anit Esther is read like the others: *Vayechal* (וַיְחַל) at Shacharit
 
 The mishnah that sets the numbers in the table also says whether the gabbai may go beyond them.  For Monday, Thursday and Shabbat Mincha (three), it says אֵין פּוֹחֲתִין וְאֵין מוֹסִיפִין עֲלֵיהֶן: "one may neither decrease the number nor add to them."  For Rosh Chodesh and Chol HaMoed (four), the wording is almost the same: אֵין פּוֹחֲתִין מֵהֶן וְאֵין מוֹסִיפִין עֲלֵיהֶן.  On those days there is also no haftarah.  For Yom Tov (five), Yom Kippur (six) and Shabbat (seven), it says אֵין פּוֹחֲתִין מֵהֶן, אֲבָל מוֹסִיפִין עֲלֵיהֶן: "one may not decrease them, but one may add to them."[^tr0f]  The extra aliyot are called *hosafot* (הוֹסָפוֹת).  On a weekday, adding is ruled out so as not to keep people from their work.[^tr0g]
 
-#### When Aliyot May Be Added
+#### When Aliyot May Be Added {#when-aliyot-added}
 
 | Day                                                     | May aliyot be added?                         |
 | ------------------------------------------------------- | -------------------------------------------- |
@@ -117,9 +117,9 @@ The *hosafot* come out of the same day's reading.  The total does not grow; the 
 
 When aliyot are added, the last aliyah before half-Kaddish and maftir is called *acharon* ("last").  It completes the portion and is regarded as an honour.  Some congregations treat it, like *shishi* (שִׁשִּׁי), as an aliyah to give to a person of distinction.[^tr0v]
 
-The aliyot before it are called by number as usual (see [The Third Aliyah Onward](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]).[^tr0v1]
+For how the aliyot before it are called, see [Calling the Added Aliyot](#calling-hosafot).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]).[^tr0v1]
 
-<!-- Editors: the term acharon is attested in Sha'arei Ephraim 1:17; no printed source yet for the spoken formula itself.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
+<!-- Editors: Sha'arei Ephraim 7:14 and 7:16 print the call as "ya'amod … acharon", without ha-; the book keeps ha-acharon, the common form.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print. -->
 
 The first two aliyot always go to a Kohen and a Levi.  For whether a Kohen or Levi may be called again as *acharon* or for another added aliyah, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A.
 
@@ -317,15 +317,85 @@ From the third aliyah onward, the gabbai announces the number of the aliyah:
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
 :::
 
-If calling an *acharon*, the gabbai announces:
+#### Calling the Added Aliyot {#calling-hosafot}
+
+When aliyot are added (see [Adding Aliyot](#adding-aliyot)), congregations differ on how to call those before the *acharon*.  Follow the local custom.
+
+**By number.**  The numbers simply continue, on Shabbat from the eighth:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁמִינִי / תְּשִׁיעִי / עֲשִׂירִי]
+:::
+
+**By name only.**  *Sha'arei Ephraim* gives this form: where aliyot are added, even the seventh oleh is called without a number, and only the last is given a title, *acharon*:[^tr0v2]
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
+:::
+
+**As a *hosafah*** (הוֹסָפָה, "addition").  Some congregations call each one as an addition, counting from the first added aliyah, so the count is the same on Shabbat and Yom Tov.  Some count with ordinals:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [רִאשׁוֹנָה / שְׁנִיָּה / שְׁלִישִׁית]
+:::
+
+Others count with letters:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [אָלֶף / בֵּית / גִּימֶל]
+:::
+
+Whichever form is used, the last of the added olim, the *acharon*, is announced:[^tr0v4]
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
+On Yom Tov the required aliyot end with *chamishi*, and on Yom Kippur with *shishi*.  A congregation that adds on those days (see [When Aliyot May Be Added](#when-aliyot-added)) calls the added aliyot in the same ways, starting straight after that: by number, the first added aliyah is *shishi* on Yom Tov and *shevi'i* on Yom Kippur.  When Yom Tov or Yom Kippur falls on Shabbat, seven are required and the added aliyot start with the eighth, as on any Shabbat.  Where nothing is added, the last oleh before the maftir is called by his number, not as *acharon*.[^tr0v5]  On Simchat Torah the last olim before the maftir are called by their titles, *Chatan Torah* (חֲתַן תּוֹרָה) and *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית), and not as *acharon*.[^tr0v8]
+
+On a Shabbat when the last oleh before the maftir reads from the second of three scrolls (for example, Shabbat Rosh Chodesh Tevet), he is the *acharon* if aliyot were added; the oleh who finishes the weekly portion in the first scroll is not.[^tr0v6]
+
+::: note-sephardic
+Where the custom is to add, the added olim are often called after *shishi*, before *shevi'i*.[^tr0v7]  *Shevi'i* is then the last one called before the maftir.
+:::
+
+<!-- Editors: no printed source was found for the spoken call by number from the eighth on, or as a hosafah, numbered or lettered: these are congregational customs, the last as reported by the author (PR #335).  A call with מוֹסִיף in place of the number is left out by the author's decision.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article.  Also not established: how the added olim are called where they come before shevi'i (by number, by name only or as a hosafah).  Ma'amar Mordechai 31:43 gives only their place. -->
+
+#### A Kohen or Levi in a Later Aliyah
+
 If a Kohen or Levi is called for a later aliyah (for example, *acharon* or maftir), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.  For when this is allowed, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A; for the *acharon* itself, see [The *Acharon*](#acharon).
 
 <!-- Editors: a Sephardic note (call by name only, without the aliyah number; some add "v'yevarech") was removed: the source given, Ben Ish Chai, Toldot §9, is about the morning hand-washing water.  Restore it only with a real source. -->
+
+### The Oleh Who Completes a Book {#calling-chazak}
+
+When an aliyah completes one of the five books of the Torah, many Ashkenazic congregations add *chazak* (חֲזַק, "be strong") at the end of the call.  On Shabbat this is the oleh who finishes the weekly portion, on the Shabbatot when *Vayechi*, *Pekudei*, *Bechukotai* and *Masei* are read.  He is usually the last oleh before the maftir, but not when Rosh Chodesh is read from another scroll after him (see [Order with Three Scrolls](#order-three-scrolls)):
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שִׁשִּׁי / שְׁבִיעִי / הָאַחֲרוֹן] חֲזַק
+:::
+
+On Simchat Torah, the *Chatan Torah* (חֲתַן תּוֹרָה), who completes the whole Torah, is called with חֲתַן תּוֹרָה חֲזַק after his name.[^tr46]
+
+The maftir does not complete the book: he only repeats its last verses, or reads a different passage from another scroll,[^tr46a] so this *chazak* is not his.  (For the *chazak* that some add to every maftir's call, see [The Call](#calling-maftir).)
+
+<!-- Editors: Sha'arei Ephraim 8:60 has chazak in the call only for the Chatan Torah.  For the four Shabbatot no printed source has been read: it is current practice (see issue #240, with leads to check, including HebrewBooks 46545, p. 46).  That chazak belongs to the oleh who finishes the portion, and not to the maftir, is inferred from the maftir's only repeating the verses; no source says so directly. -->
+
+### A Groom {#calling-groom}
+
+A groom called to the Torah in honour of his wedding is announced with the title *he-chatan* (הֶחָתָן, "the groom") before his name:[^tr47]
+
+::: prayer
+יַעֲמֹד הֶחָתָן [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
+:::
+
+The rest of the call is the same as for any other oleh: *ha-Kohen* or *ha-Levi* is added after his name, and *ha-acharon* or *ha-maftir* takes the place of the number.
+
+In some congregations the gabbai says *ya'amod* three times when he calls a groom (*ya'amod, ya'amod, ya'amod he-chatan …*), and some end the call with *chazak*.[^tr47]  The same is done for [a bar mitzvah](#calling-bar-mitzvah).  Follow the congregation's custom.
+
+For when a groom is called, see [The Groom's *Aufruf* Aliyah](#groom-aufruf) in Annex A; for his *Mi Shebeirach*, see [Groom](#mi-shebeirach-chatan).
+
+<!-- Editors: no halachic work or book of customs was found for the threefold ya'amod.  It is attested as current practice, for both a groom and a bar mitzvah, in a congregation's own guide (Darkei Noam, Gabbai Tools, 2019, pp. 22 and 24); see issue #241.  Page 22 also has chazak for a bar mitzvah. -->
 
 ## Mi Shebeirach During the Reading {#mi-shebeirach-at-the-reading}
 
@@ -538,6 +608,10 @@ The maftir is called after half-Kaddish (with two or three scrolls, at the point
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
+Some congregations add *chazak* (חֲזַק, "be strong") at the end of the call.  Follow the congregation's custom.
+
+<!-- Editors: chazak for any maftir is current practice, as reported by the author (PR #334), and has nothing to do with completing a book; no printed source yet. -->
+
 If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.
 
 #### A Bar Mitzvah {#calling-bar-mitzvah}
@@ -547,6 +621,8 @@ For a bar mitzvah boy many congregations add *ha-bachur ha-bar mitzvah* before h
 ::: prayer
 יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
+
+In some congregations the gabbai says *ya'amod* three times when he calls a bar mitzvah (*ya'amod, ya'amod, ya'amod ha-bachur …*), and some end the call with *chazak*, as for [a groom](#calling-groom).  Follow the congregation's custom.
 
 After the boy's closing blessing his father says [Baruch Shepetarani](#baruch-shepetarani).
 
