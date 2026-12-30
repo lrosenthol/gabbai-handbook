@@ -6,7 +6,7 @@ This prayer was composed by Chief Rabbi Yitzchak Isaac HaLevi Herzog (edited by 
 israel-prayer.md
 ```
 
-NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption"), or leave out messianic passages in the last paragraph, most commonly וּשְׁלַח לָנוּ מְהֵרָה בֶּן דָּוִד מְשִׁיחַ צִדְקֶךָ, לִפְדּוֹת מְחַכֵּי קֵץ יְשׁוּעָתֶךָ ("and send us quickly the son of David, Your righteous Messiah, to redeem those who await Your salvation").  Follow the congregation's custom.
+NOTE: Some congregations leave out or reword the phrase רֵאשִׁית צְמִיחַת גְּאֻלָּתֵנוּ ("the first flowering of our redemption"), or leave out messianic passages in the last paragraph, such as וּשְׁלַח לָנוּ מְהֵרָה בֶּן דָּוִד מְשִׁיחַ צִדְקֶךָ, לִפְדּוֹת מְחַכֵּי קֵץ יְשׁוּעָתֶךָ ("and send us quickly the son of David, Your righteous Messiah, to redeem those who await Your salvation").  Follow the congregation's custom.
 
 **English translation**
 
