@@ -213,12 +213,16 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
-**Some congregations add:** חֲזַק
+**Some congregations add:**
+
+::: prayer
+חֲזַק
+:::
 
 ## Calling a Groom / קְרִיאַת הֶחָתָן
 
 ::: instruction
-In some congregations *ya'amod* is said three times for a groom or a bar mitzvah, and some end the call with *chazak* (חֲזַק).
+In some congregations *ya'amod* is said three times for a groom or a bar mitzvah, and some end the call with *chazak* (חֲזַק).  A groom called for an added aliyah: in place of the number, use the congregation's form for added aliyot.
 :::
 
 ::: prayer
@@ -242,11 +246,11 @@ In some congregations *ya'amod* is said three times for a groom or a bar mitzvah
 ## Completing a Book of the Torah / סִיּוּם חֻמָּשׁ
 
 ::: instruction
-For the last oleh before the maftir, when *Vayechi*, *Pekudei*, *Bechukotai* or *Masei* is read, where this is the custom.
+For the oleh who finishes the weekly portion, when *Vayechi*, *Pekudei*, *Bechukotai* or *Masei* is read, where this is the custom.
 :::
 
 ::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁבִיעִי / הָאַחֲרוֹן] חֲזַק
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שִׁשִּׁי / שְׁבִיעִי / הָאַחֲרוֹן] חֲזַק
 :::
 
 :::: transliteration-page
@@ -256,7 +260,11 @@ For the last oleh before the maftir, when *Vayechi*, *Pekudei*, *Bechukotai* or 
 *Ya'amod* [name] *ben* [father's name] *ha-maftir*
 :::
 
-**Some congregations add:** *chazak*
+**Some congregations add:**
+
+::: transliteration
+*chazak*
+:::
 
 ## Calling a Groom
 
@@ -281,7 +289,7 @@ For the last oleh before the maftir, when *Vayechi*, *Pekudei*, *Bechukotai* or 
 ## Completing a Book of the Torah
 
 ::: transliteration
-*Ya'amod* [name] *ben* [father's name] [*shevi'i* / *ha-acharon*] *chazak*
+*Ya'amod* [name] *ben* [father's name] [*shishi* / *shevi'i* / *ha-acharon*] *chazak*
 :::
 
 ::::

@@ -67,7 +67,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Chesed LaAlafim*.  Rabbi Eliezer Papo (author of the *Pele Yo'etz*); 19th century.  A commentary on *Orach Chayyim* following Sephardic and kabbalistic custom.  It is cited, through the *Kaf HaChaim*, on the greetings exchanged at an aliyah, and, through the *Tzitz Eliezer*, on an error in a verse where the divine name occurs again.
 
-*Chukei Chaim*.  A 21st-century series of Hebrew sheets, each on the halacha and custom of one subject, with sources.  It is cited on the wording of the call for a groom (no. 281, on the *aufruf*).
+*Chukei Chaim*.  A 21st-century series of Hebrew sheets from the *Cheder Hora'ah* (rabbinic court of instruction) headed by Rabbi Chaim Aharon Bleier in Jerusalem, each on the halacha and custom of one subject, with sources.  It is cited on the wording of the call for a groom (no. 281, on the *aufruf*).
 
 *Darkei Moshe*.  Rabbi Moshe Isserles (the Rema); 16th century.  A commentary on the *Tur*, setting out the Ashkenazic rulings and customs that the *Beit Yosef* does not follow.  It is cited on calling a Levi when there is no Kohen.
 

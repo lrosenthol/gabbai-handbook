@@ -204,9 +204,9 @@
 
     *Sha'arei Ephraim* 8:60 (after the *reshut* the *Chatan Torah* is called "*ya'amod* so-and-so, son of so-and-so, *Chatan Torah chazak*"; in 8:62 the call for the *Chatan Bereishit*, who does not complete a book, has no *chazak*).  Compare Rema, *Orach Chayyim* 139:11 (the custom of saying *chazak* to each person who finishes reading from the Torah, based on Joshua 1:8–9).
 
-[^tr46a]: *Kitzur Shulchan Aruch* 78:8.
+[^tr46a]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Kitzur Shulchan Aruch* 78:8.
 
-    *Kitzur Shulchan Aruch* 78:8 (on an ordinary Shabbat the maftir repeats what the seventh oleh read, only out of honour for the Torah).
+    *Shulchan Aruch*, *Orach Chayyim* 282:4 (the maftir goes back and reads what the seventh oleh read), with Rema (when two or three scrolls are taken out, the maftir reads from the last); *Kitzur Shulchan Aruch* 78:8 (on an ordinary Shabbat the maftir repeats what the seventh oleh read, only out of honour for the Torah).
 
 [^tr47]: *Chukei Chaim*, no. 281, §32, citing *HaMata'amim*.
 
