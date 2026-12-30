@@ -41,7 +41,11 @@
 
 ## When It Is Said
 
-Said by mourners and by those observing a yahrzeit, mainly after *Aleinu* (עָלֵינוּ) and after the Psalm of the Day, and after other verses or psalms that end the service.[^kd11]  Even if there is no mourner in the synagogue, someone who has lost both parents says it, and others may say it if their parents do not object.[^kd12]  A minyan is required.[^kd3]  It is the same text as the Full Kaddish, but without *titkabel*.  The congregation answers along with the mourners (the responses marked קָהָל וַאֲבֵלִים).  The text follows *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז).  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
+Said by mourners and by those observing a yahrzeit, mainly after *Aleinu* (עָלֵינוּ) and after the Psalm of the Day, and after other verses or psalms that end the service.[^kd11]  A minyan is required.[^kd3]  It is the same text as the Full Kaddish, but without *titkabel*.  The congregation answers along with the mourners (the responses marked קָהָל וַאֲבֵלִים).  The text follows *Nusach Ashkenaz* (נוּסַח אַשְׁכְּנַז).  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
+
+**When no mourner is present:** the Kaddish after *Aleinu* is still said, by someone who has lost both parents, or by someone else whose parents do not object.[^kd12]  The one after the Psalm of the Day was added for mourners, and is not needed when there are none.[^kd22]  For any others, follow the custom of the congregation.
+
+**When there are several mourners:** each Kaddish was once said by one mourner alone, so the Ashkenazic codes set an order of priority: first a mourner in the week of shiva, then those within thirty days of the burial and those with yahrzeit, then the other mourners of the year, with lots drawn between equals.  In many congregations today they all say it together, and no order is needed.[^kd23]
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
@@ -65,6 +69,6 @@ The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 
 עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
 
-**Who says it:** the priority and permission rules above come from the Rema.  The only Sephardic source cited here is the *Kaf HaChaim*, which records the Sephardic custom that three or four mourners say Kaddish together as one, and that anyone else who wishes may join them.[^kd18]  This sheet cites no Sephardic source on who qualifies as a mourner (for example, a relative other than a parent, or for how many months); follow the practice of the congregation and its rabbi.
+**Who says it:** the rules on the facing page, for when no mourner is present and when there are several, come from Ashkenazic sources.  The only Sephardic source cited here is the *Kaf HaChaim*, which records the Sephardic custom that three or four mourners say Kaddish together as one, and that anyone else who wishes may join them.[^kd18]  This sheet cites no Sephardic source on who qualifies as a mourner (for example, a relative other than a parent, or for how many months); follow the practice of the congregation and its rabbi.
 
 :::

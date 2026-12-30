@@ -4,6 +4,14 @@
 
 [^kd12]: Rema, *Orach Chayyim* 132:2; *Mishnah Berurah* 132:11.
 
+[^kd22]: *Aruch HaShulchan*, *Orach Chayyim* 133:2; but see *Mishnah Berurah* 132:10.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 133:2 (no Kaddish is needed after the Psalm of the Day, since four have already been said and Kaddishim should not be multiplied; orphans adopted the custom of saying one there, so when there is no orphan in the synagogue it is not needed).  But see *Mishnah Berurah* 132:10 (a Kaddish is always needed after verses are said), a reason given for the Kaddish after *Aleinu* that could apply after a psalm too.
+
+[^kd23]: *Biur Halacha* 132, *Ma'amar Kaddishin*; Rema, *Yoreh De'ah* 376:4; *Kitzur Shulchan Aruch* 26:2–18; *Aruch HaShulchan*, *Yoreh De'ah* 376:16.
+
+    *Biur Halacha* 132, *Ma'amar Kaddishin* (a summary of the laws of Kaddish, with the full order of priority, including residents and visitors, and lots between equals); Rema, *Yoreh De'ah* 376:4, and *Kitzur Shulchan Aruch* 26:2–18 (the order of priority).  The sources differ on a mourner within thirty days and one with yahrzeit: the Rema gives the one with yahrzeit a single Kaddish, and so does the *Kitzur* (26:6), but if there are several with yahrzeit it gives each of them one, even if none is left for the mourner within thirty days; *Aruch HaShulchan*, *Yoreh De'ah* 376:16, notes that others put yahrzeit first.  On saying it together: *Kitzur Shulchan Aruch* 26:18 (in many places two or three say it together, to avoid quarrels); *Aruch HaShulchan*, *Yoreh De'ah* 376:16 (the order of priority is custom, with no basis in strict law, and "now everyone says Kaddish", since it cannot be divided among them).
+
 [^kd1]: Rema, *Orach Chayyim* 55:3; *Shulchan Aruch*, *Orach Chayyim* 236:2 and 132:2.
 
     *Shulchan Aruch*, *Orach Chayyim* 55:3, Rema (the full Kaddish after the *Amidah* belongs to the prayer, "for it says *titkabel tzlotehon*"); *OC* 236:2 (Kaddish before the evening *Amidah*); *OC* 132:2 (after *Uva Letziyon*, *Aleinu* and Mourner's Kaddish follow).  The order given for each service follows standard Ashkenazic siddurim; check it against your congregation's siddur.
