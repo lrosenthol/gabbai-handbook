@@ -71,7 +71,7 @@ from `content/`.
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
 - Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
   spellings
-- Print-ready, two-sided A4 PDFs: the handbook is bound on the left, the bimah
+- Print-ready, two-sided US Letter PDFs: the handbook is bound on the left, the bimah
   sheets on the right (`direction` in the project file)
 
 ## Prerequisites

@@ -27,7 +27,7 @@ typography:
   heading_scale: 1.3
 
 layout:
-  paper: "a4"
+  paper: "us-letter"   # 8.5 × 11 in
   # The inner margin is at the binding: on the left for `direction: ltr`, on
   # the right for `rtl`.  In a two-sided book it changes sides on every page.
   top_margin: "2.5cm"

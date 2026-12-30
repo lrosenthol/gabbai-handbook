@@ -41,7 +41,7 @@ typography:
   heading_below_scale: 0.7
 
 layout:
-  paper: "a4"
+  paper: "us-letter"   # 8.5 × 11 in
   # Two-sided and bound on the right (`direction: rtl`): the wider inner
   # margin is at the binding, and changes sides on every page.
   top_margin: "2cm"
@@ -68,8 +68,12 @@ layout:
 output:
   filename: "Ya'amod - Bimah Sheets.pdf"
 
+# As in the handbook: the short references are footnotes and the detailed notes
+# are endnotes with the same numbers, here in one list at the end of the book.
 notes:
-  style: footnotes
+  style: split
+  endnotes_placement: book
+  title: "Notes"
 
 # Ordered list of files relative to the sheets/ directory.  Each sheet is a
 # level-1 heading, so it starts on a new page and is listed in the TOC.
