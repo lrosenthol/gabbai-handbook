@@ -64,3 +64,101 @@ shared/close-many.md
 :::
 ::::
 :::::
+
+::: pagebreak
+:::
+
+:::: {.run-in .bare-prayer-shabbat}
+## Male Patient / לְחוֹלֶה
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/sick-male.md
+../../content/mishebairachs/shared/sick-shabbat.md
+../../content/mishebairachs/shared/sick-close.md
+```
+:::
+
+## Female Patient / לְחוֹלָה
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/sick-female.md
+../../content/mishebairachs/shared/sick-shabbat.md
+../../content/mishebairachs/shared/sick-close.md
+```
+:::
+::::
+
+::::: transliteration-page
+:::: {.run-in .bare-prayer-shabbat}
+## Male Patient
+
+::: transliteration
+```{.include}
+shared/sick-male.md
+shared/sick-shabbat.md
+shared/sick-close.md
+```
+:::
+
+## Female Patient
+
+::: transliteration
+```{.include}
+shared/sick-female.md
+shared/sick-shabbat.md
+shared/sick-close.md
+```
+:::
+::::
+:::::
+
+::: pagebreak
+:::
+
+:::: {.run-in .bare-prayer-shabbat}
+## Male Patients (or Men and Women) / לְחוֹלִים (אוֹ לְחוֹלִים וּלְחוֹלוֹת)
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/sick-men.md
+../../content/mishebairachs/shared/sick-shabbat.md
+../../content/mishebairachs/shared/sick-close.md
+```
+:::
+
+## Female Patients / לְחוֹלוֹת
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/sick-women.md
+../../content/mishebairachs/shared/sick-shabbat.md
+../../content/mishebairachs/shared/sick-close.md
+```
+:::
+::::
+
+::::: transliteration-page
+:::: {.run-in .bare-prayer-shabbat}
+## Male Patients (or Men and Women)
+
+::: transliteration
+```{.include}
+shared/sick-men.md
+shared/sick-shabbat.md
+shared/sick-close.md
+```
+:::
+
+## Female Patients
+
+::: transliteration
+```{.include}
+shared/sick-women.md
+shared/sick-shabbat.md
+shared/sick-close.md
+```
+:::
+::::
+:::::
