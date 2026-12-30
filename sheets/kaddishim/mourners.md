@@ -45,7 +45,7 @@ Said by mourners and by those observing a yahrzeit, mainly after *Aleinu* (עָ�
 
 **When no mourner is present:** the Kaddish after *Aleinu* is still said, by someone who has lost both parents, or by someone else whose parents do not object.[^kd12]  The one after the Psalm of the Day was added for mourners, and is not needed when there are none.[^kd22]  For any others, follow the custom of the congregation.
 
-**When there are several mourners:** each Kaddish was once said by one mourner alone, so the Ashkenazic codes set an order of priority: first a mourner in the week of shiva, then those within thirty days of the burial and those with yahrzeit, then the other mourners of the year, with lots drawn between equals.  In many congregations today they all say it together, and no order is needed.[^kd23]
+**When there are several mourners:** each Kaddish was once said by one mourner alone, so the Ashkenazic codes set an order of priority: first a mourner in the week of shiva; then those within thirty days of the burial, except that one with yahrzeit says one of the Kaddishim; then the other mourners of the year.  Equals draw lots.  In many congregations today they all say it together, and no order is needed.[^kd23]
 
 ::: note-chabad
 **Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
