@@ -383,8 +383,8 @@ $endif$
   below:  1em,
   breakable: true,
 )[
-  #text(size: 0.8em, weight: "bold", fill: color, tracking: 0.08em)[#label]
-  #v(0.3em, weak: true)
+  // Sticky, so that a page break never leaves the label behind on its own.
+  #block(sticky: true, below: 0.6em, text(size: 0.8em, weight: "bold", fill: color, tracking: 0.08em, label))
   #set text(size: 0.92em)
   #body
 ]
