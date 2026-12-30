@@ -327,6 +327,36 @@ If a Kohen or Levi is called for a later aliyah (for example, *acharon* or mafti
 
 <!-- Editors: a Sephardic note (call by name only, without the aliyah number; some add "v'yevarech") was removed: the source given, Ben Ish Chai, Toldot §9, is about the morning hand-washing water.  Restore it only with a real source. -->
 
+### The Oleh Who Completes a Book {#calling-chazak}
+
+When an aliyah completes one of the five books of the Torah, many Ashkenazic congregations add *chazak* (חֲזַק, "be strong") at the end of the call.  On Shabbat this is the oleh who finishes the weekly portion, on the Shabbatot when *Vayechi*, *Pekudei*, *Bechukotai* and *Masei* are read.  He is usually the last oleh before the maftir, but not when Rosh Chodesh is read from another scroll after him (see [Order with Three Scrolls](#order-three-scrolls)):
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שִׁשִּׁי / שְׁבִיעִי / הָאַחֲרוֹן] חֲזַק
+:::
+
+On Simchat Torah, the *Chatan Torah* (חֲתַן תּוֹרָה), who completes the whole Torah, is called with חֲתַן תּוֹרָה חֲזַק after his name.[^tr46]
+
+The maftir does not complete the book: he only repeats its last verses, or reads a different passage from another scroll,[^tr46a] so this *chazak* is not his.  (For the *chazak* that some add to every maftir's call, see [The Call](#calling-maftir).)
+
+<!-- Editors: Sha'arei Ephraim 8:60 has chazak in the call only for the Chatan Torah.  For the four Shabbatot no printed source has been read: it is current practice (see issue #240, with leads to check, including HebrewBooks 46545, p. 46).  That chazak belongs to the oleh who finishes the portion, and not to the maftir, is inferred from the maftir's only repeating the verses; no source says so directly. -->
+
+### A Groom {#calling-groom}
+
+A groom called to the Torah in honour of his wedding is announced with the title *he-chatan* (הֶחָתָן, "the groom") before his name:[^tr47]
+
+::: prayer
+יַעֲמֹד הֶחָתָן [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
+:::
+
+The rest of the call is the same as for any other oleh: *ha-Kohen* or *ha-Levi* is added after his name, and *ha-acharon* or *ha-maftir* takes the place of the number.
+
+In some congregations the gabbai says *ya'amod* three times when he calls a groom (*ya'amod, ya'amod, ya'amod he-chatan …*), and some end the call with *chazak*.[^tr47]  The same is done for [a bar mitzvah](#calling-bar-mitzvah).  Follow the congregation's custom.
+
+For when a groom is called, see [The Groom's *Aufruf* Aliyah](#groom-aufruf) in Annex A; for his *Mi Shebeirach*, see [Groom](#mi-shebeirach-chatan).
+
+<!-- Editors: no halachic work or book of customs was found for the threefold ya'amod.  It is attested as current practice, for both a groom and a bar mitzvah, in a congregation's own guide (Darkei Noam, Gabbai Tools, 2019, pp. 22 and 24); see issue #241.  Page 22 also has chazak for a bar mitzvah. -->
+
 ## Mi Shebeirach During the Reading {#mi-shebeirach-at-the-reading}
 
 *Mi Shebeirach* (מִי שֶׁבֵּרַךְ) is a public prayer said after or in connection with a Torah aliyah.  For the prayer for an oleh, including the Shabbat, Yom Tov and High Holiday forms, see [Mi Shebeirach for the Oleh](#mi-shebeirach-oleh).
@@ -538,6 +568,10 @@ The maftir is called after half-Kaddish (with two or three scrolls, at the point
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
+Some congregations add *chazak* (חֲזַק, "be strong") at the end of the call.  Follow the congregation's custom.
+
+<!-- Editors: chazak for any maftir is current practice, as reported by the author (PR #334), and has nothing to do with completing a book; no printed source yet. -->
+
 If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.
 
 #### A Bar Mitzvah {#calling-bar-mitzvah}
@@ -547,6 +581,8 @@ For a bar mitzvah boy many congregations add *ha-bachur ha-bar mitzvah* before h
 ::: prayer
 יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
+
+In some congregations the gabbai says *ya'amod* three times when he calls a bar mitzvah (*ya'amod, ya'amod, ya'amod ha-bachur …*), and some end the call with *chazak*, as for [a groom](#calling-groom).  Follow the congregation's custom.
 
 After the boy's closing blessing his father says [Baruch Shepetarani](#baruch-shepetarani).
 

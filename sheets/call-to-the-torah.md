@@ -106,10 +106,6 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
-:::
-
 **No Kohen present:**
 
 ::: prayer
@@ -168,10 +164,6 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 *Ya'amod* [name] *ben* [father's name] *ha-acharon*
 :::
 
-::: transliteration
-*Ya'amod* [name] *ben* [father's name] *ha-maftir*
-:::
-
 **No Kohen present:**
 
 ::: transliteration
@@ -208,6 +200,96 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 
 ::: transliteration
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
+:::
+
+::::
+
+::: pagebreak
+:::
+
+## Calling the Maftir / קְרִיאַת הַמַּפְטִיר
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
+
+**Some congregations add:**
+
+::: prayer
+חֲזַק
+:::
+
+## Calling a Groom / קְרִיאַת הֶחָתָן
+
+::: instruction
+In some congregations *ya'amod* is said three times for a groom or a bar mitzvah, and some end the call with *chazak* (חֲזַק).  A groom called for an added aliyah: in place of the number, use the congregation's form for added aliyot.
+:::
+
+::: prayer
+יַעֲמֹד הֶחָתָן [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
+:::
+
+::: prayer
+יַעֲמֹד הֶחָתָן [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
+:::
+
+::: prayer
+יַעֲמֹד הֶחָתָן [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
+
+## Calling a Bar Mitzvah / קְרִיאַת בַּר מִצְוָה
+
+::: prayer
+יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
+
+## Completing a Book of the Torah / סִיּוּם חֻמָּשׁ
+
+::: instruction
+For the oleh who finishes the weekly portion, when *Vayechi*, *Pekudei*, *Bechukotai* or *Masei* is read, where this is the custom.
+:::
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שִׁשִּׁי / שְׁבִיעִי / הָאַחֲרוֹן] חֲזַק
+:::
+
+:::: transliteration-page
+## Calling the Maftir
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] *ha-maftir*
+:::
+
+**Some congregations add:**
+
+::: transliteration
+*chazak*
+:::
+
+## Calling a Groom
+
+::: transliteration
+*Ya'amod he-chatan* [name] *ben* [father's name] [*shelishi* / *revi'i* / *chamishi* / *shishi* / *shevi'i*]
+:::
+
+::: transliteration
+*Ya'amod he-chatan* [name] *ben* [father's name] *ha-acharon*
+:::
+
+::: transliteration
+*Ya'amod he-chatan* [name] *ben* [father's name] *ha-maftir*
+:::
+
+## Calling a Bar Mitzvah
+
+::: transliteration
+*Ya'amod ha-bachur ha-bar mitzvah* [name] *ben* [father's name] *ha-maftir*
+:::
+
+## Completing a Book of the Torah
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] [*shishi* / *shevi'i* / *ha-acharon*] *chazak*
 :::
 
 ::::

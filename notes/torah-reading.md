@@ -200,6 +200,18 @@
 
 [^tr11]: *Levush*, *Orach Chayyim* 135:8; *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9.
 
+[^tr46]: *Sha'arei Ephraim* 8:60.
+
+    *Sha'arei Ephraim* 8:60 (after the *reshut* the *Chatan Torah* is called "*ya'amod* so-and-so, son of so-and-so, *Chatan Torah chazak*"; in 8:62 the call for the *Chatan Bereishit*, who does not complete a book, has no *chazak*).  Compare Rema, *Orach Chayyim* 139:11 (the custom of saying *chazak* to each person who finishes reading from the Torah, based on Joshua 1:8–9).
+
+[^tr46a]: *Shulchan Aruch* and Rema, *Orach Chayyim* 282:4; *Kitzur Shulchan Aruch* 78:8.
+
+    *Shulchan Aruch*, *Orach Chayyim* 282:4 (the maftir goes back and reads what the seventh oleh read), with Rema (when two or three scrolls are taken out, the maftir reads from the last); *Kitzur Shulchan Aruch* 78:8 (on an ordinary Shabbat the maftir repeats what the seventh oleh read, only out of honour for the Torah).
+
+[^tr47]: *Chukei Chaim*, no. 281, §32, citing *HaMata'amim*.
+
+    *Chukei Chaim*, no. 281 (*Vayetze* 5783), §32 (the groom is called in the words "*ya'amod he-chatan* so-and-so, son of so-and-so, *chazak*"), citing *HaMata'amim*, on groom and bride, no. 142.
+
 [^tr23]: Rema, *Orach Chayyim* 566:1, 559:4 and 282:4; *Shulchan Aruch*, *Orach Chayyim* 622:2.
 
     Rema, *Orach Chayyim* 566:1 (the haftarah *Dirshu* at fast-day Mincha; no haftarah at Shacharit except on Tisha B'Av); Rema, *Orach Chayyim* 559:4 (the Tisha B'Av morning reading and its haftarah); *Shulchan Aruch*, *Orach Chayyim* 622:2 (at Yom Kippur Mincha three are called and the third reads the haftarah of Yonah); Rema, *Orach Chayyim* 282:4 (on a weekday, when no aliyah may be added, the third oleh is the maftir).
