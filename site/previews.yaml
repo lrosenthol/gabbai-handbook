@@ -19,7 +19,7 @@ pages:
   - name: mi-shebeirach
     page: 65
   - name: kaddish
-    page: 25
+    page: 26
   - name: aliyot-laws
     page: 90
   - name: glossary
@@ -35,14 +35,14 @@ sheets:
   - name: sheets-calling-transliteration
     page: 9
   - name: sheets-blessings-hebrew
-    page: 12
+    page: 14
   - name: sheets-blessings-transliteration
-    page: 13
+    page: 15
   - name: sheets-full-hebrew
-    page: 76
+    page: 78
   - name: sheets-full-transliteration
-    page: 77
+    page: 79
   - name: sheets-shabbat-hebrew
-    page: 22
+    page: 24
   - name: sheets-shabbat-transliteration
-    page: 23
+    page: 25

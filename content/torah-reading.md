@@ -76,7 +76,7 @@ Ta'anit Esther is read like the others: *Vayechal* (וַיְחַל) at Shacharit
 
 The mishnah that sets the numbers in the table also says whether the gabbai may go beyond them.  For Monday, Thursday and Shabbat Mincha (three), it says אֵין פּוֹחֲתִין וְאֵין מוֹסִיפִין עֲלֵיהֶן: "one may neither decrease the number nor add to them."  For Rosh Chodesh and Chol HaMoed (four), the wording is almost the same: אֵין פּוֹחֲתִין מֵהֶן וְאֵין מוֹסִיפִין עֲלֵיהֶן.  On those days there is also no haftarah.  For Yom Tov (five), Yom Kippur (six) and Shabbat (seven), it says אֵין פּוֹחֲתִין מֵהֶן, אֲבָל מוֹסִיפִין עֲלֵיהֶן: "one may not decrease them, but one may add to them."[^tr0f]  The extra aliyot are called *hosafot* (הוֹסָפוֹת).  On a weekday, adding is ruled out so as not to keep people from their work.[^tr0g]
 
-#### When Aliyot May Be Added
+#### When Aliyot May Be Added {#when-aliyot-added}
 
 | Day                                                     | May aliyot be added?                         |
 | ------------------------------------------------------- | -------------------------------------------- |
@@ -117,9 +117,9 @@ The *hosafot* come out of the same day's reading.  The total does not grow; the 
 
 When aliyot are added, the last aliyah before half-Kaddish and maftir is called *acharon* ("last").  It completes the portion and is regarded as an honour.  Some congregations treat it, like *shishi* (שִׁשִּׁי), as an aliyah to give to a person of distinction.[^tr0v]
 
-The aliyot before it are called by number as usual (see [The Third Aliyah Onward](#calling-numbered-aliyot)).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]).[^tr0v1]
+For how the aliyot before it are called, see [Calling the Added Aliyot](#calling-hosafot).  In common practice, the *acharon* is called with *ha-acharon* (הָאַחֲרוֹן) in place of the number (some, especially in Edot HaMizrach congregations, call it *mosif acharon* [מוֹסִיף אַחֲרוֹן]).[^tr0v1]
 
-<!-- Editors: the term acharon is attested in Sha'arei Ephraim 1:17; no printed source yet for the spoken formula itself.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print.  Congregations also differ on how they announce the added aliyot before the acharon (by number, or with a word such as מוֹסִיף). -->
+<!-- Editors: Sha'arei Ephraim 7:14 and 7:16 print the call as "ya'amod … acharon", without ha-; the book keeps ha-acharon, the common form.  "Mosif acharon" is attested only in online responsa (yeshiva.org.il ask/91988), not yet in print. -->
 
 The first two aliyot always go to a Kohen and a Levi.  For whether a Kohen or Levi may be called again as *acharon* or for another added aliyah, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A.
 
@@ -317,11 +317,51 @@ From the third aliyah onward, the gabbai announces the number of the aliyah:
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁלִישִׁי / רְבִיעִי / חֲמִישִׁי / שִׁשִּׁי / שְׁבִיעִי]
 :::
 
-If calling an *acharon*, the gabbai announces:
+#### Calling the Added Aliyot {#calling-hosafot}
+
+When aliyot are added (see [Adding Aliyot](#adding-aliyot)), congregations differ on how to call those before the *acharon*.  Follow the local custom.
+
+**By number.**  The numbers simply continue, on Shabbat from the eighth:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שְׁמִינִי / תְּשִׁיעִי / עֲשִׂירִי]
+:::
+
+**By name only.**  *Sha'arei Ephraim* gives this form: where aliyot are added, even the seventh oleh is called without a number, and only the last is given a title, *acharon*:[^tr0v2]
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
+:::
+
+**As a *hosafah*** (הוֹסָפָה, "addition").  Some congregations call each one as an addition, counting from the first added aliyah, so the count is the same on Shabbat and Yom Tov.  Some count with ordinals:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [רִאשׁוֹנָה / שְׁנִיָּה / שְׁלִישִׁית]
+:::
+
+Others count with letters:
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הוֹסָפָה [אָלֶף / בֵּית / גִּימֶל]
+:::
+
+Whichever form is used, the last of the added olim, the *acharon*, is announced:[^tr0v4]
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
+
+On Yom Tov the required aliyot end with *chamishi*, and on Yom Kippur with *shishi*.  A congregation that adds on those days (see [When Aliyot May Be Added](#when-aliyot-added)) calls the added aliyot in the same ways, starting straight after that: by number, the first added aliyah is *shishi* on Yom Tov and *shevi'i* on Yom Kippur.  When Yom Tov or Yom Kippur falls on Shabbat, seven are required and the added aliyot start with the eighth, as on any Shabbat.  Where nothing is added, the last oleh before the maftir is called by his number, not as *acharon*.[^tr0v5]  On Simchat Torah the last olim before the maftir are called by their titles, *Chatan Torah* (חֲתַן תּוֹרָה) and *Chatan Bereishit* (חֲתַן בְּרֵאשִׁית), and not as *acharon*.[^tr0v8]
+
+On a Shabbat when the last oleh before the maftir reads from the second of three scrolls (for example, Shabbat Rosh Chodesh Tevet), he is the *acharon* if aliyot were added; the oleh who finishes the weekly portion in the first scroll is not.[^tr0v6]
+
+::: note-sephardic
+Where the custom is to add, the added olim are often called after *shishi*, before *shevi'i*.[^tr0v7]  *Shevi'i* is then the last one called before the maftir.
+:::
+
+<!-- Editors: no printed source was found for the spoken call by number from the eighth on, or as a hosafah, numbered or lettered: these are congregational customs, the last as reported by the author (PR #335).  A call with מוֹסִיף in place of the number is left out by the author's decision.  The nikkud of the ordinals follows Bemidbar 7:54, 7:60 and 7:66, without the article.  Also not established: how the added olim are called where they come before shevi'i (by number, by name only or as a hosafah).  Ma'amar Mordechai 31:43 gives only their place. -->
+
+#### A Kohen or Levi in a Later Aliyah
 
 If a Kohen or Levi is called for a later aliyah (for example, *acharon* or maftir), the gabbai adds *ha-Kohen* or *ha-Levi* after his name, before the number, *ha-acharon* or *ha-maftir*.  For when this is allowed, see [Kohanim and Leviim in the Added Aliyot](#kohanim-leviim-added-aliyot) in Annex A; for the *acharon* itself, see [The *Acharon*](#acharon).
 

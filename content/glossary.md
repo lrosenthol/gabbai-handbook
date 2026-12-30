@@ -72,7 +72,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Hallel* | הַלֵּל | Psalms 113–118, said on festivals, Chanukah and Rosh Chodesh. |
 | *Hashkavah* | הַשְׁכָּבָה | "Laying to rest": the Sephardic memorial prayer; see [Hashkavah](#hashkavah). |
 | *hazkarat neshamot* | הַזְכָּרַת נְשָׁמוֹת | "Recalling the souls": prayers for the dead, said after the Torah reading; see [When It Is Said](#el-malei-when). |
-| *hosafot* | הוֹסָפוֹת | Added aliyot; see [Adding Aliyot](#adding-aliyot). |
+| *hosafah*, *hosafot* | הוֹסָפָה, הוֹסָפוֹת | An added aliyah, added aliyot; see [Adding Aliyot](#adding-aliyot). |
 | *Kaddish* | קַדִּישׁ | A prayer of praise of God, said by the chazzan or by mourners.  For the one said at the Torah reading, see [Half Kaddish](#half-kaddish). |
 | *keri* | קְרֵי | The way a word is read aloud, where this differs from the way it is written (*ketiv*). |
 | *keriat ha-Torah* | קְרִיאַת הַתּוֹרָה | The public reading of the Torah. |
