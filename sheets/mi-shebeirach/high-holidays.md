@@ -25,6 +25,19 @@ Rosh Hashanah and Yom Kippur.
 ```
 :::
 
+## Oleh: Chabad / עוֹלֶה: נֻסַּח חַבַּ״ד
+
+::: prayer
+```{.include}
+../../content/mishebairachs/shared/oleh-opening.md
+../../content/mishebairachs/shared/honour-shabbat-chabad.md
+../../content/mishebairachs/shared/protect-one.md
+../../content/mishebairachs/shared/success-one.md
+../../content/mishebairachs/shared/sealed-one-chabad.md
+../../content/mishebairachs/shared/close-one.md
+```
+:::
+
 ## Family / מִשְׁפָּחָה
 
 ::: prayer
@@ -52,6 +65,19 @@ shared/honour-high-holidays.md
 shared/protect-one.md
 shared/success-one.md
 shared/sealed-one.md
+shared/close-one.md
+```
+:::
+
+## Oleh: Chabad
+
+::: transliteration
+```{.include}
+shared/oleh-opening.md
+shared/honour-shabbat-chabad.md
+shared/protect-one.md
+shared/success-one.md
+shared/sealed-one-chabad.md
 shared/close-one.md
 ```
 :::

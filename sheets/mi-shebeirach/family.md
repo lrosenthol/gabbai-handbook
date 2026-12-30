@@ -157,10 +157,6 @@ If the brit has not yet been held, add the words in parentheses.
 :::: run-in
 ## Bar Mitzvah / לְבַר מִצְוָה
 
-::: instruction
-On any day, adding the appropriate additions.  
-:::
-
 ```{.include}
 ../../content/mishebairachs/bar-mitzvah-prayer.md
 ```
@@ -177,13 +173,7 @@ On any day, adding the appropriate additions.
 ## Bar Mitzvah
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah, latet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal ito. Yishmerehu ha-Kadosh baruch hu vi-chayehu, vi-chonen et libo lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim,*
-
-```{.include}
-shared/sealed-one.md
-```
-
-*ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah, latet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal ito. Yishmerehu ha-Kadosh baruch hu vi-chayehu, vi-chonen et libo lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
 :::
 
 ## Bat Mitzvah
