@@ -215,6 +215,72 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 ::: pagebreak
 :::
 
+## Calling the Added Aliyot / הַקְּרִיאָה לַהוֹסָפוֹת
+
+::: instruction
+When aliyot are added.  Follow the custom of the congregation.  By number, start after the last required aliyah: with the eighth on Shabbat, and, where aliyot are added then, with the sixth on Yom Tov and the seventh on Yom Kippur.
+:::
+
+**By number:**
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] [שִׁשִּׁי / שְׁבִיעִי / שְׁמִינִי / תְּשִׁיעִי / עֲשִׂירִי]
+:::
+
+**By name only:**
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב]
+:::
+
+**With *mosif*:**
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] מוֹסִיף
+:::
+
+**The last added aliyah, before the maftir:**
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
+:::
+
+::: note-sephardic
+The added olim are often called after *shishi* (שִׁשִּׁי), before *shevi'i* (שְׁבִיעִי), and not by number.
+:::
+
+:::: transliteration-page
+## Calling the Added Aliyot
+
+**By number:**
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] [*shishi* / *shevi'i* / *shemini* / *teshi'i* / *asiri*]
+:::
+
+**By name only:**
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name]
+:::
+
+**With *mosif*:**
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] *mosif*
+:::
+
+**The last added aliyah, before the maftir:**
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] *ha-acharon*
+:::
+
+::::
+
+::: pagebreak
+:::
+
 ## Calling a Groom / קְרִיאַת הֶחָתָן
 
 ::: instruction

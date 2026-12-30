@@ -184,6 +184,34 @@
 
     The name *acharon* for this aliyah: *Sha'arei Ephraim* 1:17 ("where they add and call *acharon*").
 
+[^tr0v2]: *Sha'arei Ephraim* 7:14.
+
+    *Sha'arei Ephraim* 7:14: where only seven are called, the seventh is announced "*ya'amod* so-and-so son of so-and-so, *shevi'i*"; where they add, "the seventh is called without specification, like the other olim".
+
+[^tr0v3]: *Ma'amar Mordechai*, *Hilchot Shabbat* 31:42 and 31:45.
+
+    *Ma'amar Mordechai*, *Hilchot Shabbat* 31:42 and 31:45, uses *mosif* as the name of an added aliyah.  It does not give the words of the call.
+
+[^tr0v4]: *Sha'arei Ephraim* 7:14 and 7:16.
+
+    *Sha'arei Ephraim* 7:14 (Shabbat) and 7:16 (Yom Tov on Shabbat): the oleh who completes the reading is announced "*ya'amod* so-and-so son of so-and-so, *acharon*".
+
+[^tr0v5]: *Sha'arei Ephraim* 7:14–16.
+
+    *Sha'arei Ephraim* 7:14 (on Shabbat with no added aliyot, the last is called *shevi'i*), 7:15 (on Yom Tov five are called, none are added, and the last is called *chamishi*) and 7:16 (when Yom Tov falls on Shabbat, seven are called and one may add).
+
+[^tr0v8]: *Sha'arei Ephraim* 8:60 and 8:62.
+
+    *Sha'arei Ephraim* 8:60 ("*ya'amod* so-and-so son of so-and-so, *Chatan Torah chazak*") and 8:62 ("*ya'amod* so-and-so son of so-and-so, *Chatan Bereishit*").
+
+[^tr0v6]: *Sha'arei Ephraim* 7:14.
+
+    *Sha'arei Ephraim* 7:14, on Shabbat Rosh Chodesh Tevet, and on Shabbat Shekalim or HaChodesh that falls on Rosh Chodesh.  If only six were called in the first scroll, the sixth is called *shishi* and the oleh in the second scroll *shevi'i*.  If more than six were called, the one who finishes the weekly portion is called without a title and the oleh in the second scroll is called *acharon*.
+
+[^tr0v7]: *Ma'amar Mordechai*, *Hilchot Shabbat* 31:43.
+
+    *Ma'amar Mordechai*, *Hilchot Shabbat* 31:43 (where the custom is to add to the seven, the added olim are called after *shishi*); 31:44 makes an exception for *Ha'azinu*, where they are called after *shevi'i*.
+
 [^tr5]: Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:25; *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9.
 
     Rema, *Orach Chayyim* 135:6; *Mishnah Berurah* 135:25 (the announcement applies whether a Yisrael or a Levi is called *bimkom Kohen*); *Kaf HaChaim*, *Orach Chayyim* 135:46; *Kitzur Shulchan Aruch* 23:9 ("*Levi bimkom Kohen*" or "*Yisrael bimkom Kohen*").
