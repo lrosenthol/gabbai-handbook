@@ -394,7 +394,8 @@ where formatting changes partway through a phrase.
 The prayer colour classes (`prayer-shabbat`, `prayer-chaggim`,
 `prayer-high-holidays`, `prayer-shabbat-chaggim`) also work on a few words
 inside a prayer line, and `nusach-chabad` (blue, like the Chabad boxes) marks
-the Chabad wording.  The span changes only the colour; the words keep the
+the Chabad wording and `nusach-israel` (dark orange) the wording used in Israel;
+the main text is the one said outside Israel.  The span changes only the colour; the words keep the
 prayer block's size and weight.  Use them where a day or nusach changes only
 a few words, in the ArtScroll style: the other wording follows the words it
 replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
@@ -402,6 +403,7 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 ```markdown
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו
 וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ
+פְּזוּרֵינוּ, וְתוֹלִיכֵנוּ [(בא״י: פְּזוּרֵיהֶם, וְתוֹלִיכֵם)]{.nusach-israel} מְהֵרָה
 ```
 
 On a bimah sheet whose occasion makes a prayer variant certain, add the
@@ -497,6 +499,8 @@ misspellings; when a spelling here changes, change its rule there too.
   (ויו״ט). Some siddurim write ל in the oleh's *Mi Shebeirach* (ליו״ט,
   לר״ה); keep ב there too, so that the prayers match, including when copying
   a text from one of them. `make lint` does not check the prefix.
+  Label the wording used in Israel בא״י, or בא״י ויש מוסיפים for words added
+  there and by some congregations elsewhere.
 - **Honour and person.** *Hagbah* and *gelilah* are the honours; the *magbi'ah*
   and the *golel* are the people who do them. An *aliyah* is the honour, the
   *oleh* (plural *olim*) the person. The *maftir* is both the last aliyah and
