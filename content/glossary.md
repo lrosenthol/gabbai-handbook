@@ -80,6 +80,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *kevod ha-tzibbur* | כְּבוֹד הַצִּבּוּר | Respect for the congregation. |
 | *kiddush* | קִדּוּשׁ | The sanctification over wine on Shabbat and festivals, and the festive refreshments served after morning prayers. |
 | *Kohen* (plural *Kohanim*) | כֹּהֵן (כֹּהֲנִים) | A descendant of Aaron, called for the first aliyah. |
+| *Kohen kerav* | כֹּהֵן קְרָב | "Kohen, come near": said before the Kohen is called; see [The First Aliyah](#first-aliyah). |
 | *Lag BaOmer* | ל״ג בָּעֹמֶר | The thirty-third day of the Omer, between Pesach and Shavuot. |
 | *lechatchilah* | לְכַתְּחִלָּה | From the outset; what should be done where there is a choice. |
 | *Levi* (plural *Leviim*) | לֵוִי (לְוִיִּם) | A man of the tribe of Levi who is not a Kohen, called for the second aliyah. |

@@ -185,7 +185,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Chabad Sources
 
 ::: bibliography
-*HaMadrich* (*LeRosh HaShanah VeYom HaKippurim*).  Published by the conference of Chabad community rabbis in Israel and *Moked Halacha*; Tishrei 5784 (2023).  A yearly guide, in Hebrew, to the laws and Chabad customs of Rosh Hashanah and Yom Kippur.  The Chabad wording of the High Holidays line in the *Mi Shebeirach* prayers follows it.
+*HaMadrich* (*LeRosh HaShanah VeYom HaKippurim*).  Published by the conference of Chabad community rabbis in Israel and *Moked Halacha*; Tishrei 5784 (2023).  A yearly guide, in Hebrew, to the laws and Chabad customs of Rosh Hashanah and Yom Kippur.  It was consulted for the High Holidays line in the *Mi Shebeirach* prayers.
 
 *Hayom Yom*.  Compiled by the Rebbe, Rabbi Menachem Mendel Schneerson; 1943.  A calendar with a short teaching or custom for each day of the year, drawn from the talks and letters of his father-in-law, the Rebbe Rayatz.  It is cited on the two phrases in Esther that are read both ways.
 
@@ -219,21 +219,23 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ## Siddurim, Machzorim and Guides
 
 ::: bibliography
-*Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
+*Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  The Chabad form of the oleh's *Mi Shebeirach* on Yom Kippur follows it, and the form for Rosh Hashanah follows its companion for that festival.
 
 *Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It was consulted on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
 
 *Memorial Service for Her Late Majesty Queen Elizabeth II*.  Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth; 2022.  The order of service for the memorial.  The handbook takes from it the prayer for the King and the Royal Family.
 
-*Siddur Ashkenaz* (Da'at).  A *Nusach Ashkenaz* siddur from Da'at, in the public domain and available on Sefaria.  The handbook takes from it the Hebrew of several readings said before an aliyah and of the prayers for the State of Israel, for the soldiers of the IDF and for captives.
+*Siddur Ashkenaz* (Da'at).  A *Nusach Ashkenaz* siddur from Da'at, in the public domain and available on Sefaria.  The handbook takes from it the Hebrew of several readings said before an aliyah and of the prayers for the State of Israel and for the soldiers of the IDF, corrected to *The Gabbai's Handbook*.
 
-*Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  It was consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries.
+*Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  The *Mi Shebeirach* prayers for a birth, a bar or bat mitzvah, and several sick people follow it.  It was also consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries.
 
 *Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording of the half-Kaddish, and the text of the Hashkavah.
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
 
-*The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws.  Its chapter on the laws of aliyot was compared with this handbook point by point.
+*The Gabbai's Handbook*.  Rabbi Nosson Scherman; Mesorah Publications (ArtScroll), 1984.  A short book of the blessings and prayers said at the Torah reading, with selected laws.  Its chapter on the laws of aliyot was compared with this handbook point by point.  The text of *El Malei Rachamim* and of the prayers for the government of the United States and for the State of Israel mainly follows it, as do the *Mi Shebeirach* prayers for the family and, in the main, for the oleh and for a sick person.
+
+*The Koren Talpiot Shabbat Humash* (חֲמִשָּׁה חֻמְשֵׁי תוֹרָה וְסִדּוּר לְשַׁבָּת).  Koren Publishers Jerusalem; first edition, 2009.  A Chumash with a siddur for Shabbat, in Hebrew with English instructions.  The *Mi Shebeirach* for captives follows it, and the prayers for the government of the United States, for the State of Israel and for the soldiers of the IDF were compared with it.
 
 *The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 

@@ -9,11 +9,19 @@ content/mishebairachs/shared/).  Change both together.
 :::: run-in
 ## Birth of a Boy / לְיוֹלֶדֶת בֵּן
 
+::: instruction
+If the brit has not yet been held, add the words in parentheses.
+:::
+
 ```{.include}
 ../../content/mishebairachs/birth/boy-prayer.md
 ```
 
 ## Birth of a Girl / לְיוֹלֶדֶת בַּת
+
+::: instruction
+If the girl is being named, add the words in parentheses.
+:::
 
 ```{.include}
 ../../content/mishebairachs/birth/girl-prayer.md
@@ -27,25 +35,13 @@ content/mishebairachs/shared/).  Change both together.
 ## Birth of a Boy
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
-
-*ve-et benah she-nolad lah le-mazal tov,*
-
-*ba'avur she-ba'lah ve-aviv* [name] *ben* [father's name] *noder tzedakah ba'avuram. Bi-schar zeh ha-Kadosh baruch hu yishmerem ve-yatzilem mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahem refuah shelemah min ha-shamayim.*
-
-*Ve-yikanes ha-tinok li-vrit Avraham avinu, u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benah she-nolad lah le-mazal tov, ba'avur she-ba'lah ve-aviv yiten tzedakah ba'adam. Ve-yizku aviv ve-imo (le-hachniso bi-vrito shel Avraham avinu be-ito u-vi-zmano, u-)le-gadlo le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 
 ## Birth of a Girl
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
-
-*ve-et bitah she-noldah lah le-mazal tov,*
-
-*ba'avur she-ba'lah ve-aviha* [name] *ben* [father's name] *noder tzedakah ba'avuran. Bi-schar zeh ha-Kadosh baruch hu yishmeran ve-yatzilan mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahen refuah shelemah min ha-shamayim.*
-
-*Ve-yikare shemah be-Yisrael* [girl's name]*, ve-tigdal le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et bitah she-noldah lah le-mazal tov, ba'avur she-ba'lah ve-aviha yiten tzedakah ba'adan. (Ve-yikare shemah be-Yisrael* [girl's name] *bat* [father's name]) *Ve-yizku aviha ve-imah le-gadlah le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 ::::
 :::::
@@ -56,11 +52,19 @@ content/mishebairachs/shared/).  Change both together.
 :::: run-in
 ## Twin or Multiple Boys / לְיוֹלֶדֶת בָּנִים תְּאוֹמִים
 
+::: instruction
+If the brit has not yet been held, add the words in parentheses.
+:::
+
 ```{.include}
 ../../content/mishebairachs/birth/boys-prayer.md
 ```
 
 ## Twin or Multiple Girls / לְיוֹלֶדֶת בָּנוֹת תְּאוֹמוֹת
+
+::: instruction
+If the girls are being named, add the words in parentheses.
+:::
 
 ```{.include}
 ../../content/mishebairachs/birth/girls-prayer.md
@@ -72,25 +76,13 @@ content/mishebairachs/shared/).  Change both together.
 ## Twin or Multiple Boys
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
-
-*ve-et baneha she-noldu lah le-mazal tov,*
-
-*ba'avur she-ba'lah va-avihem* [name] *ben* [father's name] *noder tzedakah ba'avuram. Bi-schar zeh ha-Kadosh baruch hu yishmerem ve-yatzilem mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahem refuah shelemah min ha-shamayim.*
-
-*Ve-yikanesu ha-tinokot li-vrit Avraham avinu, u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et baneha ha-noladim lah le-mazal tov, ba'avur she-ba'lah va-avihem yiten tzedakah ba'adam. Ve-yizku avihem ve-imam (le-hachnisam bi-vrito shel Avraham avinu be-itam u-vi-zmanam, u-)le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 
 ## Twin or Multiple Girls
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
-
-*ve-et benoteha she-noldu lah le-mazal tov,*
-
-*ba'avur she-ba'lah va-avihen* [name] *ben* [father's name] *noder tzedakah ba'avuran. Bi-schar zeh ha-Kadosh baruch hu yishmeran ve-yatzilan mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahen refuah shelemah min ha-shamayim.*
-
-*Ve-yikare'u shemoteihen be-Yisrael* [girl's name], [girl's name]…*, ve-tigdalnah le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benoteha ha-noladot lah le-mazal tov, ba'avur she-ba'lah va-avihen yiten tzedakah ba'adan. (Ve-yikare sheman be-Yisrael* [girl's name] *bat* [father's name], *u-*[girl's name] *bat* [father's name]…) *Ve-yizku avihen ve-iman le-gadlan le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 ::::
 :::::
@@ -100,6 +92,10 @@ content/mishebairachs/shared/).  Change both together.
 
 ## Twin or Multiple Boys and Girls / לְיוֹלֶדֶת בֵּן וּבַת תְּאוֹמִים
 
+::: instruction
+If a girl is being named, add the first words in parentheses; if a brit has not yet been held, add the later ones.
+:::
+
 ```{.include}
 ../../content/mishebairachs/birth/boys-and-girls-prayer.md
 ```
@@ -108,48 +104,50 @@ content/mishebairachs/shared/).  Change both together.
 ## Twin or Multiple Boys and Girls
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech ve-yirpa et ha-ishah ha-yoledet* [name] *bat* [father's name]
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benah/baneha ve-et bitah/benoteha ha-noladim lah le-mazal tov, ba'avur she-ba'lah va-avihem yiten tzedakah ba'adam.*
 
-*ve-et yeladeha she-noldu lah le-mazal tov,*
+**One girl:** (*Ve-yikare shem ha-bat be-Yisrael* [girl's name] *bat* [father's name])
 
-*ba'avur she-ba'lah va-avihem* [name] *ben* [father's name] *noder tzedakah ba'avuram. Bi-schar zeh ha-Kadosh baruch hu yishmerem ve-yatzilem mi-kol tzarah ve-tzukah u-mi-kol nega u-machalah, ve-yishlach lahem refuah shelemah min ha-shamayim.*
+**Girls:** (*Ve-yikare'u shemot ha-banot be-Yisrael* [girl's name] *bat* [father's name], *u-*[girl's name] *bat* [father's name]…)
 
-**One boy:** *Ve-yikanes ha-ben li-vrit Avraham avinu,*
+*Ve-yizku avihem ve-imam*
 
-**Boys:** *Ve-yikanesu ha-banim li-vrit Avraham avinu,*
+**One boy:** (*le-hachniso bi-vrito shel Avraham avinu be-ito u-vi-zmano, u-*)
 
-**One girl:** *Ve-yikare shemah shel ha-bat be-Yisrael* [girl's name],
+**Boys:** (*le-hachnisam bi-vrito shel Avraham avinu be-itam u-vi-zmanam, u-*)
 
-**Girls:** *Ve-yikare'u shemot ha-banot be-Yisrael* [girl's name], [girl's name]…,
-
-*Ve-yigdelu le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 :::::
 
 ::: pagebreak
 :::
 
-```{.include shift-heading-level-by=1}
-../../content/mishebairachs/birth/grandparent.md
+## Grandfather — Birth of a Grandchild / לְסָבָא — בִּרְכַּת לֵידַת נֶכֶד
+
+::: instruction
+If the brit has not yet been held, add the words in parentheses.
+:::
+
+```{.include}
+../../content/mishebairachs/birth/grandparent-prayer.md
 ```
 
 ::::: transliteration-page
 ## Grandfather — Birth of a Grandchild
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, ve-et imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-yoledet* [name] *bat* [father's name]
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] 
 
-**Boy:** *ve-et benah she-nolad lah le-mazal tov,*
+**Boy:** *ve-et benah she-nolad lah le-mazal tov, ba'avur she-ha-sava yiten tzedakah ba'adam.*
 
-**Girl:** *ve-et bitah she-noldah lah le-mazal tov,*
+**Girl:** *ve-et bitah she-noldah lah le-mazal tov, ba'avur she-ha-sava yiten tzedakah ba'adan.*
 
-*ba'avur she-ha-sava* [name] *ben* [father's name] *noder tzedakah li-shlomam. Bi-schar zeh ha-Kadosh baruch hu yishmerem.*
+**Boy:** *Ve-yizku aviv ve-imo (le-hachniso bi-vrito shel Avraham avinu be-ito u-vi-zmano, u-)le-gadlo*
 
-**Boy:** *Ve-yikanes li-vrit Avraham avinu,*
+**Girl:** *Ve-yizku aviha ve-imah le-gadlah*
 
-**Girl:** *Ve-yikare shemah be-Yisrael* [girl's name],
-
-*u-le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
 :::
 :::::
 
@@ -158,10 +156,6 @@ content/mishebairachs/shared/).  Change both together.
 
 :::: run-in
 ## Bar Mitzvah / לְבַר מִצְוָה
-
-::: instruction
-On any day, adding the appropriate additions.  
-:::
 
 ```{.include}
 ../../content/mishebairachs/bar-mitzvah-prayer.md
@@ -179,27 +173,13 @@ On any day, adding the appropriate additions.
 ## Bar Mitzvah
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et ha-bachur* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah li-chvod ha-Makom ve-li-chvod ha-Torah*
-
-```{.include}
-shared/honour-shabbat.md
-shared/honour-festival.md
-shared/honour-high-holidays.md
-```
-
-*bi-schar zeh ha-Kadosh baruch hu yechayehu, vi-chazek et libo le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim,*
-
-```{.include}
-shared/sealed-one.md
-```
-
-*ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah, latet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal ito. Yishmerehu ha-Kadosh baruch hu vi-chayehu, vi-chonen et libo lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
 :::
 
 ## Bat Mitzvah
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et ha-na'arah* [name] *bat* [father's name] *she-higi'ah le-mitzvot, bi-schar zeh ha-Kadosh baruch hu yechayeha, vi-chazek et libah le-ovdo be-lev shalem im Adonai, ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et* [name] *bat* [father's name] *she-male'u lah shetem esreh shanah ve-higi'ah le-mitzvot, ve-notenet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal itah. Yishmereha ha-Kadosh baruch hu vi-chayeha, vi-chonen et libah lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
 :::
 ::::
 :::::
@@ -224,7 +204,7 @@ On any day, adding the appropriate additions.
 ## Groom Before His Wedding
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, hu yevarech et he-chatan* [name] *ben* [father's name] *ba'avur she-alah li-chvod ha-Makom ve-li-chvod ha-Torah*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et he-chatan* [name] *ben* [father's name] *ba'avur she-alah li-chvod ha-Makom ve-li-chvod ha-Torah*
 
 ```{.include}
 shared/honour-shabbat.md
@@ -232,7 +212,7 @@ shared/honour-festival.md
 shared/honour-high-holidays.md
 ```
 
-*ve-et ha-kalah* [name] *bat* [father's name] *yechabed, yikanesu le-chupah be-sha'ah tovah u-ve-mazal tov ke-chol benot Yisrael ve-chayei ahavah ve-achvah ve-shalom ve-re'ut, bayit ne'eman be-Yisrael, banim bi-vri'ut u-ve-osher, be-ahavat Torah u-ma'asim tovim,*
+*ve-et ha-kalah* [name] *bat* [father's name] *asher be-karov yikanesu le-chupah. Yehi ratzon she-yizku livnot bayit be-Yisrael asher bo yishkenu ahavah ve-achavah shalom ve-re'ut, bayit asher bo yegadelu vanim bi-vri'ut u-ve-osher, be-ahavat Torah u-ve-ma'asim tovim,*
 
 ```{.include}
 shared/sealed-many.md

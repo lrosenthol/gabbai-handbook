@@ -94,7 +94,6 @@ content:
       - ill-many.md
       - {file: ill-many/male.md, level: 3}
       - {file: ill-many/female.md, level: 3}
-      - {file: ill-many/mixed.md, level: 3}
       - birth.md
       - {file: birth/boy.md, level: 3}
       - {file: birth/girl.md, level: 3}

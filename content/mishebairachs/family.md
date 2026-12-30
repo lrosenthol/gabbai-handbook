@@ -1,6 +1,9 @@
+::: pagebreak
+:::
+
 # Family / מִשְׁפָּחָה {#mi-shebeirach-family}
 
-Said for a man and his family.  The text follows the Ashkenazic formulas for the oleh and for the sick: he and his family are blessed "because he pledges charity for them".
+Said when the oleh asks for a prayer for his family or for others.  Name those who are to be blessed, then the one who will give charity on their behalf.
 
 ```{.include}
 family-prayer.md

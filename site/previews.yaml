@@ -21,9 +21,9 @@ pages:
   - name: kaddish
     page: 22
   - name: aliyot-laws
-    page: 84
+    page: 83
   - name: glossary
-    page: 132
+    page: 131
 
 # The bimah sheets.  Each sample is an open spread: the Hebrew on the right-hand
 # page (an even position in the PDF), its transliteration on the next one.
@@ -31,18 +31,18 @@ sheets:
   - name: sheets-cover
     page: 1
   - name: sheets-calling-hebrew
-    page: 6
-  - name: sheets-calling-transliteration
-    page: 7
-  - name: sheets-blessings-hebrew
     page: 8
-  - name: sheets-blessings-transliteration
+  - name: sheets-calling-transliteration
     page: 9
+  - name: sheets-blessings-hebrew
+    page: 10
+  - name: sheets-blessings-transliteration
+    page: 11
   - name: sheets-full-hebrew
-    page: 60
+    page: 74
   - name: sheets-full-transliteration
-    page: 61
+    page: 75
   - name: sheets-shabbat-hebrew
-    page: 14
+    page: 20
   - name: sheets-shabbat-transliteration
-    page: 15
+    page: 21

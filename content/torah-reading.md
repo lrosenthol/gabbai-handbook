@@ -233,7 +233,17 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 
 ### The First Aliyah {#first-aliyah}
 
-The gabbai then calls the first aliyah.  A Kohen is announced by his status, with no number:
+The gabbai then calls the first aliyah.  When a Kohen is called, the gabbai first adds *Kohen kerav* (כֹּהֵן קְרָב, "Kohen, come near"), whichever opening was used:
+
+::: prayer
+כֹּהֵן קְרָב.
+:::
+
+*Kohen kerav.*
+
+<!-- Editors: כֹּהֵן קְרָב from The Metsudah Siddur and The Metsudah Machzor, via Sefaria.  Koren siddurim vocalize it קְרַב. -->
+
+A Kohen is announced by his status, with no number:
 
 ::: prayer
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַכֹּהֵן

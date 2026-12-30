@@ -19,6 +19,12 @@ Also on weekday Chol HaMoed, Shabbat Mincha and Yom Kippur Mincha.
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
 :::
 
+**When a Kohen is called first:**
+
+::: prayer
+כֹּהֵן קְרָב.
+:::
+
 ## Opening for Shabbat and Festival Mornings / פְּתִיחָה לְשַׁחֲרִית שֶׁל שַׁבָּת וְיוֹם טוֹב
 
 ::: instruction
@@ -29,6 +35,12 @@ Also on Rosh Hashanah and Yom Kippur morning.
 וְיַעֲזוֹר וְיָגֵן וְיוֹשִׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן.
 
 הַכֹּל הָבוּ גֹּדֶל לֵאלֹהֵינוּ וּתְנוּ כָבוֹד לַתּוֹרָה.
+:::
+
+**When a Kohen is called first:**
+
+::: prayer
+כֹּהֵן קְרָב.
 :::
 
 ::: note-chabad
@@ -47,12 +59,24 @@ Use *ve-tigaleh ve-teraeh* (וְתִגָּלֶה, spelled with a *vav* [וָו])
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
 :::
 
+**When a Kohen is called first:**
+
+::: transliteration
+*Kohen kerav.*
+:::
+
 ## Opening for Shabbat and Festival Mornings
 
 ::: transliteration
 *Ve-ya'azor ve-yagen ve-yoshi'a le-chol ha-chosim bo ve-nomar Amen.*
 
 *Ha-kol havu godel le-Elokeinu u-tenu kavod la-Torah.*
+:::
+
+**When a Kohen is called first:**
+
+::: transliteration
+*Kohen kerav.*
 :::
 
 ::::
@@ -166,7 +190,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 *Ya'amod* [name] *ben* [father's name] *ha-Kohen bimkom Levi*
 :::
 
-**Second aliyah, when the first oleh was called *bimkom Kohen* (a Yisrael, never a Levi):**
+**Second aliyah (a Yisrael), when the first oleh was called *bimkom Kohen*:**
 
 ::: transliteration
 *Ya'amod* [name] *ben* [father's name] *sheni*
@@ -319,13 +343,13 @@ A different form of the prayer is used. בָּרוּךְ שֶׁפְּטָרַנ�
 ## Baruch Shepetarani
 
 ::: transliteration
-*Baruch she-petarani me-onsho shel zeh.*
+*Baruch she-petarani me-onsho she-la-zeh.*
 :::
 
 **With God's name and kingship:**
 
 ::: transliteration
-*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho shel zeh.*
+*Baruch atah Adonai, Eloheinu melech ha-olam, she-petarani me-onsho she-la-zeh.*
 :::
 
 ::::
