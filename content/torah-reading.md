@@ -337,7 +337,7 @@ When an aliyah completes one of the five books of the Torah, many Ashkenazic con
 
 On Simchat Torah, the *Chatan Torah* (חֲתַן תּוֹרָה), who completes the whole Torah, is called with חֲתַן תּוֹרָה חֲזַק after his name.[^tr46]
 
-The maftir does not complete the book: he only repeats its last verses, or reads a different passage from another scroll.  For this reason *chazak* belongs to the call of the oleh before him.[^tr46a]  Some congregations end the call of every maftir with *chazak*, whether or not a book is completed (see [The Call](#calling-maftir)).
+The maftir does not complete the book: he only repeats its last verses, or reads a different passage from another scroll.[^tr46a]
 
 <!-- Editors: Sha'arei Ephraim 8:60 has chazak in the call only for the Chatan Torah.  For the four Shabbatot no printed source has been read: it is current practice (see issue #240, with leads to check, including HebrewBooks 46545, p. 46).  That chazak belongs to the oleh before the maftir is inferred from the maftir's only repeating the verses; no source says so directly. -->
 
@@ -568,11 +568,11 @@ The maftir is called after half-Kaddish (with two or three scrolls, at the point
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
+Some congregations add *chazak* (חֲזַק, "be strong") at the end of the call.  Follow the congregation's custom.
+
+<!-- Editors: chazak for any maftir is current practice, as reported by the author (PR #334), and has nothing to do with completing a book; no printed source yet. -->
+
 If the maftir is a Kohen or Levi, add *ha-Kohen* or *ha-Levi* after his name, as for any other aliyah.
-
-Some congregations add *chazak* (חֲזַק, "be strong") at the end of the call whenever a maftir is called, not only when a book of the Torah is completed.  Follow the congregation's custom.
-
-<!-- Editors: chazak for every maftir is current practice, as reported by the author (PR #334); no printed source yet. -->
 
 #### A Bar Mitzvah {#calling-bar-mitzvah}
 

@@ -106,10 +106,6 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הָאַחֲרוֹן
 :::
 
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
-:::
-
 **No Kohen present:**
 
 ::: prayer
@@ -168,10 +164,6 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 *Ya'amod* [name] *ben* [father's name] *ha-acharon*
 :::
 
-::: transliteration
-*Ya'amod* [name] *ben* [father's name] *ha-maftir*
-:::
-
 **No Kohen present:**
 
 ::: transliteration
@@ -215,6 +207,14 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 ::: pagebreak
 :::
 
+## Calling the Maftir / קְרִיאַת הַמַּפְטִיר
+
+::: prayer
+יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
+:::
+
+**Some congregations add:** חֲזַק
+
 ## Calling a Groom / קְרִיאַת הֶחָתָן
 
 ::: instruction
@@ -239,16 +239,6 @@ In some congregations *ya'amod* is said three times for a groom or a bar mitzvah
 יַעֲמֹד הַבָּחוּר הַבַּר מִצְוָה [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר
 :::
 
-## Calling the Maftir / קְרִיאַת הַמַּפְטִיר
-
-::: instruction
-For every maftir, in congregations that end his call with *chazak*.
-:::
-
-::: prayer
-יַעֲמֹד [שֵׁם] בֶּן [שֵׁם הָאָב] הַמַּפְטִיר חֲזַק
-:::
-
 ## Completing a Book of the Torah / סִיּוּם חֻמָּשׁ
 
 ::: instruction
@@ -260,6 +250,14 @@ For the last oleh before the maftir, when *Vayechi*, *Pekudei*, *Bechukotai* or 
 :::
 
 :::: transliteration-page
+## Calling the Maftir
+
+::: transliteration
+*Ya'amod* [name] *ben* [father's name] *ha-maftir*
+:::
+
+**Some congregations add:** *chazak*
+
 ## Calling a Groom
 
 ::: transliteration
@@ -278,12 +276,6 @@ For the last oleh before the maftir, when *Vayechi*, *Pekudei*, *Bechukotai* or 
 
 ::: transliteration
 *Ya'amod ha-bachur ha-bar mitzvah* [name] *ben* [father's name] *ha-maftir*
-:::
-
-## Calling the Maftir
-
-::: transliteration
-*Ya'amod* [name] *ben* [father's name] *ha-maftir chazak*
 :::
 
 ## Completing a Book of the Torah
