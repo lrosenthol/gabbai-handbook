@@ -128,9 +128,13 @@ The *Shulchan Aruch* rules that one who cannot read should be stopped from going
 
 ### A Blind Oleh {#blind-oleh}
 
-The *Shulchan Aruch* rules that a blind man does not read from the Torah, since not even one letter may be read other than from the script.  The Rema records that today he is called, just as one who cannot read is called, and this is the accepted Ashkenazic practice: the ba'al korei reads from the scroll, and the oleh, who listens, is considered as if he had read.[^ssa71]
+The *Shulchan Aruch* rules that a blind man does not read from the Torah, since not even one letter may be read other than from the script.  The Rema records that today he is called, just as one who cannot read is called, and this is the accepted Ashkenazic practice: the ba'al korei reads from the scroll, and the oleh, who listens, is considered as if he had read.[^ssa71]  He should repeat the words quietly after the reader if he can.[^ssa73]  A blind man who also cannot hear is not called, since he can neither read nor listen.[^ssa74]
 
 It is better not to call him for Parashat Zachor or Parashat Parah.  The *Sha'arei Ephraim* extends this to every maftir that is an obligation of the day.[^ssa72]
+
+::: note-sephardic
+Customs differ.  Where the ruling of the *Shulchan Aruch* is followed, a blind man is not called, even if he is a Torah scholar.  Elsewhere, including by many reports in the Land of Israel, he is called.  The *Kaf HaChaim* rules that a congregation with a custom of calling him may keep it, though a blind Kohen is not called there if another Kohen is present, unless he is a groom or the father of a newborn son; a congregation with no custom should be strict.[^ssa75]
+:::
 
 ## Mourners (Avelim) {#mourners}
 

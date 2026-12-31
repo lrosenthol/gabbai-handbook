@@ -35,7 +35,7 @@ Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500
 
 Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; completed about 400 CE.  The Gemara of the academies of the Land of Israel, shorter and less studied than the Babylonian Talmud.  The handbook cites its tractate *Bikkurim* on the wording a convert uses.
 
-Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critical notes on the Babylonian Talmud, printed beside the text opposite Rashi.  They are cited on *Gittin* 59b (whether a Kohen may yield the first aliyah on a weekday).
+Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critical notes on the Babylonian Talmud, printed beside the text opposite Rashi.  They are cited on *Gittin* 59b (whether a Kohen may yield the first aliyah on a weekday) and on *Megillah* 21b (why a reader was appointed).
 
 *Zohar*.  Traditionally attributed to Rabbi Shimon bar Yochai; first circulated in Castile in the late 13th century.  The central work of the Kabbalah, a mystical commentary on the Torah in Aramaic.  It is cited, through the *Kaf HaChaim*, on how the oleh greets the congregation before his first blessing.
 :::
@@ -61,7 +61,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Birkei Yosef*.  Rabbi Chaim Yosef David Azulai (the Chida); 18th century.  Notes on the *Shulchan Aruch* that collect the opinions of later authorities, much followed in Sephardic practice.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
-*Biur HaGra*.  Rabbi Eliyahu of Vilna (the Vilna Gaon); 18th century.  Notes on the *Shulchan Aruch* that trace its rulings to their sources and often decide between opinions.  It is cited, through the *Biur Halacha*, on errors in the reading that do not change the meaning, and on the way the oleh goes up to the bimah.
+*Biur HaGra*.  Rabbi Eliyahu of Vilna (the Vilna Gaon); 18th century.  Notes on the *Shulchan Aruch* that trace its rulings to their sources and often decide between opinions.  It is cited on the way the oleh goes up to the bimah and, through the *Biur Halacha*, on errors in the reading that do not change the meaning.
 
 *Biur Halacha*.  See *Mishnah Berurah*.
 
@@ -115,7 +115,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
-*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed, on a congregation of Leviim with too few Yisraelim, and on a mourner's claim and precedence for maftir.
+*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed, on a congregation of Leviim with too few Yisraelim, on a mourner's claim and precedence for maftir, and on whether the oleh says *chazak* with the congregation.
 
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
 
@@ -137,7 +137,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Shulchan Atzei Shittim*.  Rabbi Shlomo of Chelm, author of *Mirkevet HaMishneh*; Berlin, 1762.  A work on the laws of Shabbat and the festivals.  It is cited, through the *Mishnah Berurah*, on an error in the cantillation that changes the meaning.
 
-*Works known only through another book*: *Agudat Ezov*, *Birkat Eliyahu*, *HaMata'amim*, *Ma'aseh Eliyahu*, *Meshiv Halacha*, *Mili DeAvot*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Shulchan HaKeriah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Agudat Ezov*, *Meshiv Halacha* and *Mili DeAvot*, through R. Yaakov Goldstein, on whether a mourner during shiva recites the half-Kaddish after the Torah reading; *HaMata'amim*, through *Chukei Chaim*, on the wording of the call for a groom; *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; *Birkat Eliyahu*, a commentary on the *Biur HaGra*, and *Shulchan HaKeriah*, through R. Hershel Schachter, on the way the oleh goes up to the bimah and on whether he says *chazak* with the congregation; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
+*Works known only through another book*: *Agudat Ezov*, *Birkat Eliyahu*, *HaMata'amim*, *Ma'aseh Eliyahu*, *Meshiv Halacha*, *Mili DeAvot*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Shulchan HaKeriah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Agudat Ezov*, *Meshiv Halacha* and *Mili DeAvot*, through R. Yaakov Goldstein, on whether a mourner during shiva recites the half-Kaddish after the Torah reading; *HaMata'amim*, through *Chukei Chaim*, on the wording of the call for a groom; *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; *Birkat Eliyahu*, a commentary on the *Biur HaGra*, through R. Hershel Schachter, on the way the oleh goes up to the bimah; *Shulchan HaKeriah*, also through R. Hershel Schachter, on whether the oleh says *chazak* with the congregation; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
@@ -171,7 +171,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi's *Mevaseret Tzion*, on naming a girl on the second Shabbat.
 
-*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, through *Piskei Teshuvot*, on which side of the first scroll the second is placed and, through *Chevel Nachalato*, on whether the oleh says *chazak* with the congregation.
+*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, through *Piskei Teshuvot*, on which side of the first scroll the second is placed and, through *Chevel Nachalato* and R. Yaakov Goldstein, on whether the oleh says *chazak* with the congregation.
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
@@ -187,7 +187,7 @@ Responsa of the Maharsham.  Rabbi Shalom Mordechai Schwadron of Berezhany; 19th 
 
 Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lubavitcher Rebbe; 19th century.  Responsa on all areas of law by the grandson of the Alter Rebbe.  They are cited with the Rebbe's *Likkutei Sichot*.
 
-*Shevet HaLevi*.  Rabbi Shmuel HaLevi Wosner (1913–2015); Bnei Brak, 11 volumes, 1969–2015.  Responsa of a leading Ashkenazic authority of the late 20th century.  It is cited, through R. Yaakov Goldstein, on when the ba'al korei recites the half-Kaddish after the Torah reading.
+*Shevet HaLevi*.  Rabbi Shmuel HaLevi Wosner (1913–2015); Bnei Brak, 11 volumes, 1969–2015.  Responsa of a leading Ashkenazic authority of the late 20th century.  It is cited, through R. Yaakov Goldstein, on when the ba'al korei recites the half-Kaddish after the Torah reading and, through *Chevel Nachalato*, on whether the oleh says *chazak* with the congregation.
 
 *Tashbetz*.  Rabbi Shimon ben Tzemach Duran (the Rashbatz); Algiers, early 15th century.  The responsa of the leading authority of North African Jewry after the expulsions from Spain in 1391.  It is cited on a mourner who is the only Kohen and, through the *Kaf HaChaim*, against adding olim.
 

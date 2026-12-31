@@ -48,7 +48,7 @@ torah-blessings/before.md
 
 After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading).
 
-When the reading has completed one of the five books of the Torah, the congregation stands and says, before the closing blessing:
+When the reading has completed one of the five books of the Torah, the congregation stands and says, before the closing blessing:[^tgb31]
 
 ::: prayer
 חֲזַק חֲזַק וְנִתְחַזֵּק
@@ -56,7 +56,7 @@ When the reading has completed one of the five books of the Torah, the congregat
 
 *Chazak, chazak, ve-nitchazek* ("Be strong, be strong, and let us strengthen ourselves").
 
-Some say *chazak* three times instead.[^tgb31]  On whether the oleh joins in, see [After the Reading](#oleh-after-the-reading) in Annex A.
+Some say *chazak* three times instead.[^tgb32]  On whether the oleh joins in, see [After the Reading](#oleh-after-the-reading) in Annex A.
 
 The oleh then says the closing blessing:
 
