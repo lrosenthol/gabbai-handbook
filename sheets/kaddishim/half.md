@@ -16,7 +16,13 @@ reading and sephardic-opening.md in step with that section.
 
 :::: transliteration-page
 ```{=typst}
-#heading(level: 1, outlined: false)[Kaddish]
+#context block(above: heading-above(1), below: heading-below(1))[
+  #set align(center)
+  #set text(size: heading-size(1), ..heading-text)
+  #set par(leading: 0.35em, justify: false)
+  #set text(hyphenate: false)
+  Kaddish
+]
 ```
 
 # Half Kaddish

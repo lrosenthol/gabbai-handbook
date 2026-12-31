@@ -350,10 +350,26 @@ def _handle_transliteration_page(blocks, classes, kvs, meta):
     for block in blocks:
         if block.get("t") == "Header":
             level, _, inlines = block["c"]
+            if level <= 4:
+                text_style = (
+                    f"#set text(size: heading-size({level}), ..heading-text)\n")
+            else:
+                text_style = (
+                    f'#set text(size: heading-size({level}), weight: "semibold", '
+                    'style: "italic")\n')
+            before = (
+                f"#context block(above: heading-above({level}), "
+                f"below: heading-below({level}))["
+                "\n#set align(center)\n"
+                f"{text_style}"
+                "#set par(leading: 0.35em, justify: false)\n"
+                "#set text(hyphenate: false)\n"
+                "#heading-title((body: [")
+            after = "]))\n]\n"
             result += [
-                RawBlock("typst", f"#heading(level: {level}, outlined: false)["),
+                RawBlock("typst", before),
                 Plain(inlines),
-                RawBlock("typst", "]"),
+                RawBlock("typst", after),
             ]
         else:
             result.append(block)
