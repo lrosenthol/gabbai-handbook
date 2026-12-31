@@ -423,11 +423,28 @@ For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  
 
 ### Prayer for the Sick (Cholim) {#prayer-for-the-sick}
 
-The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  On Shabbat and Yom Tov the prayer adds that it is not a day for crying out, as in the texts linked below; some bless then only a person who is dangerously ill.
+The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  Some bless only a person who is dangerously ill on Shabbat and Yom Tov.
 
 The gabbai (or sometimes the rabbi) reads the prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
 
-There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.
+There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.  One common order is:[^tr57b]
+
+- **On Shabbat**, after *shevi'i* (שְׁבִיעִי).
+- **On a weekday**, when there is need, after *shelishi* (שְׁלִישִׁי).
+- **When two scrolls are taken out**, after hagbah of the first scroll.
+- **On Rosh Hashanah**, after the blessings that follow the haftarah, and not when the scroll is returned, so as not to interrupt between the two sets of shofar blasts.[^tr57c]
+
+**The sick person's name** is given with the mother's name, not the father's: [name] *ben* or *bat* [mother's name].[^tr57d]
+
+**The wording changes with the day**, because one does not ask for personal needs, such as healing, on Shabbat unless there is immediate danger:
+
+- **Shabbat:** add *Shabbat hi mi-liz'ok u-refuah kerovah lavo* (שַׁבָּת הִיא מִלִּזְעֹק וּרְפוּאָה קְרוֹבָה לָבוֹא, "it is Shabbat, when one does not cry out, and healing is soon to come").  Some authorities have these words replace the request for healing; the texts in this book, like many siddurim, keep both.[^tr57e]
+- **Yom Tov:** some say *Yom Tov hu mi-liz'ok* (יוֹם טוֹב הוּא מִלִּזְעֹק), as in the texts in this book; others say *Shabbat hi* on Yom Tov too.[^tr57f]
+- **Rosh Hashanah and Yom Kippur:** neither addition is needed, even on Shabbat, because it is a day of judgment.  The weekday wording may be used.[^tr57g]
+
+::: note-chabad
+On Shabbat a shorter text is said, without the direct request for healing; it is printed in the Chabad siddur.  The custom reported for Yom Tov is to say *Shabbat hi mi-liz'ok* then too.[^tr57h]
+:::
 
 NOTE: Some congregations have the chazzan hold the scroll after *Ashrei* (אַשְׁרֵי) and say a *Mi Shebeirach* for a sick person then, but this interrupts between *Ashrei* and the Kaddish before the *Amidah* (עֲמִידָה) that follows, and the *Mishnah Berurah* calls it improper.[^trcv6]
 

@@ -99,9 +99,9 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Ma'amar Mordechai* (*Hilchot Shabbat*).  Rabbi Mordechai Eliyahu (1929–2010), Sephardic Chief Rabbi of Israel.  A code of the laws of Shabbat that gives both Sephardic and Ashkenazic practice; a different work from the one above.  It is cited on calling a mourner after shiva and on the added aliyot.
 
-*Magen Avraham*.  Rabbi Avraham Gombiner; first printed 1692.  The leading early commentary on *Orach Chayyim* among Ashkenazim, which shaped the rulings of most later authorities.  The handbook cites it on the haftarah blessings and on calling olim.
+*Magen Avraham*.  Rabbi Avraham Gombiner; first printed 1692.  The leading early commentary on *Orach Chayyim* among Ashkenazim, which shaped the rulings of most later authorities.  The handbook cites it on the haftarah blessings, on calling olim and on the *Mi Shebeirach* for the sick on Shabbat.
 
-*Mateh Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody, author of *Sha'arei Ephraim*; 19th century.  A guide to the laws and customs of the season from Elul through Sukkot.  It is cited on the days of that season when the dead are recalled.
+*Mateh Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody, author of *Sha'arei Ephraim*; 19th century.  A guide to the laws and customs of the season from Elul through Sukkot.  It is cited on the days of that season when the dead are recalled and on the *Mi Shebeirach* for the sick on Rosh Hashanah.
 
 *Mishnah Berurah*.  Rabbi Yisrael Meir Kagan (the Chafetz Chaim); 1884–1907.  A commentary on *Orach Chayyim* in six volumes that decides each law on the basis of the later authorities.  It is the standard guide to Ashkenazic practice and is the handbook's main source for the laws of the reading.  It includes the *Biur Halacha*, longer discussions of difficult points, and the *Sha'ar HaTziyun*, its source notes.
 
@@ -109,7 +109,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Nefesh HaRav*.  Rabbi Hershel Schachter; late 20th century.  A collection of the rulings and customs of his teacher, Rabbi Joseph B. Soloveitchik.  It is cited, through the author's "Lesser-Known Laws of Torah Reading", on not calling a Levi first when there is no Kohen.
 
-*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading.
+*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading, and *Yom Tov* on the *Mi Shebeirach* for the sick.
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
@@ -203,9 +203,11 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
-*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir.
+*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir, and, through R. Yaakov Goldstein, on naming a sick person by the mother.
 
 *Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
+
+*The Laws & Customs of Kerias HaTorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 
@@ -217,7 +219,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Sefer HaMinhagim*.  Compiled by Rabbi Menachem Zeev Greenglass and Rabbi Yehudah Leib Groner; Kehot, 1966; English translation by Uri Kaploun, 1991.  The standard compilation of Chabad customs, arranged by the order of the day and the year, approved by the Rebbe.  It is the handbook's first reference for any Chabad custom; page numbers in the notes refer to the English edition unless stated otherwise.
 
-*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut, rabbi of Nikolayev and a disciple of the Tzemach Tzedek; 19th century.  A supplement to his edition of the Alter Rebbe's siddur, giving the sources and reasons for the siddur's wording and for Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals.
+*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut, rabbi of Nikolayev and a disciple of the Tzemach Tzedek; 19th century.  A supplement to his edition of the Alter Rebbe's siddur, giving the sources and reasons for the siddur's wording and for Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals and, through R. Yaakov Goldstein, on the *Mi Shebeirach* for the sick on Yom Tov.
 
 *Shaar HaKavanot*.  Rabbi Chaim Vital; 16th century.  The teachings of his master, the Arizal, on the inner meaning of the prayers and their customs.  It is cited, through the *Kaf HaChaim*, on covering the scroll before the oleh's first blessing.
 
