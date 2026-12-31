@@ -80,7 +80,7 @@
 
 [^ss21d]: *Piskei Teshuvot* 135:20, at second hand.
 
-    *Piskei Teshuvot* 135:20, known from a summary and not seen in the original, on a congregation of Leviim with a few Kohanim or Yisraelim.
+    *Piskei Teshuvot* 135:20, known from two summaries and not seen in the original, on a congregation of Leviim with a few Kohanim or Yisraelim.
 
 [^ss21c]: *Kaf HaChaim*, *Orach Chayyim* 135:69.
 
