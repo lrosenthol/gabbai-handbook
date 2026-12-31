@@ -78,6 +78,10 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 135:10, and *Mishnah Berurah* 135:31: the gabbai adds these words when a second Kohen or Levi is called after a Yisrael has come between them, so that no one suspects a flaw in his lineage.  Neither speaks of a congregation short of Yisraelim.
 
+[^ss21d]: *Piskei Teshuvot* 135:20, at second hand.
+
+    *Piskei Teshuvot* 135:20, known from a summary and not seen in the original, on a congregation of Leviim with a few Kohanim or Yisraelim.
+
 [^ss21c]: *Kaf HaChaim*, *Orach Chayyim* 135:69.
 
     *Kaf HaChaim*, *Orach Chayyim* 135:69, following the Arizal, that the first aliyah must go to a Kohen.
