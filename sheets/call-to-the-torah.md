@@ -439,7 +439,7 @@ Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is a
 ## Birkat HaGomel / בִּרְכַּת הַגּוֹמֵל
 
 ::: instruction
-Said with a minyan, after the closing blessing of the aliyah.
+Said with a minyan, after the closing blessing of the aliyah.  The last oleh before the half-Kaddish follows the congregation's custom; in Chabad he waits until after it.
 :::
 
 ```{.include}

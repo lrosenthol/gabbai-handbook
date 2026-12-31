@@ -48,7 +48,7 @@ torah-blessings/before.md
 
 After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading).
 
-When the reading has completed one of the five books of the Torah, the congregation stands and says, before the closing blessing:[^tgb31]
+When the reading has completed one of the five books of the Torah, the congregation stands and says, before the closing blessing:[^tgb34]
 
 ::: prayer
 חֲזַק חֲזַק וְנִתְחַזֵּק
@@ -56,7 +56,7 @@ When the reading has completed one of the five books of the Torah, the congregat
 
 *Chazak, chazak, ve-nitchazek* ("Be strong, be strong, and let us strengthen ourselves").
 
-Some say *chazak* three times instead.[^tgb32]  On whether the oleh joins in, see [After the Reading](#oleh-after-the-reading) in Annex A.
+Some say *chazak* three times instead.[^tgb35]  On whether the oleh joins in, see [After the Reading](#oleh-after-the-reading) in Annex A.
 
 The oleh then says the closing blessing:
 
@@ -81,6 +81,14 @@ Four categories of people are traditionally obligated to recite the blessing of 
 The blessing is recited publicly, preferably after the Torah reading, where a minyan is present.  In the usual Ashkenazic custom, the gabbai calls the person to an aliyah and he says *Birkat HaGomel* after the reading and his ordinary blessing.  The community then answers.
 
 The gabbai should call him ahead of others where he can, but he does not displace anyone with a claim to an aliyah (see [Other Occasions for an Aliyah](#other-occasions)).  If he cannot be given an aliyah, he goes up before the congregation after the reading and says *Birkat HaGomel* without one: the blessing needs a minyan, not an aliyah.[^tgb12]
+
+**The last oleh before the half-Kaddish.**  Customs differ.  Many have him say *Birkat HaGomel* straight after his closing blessing, like any other oleh.  Others, among them Rabbi Joseph B. Soloveitchik, have him wait until after the half-Kaddish, so that nothing comes between the reading and the Kaddish.  Follow the congregation's custom, and tell him beforehand which it is.  Even where the custom is to wait, one who says it before the Kaddish is not stopped.[^tgb31]
+
+**The maftir** says it after his closing blessing, before the haftarah; in some congregations he says it after the haftarah.[^tgb32]
+
+::: note-chabad
+The last oleh before the half-Kaddish says *Birkat HaGomel* only after the Kaddish.[^tgb33]
+:::
 
 ```{.include}
 torah-blessings/gomel.md

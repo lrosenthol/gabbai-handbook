@@ -30,13 +30,13 @@ If the only Kohen present is reciting *Keriat Shema* (קְרִיאַת שְׁמ�
 
 - **The fasts that follow Pesach (פֶּסַח) and Sukkot (סֻכּוֹת)**, when *Vayechal* (וַיְחַל) is read.  Ideally the Kohen leaves the room, so no one wonders why he was passed over.[^ss17]  These fasts always fall on a Monday or Thursday, so for the morning reading see also below.
 - **The other public fasts.**  Here the rule is firmer: the Kohen should leave the room, because everyone knows that nearly everyone fasts on those days, and people would assume that he was passed over for being disqualified.[^ss17a]
-- **Ta'anit Esther (תַּעֲנִית אֶסְתֵּר).**  Treat it like the public fasts above, since all healthy Jews keep it by universal custom.  A Kohen who is not fasting is not called (except perhaps on a Monday or Thursday morning; see below), and he should preferably leave the room.  The sources cited here do not say directly whether he must leave on this day, so ask the rabbi.[^ss17c]
+- **Ta'anit Esther (תַּעֲנִית אֶסְתֵּר).**  A Kohen who is not fasting is not called at Mincha or at Shacharit on an ordinary weekday.  This day is treated like the other public fasts, so he should leave the room.  On a Monday or Thursday morning, see below.[^ss17c]
 - **If another Kohen who is fasting is present,** the first Kohen need not leave, but he should tell the gabbai not to call him.[^ss17b]
 - **On a Monday or Thursday morning**, on a fast when *Vayechal* is read, the Torah would be read even without the fast.  Some authorities therefore allow a Kohen who is not fasting to be called at Shacharit if there is need, such as when there is no other Kohen; others question this.  Someone who is fasting is preferred, but if the Kohen was called, he goes up.  The same question arises whenever Ta'anit Esther falls on one of these days, as it always does when it is brought forward to Thursday.  The leniency does not apply at Mincha.[^ss17d]
 - **A Levi who is not fasting** is likewise not called, on Ta'anit Esther as on the other fasts, and the Kohen is called again *bimkom Levi* (see [No Levi Present](#no-levi-present)).  Some have him leave the room; others say that he is not called whether or not he leaves.  On a Monday or Thursday morning, the same leniency applies to him as to a Kohen.[^ss17e]
 - **Hagbah, gelilah and opening the ark** may be given to someone who is not fasting, though one authority would give him no honour at all.[^ss17g]
 
-<!-- Editors: needs a rabbi's review (issue 158).  No source found says explicitly whether a non-fasting Kohen should leave the room on Ta'anit Esther; the text infers it from the rule for the public fasts.  Also confirm the Monday and Thursday morning leniency: Sha'arei Ephraim 1:9 allows it "if there is need", and "no other Kohen" as an example of need is the handbook's own (1:11, on a sole Kohen who is not fasting, says without qualification that he leaves).  Decide too whether that leniency covers the fasts after Pesach and Sukkot: the Magen Avraham's wording and Aruch HaShulchan 566:11 fit them, but the Rema 135:5 and Mishnah Berurah 135:18, on those very fasts, do not mention it.  Its extension to a Levi is inferred from Sha'arei Ephraim 1:9, which speaks of anyone who is not fasting; 1:15, on the Levi, does not mention it. -->
+<!-- Editors: needs a rabbi's review (issue 359; the fasts after Pesach and Sukkot are issue 281).  Confirm the Monday and Thursday morning leniency: Sha'arei Ephraim 1:9 allows it "if there is need", and "no other Kohen" as an example of need is the handbook's own (1:11, on a sole Kohen who is not fasting, says without qualification that he leaves).  Decide too whether that leniency covers the fasts after Pesach and Sukkot: the Magen Avraham's wording and Aruch HaShulchan 566:11 fit them, but the Rema 135:5 and Mishnah Berurah 135:18, on those very fasts, do not mention it.  Its extension to a Levi is inferred from Sha'arei Ephraim 1:9, which speaks of anyone who is not fasting; 1:15, on the Levi, does not mention it. -->
 
 The gabbai may not give the first aliyah to someone else while a Kohen is in the room and able to go up: as a rule, the Kohen cannot waive his precedence at the public reading.  Some authorities allow it on a weekday, or by agreement with the Kohanim in a case of special need, under conditions; see [When a Kohen Wishes to Yield](#kohen-yielding) in Annex A, and ask the rabbi.
 
@@ -164,10 +164,20 @@ He also endeavours to recite the half-Kaddish after the Torah reading, as descri
 
 **Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^ssa52]
 
-**The half-Kaddish after the Torah reading.**  In some congregations a mourner recites it instead of the reader (see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls)).  Authorities disagree on whether he may do so during shiva, when he may not receive an aliyah or read from the Torah; outside Chabad the custom is that he does not.[^ssa52c]
+**The half-Kaddish after the Torah reading.**  As a rule the reader says it (see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls)).  Customs differ on when it is given to someone else:
+
+- **The last oleh.**  If the oleh who completes the reading (the third on an ordinary weekday, the last before the maftir on Shabbat) has a yahrzeit that day, he says it.  Some do the same when he is a mourner within twelve months for a parent.[^ssa52d]
+- **Any mourner.**  Some give it to a mourner even if he had no aliyah, since it need not be said by the ba'al korei.  Rabbi Joseph B. Soloveitchik disagreed.[^ssa52e]
+- **Only the reader.**  Others leave it to the ba'al korei even when a mourner is present, though Rabbi Shlomo Zalman Auerbach excepted a mourner who had the last aliyah.[^ssa52f]
+
+Follow the congregation's custom, and settle before the reading who will say it.  Authorities also disagree on whether a mourner may say it during shiva, when he may not receive an aliyah or read from the Torah; outside Chabad the custom is that he does not.[^ssa52c]
 
 ::: note-chabad
 A mourner during the eleven months for a parent, or a person whose yahrzeit falls on the day of the reading, endeavours to recite this half-Kaddish, even on Shabbat and Yom Tov and even if he did not receive an aliyah or serve as ba'al korei.[^ssa52a]  A mourner recites it even during shiva.[^ssa52c]  When several are present, the usual Kaddish order applies: a mourner in shiva, then a yahrzeit, then a mourner within shloshim, then a mourner within the year.  If none is present, if a dispute arises, or if the congregation follows another custom, the ba'al korei recites it.  A minor below bar mitzvah does not.[^ssa52b]
+:::
+
+::: note-sephardic
+The Sephardic custom recorded in *Yabia Omer* is that the last oleh always says this half-Kaddish, whether or not he is a mourner.[^ssa52g]  Follow the congregation's custom.
 :::
 
 ## A Defect Found in the Scroll {#scroll-defect}
