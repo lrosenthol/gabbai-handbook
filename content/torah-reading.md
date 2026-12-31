@@ -427,6 +427,8 @@ The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shab
 
 The gabbai (or sometimes the rabbi) reads the prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
 
+The sick person's name is given with the mother's name, not the father's: [name] *ben* or *bat* [mother's name].[^tr57d]
+
 There are many different traditions here - at which aliyah to say them, whether to say one per person or as a group, whether to separate for men and women and more.  Consult your congregational rabbi for their decisions.  One common order is:[^tr57b]
 
 - **On Shabbat**, after *shevi'i* (שְׁבִיעִי).
@@ -434,9 +436,7 @@ There are many different traditions here - at which aliyah to say them, whether 
 - **When two scrolls are taken out**, after hagbah of the first scroll.
 - **On Rosh Hashanah**, after the blessings that follow the haftarah, and not when the scroll is returned, so as not to interrupt between the two sets of shofar blasts.[^tr57c]
 
-**The sick person's name** is given with the mother's name, not the father's: [name] *ben* or *bat* [mother's name].[^tr57d]
-
-**The wording changes with the day**, because one does not ask for personal needs, such as healing, on Shabbat unless there is immediate danger:
+The wording changes with the day, because one does not ask for personal needs, such as healing, on Shabbat unless there is immediate danger:
 
 - **Shabbat:** add *Shabbat hi mi-liz'ok u-refuah kerovah lavo* (שַׁבָּת הִיא מִלִּזְעֹק וּרְפוּאָה קְרוֹבָה לָבוֹא, "it is Shabbat, when one does not cry out, and healing is soon to come").  Some authorities have these words replace the request for healing; the texts in this book, like many siddurim, keep both.[^tr57e]
 - **Yom Tov:** some say *Yom Tov hu mi-liz'ok* (יוֹם טוֹב הוּא מִלִּזְעֹק), as in the texts in this book; others say *Shabbat hi* on Yom Tov too.[^tr57f]
