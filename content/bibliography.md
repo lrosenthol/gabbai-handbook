@@ -65,6 +65,8 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Biur Halacha*.  See *Mishnah Berurah*.
 
+*Bnei Yissaschar*.  Rabbi Tzvi Elimelech Shapira of Dinov (1783–1841); first printed 1846–1850.  A Chassidic work on Shabbat, the months and the festivals.  It is cited, through R. Ben Zion Mutzafi's *Mevaseret Tzion*, on naming a girl at the Torah reading nearest the birth.
+
 *Chayyei Adam*.  Rabbi Avraham Danzig; 1810.  A popular summary of the laws of *Orach Chayyim* for daily life, written for those without time to study the full codes.  It is cited on errors in the reading and, through the *Mishnah Berurah*, on how a convert is named when called to the Torah.
 
 *Chazon Ovadia*.  Rabbi Ovadia Yosef; 20th and 21st centuries.  A series of volumes on the laws of the festivals and other subjects, following Sephardic practice.  Its volume on Purim is cited, through the *Yalkut Yosef*, on who is called to the Torah on Ta'anit Esther.
@@ -161,7 +163,9 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Lev Aryeh*.  Rabbi Aryeh Leib Grossnass, of the London Beth Din; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
 
-*Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi, on when a baby girl is named.
+*Mevaseret Tzion*.  Rabbi Ben Zion Mutzafi of Jerusalem; 21st century.  Responsa.  It is cited on the customs of when a baby girl is named.
+
+*Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi's *Mevaseret Tzion*, on naming a girl on the second Shabbat.
 
 *Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, and, through *Piskei Teshuvot*, on which side of the first scroll the second is placed.
 
@@ -203,7 +207,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
-*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir and, through *Kovetz Minhagim*, on when a baby girl is named.
+*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir; and, through *Kovetz Minhagim*, on when a baby girl is named.
 
 *Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
 
@@ -225,7 +229,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Shulchan Menachem*.  Compiled by Rabbi Levi Yitzchak Raskin; 21st century.  The Rebbe's rulings and guidance on questions of halacha and custom, collected from his letters and talks and arranged by the order of the *Shulchan Aruch*.  It is cited on a mourner's aliyah.
 
-*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.  Its annotated Hebrew and English edition, translated by Rabbi Nissen Mangel (Merkos L'Inyonei Chinuch, 2006), is cited on who says *Ve-attem ha-devekim* after the first call.
+*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.  Its annotated Hebrew and English edition, translated by Rabbi Nissen Mangel (Merkos L'Inyonei Chinuch, 2006), is cited on who says *Ve-attem ha-devekim* after the first call.  The siddur is also cited, through R. Yaakov Goldstein, on naming a new mother by her mother's name.
 :::
 
 ## Siddurim, Machzorim and Guides
