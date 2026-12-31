@@ -6,19 +6,19 @@
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
-בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
+בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 קָהָל וְחַזָּן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
 
 יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא. (קָהָל: בְּרִיךְ הוּא)
 
-לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
+לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא, וְאִמְרוּ אָמֵן.
+תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::
 
 :::: transliteration-page
@@ -27,19 +27,19 @@
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)
 
-*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.*
+*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.* (Congregation: *Amen*)
 
 **Congregation and chazzan:** *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
 
 *Yitbarach ve-yishtabach ve-yitpa'ar ve-yitromam ve-yitnase ve-yit'hadar ve-yit'aleh ve-yit'halal shemeh de-kudsha berich hu.* (Congregation: *Berich hu*)
 
-*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.*
+*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.* (Congregation: *Amen*)
 
-*Titkabel tzlotehon u-va'utehon de-chol beit Yisrael kodam avuhon di vi-shmaya, ve-imru Amen.*
+*Titkabel tzlotehon u-va'utehon de-chol beit Yisrael kodam avuhon di vi-shmaya, ve-imru Amen.* (Congregation: *Amen*)
 
-*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.* (Congregation: *Amen*)
 
-*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.* (Congregation: *Amen*)
 :::
 ::::
 
@@ -78,11 +78,11 @@ sephardic-opening.md
 
 *Titkabal* includes the congregation's own prayers along with those of all Israel:
 
-תִּתְקַבַּל צְלוֹתָֽנָא וּבָֽעוּתָֽנָא, עִם צְלֽוֹתְהוֹן וּבָעֽוּתְהוֹן דְּכָל־בֵּית יִשְׂרָאֵל, קֳדָם אֲבוּנָא דְּבִשְׁמַיָּא וְאַרְעָא, וְאִמְרוּ אָמֵן.
+תִּתְקַבַּל צְלוֹתָֽנָא וּבָֽעוּתָֽנָא, עִם צְלֽוֹתְהוֹן וּבָעֽוּתְהוֹן דְּכָל־בֵּית יִשְׂרָאֵל, קֳדָם אֲבוּנָא דְּבִשְׁמַיָּא וְאַרְעָא, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 The closing paragraphs are:
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::

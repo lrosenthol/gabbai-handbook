@@ -35,13 +35,13 @@ If the girl is being named, add the words in parentheses.
 ## Birth of a Boy
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benah she-nolad lah le-mazal tov, ba'avur she-ba'lah ve-aviv yiten tzedakah ba'adam. Ve-yizku aviv ve-imo (le-hachniso bi-vrito shel Avraham avinu be-ito u-vi-zmano, u-)le-gadlo le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benah she-nolad lah le-mazal tov, ba'avur she-ba'lah ve-aviv yiten tzedakah ba'adam. Ve-yizku aviv ve-imo (le-hachniso bi-vrito shel Avraham avinu be-ito u-vi-zmano, u-)le-gadlo le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 
 ## Birth of a Girl
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et bitah she-noldah lah le-mazal tov, ba'avur she-ba'lah ve-aviha yiten tzedakah ba'adan. (Ve-yikare shemah be-Yisrael* [girl's name] *bat* [father's name]) *Ve-yizku aviha ve-imah le-gadlah le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et bitah she-noldah lah le-mazal tov, ba'avur she-ba'lah ve-aviha yiten tzedakah ba'adan. (Ve-yikare shemah be-Yisrael* [girl's name] *bat* [father's name]) *Ve-yizku aviha ve-imah le-gadlah le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 ::::
 :::::
@@ -76,13 +76,13 @@ If the girls are being named, add the words in parentheses.
 ## Twin or Multiple Boys
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et baneha ha-noladim lah le-mazal tov, ba'avur she-ba'lah va-avihem yiten tzedakah ba'adam. Ve-yizku avihem ve-imam (le-hachnisam bi-vrito shel Avraham avinu be-itam u-vi-zmanam, u-)le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et baneha ha-noladim lah le-mazal tov, ba'avur she-ba'lah va-avihem yiten tzedakah ba'adam. Ve-yizku avihem ve-imam (le-hachnisam bi-vrito shel Avraham avinu be-itam u-vi-zmanam, u-)le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 
 ## Twin or Multiple Girls
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benoteha ha-noladot lah le-mazal tov, ba'avur she-ba'lah va-avihen yiten tzedakah ba'adan. (Ve-yikare sheman be-Yisrael* [girl's name] *bat* [father's name], *u-*[girl's name] *bat* [father's name]…) *Ve-yizku avihen ve-iman le-gadlan le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, Mosheh ve-Aharon, David u-Shelomoh, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et ha-ishah ha-yoledet* [name] *bat* [father's name] *ve-et benoteha ha-noladot lah le-mazal tov, ba'avur she-ba'lah va-avihen yiten tzedakah ba'adan. (Ve-yikare sheman be-Yisrael* [girl's name] *bat* [father's name], *u-*[girl's name] *bat* [father's name]…) *Ve-yizku avihen ve-iman le-gadlan le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 ::::
 :::::
@@ -116,7 +116,7 @@ If a girl is being named, add the first words in parentheses; if a brit has not 
 
 **Boys:** (*le-hachnisam bi-vrito shel Avraham avinu be-itam u-vi-zmanam, u-*)
 
-*le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*le-gadlam le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
@@ -147,7 +147,7 @@ If the brit has not yet been held, add the words in parentheses.
 
 **Girl:** *Ve-yizku aviha ve-imah le-gadlah*
 
-*le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.*
+*le-Torah u-le-chupah u-le-ma'asim tovim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
@@ -173,13 +173,13 @@ If the brit has not yet been held, add the words in parentheses.
 ## Bar Mitzvah
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah, latet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal ito. Yishmerehu ha-Kadosh baruch hu vi-chayehu, vi-chonen et libo lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, hu yevarech et* [name] *ben* [father's name] *she-male'u lo shelosh esreh shanah ve-higi'a le-mitzvot, ve-alah la-Torah, latet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal ito. Yishmerehu ha-Kadosh baruch hu vi-chayehu, vi-chonen et libo lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 
 ## Bat Mitzvah
 
 ::: transliteration
-*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et* [name] *bat* [father's name] *she-male'u lah shetem esreh shanah ve-higi'ah le-mitzvot, ve-notenet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal itah. Yishmereha ha-Kadosh baruch hu vi-chayeha, vi-chonen et libah lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.*
+*Mi she-beirach avoteinu Avraham, Yitzchak ve-Ya'akov, imoteinu Sarah, Rivkah, Rachel ve-Leah, hu yevarech et* [name] *bat* [father's name] *she-male'u lah shetem esreh shanah ve-higi'ah le-mitzvot, ve-notenet shevach ve-hodayah le-ha-Shem yitbarach al kol ha-tovah she-gamal itah. Yishmereha ha-Kadosh baruch hu vi-chayeha, vi-chonen et libah lihyot shalem im Adonai ve-lalechet bi-drachav ve-li-shmor mitzvotav kol ha-yamim, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 ::::
 :::::
@@ -218,7 +218,7 @@ shared/honour-high-holidays.md
 shared/sealed-many.md
 ```
 
-*ve-nomar Amen.*
+*ve-nomar Amen.* (Congregation: *Amen*)
 :::
 ::::
 :::::

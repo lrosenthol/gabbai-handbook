@@ -155,5 +155,23 @@ class IsraelVariantTests(unittest.TestCase):
                          "pezureinu (Israel: pezureihem)")
 
 
+class ResponseTests(unittest.TestCase):
+    def test_only_the_words_of_a_response_are_joined(self):
+        text = lambda *words: [{"t": "Str", "c": w} if w else {"t": "Space"}
+                               for w in words]
+        hebrew = {"t": "Para", "c": text(
+            "ונאמר", "", "אמן.", "", "(קָהָל:", "", "בְּרִיךְ", "", "הוּא)", "", "סוף")}
+        latin = {"t": "Para", "c": text("nomar", "", "(Congregation:", "") + [
+            {"t": "Emph", "c": text("Berich", "", "hu")}] + text(")", "", "end")}
+        blocks = [hebrew, latin]
+
+        typst_filter._keep_responses(blocks)
+
+        self.assertEqual(stringify(hebrew),
+                         "ונאמר אמן. (קָהָל:\u00a0בְּרִיךְ\u00a0הוּא) סוף")
+        self.assertEqual(stringify(latin),
+                         "nomar (Congregation:\u00a0Berich\u00a0hu) end")
+
+
 if __name__ == "__main__":
     unittest.main()

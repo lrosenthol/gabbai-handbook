@@ -35,3 +35,5 @@
 [^hb9]: Rambam, *Hilchot Tefillah* 12:15; *Shulchan Aruch*, *Orach Chayyim* 487:1.
 
     Rambam, *Hilchot Tefillah* 12:15 (the fourth blessing closes with the sanctity of the day, as in the *Amidah*); *Shulchan Aruch*, *Orach Chayyim* 487:1 (that closing when the festival falls on Shabbat: *mekadesh ha-Shabbat ve-Yisrael ve-ha-zemanim*).
+
+[^hb11]: *Shulchan Aruch*, *Orach Chayyim* 284:3.

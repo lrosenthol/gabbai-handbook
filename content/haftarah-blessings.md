@@ -8,7 +8,7 @@ The maftir says one blessing before the haftarah and a set of blessings after it
 - **The fourth blessing** (*Al ha-Torah*, עַל הַתּוֹרָה) mentions the day.  There is one form for Shabbat, one for Yom Tov, one for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and one for Yom Kippur (יוֹם כִּפּוּר), and each of these has a Shabbat form.
 - **At fast-day Mincha, Tisha B'Av (תִּשְׁעָה בְּאָב; morning and Mincha) and, for Ashkenazim, Yom Kippur Mincha,** the fourth blessing is left out.  The maftir ends with *Magen David* (מָגֵן דָּוִד).[^hb2]
 
-The congregation answers *Amen* (אָמֵן) after each blessing.  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
+The congregation answers *Amen* (אָמֵן) after each blessing.[^hb11]  Many maftirim do not know which form to use, especially when Yom Tov falls on Shabbat.  The gabbai should check before the service that the maftir knows which form is needed and that the correct text is open in front of him.
 
 The colours used below are:
 

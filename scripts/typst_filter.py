@@ -1173,6 +1173,39 @@ def _page_marks(blocks, meta):
     return result
 
 
+# The congregation's answer, written in brackets after a prayer:
+# (קָהָל: אָמֵן) or, in a transliteration, (Congregation: *Amen*).
+RESPONSE_OPENINGS = ("(קָהָל:", "(Congregation:")
+
+
+def _keep_responses(node):
+    """Join the words of each bracketed response with no-break spaces, so that
+    it moves whole to the next line.  Changes `node` in place."""
+    joining = False
+
+    def visit(value):
+        nonlocal joining
+        if isinstance(value, dict):
+            kind = value.get("t")
+            if kind == "Str":
+                if value["c"] in RESPONSE_OPENINGS:
+                    joining = True
+                elif joining and ")" in value["c"]:
+                    joining = False
+            elif joining and kind in ("Space", "SoftBreak"):
+                value.clear()
+                value.update(Str("\u00a0"))
+            else:
+                if kind in ("Para", "Plain", "Header"):
+                    joining = False  # an unclosed bracket ends with its paragraph
+                visit(value.get("c"))
+        elif isinstance(value, list):
+            for item in value:
+                visit(item)
+
+    visit(node)
+
+
 def main():
     """Like pandocfilters.toJSONFilter, but lays out the notes first: that
     needs the whole document (numbering, and endnotes at chapter ends), not
@@ -1184,6 +1217,7 @@ def main():
         blocks = _notes(_run_in(doc["blocks"]), meta)
         blocks = _spread_breaks(_chapter_breaks(blocks, meta), meta)
         doc["blocks"] = _page_marks(_facing_titles(blocks, meta), meta)
+        _keep_responses(doc["blocks"])
     doc = walk(doc, _transform, fmt, meta)
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     json.dump(doc, sys.stdout)
