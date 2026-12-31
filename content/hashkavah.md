@@ -22,7 +22,7 @@ Before the service, the gabbai should find out:
 
 ## Naming the Deceased
 
-Sephardic practice on which parent's name to use differs from community to community.  *Yalkut Yosef* rules that it is preferable to name a deceased man after his father, and a deceased woman specifically after her mother.  It notes that some always use the mother's name, that neither practice invalidates the Hashkavah, and that each community should keep its own custom.[^hk2]  The *Mi Shebeirach* for the sick always uses the mother's name, so do not assume that the same name serves for both.  Ask the family which name they use, and follow the congregation's custom and the rabbi's ruling.
+Sephardic practice on which parent's name to use differs from community to community.  *Yalkut Yosef* rules that it is preferable to name a deceased man after his father, and a deceased woman specifically after her mother.  It notes that some always use the mother's name, that neither practice invalidates the Hashkavah, and that each community should keep its own custom.[^hk2]  The *Mi Shebeirach* for the sick (see [Prayer for the Sick](#prayer-for-the-sick)) always uses the mother's name, so do not assume that the same name serves for both.  Ask the family which name they use, and follow the congregation's custom and the rabbi's ruling.
 
 In the texts below, [שֵׁם] is the name of the deceased, and, for a man, [שֵׁם הָאָב / הָאֵם] is the name of the father or of the mother, according to the custom.  For a woman the texts use the mother's name, [שֵׁם הָאֵם], following *Yalkut Yosef* as above; change it if the congregation uses the father's name.
 
