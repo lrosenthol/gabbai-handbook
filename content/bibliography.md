@@ -165,13 +165,15 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Mevaseret Tzion*.  Rabbi Ben Zion Mutzafi of Jerusalem; 21st century.  Responsa.  It is cited on the customs of when a baby girl is named.
 
+*Minchat Elazar*.  Rabbi Chaim Elazar Shapira of Munkacs; early 20th century.  Responsa of a leading Chassidic authority of Hungary.  It is cited on calling someone who is not fasting on a fast day.
+
 *Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi's *Mevaseret Tzion*, on naming a girl on the second Shabbat.
 
 *Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, and, through *Piskei Teshuvot*, on which side of the first scroll the second is placed.
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
-Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
+Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first, on calling someone who is not fasting on a fast day and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
 
 Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
 
