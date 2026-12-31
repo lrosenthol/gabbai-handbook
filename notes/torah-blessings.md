@@ -99,3 +99,13 @@
 
     *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115: one called to the last reading before the half-Kaddish does not say *HaGomel* until after the Kaddish, so that the Kaddish follows the reading as soon as possible; note 115 refers to *Sha'arei Ephraim* 10:9).
 <!-- Editors (#172): the author confirmed the Sefer HaMinhagim citation (PR #357). -->
+
+[^tgb34]: Rema, *Orach Chayyim* 139:11; *Aruch HaShulchan*, *Orach Chayyim* 139:15; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164.
+
+    Rema, *Orach Chayyim* 139:11 (from *chazak ve-ematz* in the Book of Joshua comes the custom of saying *chazak* to one who finishes reading in the Torah, each time); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (from the same words comes the custom of saying *chazak, chazak, ve-nitchazek* to one who finishes a book); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164 (the congregation stands, and says it before the closing blessing).
+
+[^tgb35]: *Aruch HaShulchan*, *Orach Chayyim* 139:15.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:15 (some want *chazak* said three times, since the word three times has the numerical value of the name Moses, "and this is correct").
+
+<!-- Editors (#168): the nikkud follows the form usual in siddurim (see the Koren wording quoted in issue 240).  The English edition of Hayom Yom, 23 Tishrei, has "venitchazeik".  II Samuel 10:12 has וְנִתְחַזַּק, with a patach, and some say ve-nitchazak accordingly. -->

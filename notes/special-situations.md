@@ -142,6 +142,26 @@
 
     *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
 
+[^ssa71]: *Shulchan Aruch* and Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:12–13; *Aruch HaShulchan*, *Orach Chayyim* 139:7–8; *Sha'arei Ephraim* 1:28; compare Tosafot, *Megillah* 21b s.v. *tanna*.
+
+    *Shulchan Aruch*, *Orach Chayyim* 139:3 (a blind man does not read); Rema there, citing the Maharil (today he does, as we call one who is unlearned); *Mishnah Berurah* 139:12 (since the reader reads from the script, we are not particular about the oleh, for one who listens is like one who recites) and 139:13 (the later authorities write that the custom follows the Maharil); *Aruch HaShulchan*, *Orach Chayyim* 139:7–8 (the simple custom is that a blind man is called); *Sha'arei Ephraim* 1:28 (all the more so if he is the only Kohen or Levi).  Compare Tosafot, *Megillah* 21b s.v. *tanna* (a reader was appointed only so as not to shame one who does not know how to read); it does not speak of a blind man.
+
+<!-- Editors (#168): R. Schachter (p. E23, n. 34) is reported to cite Tosafot, Megillah 21b s.v. tanna, and Sha'ar HaTziyun 139:66.  The Tosafot does not mention a blind person, so it is cited only as a comparison; the Sha'ar HaTziyun was not found, so it is not cited.  Sephardic authorities later than the Kaf HaChaim have not been checked. -->
+
+[^ssa72]: *Mishnah Berurah* 139:13; *Sha'arei Ephraim* 1:28.
+
+[^ssa73]: *Aruch HaShulchan*, *Orach Chayyim* 139:7; *Mishnah Berurah* 139:13.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:7 (he must in any case say the words after the reader); *Mishnah Berurah* 139:13 (the custom is lenient even with one who cannot read along word by word from the script, and the same applies to a blind man).
+
+[^ssa74]: *Kaf HaChaim*, *Orach Chayyim* 139:17.
+
+    *Kaf HaChaim*, *Orach Chayyim* 139:17 (the rule that one who listens is like one who reads cannot apply to him).
+
+[^ssa75]: *Kaf HaChaim*, *Orach Chayyim* 139:15–16.
+
+    *Kaf HaChaim*, *Orach Chayyim* 139:15 (the opinions, one of which allows it only for a Torah scholar; the reports that a blind man is called throughout the Land of Israel, and others that in Jerusalem at one time, and in Safed, he was not; and the ruling given in the text) and 139:16 (where the *Shulchan Aruch* is followed he is not called, even if he is a scholar, "and so is the custom in several cities").
+
 [^ssa42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
 
     *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).

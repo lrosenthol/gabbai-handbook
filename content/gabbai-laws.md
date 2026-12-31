@@ -84,7 +84,7 @@ Auctioning aliyot on Yom Tov is widely practiced in Sephardic communities. The *
 
 ### Cannot Refuse an Oleh
 
-Once an individual has been publicly called to the Torah (*ya'amod*, יַעֲמֹד), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.
+Once an individual has been publicly called to the Torah (*ya'amod*, יַעֲמֹד), the gabbai may not rescind the call without strong justification, as this would publicly embarrass the person.[^gb16] If the gabbai called the wrong person by mistake, the announced oleh should still come up if he is halachically eligible.  For the oleh's side, that one who is called may not refuse, see [Approaching the Torah](#approaching-the-torah).
 
 <!-- Editors: needs a source for the oleh called by mistake still going up; Aruch HaShulchan 139:4 does not address it. -->
 
