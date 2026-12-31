@@ -237,11 +237,17 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Siddur Ashkenaz* (Da'at).  A *Nusach Ashkenaz* siddur from Da'at, in the public domain and available on Sefaria.  The handbook takes from it the Hebrew of several readings said before an aliyah and of the prayers for the State of Israel and for the soldiers of the IDF, corrected to *The Gabbai's Handbook*.
 
-*Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  The *Mi Shebeirach* prayers for a birth, a bar or bat mitzvah, and several sick people follow it.  It was also consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries.
+*Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  The *Mi Shebeirach* prayers for a birth, a bar or bat mitzvah, and several sick people follow it.  It was also consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries, and is cited on who says *Ve-attem ha-devekim* after the first call.
 
-*Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording of the half-Kaddish, and the text of the Hashkavah.
+*Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording of the half-Kaddish, and the text of the Hashkavah.  It is also cited on the call of the first oleh.
+
+*Siddur Olat Tamid* (עֹלַת תָּמִיד).  Aaron Wolf; Dimus Parrhesia Press, 2017.  A Hebrew siddur in *Nusach Ashkenaz*, shared under a Creative Commons licence.  It is cited on who says *Ve-attem ha-devekim* after the first call.
+
+*Siddur Rinat Yisrael* (רִנַּת יִשְׂרָאֵל).  First editions edited by Rabbi Shlomo Tal; Moreshet, edition of 2016.  A Hebrew siddur widely used in Israel, published in several versions; the *Nusach Sefard* edition was used.  It is cited on who says *Ve-attem ha-devekim* after the first call.
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
+
+*The Complete ArtScroll Siddur*.  Rabbi Nosson Scherman; Mesorah Publications, 1984.  A siddur with an English translation and commentary, widely used in English-speaking congregations.  It is cited on who says *Ve-attem ha-devekim* after the first call.
 
 *The Complete Torah Reading Handbook*.  Dr. Ely Simon; Judaica Press, 1996.  A short English guide for the ba'al korei to the cantillation, the grammar and the laws of the Torah reading.  It is recommended for its examples of errors that change the meaning.
 
