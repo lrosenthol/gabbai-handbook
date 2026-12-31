@@ -112,7 +112,7 @@ Sephardic and *Edot HaMizrach* (עֵדוֹת הַמִּזְרָח) communities h
 Besides the claims above, it is customary to call:
 
 - A person who must say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), for example after recovering from a serious illness or surviving a dangerous journey.  He is called ahead of others, because the custom is to say the blessing at the Torah reading, but he does not displace a claim.  If he cannot be given an aliyah, he says *HaGomel* before the congregation without one, since the blessing needs only a minyan, not an aliyah (see [Birkat HaGomel](#birkat-hagomel)).[^al13]
-- The father of a newborn daughter, on the day she is named (the husband of a woman who has given birth already has a claim; see above).[^al71]
+- The father of a newborn daughter, on the day she is named (the husband of a woman who has given birth already has a claim; see above).[^al71]  For when she is named and the wording, see [Birth](#mi-shebeirach-birth).
 - A person about to leave on a journey that will keep him away from the synagogue for more than a week, or one who has just returned from such a journey.  In some places a journey to the Land of Israel is considered a particularly fitting occasion; this is local custom, so follow the congregation and its rabbi.
 - A mourner who has finished *shiva* (שִׁבְעָה).  Many have the custom of calling him once shiva is over, but some congregations wait until the end of *shloshim* (שְׁלֹשִׁים) or longer; follow the congregation's custom (see [Mourners](#mourners) in Annex B).[^al73]
 - A distinguished guest.

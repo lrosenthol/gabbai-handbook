@@ -161,7 +161,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Lev Aryeh*.  Rabbi Aryeh Leib Grossnass, of the London Beth Din; 20th century.  Responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known.
 
-*Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew.
+*Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi, on when a baby girl is named.
 
 *Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, and, through *Piskei Teshuvot*, on which side of the first scroll the second is placed.
 
@@ -203,9 +203,11 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
-*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir.
+*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir and, through *Kovetz Minhagim*, on when a baby girl is named.
 
 *Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
+
+*Kovetz Minhagim*.  Compiled by Rabbi Avraham Yeshaya Holtzberg; English translation by Shimon Neubort, Sichos In English.  An anthology of Chabad customs of pregnancy, birth, circumcision and the redemption of the firstborn, from the writings of the Rebbeim.  It is cited on when a baby girl is named.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 
