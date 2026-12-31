@@ -131,6 +131,25 @@ class RunInPrayerTests(unittest.TestCase):
         )
 
 
+class TransliterationPageTests(unittest.TestCase):
+    def test_repeated_heading_is_styled_block_not_heading_element(self):
+        header = {
+            "t": "Header",
+            "c": [2, [["", [], []]], [{"t": "Str", "c": "Opening"}]],
+        }
+
+        result = typst_filter._handle_transliteration_page(
+            [header], [], [], {"rtl": {"t": "MetaBool", "c": True}})
+
+        typst = "\n".join(
+            block["c"][1] for block in result
+            if block.get("t") == "RawBlock" and block["c"][0] == "typst")
+
+        self.assertNotIn("#heading(level:", typst)
+        self.assertIn("#context block(above: heading-above(2)", typst)
+        self.assertIn("#heading-title((body: [", typst)
+
+
 
 class IsraelVariantTests(unittest.TestCase):
     def test_colour_is_not_used_by_another_prayer_class(self):
