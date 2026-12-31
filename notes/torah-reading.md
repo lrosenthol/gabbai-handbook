@@ -333,6 +333,10 @@
 
 [^tr35]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
 
+[^tr35k]: *Sha'arei Ephraim* 10:9; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200.
+
+    *Sha'arei Ephraim* 10:9 (once the portion is completed the scroll is covered and half-Kaddish is said); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200 and note 13 (as soon as possible after the closing blessing, without delay).
+
 [^tr35a]: *Sha'arei Ephraim* 4:1; *Mishnah Berurah* 141:26.
 
     *Sha'arei Ephraim* 4:1 (the oleh does not go down until the next one has come up, and those who are careful wait until that reading is finished and go down between one oleh and the next); *Mishnah Berurah* 141:26 (the custom is to wait until the next oleh begins his blessing, and the scrupulous wait until he has finished).  For the rule itself, see [Remaining at the Bimah](#remaining-at-the-bimah).
@@ -606,6 +610,16 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
     *Mishnah Berurah* 282:26 (on weekdays when the maftir is one of the counted olim, Kaddish is said after the maftir, once the scroll has been returned to the ark).  Many congregations say it as the scroll is dressed, before it is returned.
 
 [^trhk6]: *Mishnah Berurah* 292:4.
+
+[^trhk11]: *Pitchei She'arim* on *Sha'arei Ephraim* 10:46 and *Sha'arei Rachamim* there, note 57, as cited by R. Hershel Schachter; *Magen Avraham* 292:2; *B'Mareh HaBazak* 5:6.  For saying psalms: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202.
+
+    Against adding psalms: *Pitchei She'arim* on *Sha'arei Ephraim* 10:46 and *Sha'arei Rachamim* there, end of note 57, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E28 and note 61.  *Magen Avraham* 292:2 (this Kaddish refers to the reading; the pause until the scroll has been rolled is not a break, since it is the drawn-out end of the reading); *B'Mareh HaBazak* 5:6, note 1 (the same applies to *Yehallelu*).  For saying psalms: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202 and note 43, citing *Piskei Teshuvot* 292:4 (the general custom is to return the scroll, say *Yehallelu* and *Le-David mizmor* or other psalms, and then the Kaddish).
+<!-- Editors (#172): Pitchei She'arim and Sha'arei Rachamim were not seen.  In the text on Sefaria, Sha'arei Ephraim 10:46 is about the fasts of BeHaB and Shabbat Mincha is 10:45, so check the number. -->
+
+[^trhk12]: *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition, notes 264–265). <!-- style-ok -->
+
+    *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition, notes 264–265: it is not the custom to say Psalm 111 or any other psalms or verses after the reading, only *Yehallelu* and the verses that follow; and the timing of the half-Kaddish). <!-- style-ok -->
+<!-- Editors (#172): read in the English edition at sichos-in-english.com/books/sefer-haminhagim/36.htm, which has no page numbers.  R. Goldstein (chapter 11, notes 40–51) records earlier Chabad practices that differ. -->
 
 [^trhk7]: *Mishnah Berurah* 582:16 and 56:2; *Aruch HaShulchan*, *Orach Chayyim* 582:8.
 

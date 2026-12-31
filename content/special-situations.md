@@ -154,10 +154,20 @@ He also endeavours to recite the half-Kaddish after the Torah reading, as descri
 
 **Hagbah, gelilah and other honours.**  The restriction covers only the aliyah, which is reading the Torah.  A mourner may do hagbah and gelilah, open the ark, and carry the scroll, even during shiva on a weekday.[^ssa52]
 
-**The half-Kaddish after the Torah reading.**  In some congregations a mourner recites it instead of the reader (see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls)).  Authorities disagree on whether he may do so during shiva, when he may not receive an aliyah or read from the Torah; outside Chabad the custom is that he does not.[^ssa52c]
+**The half-Kaddish after the Torah reading.**  As a rule the reader says it (see [Half-Kaddish and the Order of the Scrolls](#kaddish-and-scrolls)).  Customs differ on when it is given to someone else:
+
+- **The last oleh.**  If the oleh who completes the reading (the third on an ordinary weekday, the last before the maftir on Shabbat) has a yahrzeit that day, he says it.  Some do the same when he is a mourner within twelve months for a parent.[^ssa52d]
+- **Any mourner.**  Some give it to a mourner even if he had no aliyah, since it need not be said by the ba'al korei.  Rabbi Joseph B. Soloveitchik disagreed.[^ssa52e]
+- **Only the reader.**  Others leave it to the ba'al korei even when a mourner is present.[^ssa52f]
+
+Follow the congregation's custom, and settle before the reading who will say it.  Authorities also disagree on whether a mourner may say it during shiva, when he may not receive an aliyah or read from the Torah; outside Chabad the custom is that he does not.[^ssa52c]
 
 ::: note-chabad
 A mourner during the eleven months for a parent, or a person whose yahrzeit falls on the day of the reading, endeavours to recite this half-Kaddish, even on Shabbat and Yom Tov and even if he did not receive an aliyah or serve as ba'al korei.[^ssa52a]  A mourner recites it even during shiva.[^ssa52c]  When several are present, the usual Kaddish order applies: a mourner in shiva, then a yahrzeit, then a mourner within shloshim, then a mourner within the year.  If none is present, if a dispute arises, or if the congregation follows another custom, the ba'al korei recites it.  A minor below bar mitzvah does not.[^ssa52b]
+:::
+
+::: note-sephardic
+The Sephardic custom recorded in *Yabia Omer* is that the last oleh always says this half-Kaddish, whether or not he is a mourner.[^ssa52g]  Follow the congregation's custom.
 :::
 
 ## A Defect Found in the Scroll {#scroll-defect}
