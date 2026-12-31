@@ -85,3 +85,9 @@
 
 [^tgb29]: *Siddur Tehilat Hashem* (Nusach Chabad), *Birkat HaGomel*.
 <!-- Editors: checked against a photograph of the printed siddur. -->
+
+[^tgb31]: *Aruch HaShulchan*, *Orach Chayyim* 139:15; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:15 (the custom comes from *chazak ve-ematz* in Joshua 1:7; some want *chazak* said three times, since the word three times has the numerical value of the name Moses, "and this is correct"); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164 (the congregation stands, and says it before the closing blessing).
+
+<!-- Editors (#168): the nikkud follows the form usual in siddurim (see the Koren wording quoted in issue 240).  The English edition of Hayom Yom, 23 Tishrei, has "venitchazeik".  II Samuel 10:12 has וְנִתְחַזַּק, with a patach, and some say ve-nitchazak accordingly. -->

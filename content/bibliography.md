@@ -61,7 +61,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Birkei Yosef*.  Rabbi Chaim Yosef David Azulai (the Chida); 18th century.  Notes on the *Shulchan Aruch* that collect the opinions of later authorities, much followed in Sephardic practice.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
-*Biur HaGra*.  Rabbi Eliyahu of Vilna (the Vilna Gaon); 18th century.  Notes on the *Shulchan Aruch* that trace its rulings to their sources and often decide between opinions.  It is cited, through the *Biur Halacha*, on errors in the reading that do not change the meaning.
+*Biur HaGra*.  Rabbi Eliyahu of Vilna (the Vilna Gaon); 18th century.  Notes on the *Shulchan Aruch* that trace its rulings to their sources and often decide between opinions.  It is cited, through the *Biur Halacha*, on errors in the reading that do not change the meaning, and on the way the oleh goes up to the bimah.
 
 *Biur Halacha*.  See *Mishnah Berurah*.
 
@@ -87,13 +87,13 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Kaf HaChaim*.  Rabbi Yaakov Chaim Sofer; Jerusalem, early 20th century.  A commentary on *Orach Chayyim* and parts of *Yoreh De'ah* that gathers the earlier authorities, with special attention to the Kabbalah and to the customs of Jerusalem and the Sephardic communities.  It is the handbook's main source for Sephardic practice in the Torah reading.
 
-*Ketzot HaShulchan*.  Rabbi Avraham Chaim Naeh (1890–1954); Jerusalem, 1926–1949.  A digest of the laws of the *Shulchan Aruch HaRav* and Chabad practice, with notes (*Badei HaShulchan*).  It is cited, through R. Yaakov Goldstein, on whether a gabbai is obligated to give maftir to a mourner.
+*Ketzot HaShulchan*.  Rabbi Avraham Chaim Naeh (1890–1954); Jerusalem, 1926–1949.  A digest of the laws of the *Shulchan Aruch HaRav* and Chabad practice, with notes (*Badei HaShulchan*).  It is cited, through R. Yaakov Goldstein, on whether a gabbai is obligated to give maftir to a mourner and on whether the oleh says *chazak* with the congregation.
 
 *Kitzur Shulchan Aruch*.  Rabbi Shlomo Ganzfried; 1864.  A short code of the laws a Jew needs every day, drawn from the *Shulchan Aruch* and its commentaries.  Its clear rulings made it the most widely used handbook of halacha among Ashkenazim.
 
 *Knesset HaGedolah*.  Rabbi Chaim Benveniste; 17th century.  A large collection of rulings on the *Tur* and *Shulchan Aruch*, with the customs of the Ottoman communities.  It is cited, through the *Kaf HaChaim* and the *Ba'er Hetev*, on adding olim and on calling brothers and, through *Igrot Moshe*, on a Kohen who stays in the synagogue when another is called in his place.
 
-"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, and on a Kohen who gives up his aliyah.
+"Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, on a Kohen who gives up his aliyah, and on the conduct of the oleh.
 
 *Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
 
@@ -137,7 +137,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Shulchan Atzei Shittim*.  Rabbi Shlomo of Chelm, author of *Mirkevet HaMishneh*; Berlin, 1762.  A work on the laws of Shabbat and the festivals.  It is cited, through the *Mishnah Berurah*, on an error in the cantillation that changes the meaning.
 
-*Works known only through another book*: *Agudat Ezov*, *HaMata'amim*, *Ma'aseh Eliyahu*, *Meshiv Halacha*, *Mili DeAvot*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Agudat Ezov*, *Meshiv Halacha* and *Mili DeAvot*, through R. Yaakov Goldstein, on whether a mourner during shiva recites the half-Kaddish after the Torah reading; *HaMata'amim*, through *Chukei Chaim*, on the wording of the call for a groom; *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
+*Works known only through another book*: *Agudat Ezov*, *Birkat Eliyahu*, *HaMata'amim*, *Ma'aseh Eliyahu*, *Meshiv Halacha*, *Mili DeAvot*, *Nimukei Orach Chayyim*, *Perach Shushan*, *Sha'arei Chayyim*, *Sha'arei Tamim*, *Shemen HaMishchah*, *Shulchan HaKeriah*, *Tosafot Anshei Shem* and (in the responsa) *Dat Esh*.  The handbook has not seen these works.  It cites *Agudat Ezov*, *Meshiv Halacha* and *Mili DeAvot*, through R. Yaakov Goldstein, on whether a mourner during shiva recites the half-Kaddish after the Torah reading; *HaMata'amim*, through *Chukei Chaim*, on the wording of the call for a groom; *Ma'aseh Eliyahu*, through *Pnei Baruch* and R. Yaakov Goldstein, on a mourner's precedence over a yahrzeit for maftir; the *Nimukei Orach Chayyim*, through *Halachically Speaking*, against passing the tallit or *gartel* over the scroll, lest letters be erased; the *Sha'arei Chayyim* and *Sha'arei Tamim*, commentaries on *Sha'arei Ephraim*, through *Sefer HaMinhagim*, on touching only the margin; the *Perach Shushan*, through the *Mishnah Berurah*, as ruling on whether a minor may read the Four Parshiyot; the *Shemen HaMishchah*, through the *Kaf HaChaim*, for the Jerusalem custom on the haftarah blessing on Shabbat Chol HaMoed; *Birkat Eliyahu*, a commentary on the *Biur HaGra*, and *Shulchan HaKeriah*, through R. Hershel Schachter, on the way the oleh goes up to the bimah and on whether he says *chazak* with the congregation; the *Tosafot Anshei Shem*, a commentary on the Mishnah, through R. Hershel Schachter, on where the reader resumes after an error; and the *Dat Esh*, a book of responsa, through the *Pitchei Teshuva*, on calling a mourner on a yahrzeit or after his wife has given birth.  Their authors and dates are not given here because they could not be confirmed.
 
 *Taz* (*Turei Zahav*).  Rabbi David HaLevi Segal; 17th century.  A leading early commentary on the *Shulchan Aruch*, studied with the *Magen Avraham* on *Orach Chayyim* and with the *Shach* on *Yoreh De'ah*.  The handbook cites it on calling a Levi and a convert, and on covering the scroll.
 
@@ -155,6 +155,10 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 ::: bibliography
 *Az Nidbaru*.  Rabbi Binyamin Yehoshua Zilber (1916–2008); Bnei Brak, 14 volumes, 1969–1994.  Responsa on halacha and custom.  It is cited, through R. Yaakov Goldstein, on the precedence of a yahrzeit over a mourner for maftir.
 
+*Be'er Moshe*.  Rabbi Moshe Stern (the Debrecener Rav); 20th century.  Responsa.  It is cited, through R. Yaakov Goldstein, on whether the oleh says *chazak* with the congregation.
+
+*Chevel Nachalato*.  Rabbi Yaakov Epstein; 21st century.  Responsa of a rabbi in Israel.  It is cited on whether the oleh says *chazak* with the congregation.
+
 *Dat Esh*.  See *Works known only through another book*, under Codes and Commentaries.
 
 *Responsa of the Rivash*.  Rabbi Yitzchak bar Sheshet Perfet; Spain and Algiers, 14th century.  Responsa of one of the leading authorities of Spanish Jewry, much relied on by Rabbi Karo.  The notes cite it, through the *Kaf HaChaim*, as the view the *Shulchan Aruch* follows in allowing many olim to be called even when one rereads what another read (the Rashbatz and some later authorities dispute it) and on a mourner taking the haftarah during the twelve months.
@@ -167,7 +171,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Minchat Yitzchak*.  Rabbi Yitzchak Yaakov Weiss; 20th century.  The responsa of the head of the rabbinical court of the Edah HaChareidis in Jerusalem, who earlier served in Manchester.  It is cited on the name of a convert whose father was born a Jew and, through R. Ben Zion Mutzafi's *Mevaseret Tzion*, on naming a girl on the second Shabbat.
 
-*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, and, through *Piskei Teshuvot*, on which side of the first scroll the second is placed.
+*Mishneh Halachot*.  Rabbi Menashe Klein (the Ungvarer Rav); 20th and 21st centuries.  A many-volume collection of responsa.  It is cited, through *Peninei Halakhah*, on the name of a convert whose father is known, through *Piskei Teshuvot*, on which side of the first scroll the second is placed and, through *Chevel Nachalato*, on whether the oleh says *chazak* with the congregation.
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
@@ -201,19 +205,19 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ::: bibliography
 *HaMadrich* (*LeRosh HaShanah VeYom HaKippurim*).  Published by the conference of Chabad community rabbis in Israel and *Moked Halacha*; Tishrei 5784 (2023).  A yearly guide, in Hebrew, to the laws and Chabad customs of Rosh Hashanah and Yom Kippur.  It was consulted for the High Holidays line in the *Mi Shebeirach* prayers.
 
-*Hayom Yom*.  Compiled by the Rebbe, Rabbi Menachem Mendel Schneerson; 1943.  A calendar with a short teaching or custom for each day of the year, drawn from the talks and letters of his father-in-law, the Rebbe Rayatz.  It is cited on the two phrases in Esther that are read both ways.
+*Hayom Yom*.  Compiled by the Rebbe, Rabbi Menachem Mendel Schneerson; 1943.  A calendar with a short teaching or custom for each day of the year, drawn from the talks and letters of his father-in-law, the Rebbe Rayatz.  It is cited on the two phrases in Esther that are read both ways and on the oleh's saying *chazak* with the congregation.
 
 *Hiskashrus*.  A Chabad weekly, in Hebrew, on the Rebbe's teachings and Chabad customs.  It is cited, at second hand, on which side of the first scroll the second is placed.
 
 *Hisvaaduyos 5683–5710*.  Notes (*hanachot*, הֲנָחוֹת) of talks by the Rebbe, Rabbi Menachem Mendel Schneerson, from the years 1922–1950, recorded by listeners and not edited by him.  It is cited for the order of hagbah given at a Lag BaOmer (ל״ג בָּעֹמֶר) farbrengen in 1947.
 
-*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir, on naming a sick person by the mother and, through *Kovetz Minhagim*, on when a baby girl is named.
+*Igrot Kodesh*.  The letters of the Rebbe, Rabbi Menachem Mendel Schneerson; published from 1987.  His correspondence on every subject, including questions of custom and practice.  The handbook cites it on returning the scroll to the table at hagbah and on a mourner's aliyot, reading the Torah and taking maftir, on naming a sick person by the mother, through *Kovetz Minhagim*, on when a baby girl is named and, through R. Yaakov Goldstein, on the oleh's saying *chazak* with the congregation.
 
 *Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
 
 *Kovetz Minhagim*.  Compiled by Rabbi Avraham Yeshaya Holtzberg; English translation by Shimon Neubort, Sichos In English.  An anthology of Chabad customs of pregnancy, birth, circumcision and the redemption of the firstborn, from the writings of the Rebbeim.  It is cited on when a baby girl is named.
 
-*The Laws & Customs of Kerias Hatorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording.
+*The Laws & Customs of Kerias Hatorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording, and on the *chazak* said at the end of a book of the Torah.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 

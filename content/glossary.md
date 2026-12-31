@@ -17,6 +17,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Aseret Yemei Teshuvah* | עֲשֶׂרֶת יְמֵי תְשׁוּבָה | The Ten Days of Repentance, from Rosh Hashanah through Yom Kippur; abbreviated בעשי״ת in the prayer texts. |
 | *Ashrei* | אַשְׁרֵי | Psalm 145 with its opening verses. |
 | *asufi* | אֲסוּפִי | A foundling; see [When the Father's Name Is Not Used](#names-in-announcement). |
+| *atifah* | עֲטִיפָה | Wrapping: a special covering of the head, such as the tallit drawn over it; see [Covering the Head](#oleh-head-covering). |
 | *atzei chayyim* | עֲצֵי חַיִּים | The wooden rollers of the scroll and their handles. |
 | *aufruf* | אויפֿרוף | "Calling up" (Yiddish; in Chabad, *aufrufenish*): the Ashkenazic custom of calling a groom to the Torah on the Shabbat before his wedding; see [The Groom's *Aufruf* Aliyah](#groom-aufruf). |
 | *avel* | אָבֵל | A mourner; see [Mourners](#mourners). |
@@ -43,7 +44,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *Chatan Torah* | חֲתַן תּוֹרָה | On Simchat Torah, the oleh called for the closing verses of the Torah. |
 | *chatima* | חֲתִימָה | The closing words of a long blessing. |
 | *chatzi Kaddish* | חֲצִי קַדִּישׁ | Half Kaddish; see [Half Kaddish](#half-kaddish). |
-| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and added by some congregations at the end of certain calls; see [A Groom](#calling-groom) (and a bar mitzvah), [The Call](#calling-maftir) for the maftir, and [The Oleh Who Completes a Book](#calling-chazak). |
+| *chazak* | חֲזַק | "Be strong": said to one who has finished reading, and added by some congregations at the end of certain calls; see [A Groom](#calling-groom) (and a bar mitzvah), [The Call](#calling-maftir) for the maftir, and [The Oleh Who Completes a Book](#calling-chazak).  For the congregation's *chazak, chazak, ve-nitchazek*, see [After the Reading](#blessing-after-the-reading). |
 | *chazzan* | חַזָּן | The person who leads the prayers; also called the *shaliach tzibbur*. |
 | *cherem* | חֵרֶם | A communal ban. |
 | *cheresh* | חֵרֵשׁ | A person who can neither hear nor speak. |

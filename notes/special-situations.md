@@ -142,6 +142,14 @@
 
     *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
 
+[^ssa71]: *Shulchan Aruch* and Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:12–13; *Aruch HaShulchan*, *Orach Chayyim* 139:7–8; *Sha'arei Ephraim* 1:28.
+
+    *Shulchan Aruch*, *Orach Chayyim* 139:3 (a blind man does not read); Rema there, citing the Maharil (today he does, as we call one who is unlearned); *Mishnah Berurah* 139:12 (since the reader reads from the script, we are not particular about the oleh, for one who listens is like one who recites) and 139:13 (the later authorities write that the custom follows the Maharil); *Aruch HaShulchan*, *Orach Chayyim* 139:7–8 (the simple custom is that a blind man is called); *Sha'arei Ephraim* 1:28 (all the more so if he is the only Kohen or Levi).
+
+<!-- Editors (#168): R. Schachter (p. E23, n. 34) is reported to cite Tosafot, Megillah 21b s.v. tanna, and Sha'ar HaTziyun 139:66.  The Tosafot does not mention a blind person, and the Sha'ar HaTziyun was not found, so neither is cited.  The Kaf HaChaim and later Sephardic authorities on calling a blind man have not been checked. -->
+
+[^ssa72]: *Mishnah Berurah* 139:13; *Sha'arei Ephraim* 1:28.
+
 [^ssa42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
 
     *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).

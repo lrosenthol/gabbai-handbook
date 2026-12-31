@@ -391,6 +391,8 @@ On Simchat Torah, the *Chatan Torah* (חֲתַן תּוֹרָה), who completes 
 
 The maftir does not complete the book: he only repeats its last verses, or reads a different passage from another scroll,[^tr46a] so this *chazak* is not his.  (For the *chazak* that some add to every maftir's call, see [The Call](#calling-maftir).)
 
+For the *chazak, chazak, ve-nitchazek* that the congregation says when the reading is finished, see [After the Reading](#blessing-after-the-reading).
+
 <!-- Editors: Sha'arei Ephraim 8:60 has chazak in the call only for the Chatan Torah.  For the four Shabbatot no printed source has been read: it is current practice (see issue #240, with leads to check, including HebrewBooks 46545, p. 46).  That chazak belongs to the oleh who finishes the portion, and not to the maftir, is inferred from the maftir's only repeating the verses; no source says so directly. -->
 
 ### A Groom {#calling-groom}
@@ -711,7 +713,7 @@ For the third scroll, say שְׁלִישִׁי in place of שֵׁנִי.
 In Sephardic communities (and some others) hagbah is done *before* the reading, right after the scroll is placed on the bimah, rather than after it.   The gabbai calls the honour at that point instead of after maftir, so after the maftir reading only the wrapping and the return of the scroll remain before the haftarah begins.[^tr28]
 :::
 
-### Hagbah (הַגְבָּהָה)
+### Hagbah (הַגְבָּהָה) {#hagbah}
 
 The magbi'ah opens the scroll about three columns wide (more if he can lift it safely).  He lifts it high and turns to his right and left, and to the front and back, so that the whole congregation can see the writing.[^tr29]  The congregation stands and says:
 

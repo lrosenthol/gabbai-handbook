@@ -124,7 +124,13 @@ Two brothers, or a father and son, should not receive consecutive aliyot, to avo
 
 ## A Person Who Cannot Read Hebrew {#cannot-read-hebrew}
 
-The *Shulchan Aruch* rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^ssa37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the ba'al korei reads on his behalf; he should repeat the words after the reader if he can.[^ssa38]  For a congregation with only one person who can read, or none, see [When There Is No Scroll or No Reader](#no-scroll-or-reader).
+The *Shulchan Aruch* rules that one who cannot read should be stopped from going up.  A Kohen or Levi who is needed because there is no other may go up only if he can repeat each word from the script after the reader.[^ssa37]  The widespread custom today is lenient: such a person is called, recites the blessings, and the ba'al korei reads on his behalf; he should repeat the words after the reader if he can.  It is better, however, not to call him for Parashat Zachor (פָּרָשַׁת זָכוֹר) or Parashat Parah (פָּרָשַׁת פָּרָה).[^ssa38]  For a congregation with only one person who can read, or none, see [When There Is No Scroll or No Reader](#no-scroll-or-reader).
+
+### A Blind Oleh {#blind-oleh}
+
+The *Shulchan Aruch* rules that a blind man does not read from the Torah, since not even one letter may be read other than from the script.  The Rema records that today he is called, just as one who cannot read is called, and this is the accepted Ashkenazic practice: the ba'al korei reads from the scroll, and the oleh, who listens, is considered as if he had read.[^ssa71]
+
+It is better not to call him for Parashat Zachor or Parashat Parah.  The *Sha'arei Ephraim* extends this to every maftir that is an obligation of the day.[^ssa72]
 
 ## Mourners (Avelim) {#mourners}
 

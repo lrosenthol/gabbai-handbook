@@ -44,9 +44,21 @@ torah-blessings/before.md
 
 *Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.* (Congregation: *Amen*)
 
-### After the Reading
+### After the Reading {#blessing-after-the-reading}
 
-After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading) and says:
+After the ba'al korei finishes reading the assigned passage, the oleh marks the closing words as described in [After the Reading](#oleh-after-the-reading).
+
+When the reading has completed one of the five books of the Torah, the congregation stands and says, before the closing blessing:
+
+::: prayer
+חֲזַק חֲזַק וְנִתְחַזֵּק
+:::
+
+*Chazak, chazak, ve-nitchazek* ("Be strong, be strong, and let us strengthen ourselves").
+
+Some say *chazak* three times instead.[^tgb31]  On whether the oleh joins in, see [After the Reading](#oleh-after-the-reading) in Annex A.
+
+The oleh then says the closing blessing:
 
 ```{.include}
 torah-blessings/after.md
