@@ -377,3 +377,43 @@
 [^al78]: *Mishnah Berurah* 135:35; *Kitzur Shulchan Aruch* 78:2.
 
 [^al79]: *Kitzur Shulchan Aruch* 78:1; *Mishnah Berurah* 135:36.
+
+[^al80]: Talmud Bavli, *Berachot* 55a; *Mishnah Berurah* 139:1; *Aruch HaShulchan*, *Orach Chayyim* 139:4.
+
+    Talmud Bavli, *Berachot* 55a (three things shorten a person's days; one is being given a Torah scroll to read from and not reading), quoted in *Mishnah Berurah* 139:1; *Aruch HaShulchan*, *Orach Chayyim* 139:4 (today, calling a person with *ya'amod* is what giving him the scroll was then).  *Mishnah Berurah* 139:1 explains that, where the oleh himself reads aloud, one who has not prepared the reading should nevertheless not go up.
+
+[^al81]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E21 and note 26.
+
+<!-- Editors (#168): the article is cited from the summary in issue 168; pp. E21-E24 and nn. 26-37 have not been read.  No primary source was found for extending "may not refuse" to taking out and returning the scroll, hagbah and gelilah. -->
+
+[^al87]: *Sha'arei Ephraim* 10:14; *Mishnah Berurah* 147:7.
+
+    *Sha'arei Ephraim* 10:14 and *Mishnah Berurah* 147:7 (one whose hands shake badly, or who is old and weak and would have to sit down at once, should keep himself from it; the *Sha'arei Ephraim* gives the reason, that it is better for the mitzvah to be done by someone able to do it properly).
+
+[^al82]: *Biur HaGra*, *Orach Chayyim* 141:7, and *Birkat Eliyahu* there, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E22 and note 27; compare *Mishnah Berurah* 141:25.
+
+    *Biur HaGra*, *Orach Chayyim* 141:7, and *Birkat Eliyahu* there, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E22 and note 27, who also reports the practice of the Chatam Sofer.  The *Biur HaGra* itself questions the source for going up by the shorter way, and would sooner learn from the altar, where one went around first and left by the short way.  *Mishnah Berurah* 141:25 suggests that the one who carries the Torah scroll to the bimah may always have to go up on the right, even by the longer way; it adds that where the bimah stands in the middle, opposite the ark, the two ways are equal and one certainly goes up on the right.
+
+<!-- Editors (#168): Biur HaGra 141:7 was read on Sefaria; it does not say in so many words "always on the right".  Birkat Eliyahu and the source for the Chatam Sofer have not been seen. -->
+
+[^al83]: *Sha'arei Ephraim* 3:18; *Kitzur Shulchan Aruch* 23:2.
+
+    *Sha'arei Ephraim* 3:18 (all the points in the text, for both the reader and the oleh); *Kitzur Shulchan Aruch* 23:2 (the oleh should wrap himself in a tallit with *tzitzit*).
+
+[^al84]: R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E22 and note 28; compare *Mishnah Berurah* 91:6, 91:12 and 183:11.
+
+    R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E22 and note 28.  Compare *Mishnah Berurah* 91:6 (drawing the tallit over the head for the *Amidah*), 91:12 (a hat, and not only the small cap under it, for prayer) and 183:11 (a hat for *Birkat HaMazon*); these do not speak of the Torah reading.
+
+<!-- Editors (#168): the article also cites Yechaveh Da'at vol. 4, no. 1; not cited here, since it has not been seen. -->
+
+[^al85]: *Shevet HaLevi* 7:202:2, *Mishneh Halachot* 7:22 and *Piskei Teshuvot* 139:17, as quoted in *Chevel Nachalato* 22:6; *Chevel Nachalato* there; *Ketzot HaShulchan* 84:13, note 22, *Be'er Moshe* 3:28 and *Mishneh Halachot* 8:18, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164; *Shulchan HaKeriah*, end of *Orach Chayyim* 139, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E24 and note 37.
+
+    *Shevet HaLevi* 7:202:2 (the words are addressed to the oleh, and one does not say them about oneself), *Mishneh Halachot* 7:22 (the custom seems to be that the oleh says it, perhaps unknowingly, but he should not; if he did, it is not an interruption) and *Piskei Teshuvot* 139:17 (he should not say it, for both reasons given in the text, but those who do are not to be rebuked), as quoted in *Chevel Nachalato* 22:6; *Chevel Nachalato* there (it is better not to say it, but one who did says the blessing as usual); *Ketzot HaShulchan* 84:13, note 22, *Be'er Moshe* 3:28 and *Mishneh Halachot* 8:18, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164; *Shulchan HaKeriah*, end of *Orach Chayyim* 139, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E24 and note 37.
+
+<!-- Editors (#168): apart from Chevel Nachalato, none of these has been seen in the original.  Chevel Nachalato was read on Hebrew Wikisource, in a page marked as not proofread; it quotes Shevet HaLevi, Mishneh Halachot 7:22 and Piskei Teshuvot at length.  R. Goldstein's page is the scan supplied with issue 168; it gives the Shevet HaLevi as 7:22, which looks like a slip, since Chevel Nachalato and Piskei Teshuvot both give vol. 7, no. 202. -->
+
+[^al86]: *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (English edition p. 61), and there, "Shemini Atzeres and Simchas Torah" (section beginning on p. 146); *Hayom Yom*, 23 Tishrei; *Igrot Kodesh* vol. 4, p. 14, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164; but see *Ketzot HaShulchan* 84:13, note 22, as cited there.
+
+    *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (English edition p. 61: the person called for the end of any of the five books says it with the congregation) and "Shemini Atzeres and Simchas Torah" (section beginning on p. 146: the same, of the end of the Torah and of the other four books); *Hayom Yom*, 23 Tishrei (on Simchat Torah, the one called to the Torah also says *chazak, chazak, ve-nitchazek*); *Igrot Kodesh* vol. 4, p. 14 (also printed in *Shulchan Menachem* vol. 2, pp. 93–94), as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164.  In the letter, the Rebbe compares *Shulchan Aruch HaRav*, *Orach Chayyim* 167:9, by which words that concern the matter of a blessing do not interrupt it.  But see *Ketzot HaShulchan* 84:13, note 22, as cited by R. Goldstein there, that only the congregation says it.
+
+<!-- Editors (#168): both passages of Sefer HaMinhagim were read on Chabad.org.  The heading "(h) Shemini Atzeres and Simchas Torah" and its first page, 146, were checked in a scan of the printed English edition; the sentence on chazak comes after that page.  Page 61 is R. Goldstein's reference, and agrees with el-malei-rachamim.md, which has the paragraph before it on the same page.  The Rebbe's letter was read in English on Chabad.org (no. 779, between Rosh Hashanah and Yom Kippur 5711).  Hayom Yom, 23 Tishrei, was read in a scan of the Hebrew and English edition (p. 98); its Hebrew has only the abbreviation חזק חו״נ.  R. Schachter cites the Luach of Kollel Chabad, Jerusalem, for the same custom; it has not been seen and is not needed. -->

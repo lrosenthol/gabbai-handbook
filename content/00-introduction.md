@@ -23,7 +23,7 @@ The Full, Rabbis' and Mourner's Kaddish are not in this book; they are in the co
 The laws are in the first three of the four annexes at the back of the book: 
 
 - [**Annex A: Laws of Aliyot**](#annex-a) (who may be called, who has a claim to an aliyah and in what order, when a Kohen or Levi may be called for an added aliyah, other occasions for an aliyah, the names used, the laws of maftir, and how the oleh conducts himself). 
-- [**Annex B: Special Situations**](#annex-b) (what to do when no Kohen or Levi is present, when an aliyah was skipped, with relatives called one after the other, with someone who cannot read Hebrew, with mourners, when a defect is found in the scroll, and when there is no scroll or no one who can read from it).
+- [**Annex B: Special Situations**](#annex-b) (what to do when no Kohen or Levi is present, when an aliyah was skipped, with relatives called one after the other, with someone who cannot read Hebrew or is blind, with mourners, when a defect is found in the scroll, and when there is no scroll or no one who can read from it).
 - [**Annex C: Laws of the Gabbai**](#annex-c) (who may serve, his duties during the reading, giving out honours fairly, and his own conduct).  
 - [**Annex D: Glossary**](#annex-d) lists the Hebrew terms alphabetically by transliteration, with the Hebrew and a short meaning.
 

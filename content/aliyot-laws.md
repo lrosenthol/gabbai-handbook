@@ -189,11 +189,19 @@ A minor may be called for maftir; indeed, where several scrolls are read, a mino
 
 ## The Aliyah Itself {#oleh-conduct}
 
-### Approaching the Torah
+### Approaching the Torah {#approaching-the-torah}
 
-The oleh should approach the bimah promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29]  If the two paths are the same length, he goes up by the one on his right and comes down by the other.[^al65] Some authorities require him to use a *gartel* (גאַרטל, sash) if he is not already wearing one.
+One who is called to the Torah may not refuse: the Gemara counts a person who is given a Torah scroll to read from and does not read among those whose days are shortened.[^al80]  The same is said of taking the scroll out of the ark and returning it, of hagbah and of gelilah.[^al81]  This does not apply where the halacha itself keeps him from going up, as with [a mourner on a weekday](#mourners).  Nor does it apply to someone too weak to do [hagbah](#hagbah) properly: he should decline, so that the mitzvah is done as it should be.[^al87]
+
+The oleh should approach the bimah promptly.[^al28] He should take the shorter path up and the longer path down, to show eagerness to perform the mitzvah.[^al29]  If the two paths are the same length, he goes up by the one on his right and comes down by the other.[^al65]  The *Mishnah Berurah* notes that this is the case where the bimah stands in the middle, opposite the ark, so there one goes up on the right.  The Vilna Gaon disagreed: he held that one always goes up on the right, even if that way is longer, and the Chatam Sofer did the same.[^al82]  Some authorities require him to use a *gartel* (גאַרטל, sash) if he is not already wearing one.
 
 <!-- Editors: no source for the gartel requirement; Kitzur 23:3, formerly cited, does not mention a gartel. -->
+
+### Covering the Head {#oleh-head-covering}
+
+Neither the oleh nor the ba'al korei may go up or read bareheaded, and this includes a minor called for maftir.  The *Sha'arei Ephraim* adds that he should not wear the cap he wears around the house, but the hat he would put on to meet an important person.  If there is a tallit there, he should wrap himself in it out of respect for the congregation, even at Mincha; if he borrows it for this, he does not say the blessing on it.[^al83]
+
+In much of Europe it was the custom for the oleh and the ba'al korei to cover the head specially (*atifah*, עֲטִיפָה), with the tallit drawn over the head, a hat or a higher yarmulke.[^al84]  Follow the congregation's custom.
 
 ### Looking at the Place in the Scroll {#looking-at-the-place-in-the-scroll}
 
@@ -225,7 +233,7 @@ For the full text of the blessings, transliterations, and the congregation's res
 
 ### During the Reading
 
-The oleh continues to hold the scroll during the reading, usually one handle, with the ba'al korei holding the other.[^al36a]  The ba'al korei must stand during the reading and may not even lean on the reading desk or a wall, unless he is very heavy; the oleh stands too, as is the universal practice.  If the reader read sitting, he has fulfilled his duty after the fact and need not repeat.[^al68] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b] He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
+The oleh continues to hold the scroll during the reading, usually one handle, with the ba'al korei holding the other.[^al36a]  The ba'al korei must stand during the reading and may not even lean on the reading desk or a wall, unless he is very heavy; the oleh stands too, as is the universal practice.  If the reader read sitting, he has fulfilled his duty after the fact and need not repeat.[^al68] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b]  (For an oleh who cannot see the scroll, see [A Blind Oleh](#blind-oleh).)  He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
 
 In the time of the Talmud each oleh read his own portion aloud, and Yemenite communities still do so.  Ashkenazic custom has long been for a ba'al korei to read for everyone, which is why the oleh must still read along quietly.[^al69]
 
@@ -239,6 +247,12 @@ After the ba'al korei has completed the assigned passage, the oleh marks the clo
 
 ::: note-chabad
 After the reading he touches the scroll with his tallit at the end of the passage that was read and then at its beginning, and kisses the part of the tallit that touched it.  He closes the scroll, turns slightly to the right and says the closing blessing.[^al31b]
+:::
+
+When the reading completes one of the five books of the Torah, the congregation says *chazak, chazak, ve-nitchazek* (חֲזַק חֲזַק וְנִתְחַזֵּק) before the closing blessing (see [After the Reading](#blessing-after-the-reading) in the Torah Blessings chapter).  Several authorities hold that the oleh should not say it with them: the words are addressed to him, and saying them may interrupt between the reading and his blessing.  One who does say it need not be rebuked, and he says the closing blessing as usual.[^al85]
+
+::: note-chabad
+The oleh says *chazak, chazak, ve-nitchazek* together with the congregation, at the end of each of the five books.  The Rebbe explained that it is not an interruption, because it belongs to the conclusion of the reading.[^al86]
 :::
 
 

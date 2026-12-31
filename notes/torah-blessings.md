@@ -85,3 +85,27 @@
 
 [^tgb29]: *Siddur Tehilat Hashem* (Nusach Chabad), *Birkat HaGomel*.
 <!-- Editors: checked against a photograph of the printed siddur. -->
+
+[^tgb31]: *B'Mareh HaBazak* 5:6.  For saying it first: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 201, note 32.  For waiting: R. Goldstein there, p. 201; *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31); *Divrei HaRav*, p. 152, as cited by R. Hershel Schachter.
+
+    *B'Mareh HaBazak* 5:6 (some write that he should wait until after the Kaddish, and one who does so is praised; by basic law there is no need, and one who wants to say it straight after his aliyah is not to be stopped); For saying it first: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 201, note 32 (some authorities have him say it before the Kaddish, and that is the general custom).  For waiting: R. Goldstein there, p. 201 (his own text rules that the last oleh does not say it until after the Kaddish); *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115); Rabbi Joseph B. Soloveitchik, in *Divrei HaRav*, p. 152, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E28 and note 60.
+<!-- Editors (#172): B'Mareh HaBazak was read on Sefaria and R. Goldstein's page in a scan.  Divrei HaRav was not seen; it is cited from the summary of R. Schachter's article in issue 172. -->
+
+[^tgb32]: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 201.
+
+    R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 201 and notes 34–35 (it is debated whether the maftir says it before or after the haftarah; in practice before it, though some have the custom to say it after).
+
+[^tgb33]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115).
+
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115: one called to the last reading before the half-Kaddish does not say *HaGomel* until after the Kaddish, so that the Kaddish follows the reading as soon as possible; note 115 refers to *Sha'arei Ephraim* 10:9).
+<!-- Editors (#172): the author confirmed the Sefer HaMinhagim citation (PR #357). -->
+
+[^tgb34]: Rema, *Orach Chayyim* 139:11; *Aruch HaShulchan*, *Orach Chayyim* 139:15; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164.
+
+    Rema, *Orach Chayyim* 139:11 (from *chazak ve-ematz* in the Book of Joshua comes the custom of saying *chazak* to one who finishes reading in the Torah, each time); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (from the same words comes the custom of saying *chazak, chazak, ve-nitchazek* to one who finishes a book); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164 (the congregation stands, and says it before the closing blessing).
+
+[^tgb35]: *Aruch HaShulchan*, *Orach Chayyim* 139:15.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:15 (some want *chazak* said three times, since the word three times has the numerical value of the name Moses, "and this is correct").
+
+<!-- Editors (#168): the nikkud follows the form usual in siddurim (see the Koren wording quoted in issue 240).  The English edition of Hayom Yom, 23 Tishrei, has "venitchazeik".  II Samuel 10:12 has וְנִתְחַזַּק, with a patach, and some say ve-nitchazak accordingly. -->

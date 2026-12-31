@@ -40,11 +40,11 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 566:6 (a Kohen who is not fasting leaves the synagogue, and a fasting Yisrael is called); *Mishnah Berurah* 566:21 (on the Vayechal fasts there is no concern if he stays, "but on the fasts written in Scripture, which everyone fasts except the sick, there is a stigma if he does not leave"); *Taz*, *Orach Chayyim* 135:5; *Kaf HaChaim*, *Orach Chayyim* 135:32 (the *Beit Yosef* is lenient only for the Vayechal fasts; on a public fast even Maran rules that he must leave). The *Mishnah Berurah* adds that if a non-fasting Kohen was called at Mincha anyway, the authorities disagree on whether he goes up (the concern being a blessing in vain), so he should be careful to be out of the room.
 
-[^ss17c]: *Yalkut Yosef*, *Orach Chayyim* 686:11; *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21; *Aruch HaShulchan*, *Orach Chayyim* 135:14, 566:7 and 686:3; but see Rema, *Orach Chayyim* 686:2, and *Aruch HaShulchan*, *Orach Chayyim* 566:11.
+[^ss17c]: *Yalkut Yosef*, *Orach Chayyim* 686:11; *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:19 and 566:21; *Aruch HaShulchan*, *Orach Chayyim* 135:14, 566:7 and 686:3; Rema, *Orach Chayyim* 686:2; but see *Aruch HaShulchan*, *Orach Chayyim* 566:11; *Minchat Elazar* 2:74.
 
-    That only those who are fasting are called at Mincha on Ta'anit Esther: *Yalkut Yosef*, *Orach Chayyim* 686:11, citing *Yabia Omer*, vol. 9, *Orach Chayyim* 3:3, and *Chazon Ovadia* (*Purim*), p. 45.  That the Kohen should leave is inferred from the rule for the public fasts (*Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:21), which names only "the fasts written in Scripture".  *Aruch HaShulchan*, *Orach Chayyim* 566:7 and 686:3, counts Ta'anit Esther among the fasts fixed for all Israel, which every healthy person keeps; and 135:14 applies the Rema's advice that the Kohen leave to every public fast on which he is not fasting, though without naming Ta'anit Esther there.  Against this, the Rema, *Orach Chayyim* 686:2, says that the fast is not an obligation (*eino chovah*) and is lenient for some, "but other healthy people should not separate themselves from the community"; and *Aruch HaShulchan* 566:11 holds that on any fixed fast even someone who is not fasting may go up, since the reading is an obligation of the day.  This appears to contradict 135:14, which rejects that very argument.
+    On Ta'anit Esther at Mincha, *Yalkut Yosef*, *Orach Chayyim* 686:11, citing *Yabia Omer*, vol. 9, *Orach Chayyim* 3:3, and *Chazon Ovadia* (*Purim*), p. 45, rules that only those who are fasting are called.  For Shacharit on an ordinary weekday: *Shulchan Aruch*, *Orach Chayyim* 566:6; *Mishnah Berurah* 566:19.  Ta'anit Esther is treated like the other public fasts, on which the Kohen leaves the synagogue: *Mishnah Berurah* 566:21, which speaks of "the fasts written in Scripture".  *Aruch HaShulchan*, *Orach Chayyim* 566:7 and 686:3, counts Ta'anit Esther among the fasts fixed for all Israel, which healthy people keep; and 135:14 applies the advice that the Kohen leave to every public fast, though without naming Ta'anit Esther there.  Rema, *Orach Chayyim* 686:2, says that the fast is not an obligation (*eino chovah*) and is lenient for some, but that other healthy people should not separate themselves from the community by not fasting.  But see *Aruch HaShulchan*, *Orach Chayyim* 566:11, which holds that on a fixed fast even someone who is not fasting may go up, since the reading is an obligation of the day.  This appears to contradict 135:14, which rejects that very argument.  *Minchat Elazar* 2:74 also allows someone who is not fasting to receive an aliyah.
 
-<!-- Editors: Yalkut Yosef 686:11 was read on yalkut.info; the Yabia Omer and Chazon Ovadia references are the ones it gives and have not been seen (issue 158). -->
+<!-- Editors: Yalkut Yosef 686:11 was read on yalkut.info; the Yabia Omer and Chazon Ovadia references are the ones it gives and have not been seen.  Minchat Elazar 2:74 was confirmed by the author and has not been read here.  Chatam Sofer 157 is not cited: it rules on a sick person on Tisha B'Av, for reasons particular to that day (issue 158). -->
 
 [^ss17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
 
@@ -142,6 +142,26 @@
 
     *Aruch HaShulchan*, *Orach Chayyim* 139:3 (citing the *Taz*); *Mishnah Berurah* 135:15 and 139:13 (the latter advises not calling such a person, *lechatchilah*, for *Parashat Zachor* or *Parashat Parah*).
 
+[^ssa71]: *Shulchan Aruch* and Rema, *Orach Chayyim* 139:3; *Mishnah Berurah* 139:12–13; *Aruch HaShulchan*, *Orach Chayyim* 139:7–8; *Sha'arei Ephraim* 1:28; compare Tosafot, *Megillah* 21b s.v. *tanna*.
+
+    *Shulchan Aruch*, *Orach Chayyim* 139:3 (a blind man does not read); Rema there, citing the Maharil (today he does, as we call one who is unlearned); *Mishnah Berurah* 139:12 (since the reader reads from the script, we are not particular about the oleh, for one who listens is like one who recites) and 139:13 (the later authorities write that the custom follows the Maharil); *Aruch HaShulchan*, *Orach Chayyim* 139:7–8 (the simple custom is that a blind man is called); *Sha'arei Ephraim* 1:28 (all the more so if he is the only Kohen or Levi).  Compare Tosafot, *Megillah* 21b s.v. *tanna* (a reader was appointed only so as not to shame one who does not know how to read); it does not speak of a blind man.
+
+<!-- Editors (#168): R. Schachter (p. E23, n. 34) is reported to cite Tosafot, Megillah 21b s.v. tanna, and Sha'ar HaTziyun 139:66.  The Tosafot does not mention a blind person, so it is cited only as a comparison; the Sha'ar HaTziyun was not found, so it is not cited.  Sephardic authorities later than the Kaf HaChaim have not been checked. -->
+
+[^ssa72]: *Mishnah Berurah* 139:13; *Sha'arei Ephraim* 1:28.
+
+[^ssa73]: *Aruch HaShulchan*, *Orach Chayyim* 139:7; *Mishnah Berurah* 139:13.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 139:7 (he must in any case say the words after the reader); *Mishnah Berurah* 139:13 (the custom is lenient even with one who cannot read along word by word from the script, and the same applies to a blind man).
+
+[^ssa74]: *Kaf HaChaim*, *Orach Chayyim* 139:17.
+
+    *Kaf HaChaim*, *Orach Chayyim* 139:17 (the rule that one who listens is like one who reads cannot apply to him).
+
+[^ssa75]: *Kaf HaChaim*, *Orach Chayyim* 139:15–16.
+
+    *Kaf HaChaim*, *Orach Chayyim* 139:15 (the opinions, one of which allows it only for a Torah scholar; the reports that a blind man is called throughout the Land of Israel, and others that in Jerusalem at one time, and in Safed, he was not; and the ruling given in the text) and 139:16 (where the *Shulchan Aruch* is followed he is not called, even if he is a scholar, "and so is the custom in several cities").
+
 [^ssa42]: *Shulchan Aruch*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 400:8.
 
     *Shulchan Aruch*, *Yoreh De'ah* 384:1 (a mourner may not read Torah, Prophets or Writings all seven days); *Aruch HaShulchan*, *Yoreh De'ah* 400:8 ("one does not call the mourner to go up to the Torah"; if called on a weekday he does not go up).
@@ -207,6 +227,24 @@
 [^ssa52]: *Taz*, *Yoreh De'ah* 384:1; *Aruch HaShulchan*, *Yoreh De'ah* 384:8; *Sha'arei Ephraim* 8:110.
 
     *Taz*, *Yoreh De'ah* 384:1 (a mourner may use the "accessories of the Torah", such as gelilah, and the account of R. Chaim, who rolled the scroll during his mourning on a Monday or Thursday); *Aruch HaShulchan*, *Yoreh De'ah* 384:8 (hagbah, gelilah, and taking the scroll out of and returning it to the ark); *Sha'arei Ephraim* 8:110.
+
+[^ssa52d]: *Sha'arei Ephraim* 10:9; *Mateh Ephraim*, *Dinei Kaddish* 3:1.
+
+    *Sha'arei Ephraim* 10:9 (the custom is that if the oleh who completes the reading has a yahrzeit that day, he says this Kaddish, and some do the same when he is a mourner within twelve months for a parent); *Mateh Ephraim*, *Dinei Kaddish* 3:1 (one who has a yahrzeit and is called for *shelishi* on a weekday, or last on Shabbat, is entitled to the Kaddish after the reading).
+
+[^ssa52e]: *Elef HaMagen* on *Mateh Ephraim*, *Dinei Kaddish* 3, note 3 (on 3:1), as cited by R. Hershel Schachter and R. Yaakov Goldstein; but see *Mipninei HaRav*, p. 45, as cited by R. Schachter.
+
+    *Elef HaMagen* on *Mateh Ephraim*, *Dinei Kaddish* 3, note 3, on 3:1 (a mourner may say it even without an aliyah), as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, pp. E27–E28 and notes 58–59, and by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, pp. 203–204.  Against: Rabbi Joseph B. Soloveitchik, in *Mipninei HaRav*, p. 45, in the name of R. Yitzchak Cohen, as cited by R. Schachter there. <!-- style-ok -->
+
+[^ssa52f]: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, pp. 203–204; *Halichot Shlomo*, *Tefillah* 12:27, as cited there and by R. Menachem Neustadt, "Kaddish After Kerias HaTorah" (Ohr Olam Mishnah Berurah).
+
+    R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, pp. 203–204 and note 58 (some authorities have only the ba'al korei say it, even when a mourner is present); *Halichot Shlomo*, *Tefillah* 12:27, as cited there and by R. Menachem Neustadt, "Kaddish After Kerias HaTorah" (Ohr Olam Mishnah Berurah), note 258 (Rabbi Shlomo Zalman Auerbach: this Kaddish is for the souls of those who have no one to say Kaddish for them, so a mourner should not take it unless he was called for the last aliyah).
+
+[^ssa52g]: *Yabia Omer*, vol. 3, *Yoreh De'ah* 26, as cited by R. Yaakov Goldstein.
+
+    *Yabia Omer*, vol. 3, *Yoreh De'ah* 26, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 204 and note 63 (the Sephardic custom is that the last oleh always says it; the Ashkenazic custom is to give it to a mourner, so a last oleh who is not a mourner does not say it).
+
+<!-- Editors (#172): Sha'arei Ephraim and Mateh Ephraim were read on Sefaria.  Mateh Ephraim, Dinei Kaddish 3:1 speaks of a yahrzeit, not of a mourner, although the issue and R. Goldstein (note 56) list it for a mourner.  R. Goldstein's pp. 199–205 were read in a scan.  R. Schachter's article is cited from the summary in issue 172.  Elef HaMagen, Mipninei HaRav, Halichot Shlomo and Yabia Omer were not seen; an OU article (outorah.org/p/254075, notes 258–259) reports the Elef HaMagen the same way, and says that Halichot Shlomo excepts a mourner who was called for the last aliyah; R. Goldstein (note 58) gives no exception.  R. Goldstein and the OU article give the Elef HaMagen as Kaddish 3:3; se'if 3:3 on Sefaria is about a yahrzeit during shiva, so this is read as siman 3, note 3, as in the issue.  The issue does not say whether R. Soloveitchik objected to every mourner or only to one who had no aliyah: check p. 45. -->
 
 [^ssa52a]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (Hebrew edition p. 15; English edition p. 32); *Sefer HaMinhagim* (Chabad), "Mourning" (Hebrew edition p. 77; English edition p. 179); *Sefer HaMinhagim* (Chabad), "Yahrzeit" (Hebrew edition p. 79).
 
