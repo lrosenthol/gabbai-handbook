@@ -161,7 +161,7 @@ Which name to use for someone whose father is unknown is covered under [Names Us
 
 Before the first call, the gabbai begins with the form customary for the day.  Congregations vary, and the following headings distinguish only the principal contexts; follow the congregation's established siddur and nusach.  After the opening, he goes straight on to call [the first aliyah](#first-aliyah).
 
-<!-- Editors: the congregation does not answer Amen to ve-tigaleh or ve-ya'azor (#235; the author confirmed this in the ArtScroll siddur and Siddur Avodat HaLev), so neither has the mark (קָהָל: אָמֵן) that the other prayers have. -->
+<!-- Editors: the congregation does not answer Amen to ve-tigaleh or ve-ya'azor (#235; the author confirmed this in the ArtScroll siddur and Siddur Avodat HaLev, RCA/Koren, 2018), so neither has the mark (קָהָל: אָמֵן) that the other prayers have. -->
 
 #### Weekdays {#opening-weekdays}
 
