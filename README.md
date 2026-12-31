@@ -69,8 +69,8 @@ from `content/`.
   endnotes (per chapter or at the end of the book) or as both (short
   references in footnotes, details in endnotes) from `project.yaml`
 - Draft mode: DRAFT watermark on the cover and DRAFT in every header and footer
-- Content lints for the maqaf (־), the divine name (ה׳) and the style sheet's
-  spellings
+- Content lints for the maqaf (־), the divine name (ה׳), the style sheet's
+  spellings and the Amen response marks
 - Print-ready, two-sided US Letter PDFs: the handbook is bound on the left, the bimah
   sheets on the right (`direction` in the project file)
 
@@ -96,7 +96,7 @@ make handbook  # lint, then build "Ya'amod.pdf" only
 make sheets    # lint, then build "Ya'amod - Bimah Sheets.pdf" only
 make draft     # build both marked as drafts (same as `make DRAFT=1`)
 make sheets-draft  # build the bimah sheets as a draft (`make sheets DRAFT=1`)
-make lint      # check maqaf, divine name and style-sheet spellings
+make lint      # check maqaf, divine name, style-sheet spellings and Amen marks
 make clean     # remove build/ and the output PDFs
 make watch     # rebuild on file changes (fswatch on macOS, inotify-tools on Linux)
 ```
@@ -163,6 +163,7 @@ scripts/
   check_maqaf.py        lint: maqaf between Hebrew words (--fix available)
   check_divine_name.py  lint: divine name written ה׳
   check_style.py        lint: spellings from the style sheet in CLAUDE.md
+  check_amen.py         lint: a response mark after each ve-nomar/ve-imru Amen
   page_previews.py      page images of both publications for the website
 project.yaml      Handbook metadata, typography, layout, content order
 sheets.yaml       The same for the bimah sheets

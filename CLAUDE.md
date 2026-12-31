@@ -14,7 +14,7 @@ make clean      # remove build/ and the output PDFs
 make check      # verify pandoc, typst, and pyyaml are installed
 make watch      # rebuild on file changes (needs fswatch on macOS)
 make deps       # pip install -r requirements.txt
-make lint       # check content/, notes/ and sheets/: maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings
+make lint       # check content/, notes/ and sheets/: maqaf ־ between Hebrew words, divine name written ה׳, style-sheet spellings, Amen response marks
 make previews   # build both publications, then render the pages in site/previews.yaml as PNG
 make site       # build the website (Hugo) into build/site/
 make site-serve # serve the website with live reload (localhost:1313/)
@@ -410,7 +410,10 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 Mark where the congregation answers in the same way, after the words it answers:
 `(קָהָל: אָמֵן)`, and `(Congregation: *Amen*)` in a transliteration.  The filter
 (`_keep_responses`) keeps the mark on one line.  *Ve-tigaleh* and *Ve-ya'azor* have
-no mark, since the congregation does not answer them.
+no mark, since the congregation does not answer them.  `make lint`
+(`scripts/check_amen.py`) flags any other *ve-nomar Amen* or *ve-imru Amen* in
+`content/` or `sheets/` with no mark after it; a prayer that ends in other words
+is not checked.
 
 On a bimah sheet whose occasion makes a prayer variant certain, add the
 matching `bare-prayer-*` class to its `run-in` div (for example,

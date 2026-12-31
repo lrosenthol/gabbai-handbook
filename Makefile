@@ -107,12 +107,13 @@ check:
 	@$(PYTHON) -c "import yaml" 2>/dev/null && echo "  pyyaml:  OK" || echo "  pyyaml:  MISSING — pip install pyyaml"
 	@$(PYTHON) -c "import sys; print(f'  python:  OK ({sys.version.split()[0]})')"
 
-# Content checks: maqaf, divine name and style-sheet spellings (run before `make all`)
+# Content checks: maqaf, divine name, style-sheet spellings and Amen marks (run before `make all`)
 LINT_DIRS := content notes sheets
 lint:
 	$(PYTHON) scripts/check_maqaf.py $(LINT_DIRS)
 	$(PYTHON) scripts/check_divine_name.py $(LINT_DIRS)
 	$(PYTHON) scripts/check_style.py
+	$(PYTHON) scripts/check_amen.py content sheets
 
 # Install Python dependencies
 deps:
