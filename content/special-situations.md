@@ -133,7 +133,7 @@ The *Shulchan Aruch* rules that a blind man does not read from the Torah, since 
 It is better not to call him for Parashat Zachor or Parashat Parah.  The *Sha'arei Ephraim* extends this to every maftir that is an obligation of the day.[^ssa72]
 
 ::: note-sephardic
-Customs differ.  Where the ruling of the *Shulchan Aruch* is followed, a blind man is not called, even if he is a Torah scholar.  Elsewhere, including by many reports in the Land of Israel, he is called.  The *Kaf HaChaim* rules that a congregation with a custom of calling him may keep it, though a blind Kohen is not called there if another Kohen is present, unless he is a groom or the father of a newborn son; a congregation with no custom should be strict.[^ssa75]
+Customs differ.  Where the ruling of the *Shulchan Aruch* is followed, a blind man is not called, even if he is a Torah scholar.  Elsewhere, he is called.  The *Kaf HaChaim* rules that a congregation with a custom of calling him may keep it, though a blind Kohen is not called there if another Kohen is present, unless he is a groom or the father of a newborn son; a congregation with no custom should be strict.[^ssa75]
 :::
 
 ## Mourners (Avelim) {#mourners}
