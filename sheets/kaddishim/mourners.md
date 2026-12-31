@@ -16,6 +16,11 @@
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::
 
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
+:::
+
+
 :::: transliteration-page
 # Mourner's Kaddish
 
@@ -36,7 +41,7 @@
 :::
 ::::
 
-::: pagebreak
+<!-- ::: pagebreak
 :::
 
 ## When It Is Said
@@ -52,11 +57,11 @@ Said by mourners and by those observing a yahrzeit, mainly after *Aleinu* (עָ�
 :::
 
 ::: pagebreak
-:::
+::: -->
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
-::: note-sephardic
+<!-- ::: note-sephardic
 **Nusach Sefard and Edot HaMizrach:**
 
 ```{.include}
@@ -71,4 +76,4 @@ The Mourner's Kaddish (*Kaddish Yehei Shelama*) closes with:
 
 **Who says it:** the rules on the facing page, for when no mourner is present and when there are several, come from Ashkenazic sources.  The only Sephardic source cited here is the *Kaf HaChaim*, which records the Sephardic custom that three or four mourners say Kaddish together as one, and that anyone else who wishes may join them.[^kd18]  This sheet cites no Sephardic source on who qualifies as a mourner (for example, a relative other than a parent, or for how many months); follow the practice of the congregation and its rabbi.
 
-:::
+::: -->

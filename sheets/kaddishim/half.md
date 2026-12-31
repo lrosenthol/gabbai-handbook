@@ -10,6 +10,10 @@ reading and sephardic-opening.md in step with that section.
 ../../content/half-kaddish-prayer.md
 ```
 
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
+:::
+
 :::: transliteration-page
 ```{=typst}
 #heading(level: 1, outlined: false)[Kaddish]
@@ -30,7 +34,7 @@ reading and sephardic-opening.md in step with that section.
 :::
 ::::
 
-::: pagebreak
+<!-- ::: pagebreak
 :::
 
 ## When It Is Said
@@ -55,7 +59,7 @@ Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a trans
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
-::: note-sephardic
+<!-- ::: note-sephardic
 **Nusach Sefard (נוּסַח סְפָרַד) and Edot HaMizrach (עֵדוֹת הַמִּזְרָח):**
 
 ```{.include}
@@ -63,4 +67,4 @@ sephardic-opening.md
 ```
 
 In *Edot HaMizrach* the half-Kaddish is also said at other points than in the Ashkenaz service, for example after *Pesukei de-Zimra* (פְּסוּקֵי דְזִמְרָה).[^kd16]
-:::
+::: -->
