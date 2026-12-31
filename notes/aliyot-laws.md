@@ -68,6 +68,10 @@
 
     *Shulchan Aruch*, *Yoreh De'ah* 340:5 (regarding mourning); for aliyot, cf. *Responsa* of Maharam Schick, *Orach Chayyim* 71.
 
+[^al16]: See Rema, *Orach Chayyim* 282:3; *Mishnah Berurah* 282:15; Rambam, *Hilchot Tefillah* 12:5 and *Hilchot Melachim* 10:9; Talmud Bavli, *Sanhedrin* 59a and *Chagigah* 13a.
+
+    This is inferred from the following sources; none was found that states it outright.  Rema, *Orach Chayyim* 282:3, treats a Canaanite slave like a woman with regard to aliyot, but allows him to be called if his mother is Jewish; *Mishnah Berurah* 282:15 explains that he is then a full Jew, obligated in all the mitzvot.  Moreover, the blessing over the Torah thanks God who "chose us from all the peoples and gave us His Torah" (the wording is in Rambam, *Hilchot Tefillah* 12:5), which a non-Jew cannot say of himself.  See also Talmud Bavli, *Sanhedrin* 59a, and Rambam, *Hilchot Melachim* 10:9 (a non-Jew's own study of Torah is limited to the Seven Noahide Laws), and Talmud Bavli, *Chagigah* 13a (words of Torah are not transmitted to a non-Jew).
+
 [^al17]: *Shulchan Aruch*, *Yoreh De'ah* 334:2.
 
 [^al18]: Rema, *Orach Chayyim* 139:3.
