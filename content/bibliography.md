@@ -247,6 +247,8 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Siddur Rinat Yisrael* (רִנַּת יִשְׂרָאֵל).  Originally edited by Rabbi Shlomo Tal; new edition edited by Rabbi Yoel Katan, Moreshet, 2016.  A Hebrew siddur widely used in Israel, published in several versions; the *Nusach Sefard* edition was used.  It is cited on who says *Ve-attem ha-devekim* after the first call.
 
+*The Complete ArtScroll Machzor: Rosh Hashanah*.  Rabbi Nosson Scherman; Mesorah Publications, 1985.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It is cited on the wording of the *Mi Shebeirach* for the sick on Rosh Hashanah.
+
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
 
 *The Complete ArtScroll Siddur*.  Rabbi Nosson Scherman; Mesorah Publications, 1984.  A siddur with an English translation and commentary, widely used in English-speaking congregations.  It is cited on who says *Ve-attem ha-devekim* after the first call.

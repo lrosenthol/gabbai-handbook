@@ -433,7 +433,7 @@ There are many different traditions here - at which aliyah to say them, whether 
 
 - **On Shabbat**, after *shevi'i* (שְׁבִיעִי).
 - **On a weekday**, when there is need, after *shelishi* (שְׁלִישִׁי).
-- **When two scrolls are taken out** (except on Rosh Hashanah), after hagbah of the first scroll, on Shabbat too.
+- **When two or three scrolls are taken out** (except on Rosh Hashanah), after the reading from the first scroll and before the reading from the second, while both are on the bimah, on Shabbat too.
 - **On Rosh Hashanah**, after the blessings that follow the haftarah, and not when the scroll is returned, so as not to interrupt between the two sets of shofar blasts.[^tr57c]
 
 Except on Rosh Hashanah, another common custom is to say it before the scroll is returned to the ark.[^tr57i]
