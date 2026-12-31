@@ -2,7 +2,7 @@
 
 ## Overview
 
-The public reading of the Torah (*keriat ha-Torah*, קְרִיאַת הַתּוֹרָה) is performed from a handwritten parchment scroll (*sefer Torah*, סֵפֶר תּוֹרָה).  The gabbai is responsible for coordinating every aspect of the reading, from removing the scroll from the ark to its return.
+The public reading of the Torah (*keriat ha-Torah*, קְרִיאַת הַתּוֹרָה) is performed from a handwritten parchment scroll (*sefer Torah*, סֵפֶר תּוֹרָה).  The gabbai is responsible for coordinating every aspect of the reading, from removing the scroll from the ark to its return.  Where two gabbaim share the work, see [The Two Gabbaim at the Bimah](#two-gabbaim) in Annex C for who does what and where they stand.
 
 This chapter follows the reading in the order of the service: what to settle beforehand, then each step at the bimah with the words the gabbai says at that point.  The laws behind the reading are collected in annexes at the back of the book: [Annex A: Laws of Aliyot](#annex-a) and [Annex C: Laws of the Gabbai](#annex-c).  Cases that come up only sometimes, such as when there is no Kohen, a mourner, or a defect in the scroll, are in [Annex B: Special Situations](#annex-b).
 
@@ -297,9 +297,22 @@ Some siddurim give the verse to the congregation alone, and one to everyone toge
 *Siddur Edot HaMizrach* prints neither line here: the oleh begins at once with ה׳ עִמָּכֶם (*Hashem imachem*).  Follow the custom of the congregation.[^tr38d]
 :::
 
-### After Each Call {#after-each-call}
+### After Each Call: The Order of an Aliyah {#after-each-call}
 
-The oleh then says the opening blessing, follows the reading, and says the closing blessing.  The text is in [The Aliyah Blessings](#aliyah-blessings), and how he conducts himself is in [The Aliyah Itself](#oleh-conduct) in Annex A.  If he has to say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Birkat HaGomel](#birkat-hagomel).  He stays at the bimah when he has finished (see [Remaining at the Bimah](#remaining-at-the-bimah)), and the gabbai calls the next oleh.
+**Before the first oleh's blessing,** the gabbai takes off the crown and other ornaments, the mantle and the belt (*gartel*, גאַרטל), and puts them where they will not be in the way.  The scroll is then ready to be opened.  A scroll kept in a wooden case is opened in its case.
+
+Then, at each aliyah:
+
+1. **Finding the place.**  The gabbai or the reader opens the scroll and shows the oleh where the reading begins, so that he knows what he is blessing over.[^tr60]  It is best to point with the *yad* (יָד, pointer) and not with a bare finger.  The oleh touches the place with his tallit, or with something else if he has none, and kisses it (see [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll) in Annex A).
+2. **The opening blessing.**  The oleh says it standing in front of the scroll and holding the handles.  The text is in [The Aliyah Blessings](#aliyah-blessings).
+3. **The reading.**  The oleh moves a little to the side, so that the reader can stand in front of the text, but he keeps hold of one handle and reads along quietly (see [During the Reading](#oleh-during-the-reading) in Annex A).  The gabbai follows the reading; in some places he also points to the line for the reader.[^tr61]
+4. **The closing blessing.**  The oleh touches the end of the passage and says the closing blessing.  If he has to say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Birkat HaGomel](#birkat-hagomel).
+5. **Making room.**  The oleh moves to the side of the bimah and stays there during the next aliyah.  Many olim do not know this, so the gabbai should quietly remind him not to go back to his seat yet (see [Remaining at the Bimah](#remaining-at-the-bimah)).
+6. **The next call.**  The gabbai calls the next oleh.
+
+Customs differ on the side where each person stands; see [Where They Stand](#where-gabbaim-stand) in Annex C.  The laws of how the oleh conducts himself are in [The Aliyah Itself](#oleh-conduct) in Annex A.
+
+<!-- Editors (#180): undressing the scroll, pointing with the yad, the oleh moving to the side and the gabbai's reminder are practice, from Isaacs, Madrich LeGabbai, pp. 8–11, as summarized in the issue; it gives no sources. -->
 
 ### The Second Aliyah {#second-aliyah}
 
@@ -669,7 +682,7 @@ After the boy's closing blessing his father says [Baruch Shepetarani](#baruch-sh
 
 ## Hagbah and Gelilah {#hagbah-gelilah}
 
-After the final aliyah (including maftir), two more people are called to the bimah.  *Hagbah* (הַגְבָּהָה) is lifting the open scroll to show it to the congregation; the person given this honour is the *magbi'ah* (מַגְבִּיהַּ).  *Gelilah* (גְּלִילָה) is rolling the scroll closed, fastening the belt (*gartel*, גאַרטל), and putting the mantle and ornaments back on; the person given this honour is the *golel* (גּוֹלֵל).
+After the final aliyah (including maftir), two more people are called to the bimah.  *Hagbah* (הַגְבָּהָה) is lifting the open scroll to show it to the congregation; the person given this honour is the *magbi'ah* (מַגְבִּיהַּ).  *Gelilah* (גְּלִילָה) is rolling the scroll closed, fastening the belt (*gartel*), and putting the mantle and ornaments back on; the person given this honour is the *golel* (גּוֹלֵל).
 
 ### Calling the Magbi'ah and Golel {#calling-hagbah-gelilah}
 
@@ -758,7 +771,7 @@ The Rebbe insisted on putting the scroll back on the bimah between hagbah and ge
 
 ### Gelilah (גְּלִילָה) {#gelilah}
 
-The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*, יָד) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
+The golel rolls the scroll closed and dresses it: the belt (*gartel*), the mantle, and then the breastplate, pointer (*yad*) and crown as the community does it.  The scroll should be rolled tight and closed so that the two rollers meet at a seam between two sheets of parchment.  That way, if it ever tears, it tears at the seam.[^tr31]  The Talmud teaches that the golel receives a reward equal to that of all who read from the Torah.[^tr32]
 
 - **Where the gartel goes.**  Fasten it around the upper half of the scroll, as it stands upright in the magbi'ah's hands.
 - **How to fasten it.**  The writing faces the magbi'ah.  The golel starts on his own side, behind the writing, passes the gartel around the scroll, and finishes between the scroll and the magbi'ah.[^tr31a]  It is safest to pull towards the magbi'ah, not towards himself, so that the scroll does not slip out of the magbi'ah's hands.  Many are not particular about where to start, since today one person holds the scroll while another wraps it, and it is less likely to fall.[^tr31b]  It is better to wind the gartel around the scroll than to turn the scroll to wind it on.[^tr31d]
@@ -790,7 +803,7 @@ Sephardic congregations also take all the scrolls out together.[^tr37a]  The ord
 
 ## Correcting Errors {#correcting-errors}
 
-The gabbai must follow the reading carefully in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error (*ta'ut me'akevet*, טָעוּת מְעַכֶּבֶת) occurs.[^tr42]
+The gabbai (where there are two, usually the *gabbai sheni* [גַּבַּאי שֵׁנִי, "second gabbai"]; see [The Two Gabbaim at the Bimah](#two-gabbaim) in Annex C) must follow the reading carefully in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text side by side) and correct the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error (*ta'ut me'akevet*, טָעוּת מְעַכֶּבֶת) occurs.[^tr42]
 
 An error is significant (*me'akevet*) if it changes the meaning of the text.  The gabbai must know the text well enough to tell such an error from a minor mispronunciation.  Minor mispronunciations that do not affect meaning need not be corrected publicly, though the gabbai may quietly guide the reader.[^tr43]  A word left out is always corrected, even if the meaning is unchanged.[^tr43b]  A stricter view, reported in the name of R. Chaim Soloveitchik, has the reader repeat even for a slight error in cantillation, but the accepted practice is to go back only when the meaning changes.[^tr43a]
 

@@ -636,3 +636,11 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 [^trhk10]: *Siddur Edot HaMizrach*, weekday Shacharit.
 
     *Siddur Edot HaMizrach* (Shaliehsaboo Edition, via Sefaria, CC0), weekday Shacharit.  Sephardic siddurim differ slightly among themselves; follow the congregation's.  The mappiq in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ is added here; that edition omits it.
+
+[^tr60]: *Sha'arei Ephraim* 4:3; *Shulchan Aruch*, *Orach Chayyim* 139:4.
+
+    *Sha'arei Ephraim* 4:3 (the *segan* or the reader opens the scroll for the oleh and shows him the place where he is to begin, so that he knows what he is blessing over); *Shulchan Aruch*, *Orach Chayyim* 139:4 (he opens the scroll before blessing and sees the verse where he is to begin).
+
+[^tr61]: *Sha'arei Ephraim* 3:11; *Mishnah Berurah* 141:5.
+
+    *Sha'arei Ephraim* 3:11, quoted in *Mishnah Berurah* 141:5 (most of the work of the *segan* is to hold the silver *yad* and show the reader the line and the word where he is).

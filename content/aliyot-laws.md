@@ -207,6 +207,8 @@ In much of Europe it was the custom for the oleh and the ba'al korei to cover th
 
 Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the parchment with a bare hand.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
 
+An oleh with no tallit can use the scroll's own mantle or *gartel*, or a cloth; one guide also allows a siddur.[^al88]  The same care not to rub the script applies to all of these.
+
 Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are reported:
 
 - **Beside the line:** the blank space between the columns, next to the line with the first word of the reading (or, after the reading, the last).[^al31f]
@@ -231,7 +233,7 @@ On Rosh Hashanah and on Yom Kippur morning, Ashkenazic custom expects the olim t
 For the full text of the blessings, transliterations, and the congregation's responses, see [Torah Blessings](#torah-and-gomel-blessings).
 
 
-### During the Reading
+### During the Reading {#oleh-during-the-reading}
 
 The oleh continues to hold the scroll during the reading, usually one handle, with the ba'al korei holding the other.[^al36a]  The ba'al korei must stand during the reading and may not even lean on the reading desk or a wall, unless he is very heavy; the oleh stands too, as is the universal practice.  If the reader read sitting, he has fulfilled his duty after the fact and need not repeat.[^al68] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b]  (For an oleh who cannot see the scroll, see [A Blind Oleh](#blind-oleh).)  He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
 

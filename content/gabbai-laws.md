@@ -1,6 +1,6 @@
 # Annex C: Laws of the Gabbai   {#annex-c}
 
-This annex covers who may serve as gabbai and how he conducts himself.  The practical steps of the reading are in [Torah Reading](#torah-reading), and the laws of who is called and in what order are in [Annex A: Laws of Aliyot](#annex-a).
+This annex covers who may serve as gabbai, how two gabbaim share the work, and how the gabbai conducts himself.  The practical steps of the reading are in [Torah Reading](#torah-reading), and the laws of who is called and in what order are in [Annex A: Laws of Aliyot](#annex-a).
 
 ## Who May Serve as Gabbai
 
@@ -20,6 +20,48 @@ A gabbai must be:
 
 Some authorities require that a gabbai be personally Shabbat-observant, since he exercises authority over the sacred service and publicly represents the congregation.[^gb3]
 
+The one who gives out the aliyot should be a respected man of good deeds whom people like, so that no one suspects him of favouring or slighting anyone for his own reasons.  The congregation, for its part, should judge him favourably.[^gb31]
+
+## The Two Gabbaim at the Bimah {#two-gabbaim}
+
+Many congregations have two gabbaim at the bimah, one on each side of the reading.  This book calls them by their common names:
+
+- The ***gabbai rishon*** (גַּבַּאי רִאשׁוֹן, "first gabbai") is the gabbai in charge.  He decides who receives each honour and answers for the whole reading.
+- The ***gabbai sheni*** (גַּבַּאי שֵׁנִי, "second gabbai") assists him, above all by following the reading and correcting the reader.
+
+The older sources know one such officer, the *segan* (סְגָן, "deputy"), who stands beside the scroll and decides who is called.[^gb24]  The names *rishon* and *sheni*, and the division of the work between two gabbaim, are custom and not law.  Elsewhere this book says simply "the gabbai", meaning whichever of them does the task in question.
+
+### Who Does What
+
+A common division is:
+
+::: keep-widths
+| Task | Usually done by |
+| ---------------------------------- | ---------------------------------------------- |
+| Choosing the olim and giving out the other honours | The *gabbai rishon*, before the service where possible |
+| Calling the olim, the magbi'ah and the golel | The *gabbai rishon* |
+| Following in the *tikkun* (תִּקּוּן) and correcting the reader | The *gabbai sheni* |
+| Saying the *Mi Shebeirach* (מִי שֶׁבֵּרַךְ) | The gabbai who called the oleh; in some congregations the other, while the next oleh is being called up |
+:::
+
+<!-- Editors (#229): the names and this division are common practice; no halachic source was found for them. -->
+
+Congregations divide the work differently, so the two should settle it before the service.  In particular, they should agree which of them corrects the reader, so that he does not hear two voices at once.  The gabbai in charge does not have to stand at the bimah himself: he may choose the olim and give the list to the two who do.  Where there is only one gabbai, he does all of this, and may ask someone who knows the reading well to follow in the *tikkun*.
+
+### Where They Stand {#where-gabbaim-stand}
+
+The Ashkenazic custom is that at least three people stand at the scroll: the reader, the oleh and the gabbai.  They recall the giving of the Torah: the gabbai, who decides who is called, stands as it were in the place of God, the reader in the place of Moses, and the oleh in the place of the people of Israel.[^gb25]  If the gabbai himself is called for an aliyah, or the reader is, someone else joins them so that there are still three.[^gb26]
+
+Customs differ on the side where the gabbai stands.  With the oleh on the right of the bimah and the reader on the left, a widespread custom puts the gabbai on the right, so that the oleh is between him and the reader.[^gb27]  Some have a person on each side, which satisfies both customs; two gabbaim do this, and so does one gabbai with the previous oleh, who [remains at the bimah](#remaining-at-the-bimah), on the other side.[^gb28]  Follow the congregation's custom.
+
+::: note-chabad
+The gabbai stands on the left of the bimah, next to the reader, so that the reader is between him and the oleh.[^gb29]
+:::
+
+::: note-sephardic
+Two people at the bimah, the reader and the oleh, are enough.[^gb30]
+:::
+
 ## Duties During the Torah Reading
 
 ### Knowing the Names {#knowing-the-names}
@@ -36,7 +78,7 @@ The gabbai must ensure that aliyot are distributed with proper dignity. He must 
 
 ### Correcting the Ba'al Korei
 
-The gabbai follows the reading and corrects the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error occurs; see [Correcting Errors](#correcting-errors).
+The gabbai (where there are two, usually the [*gabbai sheni*](#two-gabbaim)) follows the reading and corrects the reader (*ba'al korei*, בַּעַל קוֹרֵא) when a significant error occurs; see [Correcting Errors](#correcting-errors).
 
 ::: note-chabad
 The Rebbeim were particular about who reads the Torah in public, especially that the reader pronounce every word precisely and render the cantillation faithfully.  Members of the congregation should follow the reading in a *Chumash* (חֻמָּשׁ).[^gb6a]
@@ -46,7 +88,7 @@ The Rebbeim were particular about who reads the Torah in public, especially that
 
 The gabbai is responsible for the honour and safety of the Torah scroll during the service. He should ensure:
 
-- The scroll is dressed (belt or *gartel* [גאַרטל], mantle, breastplate, crown) properly before and after reading
+- The scroll is undressed before the first oleh's blessing (see [The Order of an Aliyah](#after-each-call)), and dressed (belt or *gartel* [גאַרטל], mantle, breastplate, crown) properly when it is returned to the ark
 - The scroll is not left unattended while open
 - The scroll is not left lying open, or uncovered, during a pause in the reading (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll))[^gb9a]
 - The scroll is lifted (hagbah) and wrapped (gelilah) by individuals who can perform these honours respectfully (see [Hagbah and Gelilah](#hagbah-gelilah))[^gb9]
