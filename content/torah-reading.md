@@ -157,8 +157,10 @@ For each aliyah:
 2. **The opening blessing.**  The oleh says it standing in front of the scroll and holding the handles.  So that he does not seem to be reading it from the scroll, he first turns his face aside, closes his eyes or rolls the scroll closed (see [Reciting the Blessings](#reciting-the-blessings) in Annex A).  The text is in [The Aliyah Blessings](#aliyah-blessings).
 3. **The reading.**  The oleh moves a little to the side, so that the reader can stand in front of the text, but he keeps hold of one handle and reads along quietly (see [During the Reading](#oleh-during-the-reading) in Annex A).  The gabbai follows the reading; often he also points to the line and word for the reader.[^tr61]
 4. **The closing blessing.**  The oleh touches the end of the passage with his tallit, kisses it, rolls the scroll closed (Sephardim leave it open and spread a cloth over it) and says the closing blessing.  If he has to say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Birkat HaGomel](#birkat-hagomel).
-5. **Making room.**  The oleh moves to the side of the bimah and stays there during the next aliyah.  Many olim do not know this, so the gabbai should quietly remind him not to go back to his seat yet (see [Remaining at the Bimah](#remaining-at-the-bimah)).
-6. **The next call.**  The gabbai calls the next oleh.
+5. **Covering.**  After the closing blessing, the scroll is covered if the custom requires it (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
+6. **Making room.**  The oleh moves to the side of the bimah and stays there during the next aliyah.  Many olim do not know this, so the gabbai should quietly remind him not to go back to his seat yet (see [Remaining at the Bimah](#remaining-at-the-bimah)).
+7. **The next call.**  The gabbai calls the next oleh.
+8. **The previous oleh's *Mi Shebeirach*.**  The gabbai says a *Mi Shebeirach* for the previous oleh (see [Mi Shebeirach During the Reading](#mi-shebeirach-at-the-reading)).
 
 ::: note-chabad
 Chabad custom differs in how the oleh marks the place and when he leaves the bimah; see [The Aliyah Itself](#oleh-conduct) in Annex A.
