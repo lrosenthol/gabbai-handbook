@@ -51,9 +51,20 @@ If a Kohen walks in after a Yisrael was called for the first aliyah:
 
 If the gabbai calls a Kohen or Levi by name and he turns out not to be present, the gabbai does not call another Kohen (or Levi) by name, because that would suggest something is wrong with the first one.  The custom is for another Kohen or Levi to come up on his own.[^ss20]
 
-### A Congregation of Only Kohanim (or Leviim)
+### A Congregation of Only or Mostly Kohanim (or Leviim) {#mostly-kohanim-or-leviim}
 
-If everyone present is a Kohen, Kohanim are called one after another.  No one draws any conclusion from it, since everyone knows only Kohanim are there.  If there is a single Yisrael among them, he is called first for the sake of peace (*darkhei shalom*, דַּרְכֵי שָׁלוֹם).  The same applies to a congregation made up entirely of Leviim.[^ss21]  The *Kitzur Shulchan Aruch* advises such a congregation to ask a rabbi how to proceed.[^ss22]
+When a congregation has no Yisraelim, or too few Yisraelim to fill the required aliyot, Kohanim may be called one after another (and likewise Leviim in a congregation of Leviim).[^ss21]  How the aliyot are ordered depends on who is present:[^ss21a]
+
+- **Only Kohanim (no Levi, no Yisrael).**  Kohanim are called one after another.
+- **Mostly Kohanim, with a single Yisrael (and no Levi).**  The Yisrael is called first for the sake of peace (*darkhei shalom*, דַּרְכֵי שָׁלוֹם), so that the Kohanim do not quarrel over who goes first, and Kohanim take the remaining aliyot.  The same applies if there is only a single Levi among Kohanim (and no Yisrael): that Levi is called first.
+- **Mostly Kohanim, with one Levi and one Yisrael.**  Because the usual order can be kept, they call Kohen, Levi and Yisrael, and fill the remaining aliyot with Kohanim.
+- **Mostly Kohanim, with two or more Yisraelim (still too few to fill the aliyot).**  A Yisrael is not called first.  Call a Kohen first, then a Levi (or the same Kohen again, *bimkom Levi*, if no Levi is present), then the available Yisraelim, and fill the remaining aliyot with Kohanim.
+- **Only Kohanim and Leviim (more than one of each, no Yisraelim).**  Call Kohen after Kohen with a Levi separating them.
+- **Only or mostly Leviim.**  The same rules apply.  If a Kohen is present, call Kohen, Levi and the available Yisraelim, then fill the remaining aliyot with Leviim.  If no Kohen is present: with no Yisrael, call Leviim one after another; with a single Yisrael, call him first (*bimkom Kohen*) for the sake of peace, then Leviim; with two or more Yisraelim (still too few to fill the aliyot), call the available Yisraelim first (starting *bimkom Kohen*), then fill the remaining aliyot with Leviim.
+
+**Announcing the repeated Kohanim or Leviim.**  The *Shulchan Aruch* speaks of a town where everyone knows that there are not enough Yisraelim, so no one suspects a flaw in anyone's lineage and no extra announcement is needed.[^ss21]  In an improvised or chance minyan — such as a family gathering or a travel minyan — where others present (or someone arriving late) may not realize that no more Yisraelim are available, the gabbai should add "even though he is a Kohen" (אַף עַל פִּי שֶׁהוּא כֹּהֵן) or "even though he is a Levi" (אַף עַל פִּי שֶׁהוּא לֵוִי) when calling the additional Kohanim or Leviim, as in an ordinary congregation.[^ss21b]  The *Kitzur Shulchan Aruch* advises a congregation in this position to ask a rabbi how to proceed.[^ss22]
+
+<!-- Editors: needs a rabbi's review (issue 234).  Shulchan Aruch, Orach Chayyim 135:12 speaks of a town where everyone knows there are not enough Yisraelim, and does not address a chance or improvised minyan.  Confirm that 135:12 applies to an improvised minyan and that adding "even though he is a Kohen/Levi" (from 135:10) is the right practice there.  Also confirm the order for mostly Leviim with two or more Yisraelim and no Kohen, which is inferred from Mishnah Berurah 135:44 and the Shulchan Aruch's "and the same applies to a town of all Leviim". -->
 
 ### Summary
 
