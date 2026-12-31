@@ -619,7 +619,7 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 [^trhk12]: *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition p. 34, notes 264–265); *Shulchan Aruch HaRav*, *Orach Chayyim* 292:4; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 203 and note 50. <!-- style-ok -->
 
     *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition p. 34, notes 264–265: it is not the custom to say Psalm 111 or any other psalms or verses after the reading, only *Yehallelu* and the verses that follow; the half-Kaddish begins when the "wrapping" of the scroll is almost completed); *Shulchan Aruch HaRav*, *Orach Chayyim* 292:4 (no Kaddish is said right after the reading at Mincha; *Yehallelu* is a single verse and not a break); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 203 and note 50 (*gelilah* here means rolling the scroll closed during *hagbah*, not the golel's wrapping of it). <!-- style-ok -->
-<!-- Editors (#172): read in the English edition at sichos-in-english.com/books/sefer-haminhagim/36.htm, which has no page numbers; p. 34 is from R. Goldstein, note 49.  R. Goldstein (chapter 11, notes 40–51) records earlier Chabad practices that differ. -->
+<!-- Editors (#172): read in the English edition at sichos-in-english.com/books/sefer-haminhagim/36.htm, which has no page numbers; p. 34 is from R. Goldstein, note 49.  R. Goldstein (chapter 11, notes 40–51) records earlier Chabad practices that differ.  The author confirmed the Sefer HaMinhagim citations (PR #357). -->
 
 [^trhk7]: *Mishnah Berurah* 582:16 and 56:2; *Aruch HaShulchan*, *Orach Chayyim* 582:8.
 

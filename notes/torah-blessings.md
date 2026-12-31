@@ -98,3 +98,4 @@
 [^tgb33]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115).
 
     *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31 and note 115: one called to the last reading before the half-Kaddish does not say *HaGomel* until after the Kaddish, so that the Kaddish follows the reading as soon as possible; note 115 refers to *Sha'arei Ephraim* 10:9).
+<!-- Editors (#172): the author confirmed the Sefer HaMinhagim citation (PR #357). -->
