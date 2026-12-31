@@ -297,7 +297,7 @@ Some siddurim give the verse to the congregation alone, and one to everyone toge
 *Siddur Edot HaMizrach* prints neither line here: the oleh begins at once with ה׳ עִמָּכֶם (*Hashem imachem*).  Follow the custom of the congregation.[^tr38d]
 :::
 
-### After Each Call: The Order of an Aliyah {#after-each-call}
+### After Each Calling: The Order of an Aliyah {#after-each-call}
 
 **Before the first oleh's blessing,** the gabbai takes off the crown and other ornaments, the mantle and the belt (*gartel*, גאַרטל), and puts them where they will not be in the way.  The scroll is then ready to be opened.  A scroll kept in a wooden case is opened in its case.
 
@@ -309,6 +309,17 @@ Then, at each aliyah:
 4. **The closing blessing.**  The oleh touches the end of the passage and says the closing blessing.  If he has to say *Birkat HaGomel* (בִּרְכַּת הַגּוֹמֵל), see [Birkat HaGomel](#birkat-hagomel).
 5. **Making room.**  The oleh moves to the side of the bimah and stays there during the next aliyah.  Many olim do not know this, so the gabbai should quietly remind him not to go back to his seat yet (see [Remaining at the Bimah](#remaining-at-the-bimah)).
 6. **The next call.**  The gabbai calls the next oleh.
+
+::: note-chabad
+Chabad custom differs at several of these steps.  The details are in Annex A, under the sections named here.
+
+- **Finding the place (step 1).**  The oleh takes hold of the handles with his tallit.  With the tallit he touches the beginning and then the end of the passage about to be read, and kisses the tallit.  He then closes the scroll and turns slightly to the right for the blessing.[^al31a]  See [Looking at the Place in the Scroll](#looking-at-the-place-in-the-scroll).
+- **The reading (step 3).**  He reads along so quietly that even he cannot hear himself.[^al36c]  See [During the Reading](#oleh-during-the-reading).
+- **The closing blessing (step 4).**  He touches the end of the passage and then its beginning, kisses the tallit, closes the scroll and turns slightly to the right for the blessing.[^al31b]  See [After the Reading](#oleh-after-the-reading).
+- **Making room (step 5).**  He waits until the next reading is finished, and steps down before the following oleh comes up.  Before he goes, he touches the outside of the closed scroll with his tallit and kisses the tallit.[^al34a]  See [Remaining at the Bimah](#remaining-at-the-bimah).
+
+The gabbai stands on the left, next to the reader (see [Where They Stand](#where-gabbaim-stand) in Annex C), and does not speak during the reading, even in a whisper (see [Attention During the Reading](#gabbai-attention) in Annex C).
+:::
 
 Customs differ on the side where each person stands; see [Where They Stand](#where-gabbaim-stand) in Annex C.  The laws of how the oleh conducts himself are in [The Aliyah Itself](#oleh-conduct) in Annex A.
 

@@ -6,7 +6,7 @@ This handbook is for synagogue officers (*gabbaim*, גַּבָּאִים) and th
 
 The gabbai has a central role in the service.  A well-prepared gabbai keeps the reading moving, gives out honours fairly, and corrects errors in the reading with care and without embarrassing the reader.
 
-In many congregations two gabbaim stand at the bimah, one on each side of the reading.  The *gabbai rishon* (גַּבַּאי רִאשׁוֹן, "first gabbai") is in charge: he chooses the olim and usually calls them.  The *gabbai sheni* (גַּבַּאי שֵׁנִי, "second gabbai") follows the reading in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text) and corrects the reader.  Either may say the *Mi Shebeirach* (מִי שֶׁבֵּרַךְ).  The division varies, and in many places one person does it all, so this book says simply "the gabbai" for whoever does the task.  See [The Two Gabbaim at the Bimah](#two-gabbaim) in Annex C.
+In many congregations two gabbaim stand at the bimah, one on each side of the reading.  The *gabbai rishon* (גַּבַּאי רִאשׁוֹן, "first gabbai") is in charge: he usually chooses and then calls the olim.  The *gabbai sheni* (גַּבַּאי שֵׁנִי, "second gabbai") follows the reading in a *tikkun* (תִּקּוּן, a printed book with both the vowelised and unvowelised text) and corrects the reader.  Either may say the *Mi Shebeirach* (מִי שֶׁבֵּרַךְ).  The division varies, and in many places one person does it all, so this book says simply "the gabbai" for whoever does the task.  See [The Two Gabbaim at the Bimah](#two-gabbaim) in Annex C.
 
 ## How to Use This Handbook
 

@@ -26,7 +26,7 @@ The one who gives out the aliyot should be a respected man of good deeds whom pe
 
 Many congregations have two gabbaim at the bimah, one on each side of the reading.  This book calls them by their common names:
 
-- The ***gabbai rishon*** (גַּבַּאי רִאשׁוֹן, "first gabbai") is the gabbai in charge.  He decides who receives each honour and answers for the whole reading.
+- The ***gabbai rishon*** (גַּבַּאי רִאשׁוֹן, "first gabbai") is the gabbai in charge.  He commonly decides who receives each honour.
 - The ***gabbai sheni*** (גַּבַּאי שֵׁנִי, "second gabbai") assists him, above all by following the reading and correcting the reader.
 
 The older sources know one such officer, the *segan* (סְגָן, "deputy"), who stands beside the scroll and decides who is called.[^gb24]  The names *rishon* and *sheni*, and the division of the work between two gabbaim, are custom and not law.  Elsewhere this book says simply "the gabbai", meaning whichever of them does the task in question.
@@ -136,7 +136,7 @@ Once an individual has been publicly called to the Torah (*ya'amod*, יַעֲמ�
 
 A gabbai who stands at the bimah to call the olim should remain standing with the reader.  Others are not required to stand during the reading, though some are strict and do.[^gb18]  The gabbai should not engage in conversation while the Torah is being read.
 
-### Attention During the Reading
+### Attention During the Reading {#gabbai-attention}
 
 The gabbai must pay attention to the reading — both to correct errors and to follow the text. Conversing during the Torah reading is prohibited for all congregants, even about words of Torah, and the gabbai sets an example.[^gb19]
 
