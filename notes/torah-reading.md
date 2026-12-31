@@ -549,33 +549,39 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
     *Aruch HaShulchan*, *Yoreh De'ah* 335:12 (the custom is to bless the sick in the synagogue at the time of the Torah reading, "for then mercy is aroused"; he does not say at which readings); *Sha'arei Ephraim* 10:43 (on a weekday, the chazzan blesses a sick person before the ark, holding the scroll, before it is returned); *Sha'arei Ephraim* 10:44 (a *Mi Shebeirach* for the sick was permitted on Shabbat and Yom Tov only reluctantly, but it is the custom to bless a person who is dangerously ill; on Shabbat this is done at the bimah before the scroll is returned and Musaf begins, that is, in the morning; but see *Mishnah Berurah* 284:15, which objects to a *Mi Shebeirach* for the sick between *Ashrei* and the Kaddish).  None of these mentions Mincha: leaving the prayer out there is common practice, not a rule found in these sources.
 
-[^tr57b]: R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+[^tr57b]: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
-    R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170 (on Shabbat after *shevi'i*; on a weekday, when necessary, after *shelishi*; with two scrolls, after hagbah of the first).  He gives this as the custom, not as a rule.
+    R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170 (on Shabbat after *shevi'i*; on a weekday, when necessary, after *shelishi*; with two scrolls, after hagbah of the first).  He gives this as the custom, not as a rule.
+
+[^tr57i]: *Sha'arei Ephraim* 10:43–44; *Mateh Ephraim* 584:29.
+
+    *Sha'arei Ephraim* 10:43 (on a weekday, before the ark, while the chazzan still holds the scroll) and 10:44 (on Shabbat, at the bimah before the scroll is returned); *Mateh Ephraim* 584:29 (at readings other than on Rosh Hashanah, the custom is to say it when the scroll is returned).
 
 [^tr57c]: *Mateh Ephraim* 584:29.
 
-    *Mateh Ephraim* 584:29 (at other readings the custom is to say it when the scroll is returned, but on Rosh Hashanah this would interrupt between the shofar blasts blown before Musaf and those blown during it; on Shabbat it follows the *Mi Shebeirach* for the congregation).
+    *Mateh Ephraim* 584:29 (at other readings the custom is to say it when the scroll is returned, but on Rosh Hashanah this would interrupt between the shofar blasts blown before Musaf and those blown during it; when Rosh Hashanah falls on Shabbat, it follows the *Mi Shebeirach* for the congregation).
 
-[^tr57d]: *Igrot Kodesh* 8:281, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+[^tr57d]: See *Shabbat* 66b; *Igrot Kodesh* vol. 8, p. 281, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
+
+    See *Shabbat* 66b (Abaye: incantations are repeated using the mother's name; the passage speaks of incantations, not of the *Mi Shebeirach*); *Igrot Kodesh* vol. 8, p. 281, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
 [^tr57e]: *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1 and 288:8–9; *Magen Avraham* 288:14; *Mishnah Berurah* 288:28; *Aruch HaShulchan*, *Orach Chayyim* 287:2.
 
-    *Shulchan Aruch HaRav*, *Orach Chayyim* 288:8–9 (one does not ask for bodily needs on Shabbat, such as healing for a sick person, unless he is in danger that day) and 287:1 (the *Mi Shebeirach* says *Shabbat hi mi-liz'ok* and not "may the Almighty send healing"); *Magen Avraham* 288:14 (the same words should be said within the *Mi Shebeirach*; those who ask for healing "among the other sick of Israel" perhaps rely on the Ramban, but no more than that may be said); *Mishnah Berurah* 288:28 (for one not in danger, say *Shabbat hi mi-liz'ok*); *Aruch HaShulchan*, *Orach Chayyim* 287:2 (siddurim print both the request for healing and *Shabbat hi mi-liz'ok*; he questions this unless the person is in danger that day).
+    *Shulchan Aruch HaRav*, *Orach Chayyim* 288:8–9 (one does not ask for bodily needs on Shabbat, such as healing for a sick person, unless he is in danger that day; nor, if he is not, may one even bless him then, since this can be done after Shabbat) and 287:1 (the *Mi Shebeirach* says *Shabbat hi mi-liz'ok* and not "may the Almighty send healing"); *Magen Avraham* 288:14 (the same words should be said within the *Mi Shebeirach*; those who ask for his healing on Shabbat perhaps rely on the Ramban, who permits only asking for mercy on him "among the other sick of Israel"; all forbid saying more than that); *Mishnah Berurah* 288:28 (for one not in danger, say *Shabbat hi mi-liz'ok*); *Aruch HaShulchan*, *Orach Chayyim* 287:2 (siddurim print both the request for healing and *Shabbat hi mi-liz'ok*; he questions this unless the person is in danger that day).
 
-[^tr57f]: *Mateh Ephraim* 584:29; *Sha'ar HaKollel*, chapter 26, and *Nitei Gavriel*, *Yom Tov* 47:22, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+[^tr57f]: For *Yom Tov hu*: *Mateh Ephraim* 584:29.  For *Shabbat hi*: *Sha'ar HaKollel*, chapter 26, and *Nitei Gavriel*, *Yom Tov* 47:22, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
-    For *Yom Tov hu*: *Mateh Ephraim* 584:29 (implied: he says that it is not needed on Rosh Hashanah).  For *Shabbat hi*: *Sha'ar HaKollel*, chapter 26 (Yom Tov is also called Shabbat), and authorities in *Nitei Gavriel*, *Yom Tov* 47:22, both as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+    For *Yom Tov hu*: *Mateh Ephraim* 584:29 (implied: he says that it is not needed on Rosh Hashanah).  For *Shabbat hi*: *Sha'ar HaKollel*, chapter 26 (Yom Tov is also called Shabbat), and authorities in *Nitei Gavriel*, *Yom Tov* 47:22, both as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
-[^tr57g]: *Mateh Ephraim* 584:29; R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+[^tr57g]: *Mateh Ephraim* 584:29; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
-    *Mateh Ephraim* 584:29 (on Rosh Hashanah the text is the weekday one, and even on Shabbat there is no need to say *Shabbat hi mi-liz'ok*, "since today is a day of judgment"); R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170 (the same for Yom Kippur).
+    *Mateh Ephraim* 584:29 (on Rosh Hashanah the text is the weekday one, and even on Shabbat there is no need to say *Shabbat hi mi-liz'ok*, "since today is a day of judgment"); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170 (the same for Yom Kippur).
 
-[^tr57h]: *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1; R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170.
+[^tr57h]: *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
 
-    *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1 (on Shabbat, *Shabbat hi mi-liz'ok* in place of the request for healing); R. Yaakov Goldstein, *The Laws & Customs of Kerias HaTorah*, chapter 9, p. 170 (the Shabbat text in the siddur is an abridgement of the weekday one; on Yom Tov the Chabad custom is *Shabbat hi*, from *Sha'ar HaKollel* and rabbis he consulted, who had no explicit tradition on it).
+    *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1 (on Shabbat, *Shabbat hi mi-liz'ok* in place of the request for healing); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170 (the Shabbat text in the siddur is an abridgement of the weekday one; on Yom Tov the Chabad custom is *Shabbat hi*, from *Sha'ar HaKollel* and rabbis he consulted, who had no explicit tradition on it).
 
-<!-- Editors (issue #349): R. Goldstein's p. 170 was read in the scan attached to the issue.  Igrot Kodesh 8:281, Sha'ar HaKollel and Nitei Gavriel are cited through him and have not been seen; he gives Sha'ar HaKollel as "26:4–2".  Shulchan Aruch HaRav, Magen Avraham, Mishnah Berurah, Aruch HaShulchan and Mateh Ephraim were checked on Sefaria.  Mateh Ephraim is 584:29 there, but 584:25 in R. Goldstein's notes, and it speaks only of Rosh Hashanah.  His "Admur 187:1; 188:8–9" is a misprint for 287:1 and 288:8–9. -->
+<!-- Editors (issue #349): R. Goldstein's p. 170 was read in the scan attached to the issue.  Igrot Kodesh vol. 8, p. 281 ("8:281" there, taken as volume and page), Sha'ar HaKollel and Nitei Gavriel are cited through him and have not been seen; he gives Sha'ar HaKollel as "26:4–2".  Shulchan Aruch HaRav, Magen Avraham, Mishnah Berurah, Aruch HaShulchan and Mateh Ephraim were checked on Sefaria.  Mateh Ephraim is 584:29 there, but 584:25 in R. Goldstein's notes, and it speaks only of Rosh Hashanah.  His "Admur 187:1; 188:8–9" is a misprint for 287:1 and 288:8–9. -->
 
 [^tr58]: *Mishnah Berurah* 139:21.
 

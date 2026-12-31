@@ -423,7 +423,7 @@ For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  
 
 ### Prayer for the Sick (Cholim) {#prayer-for-the-sick}
 
-The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  Some bless only a person who is dangerously ill on Shabbat and Yom Tov.
+The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  On Shabbat and Yom Tov, some bless only a person who is dangerously ill.
 
 The gabbai (or sometimes the rabbi) reads the prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
 
@@ -433,8 +433,10 @@ There are many different traditions here - at which aliyah to say them, whether 
 
 - **On Shabbat**, after *shevi'i* (שְׁבִיעִי).
 - **On a weekday**, when there is need, after *shelishi* (שְׁלִישִׁי).
-- **When two scrolls are taken out**, after hagbah of the first scroll.
+- **When two scrolls are taken out** (except on Rosh Hashanah), after hagbah of the first scroll, on Shabbat too.
 - **On Rosh Hashanah**, after the blessings that follow the haftarah, and not when the scroll is returned, so as not to interrupt between the two sets of shofar blasts.[^tr57c]
+
+Except on Rosh Hashanah, another common custom is to say it before the scroll is returned to the ark.[^tr57i]
 
 The wording changes with the day, because one does not ask for personal needs, such as healing, on Shabbat unless there is immediate danger:
 

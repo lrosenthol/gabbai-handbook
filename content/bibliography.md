@@ -31,7 +31,7 @@ Rashi's commentary on the Torah.  Rabbi Shlomo Yitzchaki (Rashi); 11th century, 
 
 *Piskei HaRosh*.  Rabbi Asher ben Yechiel (the Rosh); late 13th and early 14th centuries.  A digest of the Talmud's rulings with the views of the earlier authorities, one of the three main sources of the *Shulchan Aruch*.  It is cited on a Kohen who yields the first aliyah.
 
-Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Yoma* and *Bava Metzia*.
+Talmud Bavli (Babylonian Talmud).  The Amoraim of Babylonia; completed about 500 CE.  The Mishnah with the Gemara, the discussion of it in the academies of Babylonia, and the foundation of all later halacha.  The laws of the Torah reading are discussed mainly in tractates *Megillah* (chapters 3–4) and *Gittin* (59b–60a, the order of the olim).  The handbook also cites *Berachot*, *Shabbat*, *Yoma* and *Bava Metzia*.
 
 Talmud Yerushalmi (Jerusalem Talmud).  The Amoraim of the Land of Israel; completed about 400 CE.  The Gemara of the academies of the Land of Israel, shorter and less studied than the Babylonian Talmud.  The handbook cites its tractate *Bikkurim* on the wording a convert uses.
 
@@ -109,7 +109,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Nefesh HaRav*.  Rabbi Hershel Schachter; late 20th century.  A collection of the rulings and customs of his teacher, Rabbi Joseph B. Soloveitchik.  It is cited, through the author's "Lesser-Known Laws of Torah Reading", on not calling a Levi first when there is no Kohen.
 
-*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading, and *Yom Tov* on the *Mi Shebeirach* for the sick.
+*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading; and, also through him, its volume *Yom Tov* on the *Mi Shebeirach* for the sick.
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
@@ -207,7 +207,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Igrot Kodesh* (Rebbe Rayatz).  The letters of Rabbi Yosef Yitzchak Schneersohn, the sixth Lubavitcher Rebbe; Kehot, 16 volumes.  It is cited, through *Shulchan Menachem* and R. Yaakov Goldstein, on the Rebbe Rashab's custom during his year of mourning.
 
-*The Laws & Customs of Kerias HaTorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording.
+*The Laws & Customs of Kerias Hatorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 
