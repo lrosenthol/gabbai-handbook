@@ -29,7 +29,7 @@ Many congregations have two gabbaim at the bimah, one on each side of the readin
 - The ***gabbai rishon*** (גַּבַּאי רִאשׁוֹן, "first gabbai") is the gabbai in charge.  He commonly decides who receives each honour.
 - The ***gabbai sheni*** (גַּבַּאי שֵׁנִי, "second gabbai") assists him, above all by following the reading and correcting the reader.
 
-The older sources know one such officer, the *segan* (סְגָן, "deputy"), who stands beside the scroll and decides who is called.[^gb24]  The names *rishon* and *sheni*, and the division of the work between two gabbaim, are custom and not law.  Elsewhere this book says simply "the gabbai", meaning whichever of them does the task in question.
+The older sources know one such officer, the *segan* (סְגָן, "deputy"), who stands beside the scroll and decides who is called.[^gb24]  Much of his work there is to show the reader the place with the *yad* (יָד, pointer).[^tr61]  The names *rishon* and *sheni*, and the division of the work between two gabbaim, are custom and not law.  Elsewhere this book says simply "the gabbai", meaning whichever of them does the task in question.
 
 ### Who Does What
 
@@ -59,7 +59,7 @@ The gabbai stands on the left of the bimah, next to the reader, so that the read
 :::
 
 ::: note-sephardic
-Two people at the bimah, the reader and the oleh, are enough.[^gb30]
+By law two people at the bimah, the reader and the oleh, are enough, but it is preferable to have three, and in Jerusalem that is the established custom.[^gb30]
 :::
 
 ## Duties During the Torah Reading
