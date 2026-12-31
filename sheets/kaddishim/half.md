@@ -37,6 +37,8 @@ reading and sephardic-opening.md in step with that section.
 
 Said by the *shaliach tzibbur* (שְׁלִיחַ צִבּוּר) to mark a transition within the service: before *Barchu* (בָּרְכוּ), before the *Amidah* (עֲמִידָה) at Mincha and Maariv, before the *Amidah* of Musaf, and at weekday Shacharit after *Tachanun* (תַּחֲנוּן), before the Torah reading.[^kd6]  It is also said after *Hallel* (הַלֵּל) on a weekday of Chanukah other than Rosh Chodesh; on days with Musaf the Kaddish after *Hallel* is the Full Kaddish.[^kd20]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah through Yom Kippur, say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*, עֲשֶׂרֶת יְמֵי תְשׁוּבָה) instead of the words just before them.[^kd5]
 
+**Before Musaf**, if *Hineni* (הִנְנִי) or a sermon has come between *Ashrei* (אַשְׁרֵי) and this Kaddish, some have the chazzan first say a few verses quietly, preferably at least three, so that the Kaddish follows them directly.[^kd24]
+
 **At the Torah reading**, the order depends on the day (customs differ):
 
 - **Shabbat and Yom Tov morning:** after the last required aliyah, *before* the maftir is called.[^kd7]

@@ -484,11 +484,18 @@ The reader says half-Kaddish (*chatzi Kaddish*, חֲצִי קַדִּישׁ) onc
 - **Shabbat and Yom Tov morning:** half-Kaddish is said after the last aliyah of the day's reading (the *acharon*, if aliyot were added) and *before* the maftir is called, so that everyone knows the maftir is not one of the required aliyot.[^trhk2]  With one scroll, as on an ordinary Shabbat, the maftir is called straight after it (see [Order with One Scroll](#order-one-scroll)).  With more, follow the [Order with Two Scrolls](#order-two-scrolls) or the [Order with Three Scrolls](#order-three-scrolls).
 - **Weekdays without a maftir** (for example Monday, Thursday, Rosh Chodesh and Chol HaMoed): half-Kaddish follows the last aliyah directly.  In the Ashkenaz siddur it comes before hagbah.[^trhk4]  When two scrolls are read, see [Two Scrolls Without a Maftir](#order-two-scrolls-no-maftir).
 - **Weekdays when the maftir is one of the counted aliyot:** half-Kaddish follows the maftir, after the scroll has been returned to the ark.[^trhk5]
-- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]
+- **Shabbat and fast-day Mincha:** no Kaddish is said on the bimah after the reading.  The half-Kaddish is said at the *amud* (עַמּוּד), just before the *Amidah*.[^trhk6]  This one Kaddish also serves the reading, so some authorities object to adding psalms during gelilah, such as *Mizmor shir le-yom ha-Shabbat* (מִזְמוֹר שִׁיר לְיוֹם הַשַּׁבָּת), since they come between the two; other congregations do say them.  The usual *Yehallelu* (יְהַלְלוּ) is not a break: it is part of closing the reading.[^trhk11]
 
-A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  Some congregations have a mourner recite it instead of the reader, to give him an additional Kaddish.[^tr24a]  For who says it when mourners are present, including the Chabad custom and a mourner in shiva, see [Mourners](#mourners) in Annex B.
+::: note-chabad
+At Shabbat Mincha no psalms or other verses are added after the reading: only *Yehallelu* and the verses that follow it are said.  The chazzan begins the half-Kaddish towards the end of *gelilah*, which here is understood as rolling the scroll closed after *hagbah*, before the golel wraps it.  The scroll is then returned to the ark without delay, and he draws out the Kaddish so that he ends it after the scroll is in the ark, as close as possible to the *Amidah*.[^trhk12]
+:::
+
+A minyan of ten adult men is required.[^trhk1]  The scroll is covered while it is said (see [During a Pause in the Reading](#pause-in-reading)).  In some congregations the last oleh says it instead of the reader, if he has a yahrzeit that day or is a mourner;[^tr24a] others give it to a mourner who had no aliyah.  For who says it when mourners are present, including the Chabad custom and a mourner in shiva, see [Mourners](#mourners) in Annex B.
 
 **Which scroll the maftir reads from.**  On Yom Tov, Shabbat Rosh Chodesh, Shabbat Chanukah, and the Four Parshiyot, the maftir is read from a second *sefer Torah*.[^tr25]  When three scrolls are used, the maftir reads from the last one.[^tr26]  For which days need two or three scrolls, see [When More Than One Torah Is Read](#multiple-scrolls).
+
+::: pagebreak
+:::
 
 ### Half Kaddish / חֲצִי קַדִּישׁ {#half-kaddish}
 
@@ -532,7 +539,8 @@ The orders below give the calls and each *Mi Shebeirach* in their place.  These 
 
 - **The calls.**  The wording is under [Calling an Oleh](#calling-an-oleh), [The Call](#calling-maftir) for the maftir, and [Calling the Magbi'ah and Golel](#calling-hagbah-gelilah).  Each person goes up when he is called.
 - **The last oleh before the maftir** (the *acharon*, if aliyot were added).  After his closing blessing he moves aside but stays at the bimah, as after any aliyah.  He goes back to his place once the maftir has begun his blessing or, better, once the maftir has said his closing blessing.[^tr35a]
-- **His *Mi Shebeirach*** is said after the maftir has been called, before the maftir begins his blessing.[^tr35b]  Many congregations say it straight after his aliyah instead, as for the other olim; follow the congregation's custom.  Where no *Mi Shebeirach* is said for each oleh, leave these steps out.
+- **No delay before the half-Kaddish.**  It should follow the closing blessing of the last oleh as closely as possible.[^tr35k]  If he has to say *Birkat HaGomel*, customs differ on whether he says it before or after the Kaddish; see [Birkat HaGomel](#birkat-hagomel).
+- **The last oleh's *Mi Shebeirach*** is said after the maftir has been called, before the maftir begins his blessing.[^tr35b]  Many congregations say it straight after his aliyah instead, as for the other olim; follow the congregation's custom.  Where no *Mi Shebeirach* is said for each oleh, leave these steps out.
 - **The maftir** stays at the bimah after his closing blessing, since he goes on to read the haftarah.
 - **The magbi'ah and golel.**  Their *Mi Shebeirach* is said before the scroll is lifted.[^tr28a]  The magbi'ah then sits holding the scroll, and the golel may return to his place once it is dressed.
 - **Other prayers.**  A *Mi Shebeirach* for the sick or for a family is not shown in these orders; say it where your congregation does (see [Prayer for the Sick](#prayer-for-the-sick)).
