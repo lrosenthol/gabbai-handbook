@@ -101,7 +101,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Magen Avraham*.  Rabbi Avraham Gombiner; first printed 1692.  The leading early commentary on *Orach Chayyim* among Ashkenazim, which shaped the rulings of most later authorities.  The handbook cites it on the haftarah blessings, on calling olim and on the *Mi Shebeirach* for the sick on Shabbat.
 
-*Mateh Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody, author of *Sha'arei Ephraim*; 19th century.  A guide to the laws and customs of the season from Elul through Sukkot.  It is cited on the days of that season when the dead are recalled and on the *Mi Shebeirach* for the sick on Rosh Hashanah.
+*Mateh Ephraim*.  Rabbi Ephraim Zalman Margolies of Brody, author of *Sha'arei Ephraim*; 19th century.  A guide to the laws and customs of the season from Elul through Sukkot.  It is cited on the days of that season when the dead are recalled and on the *Mi Shebeirach* for the sick on Rosh Hashanah and Yom Kippur.
 
 *Mishnah Berurah*.  Rabbi Yisrael Meir Kagan (the Chafetz Chaim); 1884–1907.  A commentary on *Orach Chayyim* in six volumes that decides each law on the basis of the later authorities.  It is the standard guide to Ashkenazic practice and is the handbook's main source for the laws of the reading.  It includes the *Biur Halacha*, longer discussions of difficult points, and the *Sha'ar HaTziyun*, its source notes.
 
@@ -219,7 +219,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Sefer HaMinhagim*.  Compiled by Rabbi Menachem Zeev Greenglass and Rabbi Yehudah Leib Groner; Kehot, 1966; English translation by Uri Kaploun, 1991.  The standard compilation of Chabad customs, arranged by the order of the day and the year, approved by the Rebbe.  It is the handbook's first reference for any Chabad custom; page numbers in the notes refer to the English edition unless stated otherwise.
 
-*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut, rabbi of Nikolayev and a disciple of the Tzemach Tzedek; 19th century.  A supplement to his edition of the Alter Rebbe's siddur, giving the sources and reasons for the siddur's wording and for Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals and, through R. Yaakov Goldstein, on the *Mi Shebeirach* for the sick on Yom Tov.
+*Sha'ar HaKollel*.  Rabbi Avraham Dovid Lavut, rabbi of Nikolayev and a disciple of the Tzemach Tzedek; 19th century.  A supplement to his edition of the Alter Rebbe's siddur, giving the sources and reasons for the siddur's wording and for Chabad custom in prayer.  It is cited on why *El Malei Rachamim* is not said on the festivals and on the *Mi Shebeirach* for the sick.
 
 *Shaar HaKavanot*.  Rabbi Chaim Vital; 16th century.  The teachings of his master, the Arizal, on the inner meaning of the prayers and their customs.  It is cited, through the *Kaf HaChaim*, on covering the scroll before the oleh's first blessing.
 
