@@ -28,6 +28,10 @@ If the girl is being named, add the words in parentheses.
 ```
 ::::
 
+::: note-chabad
+The new mother is named with her **mother's** name: after her name, say בַּת and then [שֵׁם הָאֵם].  A girl who is being named still takes her father's name.
+:::
+
 ::::: transliteration-page
 # Mi Shebeirach: Family Occasions
 
@@ -71,6 +75,10 @@ If the girls are being named, add the words in parentheses.
 ```
 ::::
 
+::: note-chabad
+The new mother is named with her **mother's** name: after her name, say בַּת and then [שֵׁם הָאֵם].  A girl who is being named still takes her father's name.
+:::
+
 ::::: transliteration-page
 :::: run-in
 ## Twin or Multiple Boys
@@ -99,6 +107,10 @@ If a girl is being named, add the first words in parentheses; if a brit has not 
 ```{.include}
 ../../content/mishebairachs/birth/boys-and-girls-prayer.md
 ```
+
+::: note-chabad
+The new mother is named with her **mother's** name: after her name, say בַּת and then [שֵׁם הָאֵם].  A girl who is being named still takes her father's name.
+:::
 
 ::::: transliteration-page
 ## Twin or Multiple Boys and Girls
@@ -132,6 +144,10 @@ If the brit has not yet been held, add the words in parentheses.
 ```{.include}
 ../../content/mishebairachs/birth/grandparent-prayer.md
 ```
+
+::: note-chabad
+The new mother is named with her **mother's** name: after her name, say בַּת and then [שֵׁם הָאֵם].
+:::
 
 ::::: transliteration-page
 ## Grandfather — Birth of a Grandchild
