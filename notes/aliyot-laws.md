@@ -36,8 +36,6 @@
 
 <!-- Editors: Igrot Moshe 2:34 and 3:20 were verified in the original scans (HebrewBooks 918 pp. 218–223; 919 pp. 313–314).  Maharam Schick 61 has not been seen; it is cited from R. Schachter's article, as summarised in issue 165.  The Maharam Schick's reason (avoiding a mitzvah) is taken from a secondary summary on jewishvues.com, which does not mention the case of no Levi.  Yabia Omer 6:23 is reported to allow asking the Kohen; not cited, since it has not been seen.  The article also refers to R. Yosef Eliyahu Henkin, Edut LeYisrael p. 164 (Gevurot Eliyahu, Orach Chayyim p. 84), on why many communities were not careful about this; not cited, since it has not been seen. -->
 
-[^al7]: See *Likkutei Sichot* vol. 3, p. 898, and responsa of the Tzemach Tzedek.
-
 [^al8]: *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2; *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.
 
     *Biur Halacha* 136:1; *Sha'arei Ephraim* 2:2 (the two are equal and draw lots); *Magen Avraham* 282:18; *Kitzur Shulchan Aruch* 78:11.  All four refer to a groom for whom the congregation sings, that is, one marrying for the first time, and to a bar mitzvah boy who is a member of the community.
