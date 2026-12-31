@@ -173,7 +173,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Mishpetei Uziel*.  Rabbi Ben-Zion Meir Chai Uziel, Sephardic Chief Rabbi of Israel; 20th century.  Responsa on all areas of law.  It is cited on the name *ben Avraham Avinu* for a convert.
 
-Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first, on calling someone who is not fasting on a fast day and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
+Responsa of the Chatam Sofer.  Rabbi Moshe Sofer; Pressburg, first half of the 19th century.  Responsa of the leading Hungarian authority of his time.  They are cited on agreeing with the Kohanim to call a Yisrael first and, through *Minchat Yitzchak*, on using the name of the man who raised a child.
 
 Responsa of the Maharam Schick.  Rabbi Moshe Schick; Hungary, 19th century.  Responsa of a leading student of the Chatam Sofer.  It is cited on calling a mourner to the Torah and, through R. Hershel Schachter, against asking a Kohen to leave so that someone else can be called.
 
