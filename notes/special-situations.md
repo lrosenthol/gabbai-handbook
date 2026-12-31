@@ -70,6 +70,24 @@
 
 [^ss21]: *Shulchan Aruch*, *Orach Chayyim* 135:12.
 
+    *Shulchan Aruch*, *Orach Chayyim* 135:12 (a town of all Kohanim with no Yisraelim, or not enough Yisraelim to fill the required aliyot, calls Kohen after Kohen, because everyone knows there are only Kohanim there and there is no concern of casting doubt on lineage; the same applies to a town of all Leviim).
+
+[^ss21a]: *Shulchan Aruch*, *Orach Chayyim* 135:8 and 135:12; *Mishnah Berurah* 135:43–45; *Magen Avraham* 135:20; *Aruch HaShulchan*, *Orach Chayyim* 135:26–27; but see *Aruch HaShulchan* 135:28, *Mishnah Berurah* 135:45 and *Taz*, *Orach Chayyim* 135:11.
+
+    *Shulchan Aruch*, *Orach Chayyim* 135:12 (a single Yisrael reads first for the sake of peace; the same applies to Leviim).  *Shulchan Aruch*, *Orach Chayyim* 135:8 (without a Levi, the Kohen who read first reads again) is applied to a congregation of only Kohanim by analogy: it does not speak of one.  *Mishnah Berurah* 135:43 (if there is also a Levi, the order is Kohen, Levi, Yisrael, and then Kohanim), 135:44 (with two or more Yisraelim, still too few to fill the aliyot, a Kohen is called first, then again *bimkom Levi*, then the Yisraelim, then Kohanim; with two Leviim and two Yisraelim, Kohen, Levi and Yisrael twice, and a Kohen seventh) and 135:45 (a single Yisrael goes first so that the Kohanim do not quarrel; with only Kohanim and Leviim, Kohen follows Kohen with a Levi between them).  *Magen Avraham* 135:20 and *Aruch HaShulchan*, *Orach Chayyim* 135:27, also give the double sequence.  *Aruch HaShulchan* 135:26 (if the Kohanim are not willing to give up the first aliyah, a Kohen goes first).  But see *Aruch HaShulchan* 135:28 (against calling all the Yisraelim before the Kohanim: a Yisrael should come between two Kohanim where possible).  On a Levi going before the Kohanim, which the text does not follow, see *Mishnah Berurah* 135:45 (a single Levi among Kohanim is called first) and *Taz*, *Orach Chayyim* 135:11 (with only Kohanim and Leviim, a Levi is called first).
+
+[^ss21b]: *Shulchan Aruch*, *Orach Chayyim* 135:10; *Mishnah Berurah* 135:31.
+
+    *Shulchan Aruch*, *Orach Chayyim* 135:10, and *Mishnah Berurah* 135:31: the gabbai adds these words when a second Kohen or Levi is called after a Yisrael has come between them, so that no one suspects a flaw in his lineage.  Neither speaks of a congregation short of Yisraelim.
+
+[^ss21d]: *Piskei Teshuvot* 135:20, at second hand.
+
+    *Piskei Teshuvot* 135:20, known from two summaries and not seen in the original, on a congregation of Leviim with a few Kohanim or Yisraelim.
+
+[^ss21c]: *Kaf HaChaim*, *Orach Chayyim* 135:69.
+
+    *Kaf HaChaim*, *Orach Chayyim* 135:69, following the Arizal, that the first aliyah must go to a Kohen.
+
 [^ss22]: *Kitzur Shulchan Aruch* 23:9.
 
 [^ssa41]: Mishnah *Megillah* 4:1–2; *Shulchan Aruch*, *Orach Chayyim* 135:1, 137:3, 282:1, 282:7, 423:1, 488:3 and 621:1; *Sha'arei Ephraim* 7:14–18.

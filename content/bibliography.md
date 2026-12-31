@@ -113,7 +113,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
-*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed and on a mourner's claim and precedence for maftir.
+*Piskei Teshuvot*.  Rabbi Simcha Rabinowitz; late 20th and 21st centuries.  A collection of later rulings and customs arranged on the *Mishnah Berurah*.  It is cited, at second hand, on which side of the first scroll the second is placed, on a congregation of Leviim with too few Yisraelim, and on a mourner's claim and precedence for maftir.
 
 *Pitchei Teshuva*.  Rabbi Avraham Tzvi Hirsch Eisenstadt; on *Yoreh De'ah*, 1836.  A digest of the responsa of later authorities, arranged by the laws of the *Shulchan Aruch*.  The handbook cites it on calling a mourner to the Torah.
 
