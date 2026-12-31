@@ -109,7 +109,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 *Nefesh HaRav*.  Rabbi Hershel Schachter; late 20th century.  A collection of the rulings and customs of his teacher, Rabbi Joseph B. Soloveitchik.  It is cited, through the author's "Lesser-Known Laws of Torah Reading", on not calling a Levi first when there is no Kohen.
 
-*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading; and, also through him, its volume *Yom Tov* on the *Mi Shebeirach* for the sick.
+*Nitei Gavriel*.  Rabbi Gavriel Zinner; Brooklyn, late 20th and 21st centuries.  A comprehensive multi-volume encyclopedia of halacha and custom arranged by topic and lifecycle event.  The handbook cites its volume *Nisuin* (marriage) on the groom's *aufruf* aliyah and throwing sweets, and, through R. Yaakov Goldstein, *Avelut* (mourning) on a minor and on a mourner during shiva reciting the half-Kaddish after the Torah reading; and its volume *Yom Tov* on the *Mi Shebeirach* for the sick.
 
 *Peninei Halakhah*.  Rabbi Eliezer Melamed; 20th and 21st centuries.  A many-volume code of Jewish law in plain Hebrew that gives the reasons for each law and the customs of the different communities.  The handbook cites its volume *Giyur* (conversion) on how a convert is called to the Torah.
 
