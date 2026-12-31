@@ -4,6 +4,11 @@
 # Rabbis' Kaddish / קַדִּישׁ דְּרַבָּנָן {#rabbis-kaddish}
 
 ::: prayer
+```{=typst}
+#set text(size: 0.8 * prayer-size)
+#show regex("\p{Hebrew}+"): set text(size: 0.8 * prayer-size, stretch: 112.5%)
+```
+
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
 בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
@@ -19,6 +24,10 @@
 יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
+:::
+
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
 :::
 
 :::: transliteration-page
@@ -43,7 +52,7 @@
 :::
 ::::
 
-::: pagebreak
+<!-- ::: pagebreak
 :::
 
 ## When It Is Said
@@ -55,11 +64,11 @@ Said after learning a passage of the Oral Law that includes some *aggadah* (אַ
 :::
 
 ::: pagebreak
-:::
+::: -->
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
-::: note-sephardic
+<!-- ::: note-sephardic
 **Nusach Sefard and Edot HaMizrach:**
 
 ```{.include}
@@ -83,4 +92,4 @@ It closes with:
 יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
-:::
+::: -->

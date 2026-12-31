@@ -21,6 +21,10 @@
 עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::
 
+::: note-chabad
+**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
+:::
+
 :::: transliteration-page
 # Full Kaddish
 
@@ -43,7 +47,8 @@
 :::
 ::::
 
-::: pagebreak
+
+<!-- ::: pagebreak
 :::
 
 ## When It Is Said
@@ -59,17 +64,14 @@ Said by the *shaliach tzibbur* to close a major section of the service:[^kd1]
 At Shacharit a half-Kaddish, not the Full Kaddish, is said after *Tachanun*; after *Hallel* on a weekday of Chanukah other than Rosh Chodesh; and after *Uva Letziyon* on Rosh Chodesh and Chol HaMoed, before Musaf (see [Half Kaddish](#half-kaddish)).[^kd21]
 
 The Full Kaddish adds *titkabel* (תִּתְקַבֵּל), the request that the congregation's prayers be accepted, which is why it is also called *Kaddish Titkabel*.[^kd2]  A minyan of ten adult men is required.[^kd3]  During the Ten Days of Repentance, from Rosh Hashanah (רֹאשׁ הַשָּׁנָה) through Yom Kippur (יוֹם כִּפּוּר), say the bracketed words marked בעשי״ת (*Aseret Yemei Teshuvah*) instead of the words just before them.[^kd5]
+ -->
 
-::: note-chabad
-**Nusach Chabad:** the bracketed words marked חב״ד are the Chabad wording.  In the opening paragraph they are added after וְיַמְלִיךְ מַלְכוּתֵהּ, and near the close וְחַיִּים is followed by טוֹבִים (*tovim*).[^kd14]
-:::
-
-::: pagebreak
-:::
+<!-- ::: pagebreak
+::: -->
 
 <!-- Editors: Edot HaMizrach wording copied from Siddur Edot HaMizrach (Shaliehsaboo Edition), via Sefaria, CC0, with the mappiq added in כִּרְעוּתֵהּ, מַלְכוּתֵהּ and פֻּרְקָנֵהּ, which that edition omits (#247); Nusach Sefard wording from The Metsudah Siddur (Sefard, 1981), via Sefaria, CC-BY (credited in note kd17). -->
 
-::: note-sephardic
+<!-- ::: note-sephardic
 **Nusach Sefard and Edot HaMizrach:**
 
 ```{.include}
@@ -85,4 +87,4 @@ The closing paragraphs are:
 יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
-:::
+::: -->
