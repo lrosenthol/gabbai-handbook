@@ -6,19 +6,19 @@
 ::: prayer
 יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. (קָהָל: אָמֵן)
 
-בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
+בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ [(חב״ד: וְיַצְמַח פֻּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ)]{.nusach-chabad} בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 קָהָל וְחַזָּן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
 
 יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא. (קָהָל: בְּרִיךְ הוּא)
 
-לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
+לְעֵלָּא מִן כָּל [(בעשי״ת: לְעֵלָּא לְעֵלָּא מִכָּל)]{.prayer-high-holidays} בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-עַל יִשְׂרָאֵל וְעַל רַבָּנָן, וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן, וְעַל כָּל מָאן דְּעָסְקִין בְּאוֹרַיְתָא, דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר, יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא, חִנָּא וְחִסְדָּא וְרַחֲמִין, וְחַיִּין אֲרִיכִין, וּמְזוֹנָא רְוִיחֵי, וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא (וְאַרְעָא), וְאִמְרוּ אָמֵן.
+עַל יִשְׂרָאֵל וְעַל רַבָּנָן, וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן, וְעַל כָּל מָאן דְּעָסְקִין בְּאוֹרַיְתָא, דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר, יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא, חִנָּא וְחִסְדָּא וְרַחֲמִין, וְחַיִּין אֲרִיכִין, וּמְזוֹנָא רְוִיחֵי, וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא (וְאַרְעָא), וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים [(חב״ד: טוֹבִים)]{.nusach-chabad} עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם [(בעשי״ת: הַשָּׁלוֹם)]{.prayer-high-holidays} בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::
 
 :::: transliteration-page
@@ -27,19 +27,19 @@
 ::: transliteration
 *Yitgadal ve-yitkadash shemeh raba.* (Congregation: *Amen*)
 
-*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.*
+*Be-alma di vera chir'uteh, ve-yamlich malchuteh* [(Chabad: *ve-yatzmach purkaneh vi-karev meshicheh*)]{.nusach-chabad} *be-chayeichon u-ve-yomeichon u-ve-chayei de-chol beit Yisrael, ba-agala u-vi-zman kariv, ve-imru Amen.* (Congregation: *Amen*)
 
 **Congregation and chazzan:** *Yehei shemeh raba mevarach le-alam u-le-almei almaya.*
 
 *Yitbarach ve-yishtabach ve-yitpa'ar ve-yitromam ve-yitnase ve-yit'hadar ve-yit'aleh ve-yit'halal shemeh de-kudsha berich hu.* (Congregation: *Berich hu*)
 
-*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.*
+*Le'ela min kol* [(Ten Days of Repentance: *le'ela le'ela mi-kol*)]{.prayer-high-holidays} *birchata ve-shirata, tushbechata ve-nechamata, da-amiran be-alma, ve-imru Amen.* (Congregation: *Amen*)
 
-*Al Yisrael ve-al rabanan, ve-al talmideihon ve-al kol talmidei talmideihon, ve-al kol man de-askin be-oraita, di ve-atra hadein ve-di ve-chol atar va-atar, yehei lehon u-lechon shelama raba, china ve-chisda ve-rachamin, ve-chayin arichin, u-mezona revichei, u-furkana min kodam avuhon de-vi-shmaya (ve-ar'a), ve-imru Amen.*
+*Al Yisrael ve-al rabanan, ve-al talmideihon ve-al kol talmidei talmideihon, ve-al kol man de-askin be-oraita, di ve-atra hadein ve-di ve-chol atar va-atar, yehei lehon u-lechon shelama raba, china ve-chisda ve-rachamin, ve-chayin arichin, u-mezona revichei, u-furkana min kodam avuhon de-vi-shmaya (ve-ar'a), ve-imru Amen.* (Congregation: *Amen*)
 
-*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Yehei shelama raba min shemaya, ve-chayim* [(Chabad: *tovim*)]{.nusach-chabad} *aleinu ve-al kol Yisrael, ve-imru Amen.* (Congregation: *Amen*)
 
-*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.*
+*Oseh shalom* [(Ten Days of Repentance: *ha-shalom*)]{.prayer-high-holidays} *bi-mromav, hu ya'aseh shalom aleinu ve-al kol Yisrael, ve-imru Amen.* (Congregation: *Amen*)
 :::
 ::::
 
@@ -68,19 +68,19 @@ sephardic-opening.md
 
 In *Nusach Sefard* the Rabbis' Kaddish closes with וְחַיִּים טוֹבִים and adds הוּא בְּרַחֲמָיו:[^kd17]
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: (קָהָל: אָמֵן)
 
-עוֹשֶׂה שָׁלוֹם (בעשי״ת: הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+עוֹשֶׂה שָׁלוֹם (בעשי״ת: הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: (קָהָל: אָמֵן)
 
 In *Edot HaMizrach* the Rabbis' Kaddish (*Kaddish Al Yisrael*) reads:
 
-עַל יִשְׂרָאֵל וְעַל רַבָּנָן. וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן. דְּעָסְקִין בְּאוֹרַיְתָא קַדִּשְׁתָּא. דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר. יְהֵא לָנָא וּלְהוֹן וּלְכוֹן חִנָּא וְחִסְדָּא וְרַחֲמֵי. מִן קֳדָם מָארֵי שְׁמַיָּא וְאַרְעָא וְאִמְרוּ אָמֵן.
+עַל יִשְׂרָאֵל וְעַל רַבָּנָן. וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן. דְּעָסְקִין בְּאוֹרַיְתָא קַדִּשְׁתָּא. דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר. יְהֵא לָנָא וּלְהוֹן וּלְכוֹן חִנָּא וְחִסְדָּא וְרַחֲמֵי. מִן קֳדָם מָארֵי שְׁמַיָּא וְאַרְעָא וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
 Some Sephardic texts add קַדִּישָׁא (דִּי בְאַתְרָא קַדִּישָׁא הָדֵין); the text above, from *Siddur Edot HaMizrach* on Sefaria, does not have it, and no siddur with that wording is cited here.  Follow the congregation's siddur.
 
 It closes with:
 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 
-עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן.
+עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. (קָהָל: אָמֵן)
 :::

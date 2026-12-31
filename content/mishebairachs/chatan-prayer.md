@@ -19,5 +19,5 @@ shared/honour-high-holidays.md
 shared/sealed-many.md
 ```
 
-וְנֹאמַר אָמֵן.
+וְנֹאמַר אָמֵן. (קָהָל: אָמֵן)
 :::

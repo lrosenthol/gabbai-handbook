@@ -407,6 +407,11 @@ replaces, in brackets with a label (colours in `PRAYER_COLOURS` in the filter):
 פְּזוּרֵינוּ, וְתוֹלִיכֵנוּ [(בא״י: פְּזוּרֵיהֶם, וְתוֹלִיכֵם)]{.nusach-israel} מְהֵרָה
 ```
 
+Mark where the congregation answers in the same way, after the words it answers:
+`(קָהָל: אָמֵן)`, and `(Congregation: *Amen*)` in a transliteration.  The filter
+(`_keep_responses`) keeps the mark on one line.  *Ve-tigaleh* and *Ve-ya'azor* have
+no mark, since the congregation does not answer them.
+
 On a bimah sheet whose occasion makes a prayer variant certain, add the
 matching `bare-prayer-*` class to its `run-in` div (for example,
 `:::: {.run-in .bare-prayer-high-holidays}`). Mark the occasion label in shared

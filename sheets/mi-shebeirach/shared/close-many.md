@@ -1,1 +1,1 @@
-*im kol Yisrael acheihem, ve-nomar Amen.*
+*im kol Yisrael acheihem, ve-nomar Amen.* (Congregation: *Amen*)

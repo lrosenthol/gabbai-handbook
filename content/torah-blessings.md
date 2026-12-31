@@ -42,7 +42,7 @@ torah-blessings/before.md
 
 *Baruch Adonai ha-mevorach le'olam va'ed.*
 
-*Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
+*Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.* (Congregation: *Amen*)
 
 ### After the Reading
 
@@ -52,7 +52,7 @@ After the ba'al korei finishes reading the assigned passage, the oleh marks the 
 torah-blessings/after.md
 ```
 
-*Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.*
+*Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, ve-chayei olam nata betocheinu. Baruch atah Adonai, noten ha-Torah.* (Congregation: *Amen*)
 
 In Ashkenazic congregations the oleh is greeted with *yasher ko'ach* (יִישַׁר כֹּחַ) when he finishes, and is commonly answered בָּרוּךְ תִּהְיֶה (*baruch tihyeh*, "may you be blessed").[^tgb22]  The Rema records the custom of saying *chazak* (חֲזַק) to one who finishes reading the Torah, based on Joshua 1:7–8 (חֲזַק וֶאֱמַץ, *chazak ve-ematz*); the custom was extended to the oleh.[^tgb20]
 

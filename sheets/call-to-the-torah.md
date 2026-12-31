@@ -3,6 +3,7 @@ Editors: the texts on this sheet are copied from "Calling an Oleh" and
 "Calling the Maftir" in content/torah-reading.md, which has the sources.  Keep the two in step.
 The blessings are included from content/torah-blessings/; their sources are in
 content/torah-blessings.md.
+The two openings have no (קָהָל: אָמֵן): the congregation does not answer them (#235).
 -->
 
 # Call to the Torah / קְרִיאָה לַתּוֹרָה {#call-to-the-torah}
@@ -421,13 +422,13 @@ Before *Barchu* the oleh says ה׳ עִמָּכֶם (*Hashem imachem*), and is a
 ::: transliteration
 *Baruch Adonai ha-mevorach le-olam va-ed.*
 
-*Baruch atah Adonai, Eloheinu melech ha-olam, asher bachar banu mi-kol ha-amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.*
+*Baruch atah Adonai, Eloheinu melech ha-olam, asher bachar banu mi-kol ha-amim, ve-natan lanu et Torato. Baruch atah Adonai, noten ha-Torah.* (Congregation: *Amen*)
 :::
 
 ## Blessing After the Reading
 
 ::: transliteration
-*Baruch atah Adonai, Eloheinu melech ha-olam, asher natan lanu Torat emet, ve-chayei olam nata be-tochenu. Baruch atah Adonai, noten ha-Torah.*
+*Baruch atah Adonai, Eloheinu melech ha-olam, asher natan lanu Torat emet, ve-chayei olam nata be-tochenu. Baruch atah Adonai, noten ha-Torah.* (Congregation: *Amen*)
 :::
 
 ::::

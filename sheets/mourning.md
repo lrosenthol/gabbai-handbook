@@ -35,7 +35,7 @@ Not said on Shabbat or Yom Tov.
 ## El Malei Rachamim for a Man
 
 ::: transliteration
-*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmato, be-gan eden tehe menuchato, lachen ba'al ha-rachamim yastirehu be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.*
+*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *ben* [mother's name] *she-halach le-olamo, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmato, be-gan eden tehe menuchato, lachen ba'al ha-rachamim yastirehu be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmato, Adonai hu nachalato ve-yanuach be-shalom al mishkavo, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
@@ -67,7 +67,7 @@ Not said on Shabbat or Yom Tov.
 ## El Malei Rachamim for a Woman
 
 ::: transliteration
-*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmatah, be-gan eden tehe menuchatah, lachen ba'al ha-rachamim yastireha be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.*
+*El male rachamim shochen ba-meromim, hamtze menuchah nechonah al kanfei ha-Shechinah, be-ma'alot kedoshim u-tehorim ke-zohar ha-raki'a mazhirim, et nishmat* [name] *bat* [mother's name] *she-halechah le-olamah, ba'avur she-beli neder eten tzedakah be-ad hazkarat nishmatah, be-gan eden tehe menuchatah, lachen ba'al ha-rachamim yastireha be-seter kenafav le-olamim, ve-yitzror bi-tzror ha-chayim et nishmatah, Adonai hu nachalatah ve-tanuach be-shalom al mishkavah, ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
@@ -179,7 +179,7 @@ May there be fitting rest in the heavenly academy, in the rank of the holy and p
 ## Hashkavah for a Man: Menuchah Nechonah
 
 ::: transliteration
-*Menuchah nechonah, bi-shivah elyonah, be-ma'alat kedoshim u-tehorim, ke-zohar ha-raki'a me'irim u-mazhirim, ve-chilutz atzamim, ve-chaparat ashamim, ve-harchakat pesha, ve-hakravat yesha, ve-chemlah va-chaninah, mi-lifnei shochen me'onah, ve-chulaka tava, le-chayei ha-olam ha-ba, sham tehe menat u-mechitzat vi-shivat nefesh ha-shem ha-tov ha-merucham* [name] *ben* [father's / mother's name] *ruach Adonai tenichenu be-gan eden, de-itpetar min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Melech malchei ha-melachim be-rachamav yerachem alav, ve-yachos ve-yachmol alav. Melech malchei ha-melachim be-rachamav yastirehu be-tzel kenafav u-ve-seter oholo la-chazot be-no'am Adonai u-le-vaker be-heichalo, u-le-ketz ha-yamin ya'amidehu, u-mi-nachal adanav yashkehu, ve-yitzror bi-tzror ha-chayim nishmato, ve-yasim kavod menuchato. Adonai hu nachalato, ve-yilaveh elav ha-shalom ve-al mishkavo yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hu ve-chol benei Yisrael ha-shochevim imo bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.*
+*Menuchah nechonah, bi-shivah elyonah, be-ma'alat kedoshim u-tehorim, ke-zohar ha-raki'a me'irim u-mazhirim, ve-chilutz atzamim, ve-chaparat ashamim, ve-harchakat pesha, ve-hakravat yesha, ve-chemlah va-chaninah, mi-lifnei shochen me'onah, ve-chulaka tava, le-chayei ha-olam ha-ba, sham tehe menat u-mechitzat vi-shivat nefesh ha-shem ha-tov ha-merucham* [name] *ben* [father's / mother's name] *ruach Adonai tenichenu be-gan eden, de-itpetar min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Melech malchei ha-melachim be-rachamav yerachem alav, ve-yachos ve-yachmol alav. Melech malchei ha-melachim be-rachamav yastirehu be-tzel kenafav u-ve-seter oholo la-chazot be-no'am Adonai u-le-vaker be-heichalo, u-le-ketz ha-yamin ya'amidehu, u-mi-nachal adanav yashkehu, ve-yitzror bi-tzror ha-chayim nishmato, ve-yasim kavod menuchato. Adonai hu nachalato, ve-yilaveh elav ha-shalom ve-al mishkavo yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hu ve-chol benei Yisrael ha-shochevim imo bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
@@ -245,7 +245,7 @@ The Merciful One, to whom mercy belongs, by whose word the worlds were created, 
 ## Hashkavah for a Woman: Rachamana
 
 ::: transliteration
-*Rachamana de-rachamanuta di leih hi u-ve-meimreih itberi'u almaya, alma hadein ve-alma de-atei, u-genaz beih tzadkaniyot ve-chasdaniyot de-avdan re'uteih, u-ve-meimreih u-vi-kareih u-ve-tukfeih yemar le-mei'al kodamohi duchran nefesh ha-ishah ha-kevudah ve-ha-tzenu'ah ve-ha-nichbedet marat* [name] *bat* [mother's name] *ruach Adonai tenichenah be-gan eden, de-itpetarat min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Ha-Melech be-rachamav yachos ve-yachmol aleha, ve-yilaveh eleha ha-shalom ve-al mishkavah yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hi ve-chol benot Yisrael ha-shochevot imah bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.*
+*Rachamana de-rachamanuta di leih hi u-ve-meimreih itberi'u almaya, alma hadein ve-alma de-atei, u-genaz beih tzadkaniyot ve-chasdaniyot de-avdan re'uteih, u-ve-meimreih u-vi-kareih u-ve-tukfeih yemar le-mei'al kodamohi duchran nefesh ha-ishah ha-kevudah ve-ha-tzenu'ah ve-ha-nichbedet marat* [name] *bat* [mother's name] *ruach Adonai tenichenah be-gan eden, de-itpetarat min alma hadein kir'ut Elaha marei shemaya ve-ar'a. Ha-Melech be-rachamav yachos ve-yachmol aleha, ve-yilaveh eleha ha-shalom ve-al mishkavah yihyeh shalom, ke-dichtiv: yavo shalom, yanuchu al mishkevotam, holech nechocho. Hi ve-chol benot Yisrael ha-shochevot imah bi-chlal ha-rachamim ve-ha-selichot, ve-chen yehi ratzon ve-nomar Amen.* (Congregation: *Amen*)
 :::
 :::::
 
