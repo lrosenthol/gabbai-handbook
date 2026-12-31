@@ -48,6 +48,8 @@
 
 [^ss17b]: *Mishnah Berurah* 135:18 and 566:21; *Kaf HaChaim*, *Orach Chayyim* 135:33.
 
+    *Mishnah Berurah* 135:18 (he need only tell the *shaliach tzibbur* not to call him) and 566:21 (if he is concerned that he will be called, he tells the chazzan); *Kaf HaChaim*, *Orach Chayyim* 135:33 (he need only let it be known that he should not be called).  The text says "the gabbai" because in this handbook it is the gabbai who calls the olim.
+
 [^ss17d]: For Shacharit: *Magen Avraham* 566:8; *Aruch HaShulchan*, *Orach Chayyim* 566:11; *Sha'arei Ephraim* 1:9; *Mishnah Berurah* 566:19.  For Mincha: *Sha'arei Ephraim* 1:9; but see *Mishnah Berurah* 566:21.
 
     *Magen Avraham* 566:8 (at Shacharit on a Monday or Thursday someone who is not fasting may go up, since the Torah would be read anyway; not so on a fast in the middle of the week); *Aruch HaShulchan*, *Orach Chayyim* 566:11, citing him; *Sha'arei Ephraim* 1:9 (he may be called "if there is need"; otherwise it is better to call someone who will complete the fast).  *Mishnah Berurah* 566:19 records that some later authorities question the *Magen Avraham*, but says that if he was already called, all agree that he goes up.  At Mincha, *Sha'arei Ephraim* 1:9 says that he does not go up even if he was called; *Mishnah Berurah* 566:21 records a dispute, and lets a Torah scholar who would be embarrassed to say that he is not fasting rely on the lenient view.
