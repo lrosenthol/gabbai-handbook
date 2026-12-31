@@ -8,13 +8,13 @@
 
     R. Ben Zion Mutzafi, *Mevaseret Tzion*, pp. 320–321, who reports several customs, among them: naming her at the Torah reading nearest the birth (in the name of the *Bnei Yissaschar*); on the Shabbat after the birth (in the name of R. Yitzchak Yaakov Weiss), when people are free to join in a celebration; on the second Shabbat (*Minchat Yitzchak* 4:5); or after five days.  He writes that each place and family follows its own custom.
 
-[^ms3]: *Siddur Tehilat Hashem* (Nusach Chabad), as cited by R. Yaakov Goldstein.
+[^ms3]: *Siddur Tehilat Hashem* (Nusach Chabad), p. 186.
 
-    *Siddur Tehilat Hashem* (Nusach Chabad), as cited by R. Yaakov Goldstein, on naming the new mother by her mother's name in the *Mi Shebeirach* after a birth.
+    *Siddur Tehilat Hashem* (Nusach Chabad), p. 186, the *Mi Shebeirach* for a woman after childbirth: the mother is *Plonit bat Plonit* ("so-and-so daughter of so-and-so", her mother's name, in the feminine), while the daughter being named is *Plonit bat Ploni* (her father's).
 
 <!-- Editors: (issue 82)
      - ms1: Sefer HaMinhagim p. 32 was read in a scan supplied by the author.  Its note 119 also refers to Avodah Zarah 27a and Likkutei Sichot vol. 2, p. 472 (not seen).  Kovetz Minhagim ch. 6 was read at sichos-in-english.org/books/kovetz-minhagim/07.htm; the Igrot Kodesh letters were not seen in the original.
      - ms2: Minchat Yitzchak was not seen.  R. Mutzafi's book (Mevaseret Tzion, pp. 320–321; no volume given) is quoted at din.org.il, 13 May 2018.  There "see Minchat Yitzchak 4:5–7" supports naming soon after birth, and 4:5 alone is cited for the second Shabbat.
-     - ms3: Siddur Tehilat Hashem was not checked; it is cited through R. Goldstein's page "Whose name do you mention, the father or the mother?" at shulchanaruchharav.com.
+     - ms3: p. 186 was read in a photograph supplied by the author; the edition is not identified on the page.
      - The page attached to issue 82 (p. 170, chapter 9, "The Laws Pertinent to the Reading"; the same text is in R. Goldstein's online article on the Mi Shebeirach for a yoledes) names the mother with HER MOTHER's name, and the girl with the name of the baby's father.
      - Sefer HaMinhagim p. 32 and note 118 also give "to Torah, to marriage and to good deeds" for a daughter, as the prayers already have. -->

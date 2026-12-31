@@ -229,7 +229,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Shulchan Menachem*.  Compiled by Rabbi Levi Yitzchak Raskin; 21st century.  The Rebbe's rulings and guidance on questions of halacha and custom, collected from his letters and talks and arranged by the order of the *Shulchan Aruch*.  It is cited on a mourner's aliyah.
 
-*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.  Its annotated Hebrew and English edition, translated by Rabbi Nissen Mangel (Merkos L'Inyonei Chinuch, 2006), is cited on who says *Ve-attem ha-devekim* after the first call.  The siddur is also cited, through R. Yaakov Goldstein, on naming a new mother by her mother's name.
+*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.  Its annotated Hebrew and English edition, translated by Rabbi Nissen Mangel (Merkos L'Inyonei Chinuch, 2006), is cited on who says *Ve-attem ha-devekim* after the first call.  It is also cited on naming a new mother by her mother's name.
 :::
 
 ## Siddurim, Machzorim and Guides
