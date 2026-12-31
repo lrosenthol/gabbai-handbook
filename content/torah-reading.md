@@ -285,10 +285,10 @@ The congregation answers, and the gabbai then repeats the verse after them:[^tr3
 
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
 
-Some siddurim give the verse to the congregation alone, and one to everyone together; follow the local custom.[^tr38c]
+Some siddurim give the verse to the congregation alone, and one to everyone together.[^tr38c]  *Aruch HaShulchan* has the first oleh say both lines.[^tr38f]  Follow the local custom.
 
 ::: note-chabad
-The congregation alone answers with the verse; the gabbai does not repeat it.[^tr38e]
+*Siddur Tehilat Hashem* gives the verse to the congregation; follow the custom of the congregation on whether the gabbai says it too.[^tr38e]
 :::
 
 ::: note-sephardic

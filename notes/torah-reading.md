@@ -405,13 +405,15 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
     *The Complete ArtScroll Siddur*, p. 440, and *Siddur Avodat HaLev*, p. 530, both of which direct that the verse (Deuteronomy 4:4) is said by the congregation, then the gabbai.
 
-[^tr38c]: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351; *Siddur Olat Tamid* (Ashkenaz), pp. 46 and 127.
+[^tr38c]: For the congregation alone: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351.  For everyone together: *Siddur Olas Tamid* (Western Ashkenaz), pp. 46 and 127.
 
-    For the congregation alone: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351.  For everyone together: *Siddur Olat Tamid* (Ashkenaz), pp. 46 and 127, which marks the verse "everyone" (כולם).
+    For the congregation alone: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351.  For everyone together: *Siddur Olas Tamid* (Western Ashkenaz), pp. 46 and 127, which marks the verse "everyone" (כולם).
 
-[^tr38e]: *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition, p. 62.
+[^tr38e]: *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition (2006), p. 62.
 
-    *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition, p. 62, which says only that the congregation responds.
+    *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition (2006), p. 62, which says only that the congregation responds.
+
+[^tr38f]: *Aruch HaShulchan*, *Orach Chayyim* 134:4.
 
 [^tr38d]: *Siddur Edot HaMizrach*, Torah reading for weekdays and for Shabbat.
 

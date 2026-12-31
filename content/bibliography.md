@@ -223,7 +223,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Shulchan Menachem*.  Compiled by Rabbi Levi Yitzchak Raskin; 21st century.  The Rebbe's rulings and guidance on questions of halacha and custom, collected from his letters and talks and arranged by the order of the *Shulchan Aruch*.  It is cited on a mourner's aliyah.
 
-*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.
+*Siddur Tehilat Hashem*.  Kehot.  The standard siddur of Chabad, in *Nusach Ari* (the order of prayer of the Arizal as established by the Alter Rebbe).  The handbook follows it for the Chabad wording of the half-Kaddish, *Birkat HaGomel* and *Baruch Shepetarani*.  Its annotated Hebrew and English edition, translated by Rabbi Nissen Mangel (Merkos L'Inyonei Chinuch, 2006), is cited on who says *Ve-attem ha-devekim* after the first call.
 :::
 
 ## Siddurim, Machzorim and Guides
@@ -235,15 +235,15 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Memorial Service for Her Late Majesty Queen Elizabeth II*.  Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth; 2022.  The order of service for the memorial.  The handbook takes from it the prayer for the King and the Royal Family.
 
-*Siddur Ashkenaz* (Da'at).  A *Nusach Ashkenaz* siddur from Da'at, in the public domain and available on Sefaria.  The handbook takes from it the Hebrew of several readings said before an aliyah and of the prayers for the State of Israel and for the soldiers of the IDF, corrected to *The Gabbai's Handbook*.
+*Siddur Ashkenaz* (Da'at).  A *Nusach Ashkenaz* siddur from Da'at, in the public domain and available on Sefaria.  The handbook takes from it the Hebrew of several readings said before an aliyah and of the prayers for the State of Israel and for the soldiers of the IDF, corrected to *The Gabbai's Handbook*.  It is also cited on who says *Ve-attem ha-devekim* after the first call.
 
 *Siddur Avodat HaLev*.  Rabbi Basil Herring, editor-in-chief; Rabbinical Council of America and Koren, 2018.  A *Nusach Ashkenaz* siddur with an English translation, a commentary and essays on halacha.  The *Mi Shebeirach* prayers for a birth, a bar or bat mitzvah, and several sick people follow it.  It was also consulted for Rabbi Hershel Schachter's "Lesser-Known Laws of Torah Reading", which has its own entry under Codes and Commentaries, and is cited on who says *Ve-attem ha-devekim* after the first call.
 
 *Siddur Edot HaMizrach*.  The Shaliehsaboo edition, released into the public domain (CC0) and available on Sefaria.  A siddur in the Sephardic and Mizrachi order of prayer.  The handbook takes from it the Sephardic wording of the half-Kaddish, and the text of the Hashkavah.  It is also cited on the call of the first oleh.
 
-*Siddur Olat Tamid* (עֹלַת תָּמִיד).  Aaron Wolf; Dimus Parrhesia Press, 2017.  A Hebrew siddur in *Nusach Ashkenaz*, shared under a Creative Commons licence.  It is cited on who says *Ve-attem ha-devekim* after the first call.
+*Siddur Olas Tamid* (עֹלַת תָּמִיד).  Aaron Wolf; Dimus Parrhesia Press, 2017.  A Hebrew siddur in the Western (German) Ashkenazic rite, shared under a Creative Commons licence (CC BY 4.0 in the book, CC BY-SA 4.0 on Open Siddur).  It is cited on who says *Ve-attem ha-devekim* after the first call.
 
-*Siddur Rinat Yisrael* (רִנַּת יִשְׂרָאֵל).  First editions edited by Rabbi Shlomo Tal; Moreshet, edition of 2016.  A Hebrew siddur widely used in Israel, published in several versions; the *Nusach Sefard* edition was used.  It is cited on who says *Ve-attem ha-devekim* after the first call.
+*Siddur Rinat Yisrael* (רִנַּת יִשְׂרָאֵל).  Originally edited by Rabbi Shlomo Tal; new edition edited by Rabbi Yoel Katan, Moreshet, 2016.  A Hebrew siddur widely used in Israel, published in several versions; the *Nusach Sefard* edition was used.  It is cited on who says *Ve-attem ha-devekim* after the first call.
 
 *The Complete ArtScroll Machzor: Yom Kippur*.  Rabbi Nosson Scherman; Mesorah Publications, 1986.  A machzor with an English translation and commentary, widely used in English-speaking congregations.  It was consulted for the *Mi Shebeirach* prayers on Yom Kippur.
 
@@ -257,5 +257,5 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *The Metsudah Machzor*.  Rabbi Avrohom Davis; Metsudah Publications.  A machzor for Rosh Hashanah (רֹאשׁ הַשָּׁנָה) and Yom Kippur (יוֹם כִּפּוּר), *Nusach Ashkenaz*, with a linear English translation.  It is cited for the wording used when calling olim on the High Holidays.
 
-*The Metsudah Siddur*.  Rabbi Avrohom Davis; Metsudah Publications, 1981.  A siddur with a linear English translation, published in *Nusach Ashkenaz* and *Nusach Sefard* editions; the *Nusach Sefard* edition is on Sefaria as *Siddur Sefard*.  The handbook cites it for the weekday calling of olim and for the place and wording of the half-Kaddish.
+*The Metsudah Siddur*.  Rabbi Avrohom Davis; Metsudah Publications, 1981.  A siddur with a linear English translation, published in *Nusach Ashkenaz* and *Nusach Sefard* editions; the *Nusach Sefard* edition is on Sefaria as *Siddur Sefard*.  The handbook cites it for the weekday calling of olim and for the place and wording of the half-Kaddish, and on who says *Ve-attem ha-devekim* after the first call.
 :::
