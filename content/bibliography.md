@@ -253,7 +253,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ::: bibliography
 *Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  The Chabad form of the oleh's *Mi Shebeirach* on Yom Kippur follows it, and the form for Rosh Hashanah follows its companion for that festival.
 
-*Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It is cited on touching the place in the scroll with a siddur, and was consulted on what each person does during an aliyah, on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
+*Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It was consulted on what each person does during an aliyah, on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
 
 *Memorial Service for Her Late Majesty Queen Elizabeth II*.  Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth; 2022.  The order of service for the memorial.  The handbook takes from it the prayer for the King and the Royal Family.
 

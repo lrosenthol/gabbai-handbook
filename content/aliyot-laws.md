@@ -207,7 +207,7 @@ In much of Europe it was the custom for the oleh and the ba'al korei to cover th
 
 Before reciting the blessing, the oleh (or ba'al korei) opens the scroll and looks at the place where the reading will begin. He should not begin the blessing until he has located the text.[^al31]  Custom varies as to how he marks the place: a widespread practice is to touch it with the tallit (or *gartel* or cloth) and kiss it, never touching the parchment with a bare hand.[^al31d]  He should touch it lightly and not rub the script, which can erase letters and make the scroll unfit for use; some prohibit touching the script at all, lest letters be erased.[^al31e]
 
-An oleh with no tallit can use the scroll's own mantle or *gartel*, or a cloth; one guide also allows a siddur.[^al88]  The same care not to rub the script applies to all of these.
+An oleh with no tallit can use the scroll's own mantle or *gartel*, or a cloth.[^al88]  The same care not to rub the script applies to all of these.
 
 Those who avoid the letters touch the tallit or *gartel* to blank parchment instead, and kiss it.  Two ways are reported:
 

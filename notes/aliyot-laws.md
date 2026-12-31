@@ -418,8 +418,6 @@
 
 <!-- Editors (#168): both passages of Sefer HaMinhagim were read on Chabad.org.  The heading "(h) Shemini Atzeres and Simchas Torah" and its first page, 146, were checked in a scan of the printed English edition; the sentence on chazak comes after that page.  Page 61 is R. Goldstein's reference, and agrees with el-malei-rachamim.md, which has the paragraph before it on the same page.  The Rebbe's letter was read in English on Chabad.org (no. 779, between Rosh Hashanah and Yom Kippur 5711).  Hayom Yom, 23 Tishrei, was read in a scan of the Hebrew and English edition (p. 98); its Hebrew has only the abbreviation חזק חו״נ.  R. Schachter cites the Luach of Kollel Chabad, Jerusalem, for the same custom; it has not been seen and is not needed. -->
 
-[^al88]: *Sha'arei Ephraim* 4:3; *Aruch HaShulchan*, *Orach Chayyim* 139:15; Rabbi Ronald H. Isaacs, *Madrich LeGabbai*, pp. 8–11.
+[^al88]: *Sha'arei Ephraim* 4:3; *Aruch HaShulchan*, *Orach Chayyim* 139:15.
 
-    *Sha'arei Ephraim* 4:3 (the oleh takes the tallit or the scroll's mantle, passes it over part of the column and kisses it); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (kissing by means of a tallit or a cloth); Rabbi Ronald H. Isaacs, *Madrich LeGabbai*, pp. 8–11 (a siddur or the scroll's belt; he gives no source).
-
-<!-- Editors (#180): Isaacs is cited from the summary in the issue; the pages themselves were not read for this note. -->
+    *Sha'arei Ephraim* 4:3 (the oleh takes the tallit or the scroll's mantle, passes it over part of the column and kisses it); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (kissing by means of a tallit or a cloth).
