@@ -561,9 +561,9 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
     *Mateh Ephraim* 584:29 (at other readings the custom is to say it when the scroll is returned, but on Rosh Hashanah this would interrupt between the shofar blasts blown before Musaf and those blown during it; when Rosh Hashanah falls on Shabbat, it follows the *Mi Shebeirach* for the congregation).
 
-[^tr57d]: See *Shabbat* 66b; *Igrot Kodesh* vol. 8, p. 281, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
+[^tr57d]: *Igrot Kodesh* vol. 8, p. 281; see also *Shabbat* 66b.
 
-    See *Shabbat* 66b (Abaye: incantations are repeated using the mother's name; the passage speaks of incantations, not of the *Mi Shebeirach*); *Igrot Kodesh* vol. 8, p. 281, as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170.
+    *Igrot Kodesh* vol. 8, p. 281, letter 2530 (17 Adar II 5714: in matters of health, of body and of soul, a person is to be mentioned by the mother's name, as the *Zohar* explains and the Talmud hints; the letter speaks of such matters generally, not of the *Mi Shebeirach* at the reading); see also *Shabbat* 66b (Abaye: incantations are repeated using the mother's name).
 
 [^tr57e]: *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1 and 288:8–9; *Magen Avraham* 288:14; *Mishnah Berurah* 288:28; *Aruch HaShulchan*, *Orach Chayyim* 287:2.
 
@@ -581,7 +581,7 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
     *Shulchan Aruch HaRav*, *Orach Chayyim* 287:1 (on Shabbat, *Shabbat hi mi-liz'ok* in place of the request for healing); *Sha'ar HaKollel* 26:4 (the request for healing and other wording are left out of the Shabbat text; *Shabbat hi* suits Yom Tov, which is also called Shabbat); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170 (the Shabbat text in the siddur is an abridgement of the weekday one; on Yom Tov the Chabad custom is *Shabbat hi*, from *Sha'ar HaKollel* and rabbis he consulted, who had no explicit tradition on it).
 
-<!-- Editors (issue #349): R. Goldstein's p. 170 was read in the scan attached to the issue.  Igrot Kodesh vol. 8, p. 281 ("8:281" there, taken as volume and page) and Nitei Gavriel are cited through him and have not been seen.  Sha'ar HaKollel 26:4 (p. 68) was read in the scan at hebrewbooks.org/16002; his "26:4–2" is its item (ב).  Shulchan Aruch HaRav, Magen Avraham, Mishnah Berurah, Aruch HaShulchan and Mateh Ephraim were checked on Sefaria.  Mateh Ephraim is 584:29 there, but 584:25 in R. Goldstein's notes, and it speaks only of Rosh Hashanah.  His "Admur 187:1; 188:8–9" is a misprint for 287:1 and 288:8–9.  Saying it between the first and second readings, while both scrolls are on the bimah (R. Goldstein: after hagbah of the first), is the author's decision. -->
+<!-- Editors (issue #349): R. Goldstein's p. 170 was read in the scan attached to the issue.  Nitei Gavriel is cited through him and has not been seen.  Igrot Kodesh vol. 8, p. 281 (his "8:281") was read in the scan at hebrewbooks.org/15860.  Sha'ar HaKollel 26:4 (p. 68) was read in the scan at hebrewbooks.org/16002; his "26:4–2" is its item (ב).  Shulchan Aruch HaRav, Magen Avraham, Mishnah Berurah, Aruch HaShulchan and Mateh Ephraim were checked on Sefaria.  Mateh Ephraim is 584:29 there, but 584:25 in R. Goldstein's notes, and it speaks only of Rosh Hashanah.  His "Admur 187:1; 188:8–9" is a misprint for 287:1 and 288:8–9.  Saying it between the first and second readings, while both scrolls are on the bimah (R. Goldstein: after hagbah of the first), is the author's decision. -->
 
 [^tr58]: *Mishnah Berurah* 139:21.
 
