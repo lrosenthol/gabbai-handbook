@@ -11,7 +11,7 @@ The entries are grouped by kind of work and are in alphabetical order within eac
 
 *Kol Bo*.  Author unknown; 14th century.  A compendium of laws and customs from Provence, closely related to the *Orchot Chayim*.  The Rema cites it for the custom that the oleh turns his face aside while saying the blessings.
 
-*Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah.
+*Masechet Soferim*.  Author unknown; compiled in the period after the Talmud (the Geonic era).  A minor tractate on the writing of Torah scrolls and on the synagogue service, including the Torah reading.  It is the earliest source for showing the writing of the open scroll to the congregation on every side at hagbah, and is also cited on who stands beside the reader.
 
 *Mishneh Torah*.  Rambam (Rabbi Moshe ben Maimon); completed about 1180.  The first complete code of Jewish law, arranged by subject in fourteen books.  The handbook cites its *Hilchot Tefillah* (Laws of Prayer), chapters 12–13 of which set out the laws of the Torah reading and the haftarah (including errors in the reading), its *Hilchot Bikkurim* (Laws of First Fruits) on how a convert is named, its *Hilchot De'ot* (Laws of Character) on not embarrassing others, and its *Hilchot Mechirah* (Laws of Sales) on not wronging a convert with words.
 
@@ -99,7 +99,7 @@ Tosafot.  The Talmudists of France and Germany; 12th to 14th centuries.  Critica
 
 "Lesser-Known Laws of Torah Reading".  Rabbi Hershel Schachter; first published in the *Journal of Jewish Music and Liturgy* 7 (1984–1985) and reprinted in *Siddur Avodat HaLev* (Rabbinical Council of America).  An article on points of the Torah reading that are often overlooked, with rulings of Rabbi Joseph B. Soloveitchik.  It is cited on where the reader resumes after an error, on readings that are in doubt, on not calling a Levi first when there is no Kohen, on a Kohen who gives up his aliyah, on the half-Kaddish and what may come before it, and on the conduct of the oleh.
 
-*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן) and on dividing the reading among added olim.
+*Levush*.  Rabbi Mordechai Yaffe; late 16th century.  A code of law arranged like the *Tur*, giving the reasons for each law.  The handbook cites it on the importance of the *acharon* (אַחֲרוֹן), on dividing the reading among added olim and, through the *Mishnah Berurah*, on the three who stand at the scroll.
 
 *Ma'amar Mordechai*.  Rabbi Mordechai Karmi (1749–1825) of Provence; Leghorn, 1784.  A commentary on *Orach Chayyim*.  It is cited, through the *Kaf HaChaim*, on the haftarah blessing on Shabbat Chol HaMoed.
 
@@ -227,7 +227,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 
 *Kovetz Minhagim*.  Compiled by Rabbi Avraham Yeshaya Holtzberg; English translation by Shimon Neubort, Sichos In English.  An anthology of Chabad customs of pregnancy, birth, circumcision and the redemption of the firstborn, from the writings of the Rebbeim.  It is cited on when a baby girl is named.
 
-*The Laws & Customs of Kerias Hatorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording, on the half-Kaddish and *Birkat HaGomel* after the reading, and on the *chazak* said at the end of a book of the Torah.
+*The Laws & Customs of Kerias Hatorah*.  Rabbi Yaakov Goldstein; 21st century.  An English guide to the laws of the Torah reading according to the *Shulchan Aruch HaRav*, with Chabad custom and the views of other authorities.  It is cited on when the *Mi Shebeirach* for the sick is said and on its wording, on the half-Kaddish and *Birkat HaGomel* after the reading, on where the gabbai stands at the bimah, and on the *chazak* said at the end of a book of the Torah.
 
 *Likkutei Dibburim*.  Rabbi Yosef Yitzchak Schneersohn (the Rebbe Rayatz), the sixth Lubavitcher Rebbe; 20th century.  His talks, in Yiddish, on Chassidic history, teaching and custom; there is an English translation by Uri Kaploun.  It is cited, through *Sefer HaMinhagim*, on Chabad customs of the Torah reading.
 
@@ -253,7 +253,7 @@ Responsa of the Tzemach Tzedek.  Rabbi Menachem Mendel Schneersohn, the third Lu
 ::: bibliography
 *Machzor for Yom Kippur*.  Merkos L'Inyonei Chinuch (Kehot).  The Chabad machzor, in *Nusach Ari*, with an English translation.  The Chabad form of the oleh's *Mi Shebeirach* on Yom Kippur follows it, and the form for Rosh Hashanah follows its companion for that festival.
 
-*Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It was consulted on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
+*Madrich LeGabbai: A Gabbai's How-to Manual*.  Rabbi Ronald H. Isaacs; KTAV, 1996.  A practical manual for the synagogue gabbai.  It was consulted on what each person does during an aliyah, on defects in the scroll, on what to do without a scroll or a reader, and on hagbah and gelilah.
 
 *Memorial Service for Her Late Majesty Queen Elizabeth II*.  Office of the Chief Rabbi of the United Hebrew Congregations of the Commonwealth; 2022.  The order of service for the memorial.  The handbook takes from it the prayer for the King and the Royal Family.
 

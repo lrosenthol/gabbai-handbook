@@ -62,6 +62,8 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *farbrengen* | פֿאַרברענגען | A Chassidic gathering for Torah study, song and fellowship (Yiddish). |
 | Four Parshiyot | אַרְבַּע פָּרָשִׁיּוֹת | The four special maftir readings of the weeks around Purim: Shekalim, Zachor, Parah and HaChodesh. |
 | *gabbai* (plural *gabbaim*) | גַּבַּאי (גַּבָּאִים) | The synagogue officer who runs the Torah reading. |
+| *gabbai rishon* | גַּבַּאי רִאשׁוֹן | "First gabbai": the gabbai in charge, who gives out the honours and usually calls the olim; see [The Two Gabbaim at the Bimah](#two-gabbaim). |
+| *gabbai sheni* | גַּבַּאי שֵׁנִי | "Second gabbai": the one who usually follows the reading and corrects the reader; see [The Two Gabbaim at the Bimah](#two-gabbaim). |
 | *gartel* | גאַרטל | A belt or sash (Yiddish): the one that binds the scroll (see [Gelilah](#gelilah)), or one worn for prayer. |
 | *gelilah* | גְּלִילָה | Rolling the scroll closed and dressing it; see [Hagbah and Gelilah](#hagbah-gelilah). |
 | *ger* | גֵּר | A convert; see [Calling a Convert](#calling-a-convert). |
@@ -121,6 +123,7 @@ This glossary lists the Hebrew terms used in this handbook, in the alphabetical 
 | *samuch* | סָמוּךְ | "Next to": in some Sephardic customs, the oleh called just before the *mashlim*. |
 | *sandak* | סַנְדָּק | The man who holds the baby during a circumcision. |
 | *sefer Torah* | סֵפֶר תּוֹרָה | A Torah scroll. |
+| *segan* | סְגָן | "Deputy": the name in the halachic sources for the gabbai who stands beside the scroll and decides who is called; see [The Two Gabbaim at the Bimah](#two-gabbaim). |
 | *Shabbat* | שַׁבָּת | The Sabbath. |
 | *Shabbat Chatan* | שַׁבַּת חָתָן | The "Groom's Shabbat", celebrated on the Shabbat after the wedding in Sephardic custom (or before it in Ashkenazic custom); see [The Groom's *Aufruf* Aliyah](#groom-aufruf). |
 | *Shabbat HaChodesh* | שַׁבַּת הַחֹדֶשׁ | The Shabbat on or before Rosh Chodesh Nissan, when Exodus 12:1–20 is read for maftir. |

@@ -51,3 +51,33 @@
 [^gb23]: *Shulchan Aruch*, *Orach Chayyim* 146:1; *Mishnah Berurah* 146:1 and 146:2.
 
     *Shulchan Aruch*, *Orach Chayyim* 146:1; *Mishnah Berurah* 146:1 (even if ten others are listening and he has already heard the reading with a minyan) and 146:2 (between aliyot only when ten remain).
+
+[^gb24]: *Mishnah Berurah* 141:16; *Sha'arei Ephraim* 3:10; compare Rema, *Orach Chayyim* 139:3.
+
+    *Mishnah Berurah* 141:16 (the gabbai, or the one who bought the honours, stands beside the scroll and is called *segan*); *Sha'arei Ephraim* 3:10 (the *segan* directs that whomever he wishes be called).  *Sha'arei Ephraim* 3:10 speaks of a chazzan who calls the olim by name as well as of the *segan*, so the one who chose the olim was not always the one who called them.  Compare Rema, *Orach Chayyim* 139:3 (the chazzan goes up for an aliyah only when the *segan* tells him to).
+
+[^gb25]: *Mishnah Berurah* 141:16, citing the *Levush*; *Sha'arei Ephraim* 3:10; *Aruch HaShulchan*, *Orach Chayyim* 141:7.
+
+    *Mishnah Berurah* 141:16, citing the *Levush*; *Sha'arei Ephraim* 3:10; *Aruch HaShulchan*, *Orach Chayyim* 141:7.  The *Mishnah Berurah* adds that three at the scroll is an ancient custom, found with another reason in tractate *Soferim* 14:14: the chazzan should not stand alone at the desk, but with one person on his right and one on his left, corresponding to the Patriarchs.
+
+[^gb26]: *Shulchan Aruch*, *Orach Chayyim* 141:4; *Sha'arei Ephraim* 3:10; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.
+
+    *Shulchan Aruch*, *Orach Chayyim* 141:4 (a reader who takes an aliyah himself needs another person to stand beside him, since the Torah was given through an intermediary); *Sha'arei Ephraim* 3:10 (the same); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82 (when the gabbai is called, another person stands in his place, so that there are three).
+
+[^gb27]: *Aruch HaShulchan*, *Orach Chayyim* 141:7; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.
+
+    *Aruch HaShulchan*, *Orach Chayyim* 141:7 (the reader on one side of the oleh and the *segan* on the other; he does not say which is on the right); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82 (the oleh on the right and the reader on the left, with the gabbai on the right as the widespread custom).  R. Goldstein notes that some have the reader on the right and the oleh on the left.
+
+[^gb28]: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.
+
+[^gb29]: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.
+
+    R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.  But see also, under "Other customs" on the same page: the Alter Rebbe, who was always the reader, stood on the right of the bimah with the oleh on his left, the reverse of the sides assumed here.
+
+[^gb30]: *Shulchan Aruch*, *Orach Chayyim* 141:4; *Kaf HaChaim*, *Orach Chayyim* 141:22; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82.
+
+    *Shulchan Aruch*, *Orach Chayyim* 141:4 (a reader who takes an aliyah needs one other person to stand beside him); *Kaf HaChaim*, *Orach Chayyim* 141:22 (the *Shulchan Aruch* implies that one person beside the reader is enough, and by law two suffice, but it is a mitzvah to do better and have three; three is the established custom in Jerusalem); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 3, p. 82 (a minimum of two, which he gives as the Sephardic custom).
+
+[^gb31]: *Sha'arei Ephraim* 3:10; *Mishnah Berurah* 141:16.
+
+<!-- Editors (#229): R. Goldstein's p. 82 was read in the scan attached to the issue.  He cites Siddur Yaavetz, Ketzot HaShulchan 25:1, Piskei Teshuvot 141:3, Shulchan HaTahor and Yalkut Kerias HaTorah, none of which was checked.  Sha'arei Ephraim, Mishnah Berurah, Aruch HaShulchan and Soferim were read on Sefaria. -->

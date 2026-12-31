@@ -212,6 +212,8 @@ Those who avoid the letters touch the tallit or *gartel* to blank parchment inst
 - **Beside the line:** the blank space between the columns, next to the line with the first word of the reading (or, after the reading, the last).[^al31f]
 - **Above or below the column:** the top or bottom margin.[^al31g]
 
+An oleh with no tallit can use the scroll's own mantle, or a cloth.[^al88]  The same care not to rub the script applies to these.
+
 ::: note-chabad
 The oleh takes hold of the handles with his tallit and opens the scroll.  He does not touch the parchment with his hand: with the tallit he touches the beginning and then the end of the passage about to be read for him (the script itself, not only the margin), and kisses the part of the tallit that touched it.  He then closes the scroll, turns slightly to the right and says the blessing.[^al31a]  (In the custom of recent years, the touching before the blessing is beginning, end and then the beginning again.)  If the oleh is not wearing a tallit, he may use the Torah's gartel or a *mappah* (מַפָּה, cloth), as is commonly done elsewhere.
 :::
@@ -231,14 +233,14 @@ On Rosh Hashanah and on Yom Kippur morning, Ashkenazic custom expects the olim t
 For the full text of the blessings, transliterations, and the congregation's responses, see [Torah Blessings](#torah-and-gomel-blessings).
 
 
-### During the Reading
+### During the Reading {#oleh-during-the-reading}
 
 The oleh continues to hold the scroll during the reading, usually one handle, with the ba'al korei holding the other.[^al36a]  The ba'al korei must stand during the reading and may not even lean on the reading desk or a wall, unless he is very heavy; the oleh stands too, as is the universal practice.  If the reader read sitting, he has fulfilled his duty after the fact and need not repeat.[^al68] He reads along from the scroll with the ba'al korei in an undertone, so that his blessing is not in vain, but not aloud, since two people may not read together.[^al36b]  (For an oleh who cannot see the scroll, see [A Blind Oleh](#blind-oleh).)  He may quietly help the ba'al korei if the reader errs in vowels or cantillation.[^al36d]
 
 In the time of the Talmud each oleh read his own portion aloud, and Yemenite communities still do so.  Ashkenazic custom has long been for a ba'al korei to read for everyone, which is why the oleh must still read along quietly.[^al69]
 
 ::: note-chabad
-The oleh reads along with the ba'al korei so quietly that even he cannot hear himself, never aloud with the reader.[^al36c]
+The oleh reads along with the ba'al korei in a whisper, except for certain passages.[^al36c]
 :::
 
 ### After the Reading {#oleh-after-the-reading}

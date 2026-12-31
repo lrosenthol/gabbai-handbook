@@ -234,9 +234,9 @@
 
     *Shulchan Aruch*, *Orach Chayyim* 141:2; the Rema there does not object if he hears himself.
 
-[^al36c]: *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30); *Shulchan Aruch*, *Orach Chayyim* 141:2.
+[^al36c]: *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 29–30); *Shulchan Aruch*, *Orach Chayyim* 141:2.
 
-    *Sefer HaMinhagim* (Chabad), Torah reading section (English edition p. 30).  Reading so quietly that he cannot hear himself is the primary ruling of *Shulchan Aruch*, *Orach Chayyim* 141:2; the Rema's leniency is noted in the note on the general law.
+    *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition pp. 29–30: he accompanies the reading in a whisper, except for certain texts).  That he should not hear himself is the ruling of *Shulchan Aruch*, *Orach Chayyim* 141:2, for every oleh; the Rema's leniency is noted in the note on the general law.
 
 <!-- Editors: Shulchan Aruch HaRav does not cover simanim 132–154, so it cannot be cited for this law. -->
 
@@ -417,3 +417,7 @@
     *Sefer HaMinhagim* (Chabad), "The Torah Reading on Shabbos and Festivals" (English edition p. 61: the person called for the end of any of the five books says it with the congregation) and "Shemini Atzeres and Simchas Torah" (section beginning on p. 146: the same, of the end of the Torah and of the other four books); *Hayom Yom*, 23 Tishrei (on Simchat Torah, the one called to the Torah also says *chazak, chazak, ve-nitchazek*); *Igrot Kodesh* vol. 4, p. 14 (also printed in *Shulchan Menachem* vol. 2, pp. 93–94), as cited by R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 8, p. 164.  In the letter, the Rebbe compares *Shulchan Aruch HaRav*, *Orach Chayyim* 167:9, by which words that concern the matter of a blessing do not interrupt it.  But see *Ketzot HaShulchan* 84:13, note 22, as cited by R. Goldstein there, that only the congregation says it.
 
 <!-- Editors (#168): both passages of Sefer HaMinhagim were read on Chabad.org.  The heading "(h) Shemini Atzeres and Simchas Torah" and its first page, 146, were checked in a scan of the printed English edition; the sentence on chazak comes after that page.  Page 61 is R. Goldstein's reference, and agrees with el-malei-rachamim.md, which has the paragraph before it on the same page.  The Rebbe's letter was read in English on Chabad.org (no. 779, between Rosh Hashanah and Yom Kippur 5711).  Hayom Yom, 23 Tishrei, was read in a scan of the Hebrew and English edition (p. 98); its Hebrew has only the abbreviation חזק חו״נ.  R. Schachter cites the Luach of Kollel Chabad, Jerusalem, for the same custom; it has not been seen and is not needed. -->
+
+[^al88]: *Sha'arei Ephraim* 4:3; *Aruch HaShulchan*, *Orach Chayyim* 139:15.
+
+    *Sha'arei Ephraim* 4:3 (the oleh takes the tallit or the scroll's mantle, passes it over part of the column and kisses it); *Aruch HaShulchan*, *Orach Chayyim* 139:15 (kissing by means of a tallit or a cloth).
