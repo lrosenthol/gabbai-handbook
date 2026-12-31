@@ -549,6 +549,10 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
     *Aruch HaShulchan*, *Yoreh De'ah* 335:12 (the custom is to bless the sick in the synagogue at the time of the Torah reading, "for then mercy is aroused"; he does not say at which readings); *Sha'arei Ephraim* 10:43 (on a weekday, the chazzan blesses a sick person before the ark, holding the scroll, before it is returned); *Sha'arei Ephraim* 10:44 (a *Mi Shebeirach* for the sick was permitted on Shabbat and Yom Tov only reluctantly, but it is the custom to bless a person who is dangerously ill; on Shabbat this is done at the bimah before the scroll is returned and Musaf begins, that is, in the morning; but see *Mishnah Berurah* 284:15, which objects to a *Mi Shebeirach* for the sick between *Ashrei* and the Kaddish).  None of these mentions Mincha: leaving the prayer out there is common practice, not a rule found in these sources.
 
+[^tr57j]: *Nitei Gavriel*, *Yom Tov* vol. 2, 47:21.
+
+    *Nitei Gavriel*, *Yom Tov* vol. 2, 47:21 (the custom is to say a *Mi Shebeirach* for a sick person on Yom Tov, but not in the sick person's presence, because of the distress).
+
 [^tr57b]: For Shabbat and weekdays: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170; but see there for more than one scroll.
 
     R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 9, p. 170 (on Shabbat after *shevi'i*; on a weekday, when necessary, after *shelishi*).  He gives this as the custom, not as a rule.  With two scrolls he has it after hagbah of the first; this handbook has it between the two readings, while both scrolls are on the bimah.

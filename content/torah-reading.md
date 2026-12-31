@@ -423,7 +423,7 @@ For a family request, use [Mi Shebeirach for a Family](#mi-shebeirach-family).  
 
 ### Prayer for the Sick (Cholim) {#prayer-for-the-sick}
 
-The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  On Shabbat and Yom Tov, some bless only a person who is dangerously ill.
+The *Mi Shebeirach* for the sick is usually said at the morning reading: on Shabbat and Yom Tov, and in many congregations on Monday, Thursday and other weekdays when the Torah is read.[^tr57a]  Many congregations do not say it at Mincha (whether on Shabbat or on a fast day), but customs vary; follow the congregation's.  On Shabbat and Yom Tov, some bless only a person who is dangerously ill.  On Yom Tov it is not said in the sick person's presence, since it may distress him.[^tr57j]
 
 The gabbai (or sometimes the rabbi) reads the prayers for those in need of healing, as found at [Sick Person](#mi-shebeirach-sick-person) or [Sick People](#mi-shebeirach-sick-people).  If they are lengthy, cover the scroll while they are said (see [Covering the Scroll: Aliyot and Pauses](#covering-the-scroll)).
 
