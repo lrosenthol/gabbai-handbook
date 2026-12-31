@@ -333,9 +333,9 @@
 
 [^tr35]: Rema, *Orach Chayyim* 147:8; *Mishnah Berurah* 147:27.
 
-[^tr35k]: *Sha'arei Ephraim* 10:9; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200.
+[^tr35k]: *Sha'arei Ephraim* 10:9; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200; *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31, note 115).
 
-    *Sha'arei Ephraim* 10:9 (once the portion is completed the scroll is covered and half-Kaddish is said); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200 and note 13 (as soon as possible after the closing blessing, without delay).
+    *Sha'arei Ephraim* 10:9 (once the portion is completed the scroll is covered and half-Kaddish is said); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 200 and note 13 (as soon as possible after the closing blessing, without delay); *Sefer HaMinhagim* (Chabad), "The Reading of the Torah" (English edition p. 31, note 115: the Kaddish should follow the reading as soon as possible).
 
 [^tr35a]: *Sha'arei Ephraim* 4:1; *Mishnah Berurah* 141:26.
 
@@ -611,15 +611,15 @@ Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds
 
 [^trhk6]: *Mishnah Berurah* 292:4.
 
-[^trhk11]: *Pitchei She'arim* on *Sha'arei Ephraim* 10:46 and *Sha'arei Rachamim* there, note 57, as cited by R. Hershel Schachter; *Magen Avraham* 292:2; *B'Mareh HaBazak* 5:6.  For saying psalms: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202.
+[^trhk11]: *Sha'arei Ephraim* 10:45; *Magen Avraham* 292:2; *B'Mareh HaBazak* 5:6.  Against adding psalms: *Pitchei She'arim* on *Sha'arei Ephraim* 10:45 and *Sha'arei Rachamim* there, note 57, as cited by R. Hershel Schachter.  For saying psalms: *Mishnah Berurah* 292:4; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202.
 
-    Against adding psalms: *Pitchei She'arim* on *Sha'arei Ephraim* 10:46 and *Sha'arei Rachamim* there, end of note 57, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E28 and note 61.  *Magen Avraham* 292:2 (this Kaddish refers to the reading; the pause until the scroll has been rolled is not a break, since it is the drawn-out end of the reading); *B'Mareh HaBazak* 5:6, note 1 (the same applies to *Yehallelu*).  For saying psalms: R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202 and note 43, citing *Piskei Teshuvot* 292:4 (the general custom is to return the scroll, say *Yehallelu* and *Le-David mizmor* or other psalms, and then the Kaddish).
-<!-- Editors (#172): Pitchei She'arim and Sha'arei Rachamim were not seen.  In the text on Sefaria, Sha'arei Ephraim 10:46 is about the fasts of BeHaB and Shabbat Mincha is 10:45, so check the number. -->
+    This Kaddish serves the reading: *Sha'arei Ephraim* 10:45; *Magen Avraham* 292:2 (the pause until the scroll has been rolled is not a break, since it is the drawn-out end of the reading).  *Yehallelu* is not a break: *B'Mareh HaBazak* 5:6, note 1.  Against adding psalms: *Pitchei She'arim* on *Sha'arei Ephraim* 10:45 and *Sha'arei Rachamim* there, end of note 57, as cited by R. Hershel Schachter, "Lesser-Known Laws of Torah Reading", in *Siddur Avodat HaLev*, p. E28 and note 61.  For saying psalms: *Mishnah Berurah* 292:4 (mentions that *Mizmor LaHashem* is said, and does not object); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 202 and note 43, citing *Piskei Teshuvot* 292:4 (the general custom is to return the scroll, say *Yehallelu* and *Le-David mizmor* or other psalms, and then the Kaddish).
+<!-- Editors (#172): Pitchei She'arim and Sha'arei Rachamim were not seen.  The issue gives Pitchei She'arim on Sha'arei Ephraim 10:46, but in the text on Sefaria 10:46 is about the fasts of BeHaB and Shabbat Mincha is 10:45, which is cited here. -->
 
-[^trhk12]: *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition, notes 264–265). <!-- style-ok -->
+[^trhk12]: *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition p. 34, notes 264–265); *Shulchan Aruch HaRav*, *Orach Chayyim* 292:4; R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 203 and note 50. <!-- style-ok -->
 
-    *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition, notes 264–265: it is not the custom to say Psalm 111 or any other psalms or verses after the reading, only *Yehallelu* and the verses that follow; and the timing of the half-Kaddish). <!-- style-ok -->
-<!-- Editors (#172): read in the English edition at sichos-in-english.com/books/sefer-haminhagim/36.htm, which has no page numbers.  R. Goldstein (chapter 11, notes 40–51) records earlier Chabad practices that differ. -->
+    *Sefer HaMinhagim* (Chabad), "Minchah for Shabbos" (English edition p. 34, notes 264–265: it is not the custom to say Psalm 111 or any other psalms or verses after the reading, only *Yehallelu* and the verses that follow; the half-Kaddish begins when the "wrapping" of the scroll is almost completed); *Shulchan Aruch HaRav*, *Orach Chayyim* 292:4 (no Kaddish is said right after the reading at Mincha; *Yehallelu* is a single verse and not a break); R. Yaakov Goldstein, *The Laws & Customs of Kerias Hatorah*, chapter 11, p. 203 and note 50 (*gelilah* here means rolling the scroll closed during *hagbah*, not the golel's wrapping of it). <!-- style-ok -->
+<!-- Editors (#172): read in the English edition at sichos-in-english.com/books/sefer-haminhagim/36.htm, which has no page numbers; p. 34 is from R. Goldstein, note 49.  R. Goldstein (chapter 11, notes 40–51) records earlier Chabad practices that differ. -->
 
 [^trhk7]: *Mishnah Berurah* 582:16 and 56:2; *Aruch HaShulchan*, *Orach Chayyim* 582:8.
 

@@ -158,7 +158,7 @@ He also endeavours to recite the half-Kaddish after the Torah reading, as descri
 
 - **The last oleh.**  If the oleh who completes the reading (the third on an ordinary weekday, the last before the maftir on Shabbat) has a yahrzeit that day, he says it.  Some do the same when he is a mourner within twelve months for a parent.[^ssa52d]
 - **Any mourner.**  Some give it to a mourner even if he had no aliyah, since it need not be said by the ba'al korei.  Rabbi Joseph B. Soloveitchik disagreed.[^ssa52e]
-- **Only the reader.**  Others leave it to the ba'al korei even when a mourner is present.[^ssa52f]
+- **Only the reader.**  Others leave it to the ba'al korei even when a mourner is present, though Rabbi Shlomo Zalman Auerbach excepted a mourner who had the last aliyah.[^ssa52f]
 
 Follow the congregation's custom, and settle before the reading who will say it.  Authorities also disagree on whether a mourner may say it during shiva, when he may not receive an aliyah or read from the Torah; outside Chabad the custom is that he does not.[^ssa52c]
 
