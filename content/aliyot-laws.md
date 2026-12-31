@@ -50,12 +50,6 @@ Others do not accept a Kohen's own waiver on any day, and some object to asking 
      - Chatam Sofer, Orach Chayyim 24-25 is listed as requiring the Kohen to leave, but siman 25 (several chiyuvim on one day) allows a Yisrael to be called while he is present, once the arrangement has been agreed; it does not say whether Shabbat is included.
      Not seen: Ketav Sofer 36, Maharam Schick 60, Minchat Yitzchak 2:41, Shevet HaLevi 8:25, Yabia Omer 6:23 and the others he lists. -->
 
-::: note-chabad
-The Rebbe (Rabbi Menachem Mendel Schneerson) ruled that it is preferable that the Kohen himself declare his waiver (*mechilah*, מְחִילָה) aloud before the first aliyah is called, and that asking him to leave the room is not the preferred method. The Kohen remains present but explicitly yields precedence.[^al7]
-:::
-
-<!-- Editors: needs a rabbi's review.  The Chabad box above allows a waiver, against Mishnah Berurah 135:9 and Kitzur 23:9, and its sources have not been checked.  Confirm it or remove it (issue 157).  Shulchan Aruch HaRav, Orach Chayyim 128:60 (in parentheses) does say that a Kohen may let a Yisrael read and bless before him, and refers to siman 135, whose text is lost; it does not say whether he should stay in the room.  Sefer HaMinhagim says only that the order is kept at every reading.  R. Goldstein, citing Sichat HaShavua (Pinat Halacha 459, not seen), reports that the Rebbe once had a Kohen forgo the aliyah and leave, which does not fit the box. -->
-
 ### Precedence Among Yisraelim {#precedence}
 
 Long-standing custom gives certain people a claim (*chiyuv*, חִיּוּב) to an aliyah on particular occasions, and the gabbai must call them ahead of others.[^al53]  When there are more claims than aliyot, they are called in this order, highest first:
