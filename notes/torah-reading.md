@@ -397,6 +397,28 @@
 
 [^tr38a]: Rema, *Orach Chayyim* 134:2.
 
+<!-- Editors (#237): the author supplied the rubrics and pages of ArtScroll and Siddur Avodat HaLev (tr38b) from the printed siddurim.
+The others were read on Sefaria (Metsudah, Da'at, Edot HaMizrach) or in PDF.
+Tehilat Hashem (tr38e) follows the annotated edition, "The congregation responds"; the author reports a copy that has the congregation and gabbai together, to be taken up in a separate issue. -->
+
+[^tr38b]: *The Complete ArtScroll Siddur*, p. 440; *Siddur Avodat HaLev*, p. 530.
+
+    *The Complete ArtScroll Siddur*, p. 440, and *Siddur Avodat HaLev*, p. 530, both of which direct that the verse (Deuteronomy 4:4) is said by the congregation, then the gabbai.
+
+[^tr38c]: For the congregation alone: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351.  For everyone together: *Siddur Olas Tamid* (Western Ashkenaz), pp. 46 and 127.
+
+    For the congregation alone: *The Metsudah Siddur* (Ashkenaz and Sefard), weekday Shacharit; *Siddur Ashkenaz* (Da'at), Shabbat Mincha; *Siddur Rinat Yisrael* (Nusach Sefard), pp. 97 and 351.  For everyone together: *Siddur Olas Tamid* (Western Ashkenaz), pp. 46 and 127, which marks the verse "everyone" (כולם).
+
+[^tr38e]: *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition (2006), p. 62.
+
+    *Siddur Tehilat Hashem* (Nusach Chabad), annotated edition (2006), p. 62, which says only that the congregation responds.
+
+[^tr38f]: *Aruch HaShulchan*, *Orach Chayyim* 134:4.
+
+[^tr38d]: *Siddur Edot HaMizrach*, Torah reading for weekdays and for Shabbat.
+
+    *Siddur Edot HaMizrach*, Torah reading for weekdays and for Shabbat.  A similar line, *Baruch ha-Makom she-natan Torah le-amo Yisrael*, is said there earlier, when the scroll is taken out.
+
 [^trcv1]: *Mishnah Berurah* 139:22.
 
 [^trcv2]: *Shulchan Aruch*, *Orach Chayyim* 139:4; *Mishnah Berurah* 139:17.

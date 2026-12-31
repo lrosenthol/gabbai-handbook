@@ -279,13 +279,23 @@ After calling the first oleh by name, and only then (not after the later calls),
 
 *Baruch she-natan Torah le-amo Yisrael bi-kdushato.*
 
-The congregation answers:
+The congregation answers, and the gabbai then repeats the verse after them:[^tr38b]
 
 ::: prayer
 וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
 :::
 
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
+
+Some siddurim give the verse to the congregation alone, and one to everyone together.[^tr38c]  *Aruch HaShulchan* has the first oleh say both lines.[^tr38f]  Follow the local custom.
+
+::: note-chabad
+*Siddur Tehilat Hashem* gives the verse to the congregation; follow the custom of the congregation on whether the gabbai says it too.[^tr38e]
+:::
+
+::: note-sephardic
+*Siddur Edot HaMizrach* prints neither line here: the oleh begins at once with ה׳ עִמָּכֶם (*Hashem imachem*).  Follow the custom of the congregation.[^tr38d]
+:::
 
 ### After Each Call {#after-each-call}
 

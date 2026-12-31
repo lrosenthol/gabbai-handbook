@@ -139,7 +139,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
 :::
 
-**The congregation:**
+**The congregation, then the gabbai (Chabad: follow local custom):**
 
 ::: prayer
 וְאַתֶּם הַדְּבֵקִים בַּה׳ אֱלֹהֵיכֶם חַיִּים כֻּלְּכֶם הַיּוֹם.
@@ -197,7 +197,7 @@ A Kohen or Levi called for a later aliyah, *acharon* (אַחֲרוֹן) or *maft
 *Baruch she-natan Torah le-amo Yisrael bi-kdushato.*
 :::
 
-**The congregation:**
+**The congregation, then the gabbai (Chabad: follow local custom):**
 
 ::: transliteration
 *Ve-attem ha-devekim ba-Adonai Eloheichem chayim kulchem ha-yom.*
